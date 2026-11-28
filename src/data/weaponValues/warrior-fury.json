@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T21:22:43.200Z",
-	"inputs": "8b6d4ff62a6a8cae",
+	"generatedAt": "2026-11-28T23:38:22.347Z",
+	"inputs": "767f6cae33ac6d70",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -32.69,
-			"mainHand": -122.94
+			"mainHand": -122.94,
+			"offHand": -32.69
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -121.68,
-			"offHand": -23.98
+			"offHand": -23.98,
+			"mainHand": -121.68
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,12 +264,12 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -59.88,
 			"offHand": -24.4,
+			"mainHand": -59.88,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -20.77,
-					"mainHand": -56.25
+					"mainHand": -56.25,
+					"offHand": -20.77
 				}
 			}
 		},
@@ -294,8 +294,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -96.79,
-			"offHand": -24.82
+			"offHand": -24.82,
+			"mainHand": -96.79
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -19.24,
-			"mainHand": -73.74
+			"mainHand": -73.74,
+			"offHand": -19.24
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -11.03,
 			"mainHand": -46.25,
+			"offHand": -11.03,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -31.91,
@@ -528,8 +528,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -25.57,
-			"mainHand": -99.54
+			"mainHand": -99.54,
+			"offHand": -25.57
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -617,8 +617,8 @@
 			"mainHand": -109.52,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -105.32,
-					"offHand": -22.13
+					"offHand": -22.13,
+					"mainHand": -105.32
 				}
 			}
 		},
@@ -728,8 +728,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"offHand": -15.47,
-			"mainHand": -70.7
+			"mainHand": -70.7,
+			"offHand": -15.47
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -17.2,
-			"mainHand": -43.81
+			"mainHand": -43.81,
+			"offHand": -17.2
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -817,18 +817,18 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -85.66,
-			"offHand": -15.65
+			"offHand": -15.65,
+			"mainHand": -85.66
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -16.02,
-			"mainHand": -85.45
+			"mainHand": -85.45,
+			"offHand": -16.02
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -20.67,
-			"offHand": -9.96
+			"offHand": -9.96,
+			"mainHand": -20.67
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -1106,8 +1106,8 @@
 			"mainHand": -109.09,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -99.53,
-					"offHand": -23.52
+					"offHand": -23.52,
+					"mainHand": -99.53
 				}
 			}
 		},
@@ -1212,8 +1212,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"offHand": -12.87,
-			"mainHand": -37.92
+			"mainHand": -37.92,
+			"offHand": -12.87
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1232,8 +1232,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -12.34,
-			"mainHand": -39.45
+			"mainHand": -39.45,
+			"offHand": -12.34
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1289,12 +1289,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -96.35,
 			"offHand": -15.1,
+			"mainHand": -96.35,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -10.58,
-					"mainHand": -92.14
+					"mainHand": -92.14,
+					"offHand": -10.58
 				}
 			}
 		},
