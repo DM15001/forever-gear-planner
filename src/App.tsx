@@ -798,13 +798,14 @@ interface ViewOptions {
 	equippedPanel: boolean;
 	plannedPanel: boolean;
 }
-const OPTIONS_KEY = 'fgp.options';
-const DEFAULT_OPTIONS: ViewOptions = { equippedPanel: true, plannedPanel: true };
+// "2": the side panels start folded in since 28 Nov 2026. A new key, so that holds once for everyone, and what they open afterwards is kept.
+const OPTIONS_KEY = 'fgp.options2';
+const DEFAULT_OPTIONS: ViewOptions = { equippedPanel: false, plannedPanel: false };
 
 function loadOptions(): ViewOptions {
 	try {
 		const saved = JSON.parse(localStorage.getItem(OPTIONS_KEY) ?? '{}') as Partial<ViewOptions>;
-		return { equippedPanel: saved.equippedPanel !== false, plannedPanel: saved.plannedPanel !== false };
+		return { equippedPanel: saved.equippedPanel === true, plannedPanel: saved.plannedPanel === true };
 	} catch {
 		return DEFAULT_OPTIONS;
 	}
