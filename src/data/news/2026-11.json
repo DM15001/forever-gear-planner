@@ -3,8 +3,53 @@
 	"entries": [
 		{
 			"date": "2026-11-28",
-			"summary": "Gear Planner: Ahn'Qiraj glove and cloak enchants are out until the raid opens; the fight card on Build plan shows game icons.",
+			"summary": "Blizzard has posted no new hotfix notes since 25 November. WoWSims lowered the block value of 16 shields, set proc rates for Demonfork and Seeping Willow and adjusted its Warlock presets. Gear Planner: Ahn'Qiraj glove and cloak enchants are out until the raid opens; the fight card on Build plan shows game icons.",
 			"sections": [
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Shields block for less in the item data",
+							"text": "WoWSims lowered the block value of 16 shields by roughly a fifth to a quarter, from The Green Tower and Wall of the Dead up to Force Reactive Disk, the rank 14 PvP shields and the Ahn'Qiraj shields. Shield Slam and blocked damage come out a little lower for tanks and shield users in the simulator.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Proc rates for Demonfork and Seeping Willow",
+							"text": "Demonfork now has a set proc rate of about 3.25 per minute, and Seeping Willow procs more than twice as often as before (about 2.1 per minute instead of 0.9). Both weapons are valued more reliably now.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Vilerend Slicer is back in the item list",
+							"text": "The level 46 fist weapon with its Wound proc returned to the simulator's item data after being dropped a few days ago.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Warlock presets: new enchants and weapon oil",
+							"text": "All five Warlock presets swapped enchants on three slots, and the Affliction preset changed the oil on its main hand weapon.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Warlock",
+								"WoWSims"
+							]
+						}
+					]
+				},
 				{
 					"title": "Gear Planner",
 					"items": [
