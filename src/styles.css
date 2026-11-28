@@ -10063,3 +10063,56 @@ button .slot-icon {
 		grid-template-columns: 11rem 2.25rem minmax(0, 1fr) auto;
 	}
 }
+
+/* 28 Nov: the side panels are slimmer. Smaller icons in two columns that stand together, a narrower pane, the
+   numbers on one line, and a quieter frame, so they sit beside the page instead of competing with it. */
+@media (min-width: 90rem) {
+	:root:root .gear-rail {
+		--pane: clamp(6.5rem, calc(var(--gutter) - 2.5rem), 8.25rem);
+		--icon: min(2.5rem, calc((100vh - 19rem) / 9.5));
+		padding: 0.45rem 0.5rem 0.55rem;
+		background: color-mix(in srgb, var(--slate) 82%, transparent);
+		border-color: color-mix(in srgb, var(--ridge) 70%, transparent);
+		font-size: 0.75rem;
+	}
+}
+:root:root .gear-rail-doll {
+	justify-content: center;
+	gap: 0.55rem;
+}
+:root:root .gear-rail-doll ul,
+:root:root .gear-rail-weapons {
+	gap: 4px;
+}
+:root:root .gear-rail-weapons {
+	margin-top: 0.45rem;
+}
+:root:root .gear-rail-facts {
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0 0.4rem;
+	margin: 0.2rem 0 0.45rem;
+}
+:root:root .gear-rail-head h2 {
+	font-size: 0.78rem;
+	letter-spacing: 0.04em;
+}
+:root:root .gear-rail .slot-icon-small {
+	box-shadow: none;
+}
+:root:root .gear-rail-changed .slot-icon {
+	box-shadow: 0 0 0 2px var(--ember);
+}
+/* Both panes start at the same height, level with the character tabs, whatever each one holds. */
+@media (min-width: 90rem) {
+	:root:root .gear-rail {
+		top: clamp(4.5rem, 23vh, 13.6rem);
+	}
+	:root:root .gear-rail-equipped {
+		transform: translateX(-50%);
+	}
+	:root:root .gear-rail-planned {
+		transform: translateX(50%);
+	}
+}

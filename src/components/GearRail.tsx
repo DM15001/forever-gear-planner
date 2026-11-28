@@ -63,7 +63,8 @@ function Rail({ kind, gear, other, spec, character, data, onSlot, onHide }: Prop
 					</svg>
 				</button>
 			</header>
-			<PresetMenu />
+			{/* The preset is the same for both panes: one switch is enough, on the equipped side. */}
+			{kind === 'equipped' && <PresetMenu />}
 			<p className="gear-rail-facts">
 				{result ? (
 					<span>
