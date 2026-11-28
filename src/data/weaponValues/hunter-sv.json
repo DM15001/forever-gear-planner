@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T14:19:09.303Z",
-	"inputs": "cb22199a5b5a0093",
+	"generatedAt": "2026-11-28T16:17:08.346Z",
+	"inputs": "80e8c42c79abc700",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -19,11 +19,21 @@
 		},
 		"11628": {
 			"name": "Houndmaster's Bow",
-			"ranged": -7.34
+			"ranged": -7.34,
+			"inFight": {
+				"mobType:Beast": {
+					"ranged": -4.38
+				}
+			}
 		},
 		"11629": {
 			"name": "Houndmaster's Rifle",
-			"ranged": -10.62
+			"ranged": -10.62,
+			"inFight": {
+				"mobType:Beast": {
+					"ranged": -7.7
+				}
+			}
 		},
 		"12651": {
 			"name": "Blackcrow",
@@ -131,11 +141,21 @@
 		},
 		"18323": {
 			"name": "Satyr's Bow",
-			"ranged": -8.96
+			"ranged": -8.96,
+			"inFight": {
+				"mobType:Elemental": {
+					"ranged": -7.5
+				}
+			}
 		},
 		"18388": {
 			"name": "Stoneshatter",
-			"ranged": -0.94
+			"ranged": -0.94,
+			"inFight": {
+				"family:EarthElemental": {
+					"ranged": 7.9
+				}
+			}
 		},
 		"18460": {
 			"name": "Unsophisticated Hand Cannon",
@@ -219,7 +239,12 @@
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
-			"ranged": -16.79
+			"ranged": -16.79,
+			"inFight": {
+				"mobType:Beast": {
+					"ranged": -15.35
+				}
+			}
 		},
 		"275439": {
 			"name": "Blunderflame Bone Bow",

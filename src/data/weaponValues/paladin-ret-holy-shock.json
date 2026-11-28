@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T14:35:25.740Z",
-	"inputs": "287f66fc8dfc4105",
+	"generatedAt": "2026-11-28T16:47:05.235Z",
+	"inputs": "4e8ba117b0372788",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -27,7 +27,12 @@
 		},
 		"9372": {
 			"name": "Sul'thraze the Lasher",
-			"mainHand": -49.93
+			"mainHand": -49.93,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -43.78
+				}
+			}
 		},
 		"10626": {
 			"name": "Ragehammer",
@@ -59,7 +64,15 @@
 		},
 		"11816": {
 			"name": "Angerforge's Battle Axe",
-			"mainHand": -56.25
+			"mainHand": -56.25,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -48.38
+				},
+				"family:Orc": {
+					"mainHand": -51.82
+				}
+			}
 		},
 		"11864": {
 			"name": "White Bone Spear",
@@ -67,7 +80,12 @@
 		},
 		"11907": {
 			"name": "Beastslayer",
-			"mainHand": -58.92
+			"mainHand": -58.92,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -54
+				}
+			}
 		},
 		"11921": {
 			"name": "Impervious Giant",
@@ -79,7 +97,12 @@
 		},
 		"12000": {
 			"name": "Limb Cleaver",
-			"mainHand": -79.71
+			"mainHand": -79.71,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -78.58
+				}
+			}
 		},
 		"12243": {
 			"name": "Smoldering Claw",
@@ -87,7 +110,12 @@
 		},
 		"12463": {
 			"name": "Drakefang Butcher",
-			"mainHand": -58.52
+			"mainHand": -58.52,
+			"inFight": {
+				"mobType:Dragonkin": {
+					"mainHand": -50.46
+				}
+			}
 		},
 		"12528": {
 			"name": "The Judge's Gavel",
@@ -147,7 +175,12 @@
 		},
 		"13044": {
 			"name": "Demonslayer",
-			"mainHand": -48.91
+			"mainHand": -48.91,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -42.48
+				}
+			}
 		},
 		"13046": {
 			"name": "Blanchard's Stout",
@@ -291,7 +324,12 @@
 		},
 		"18324": {
 			"name": "Waveslicer",
-			"mainHand": -37.08
+			"mainHand": -37.08,
+			"inFight": {
+				"family:Aquatic": {
+					"mainHand": -27.37
+				}
+			}
 		},
 		"18410": {
 			"name": "Sprinter's Sword",
@@ -299,19 +337,39 @@
 		},
 		"18420": {
 			"name": "Bonecrusher",
-			"mainHand": -34.78
+			"mainHand": -34.78,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -31.44
+				}
+			}
 		},
 		"18481": {
 			"name": "Skullcracking Mace",
-			"mainHand": -48.37
+			"mainHand": -48.37,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -46.16
+				}
+			}
 		},
 		"18502": {
 			"name": "Monstrous Glaive",
-			"mainHand": -50.13
+			"mainHand": -50.13,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -45.39
+				}
+			}
 		},
 		"18520": {
 			"name": "Barbarous Blade",
-			"mainHand": -31.61
+			"mainHand": -31.61,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -27.09
+				}
+			}
 		},
 		"18531": {
 			"name": "Unyielding Maul",
@@ -319,7 +377,12 @@
 		},
 		"18538": {
 			"name": "Treant's Bane",
-			"mainHand": -35.97
+			"mainHand": -35.97,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -35.97
+				}
+			}
 		},
 		"18717": {
 			"name": "Hammer of the Grand Crusader",
@@ -351,7 +414,12 @@
 		},
 		"22314": {
 			"name": "Huntsman's Harpoon",
-			"mainHand": -25.92
+			"mainHand": -25.92,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -20.75
+				}
+			}
 		},
 		"22333": {
 			"name": "Hammer of Divine Might",
@@ -451,7 +519,12 @@
 		},
 		"274270": {
 			"name": "Weed Whacker",
-			"mainHand": -56.24
+			"mainHand": -56.24,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -46.29
+				}
+			}
 		},
 		"274419": {
 			"name": "Bear Poking Stick",
@@ -467,7 +540,12 @@
 		},
 		"275742": {
 			"name": "Demonbane Blade",
-			"mainHand": -45.38
+			"mainHand": -45.38,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -40.54
+				}
+			}
 		},
 		"276069": {
 			"name": "Gravetoll Gavel",
@@ -483,7 +561,12 @@
 		},
 		"276403": {
 			"name": "Scarlet Bonebreaker",
-			"mainHand": -31.44
+			"mainHand": -31.44,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -30.01
+				}
+			}
 		},
 		"276732": {
 			"name": "Alcaz Willcrusher",
@@ -491,7 +574,12 @@
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",
-			"mainHand": -33.37
+			"mainHand": -33.37,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -28.78
+				}
+			}
 		},
 		"280018": {
 			"name": "Hammer of Thundering Hooves",
@@ -519,7 +607,12 @@
 		},
 		"282085": {
 			"name": "Dragonblood Greatsword",
-			"mainHand": -29.95
+			"mainHand": -29.95,
+			"inFight": {
+				"mobType:Dragonkin": {
+					"mainHand": -24.07
+				}
+			}
 		},
 		"284257": {
 			"name": "Icesworn Decapitator",
@@ -531,7 +624,12 @@
 		},
 		"286641": {
 			"name": "Cannibal's Cleaver",
-			"mainHand": -47.9
+			"mainHand": -47.9,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -44.36
+				}
+			}
 		},
 		"286645": {
 			"name": "Reforged Atal'ai Spear",

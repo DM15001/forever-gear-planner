@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T14:35:05.764Z",
-	"inputs": "88824ecf3307f0a0",
+	"generatedAt": "2026-11-28T16:26:30.194Z",
+	"inputs": "4bc658c3d250d640",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -47,11 +47,21 @@
 		},
 		"9372": {
 			"name": "Sul'thraze the Lasher",
-			"mainHand": -123.6
+			"mainHand": -123.6,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -117.33
+				}
+			}
 		},
 		"9477": {
 			"name": "The Chief's Enforcer",
-			"mainHand": -73.74
+			"mainHand": -73.74,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -62.64
+				}
+			}
 		},
 		"9683": {
 			"name": "Strength of the Treant",
@@ -63,7 +73,12 @@
 		},
 		"10698": {
 			"name": "Enchanted Azsharite Felbane Staff",
-			"mainHand": -114.75
+			"mainHand": -114.75,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -101.65
+				}
+			}
 		},
 		"10799": {
 			"name": "Headspike",
@@ -75,15 +90,30 @@
 		},
 		"11628": {
 			"name": "Houndmaster's Bow",
-			"ranged": -104.02
+			"ranged": -104.02,
+			"inFight": {
+				"mobType:Beast": {
+					"ranged": -99.99
+				}
+			}
 		},
 		"11629": {
 			"name": "Houndmaster's Rifle",
-			"ranged": -68.48
+			"ranged": -68.48,
+			"inFight": {
+				"mobType:Beast": {
+					"ranged": -64.31
+				}
+			}
 		},
 		"11750": {
 			"name": "Kindling Stave",
-			"mainHand": -132.3
+			"mainHand": -132.3,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -132.3
+				}
+			}
 		},
 		"11786": {
 			"name": "Stone of the Earth",
@@ -95,7 +125,15 @@
 		},
 		"11816": {
 			"name": "Angerforge's Battle Axe",
-			"mainHand": -135.08
+			"mainHand": -135.08,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -128.71
+				},
+				"family:Orc": {
+					"mainHand": -137.34
+				}
+			}
 		},
 		"11864": {
 			"name": "White Bone Spear",
@@ -103,7 +141,12 @@
 		},
 		"11907": {
 			"name": "Beastslayer",
-			"mainHand": -83.39
+			"mainHand": -83.39,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -70.76
+				}
+			}
 		},
 		"11931": {
 			"name": "Dreadforge Retaliator",
@@ -115,7 +158,12 @@
 		},
 		"12000": {
 			"name": "Limb Cleaver",
-			"mainHand": -167.91
+			"mainHand": -167.91,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -165.02
+				}
+			}
 		},
 		"12243": {
 			"name": "Smoldering Claw",
@@ -123,7 +171,12 @@
 		},
 		"12463": {
 			"name": "Drakefang Butcher",
-			"mainHand": -122.26
+			"mainHand": -122.26,
+			"inFight": {
+				"mobType:Dragonkin": {
+					"mainHand": -122.26
+				}
+			}
 		},
 		"12532": {
 			"name": "Spire of the Stoneshaper",
@@ -187,7 +240,12 @@
 		},
 		"13044": {
 			"name": "Demonslayer",
-			"mainHand": -79.05
+			"mainHand": -79.05,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -62.48
+				}
+			}
 		},
 		"13052": {
 			"name": "Warmonger",
@@ -227,7 +285,12 @@
 		},
 		"13249": {
 			"name": "Argent Crusader",
-			"mainHand": -114.68
+			"mainHand": -114.68,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -114.35
+				}
+			}
 		},
 		"13285": {
 			"name": "The Blackrock Slicer",
@@ -415,11 +478,21 @@
 		},
 		"18323": {
 			"name": "Satyr's Bow",
-			"ranged": -65.41
+			"ranged": -65.41,
+			"inFight": {
+				"mobType:Elemental": {
+					"ranged": -63.32
+				}
+			}
 		},
 		"18324": {
 			"name": "Waveslicer",
-			"mainHand": -77.19
+			"mainHand": -77.19,
+			"inFight": {
+				"family:Aquatic": {
+					"mainHand": -66.72
+				}
+			}
 		},
 		"18353": {
 			"name": "Stoneflower Staff",
@@ -427,7 +500,12 @@
 		},
 		"18388": {
 			"name": "Stoneshatter",
-			"ranged": -16.47
+			"ranged": -16.47,
+			"inFight": {
+				"family:EarthElemental": {
+					"ranged": -10.53
+				}
+			}
 		},
 		"18410": {
 			"name": "Sprinter's Sword",
@@ -443,11 +521,21 @@
 		},
 		"18502": {
 			"name": "Monstrous Glaive",
-			"mainHand": -99.75
+			"mainHand": -99.75,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -87.58
+				}
+			}
 		},
 		"18520": {
 			"name": "Barbarous Blade",
-			"mainHand": -49.68
+			"mainHand": -49.68,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -38.08
+				}
+			}
 		},
 		"18534": {
 			"name": "Rod of the Ogre Magi",
@@ -455,7 +543,12 @@
 		},
 		"18538": {
 			"name": "Treant's Bane",
-			"mainHand": -91.81
+			"mainHand": -91.81,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -91.81
+				}
+			}
 		},
 		"18680": {
 			"name": "Ancient Bone Bow",
@@ -551,7 +644,12 @@
 		},
 		"22314": {
 			"name": "Huntsman's Harpoon",
-			"mainHand": -16.68
+			"mainHand": -16.68,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -3.61
+				}
+			}
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -683,7 +781,12 @@
 		},
 		"274270": {
 			"name": "Weed Whacker",
-			"mainHand": -101.13
+			"mainHand": -101.13,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -90.76
+				}
+			}
 		},
 		"274419": {
 			"name": "Bear Poking Stick",
@@ -699,7 +802,12 @@
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
-			"ranged": -18.98
+			"ranged": -18.98,
+			"inFight": {
+				"mobType:Beast": {
+					"ranged": -16.8
+				}
+			}
 		},
 		"275439": {
 			"name": "Blunderflame Bone Bow",
@@ -727,7 +835,12 @@
 		},
 		"275742": {
 			"name": "Demonbane Blade",
-			"mainHand": -65.72
+			"mainHand": -65.72,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -49.77
+				}
+			}
 		},
 		"276332": {
 			"name": "Abigail's Hope",
@@ -743,7 +856,12 @@
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",
-			"mainHand": -45.81
+			"mainHand": -45.81,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -34.16
+				}
+			}
 		},
 		"280023": {
 			"name": "Nanaya's Control Spire",
@@ -783,7 +901,12 @@
 		},
 		"282085": {
 			"name": "Dragonblood Greatsword",
-			"mainHand": -34.6
+			"mainHand": -34.6,
+			"inFight": {
+				"mobType:Dragonkin": {
+					"mainHand": -34.6
+				}
+			}
 		},
 		"282632": {
 			"name": "Scalding Staff",
@@ -803,7 +926,12 @@
 		},
 		"286641": {
 			"name": "Cannibal's Cleaver",
-			"mainHand": -61.55
+			"mainHand": -61.55,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -52.53
+				}
+			}
 		},
 		"286645": {
 			"name": "Reforged Atal'ai Spear",

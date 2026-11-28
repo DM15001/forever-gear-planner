@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T14:47:59.994Z",
-	"inputs": "036a7551c95e0343",
+	"generatedAt": "2026-11-28T17:00:10.524Z",
+	"inputs": "b4ff48f844ecb055",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -33,7 +33,13 @@
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
 			"mainHand": -34.65,
-			"offHand": -10.89
+			"offHand": -10.89,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -30.6,
+					"offHand": -6.78
+				}
+			}
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
@@ -60,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.24,
-			"offHand": -16.16
+			"offHand": -16.16,
+			"mainHand": -40.24
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -74,7 +80,12 @@
 		},
 		"12709": {
 			"name": "Pip's Skinner",
-			"mainHand": -18.65
+			"mainHand": -18.65,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -10.56
+				}
+			}
 		},
 		"12783": {
 			"name": "Heartseeker",
@@ -120,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -50.49,
-			"offHand": -21.59
+			"offHand": -21.59,
+			"mainHand": -50.49
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -141,7 +152,13 @@
 		"15783": {
 			"name": "Beasthunter Dagger",
 			"mainHand": -37.58,
-			"offHand": -12.02
+			"offHand": -12.02,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -33.52,
+					"offHand": -7.91
+				}
+			}
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -149,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"mainHand": -37.6,
-			"offHand": -12.7
+			"offHand": -12.7,
+			"mainHand": -37.6
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -167,7 +184,13 @@
 		"18758": {
 			"name": "Specter's Blade",
 			"mainHand": -25.29,
-			"offHand": -7.06
+			"offHand": -7.06,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -19.59,
+					"offHand": -1.33
+				}
+			}
 		},
 		"19099": {
 			"name": "Glacial Blade",
@@ -186,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -23.82,
-			"offHand": -4.68
+			"offHand": -4.68,
+			"mainHand": -23.82
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -196,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -23.82,
-			"offHand": -4.68
+			"offHand": -4.68,
+			"mainHand": -23.82
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -273,7 +296,13 @@
 		"274271": {
 			"name": "Deadhead Blade",
 			"mainHand": -37.93,
-			"offHand": -14.33
+			"offHand": -14.33,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -28.32,
+					"offHand": -7.08
+				}
+			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
@@ -290,8 +319,14 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
+			"mainHand": -38.6,
 			"offHand": -12.79,
-			"mainHand": -38.6
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -32.9,
+					"offHand": -7.03
+				}
+			}
 		},
 		"276903": {
 			"name": "Shimmerwine Shanker",
@@ -325,7 +360,13 @@
 		"286613": {
 			"name": "King Mosh's Tooth",
 			"mainHand": -19.92,
-			"offHand": -2.83
+			"offHand": -2.83,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -15.84,
+					"offHand": 1.29
+				}
+			}
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",

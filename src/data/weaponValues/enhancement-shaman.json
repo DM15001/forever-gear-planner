@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T14:17:12.409Z",
-	"inputs": "628d683b89f66723",
+	"generatedAt": "2026-11-28T16:12:45.818Z",
+	"inputs": "f089be46dfcb71ac",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -31,7 +31,12 @@
 		},
 		"9477": {
 			"name": "The Chief's Enforcer",
-			"mainHand": -36.32
+			"mainHand": -36.32,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -22.97
+				}
+			}
 		},
 		"9683": {
 			"name": "Strength of the Treant",
@@ -47,7 +52,12 @@
 		},
 		"10698": {
 			"name": "Enchanted Azsharite Felbane Staff",
-			"mainHand": -47.78
+			"mainHand": -47.78,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -40.39
+				}
+			}
 		},
 		"10844": {
 			"name": "Spire of Hakkar",
@@ -59,7 +69,12 @@
 		},
 		"11750": {
 			"name": "Kindling Stave",
-			"mainHand": -57.86
+			"mainHand": -57.86,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -56.25
+				}
+			}
 		},
 		"11803": {
 			"name": "Force of Magma",
@@ -67,11 +82,24 @@
 		},
 		"11816": {
 			"name": "Angerforge's Battle Axe",
-			"mainHand": -29.54
+			"mainHand": -29.54,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -20.03
+				},
+				"family:Orc": {
+					"mainHand": -22.12
+				}
+			}
 		},
 		"11907": {
 			"name": "Beastslayer",
-			"mainHand": -51.26
+			"mainHand": -51.26,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -46.55
+				}
+			}
 		},
 		"11921": {
 			"name": "Impervious Giant",
@@ -87,7 +115,12 @@
 		},
 		"12000": {
 			"name": "Limb Cleaver",
-			"mainHand": -66.67
+			"mainHand": -66.67,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -65
+				}
+			}
 		},
 		"12528": {
 			"name": "The Judge's Gavel",
@@ -147,7 +180,12 @@
 		},
 		"13249": {
 			"name": "Argent Crusader",
-			"mainHand": -47.73
+			"mainHand": -47.73,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -44.77
+				}
+			}
 		},
 		"13372": {
 			"name": "Slavedriver's Cane",
@@ -247,7 +285,12 @@
 		},
 		"18324": {
 			"name": "Waveslicer",
-			"mainHand": -18.6
+			"mainHand": -18.6,
+			"inFight": {
+				"family:Aquatic": {
+					"mainHand": -5.52
+				}
+			}
 		},
 		"18353": {
 			"name": "Stoneflower Staff",
@@ -255,11 +298,21 @@
 		},
 		"18420": {
 			"name": "Bonecrusher",
-			"mainHand": -14.41
+			"mainHand": -14.41,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -8.61
+				}
+			}
 		},
 		"18481": {
 			"name": "Skullcracking Mace",
-			"mainHand": -38
+			"mainHand": -38,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -34.53
+				}
+			}
 		},
 		"18531": {
 			"name": "Unyielding Maul",
@@ -271,7 +324,12 @@
 		},
 		"18538": {
 			"name": "Treant's Bane",
-			"mainHand": -4.07
+			"mainHand": -4.07,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -4.07
+				}
+			}
 		},
 		"18717": {
 			"name": "Hammer of the Grand Crusader",
@@ -435,7 +493,12 @@
 		},
 		"274270": {
 			"name": "Weed Whacker",
-			"mainHand": -45.08
+			"mainHand": -45.08,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -31.77
+				}
+			}
 		},
 		"274420": {
 			"name": "Wisepaw Totem",
@@ -463,7 +526,12 @@
 		},
 		"276403": {
 			"name": "Scarlet Bonebreaker",
-			"mainHand": -23.83
+			"mainHand": -23.83,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -19.74
+				}
+			}
 		},
 		"276732": {
 			"name": "Alcaz Willcrusher",
@@ -503,7 +571,12 @@
 		},
 		"286641": {
 			"name": "Cannibal's Cleaver",
-			"mainHand": -47.17
+			"mainHand": -47.17,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -42.29
+				}
+			}
 		},
 		"287025": {
 			"name": "Enchantresses' Spire",

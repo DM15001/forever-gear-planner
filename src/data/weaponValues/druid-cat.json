@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T14:30:45.388Z",
-	"inputs": "57f008d7dc99f900",
+	"generatedAt": "2026-11-28T16:38:06.808Z",
+	"inputs": "e4e3624eae9c8197",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -59,11 +59,27 @@
 		},
 		"8708": {
 			"name": "Hammer of Expertise",
-			"mainHand": -52.42
+			"mainHand": -52.42,
+			"inFight": {
+				"family:EarthElemental": {
+					"mainHand": -41.9
+				},
+				"family:FireElemental": {
+					"mainHand": -41.9
+				},
+				"family:MountainGiant": {
+					"mainHand": -41.9
+				}
+			}
 		},
 		"9477": {
 			"name": "The Chief's Enforcer",
-			"mainHand": -39.91
+			"mainHand": -39.91,
+			"inFight": {
+				"family:Troll": {
+					"mainHand": -32.57
+				}
+			}
 		},
 		"9639": {
 			"name": "The Hand of Antu'sul",
@@ -87,11 +103,21 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -56.28
+			"mainHand": -56.28,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -53.1
+				}
+			}
 		},
 		"10698": {
 			"name": "Enchanted Azsharite Felbane Staff",
-			"mainHand": -32.33
+			"mainHand": -32.33,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -24.06
+				}
+			}
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
@@ -135,7 +161,12 @@
 		},
 		"11684": {
 			"name": "Ironfoe",
-			"mainHand": -29.9
+			"mainHand": -29.9,
+			"inFight": {
+				"family:Orc": {
+					"mainHand": -11.9
+				}
+			}
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -143,7 +174,12 @@
 		},
 		"11750": {
 			"name": "Kindling Stave",
-			"mainHand": -57.85
+			"mainHand": -57.85,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -57.7
+				}
+			}
 		},
 		"11803": {
 			"name": "Force of Magma",
@@ -163,7 +199,12 @@
 		},
 		"11906": {
 			"name": "Beastsmasher",
-			"mainHand": -63.23
+			"mainHand": -63.23,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -60.06
+				}
+			}
 		},
 		"11921": {
 			"name": "Impervious Giant",
@@ -219,7 +260,12 @@
 		},
 		"12709": {
 			"name": "Pip's Skinner",
-			"mainHand": -44.3
+			"mainHand": -44.3,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -37.93
+				}
+			}
 		},
 		"12772": {
 			"name": "Inlaid Thorium Hammer",
@@ -327,7 +373,12 @@
 		},
 		"13249": {
 			"name": "Argent Crusader",
-			"mainHand": -55.11
+			"mainHand": -55.11,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -55.11
+				}
+			}
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -447,7 +498,12 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -56.65
+			"mainHand": -56.65,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -53.47
+				}
+			}
 		},
 		"15854": {
 			"name": "Dancing Sliver",
@@ -495,7 +551,12 @@
 		},
 		"17943": {
 			"name": "Fist of Stone",
-			"mainHand": -61.21
+			"mainHand": -61.21,
+			"inFight": {
+				"family:EarthElemental": {
+					"mainHand": -58.83
+				}
+			}
 		},
 		"18044": {
 			"name": "Hurley's Tankard",
@@ -527,7 +588,12 @@
 		},
 		"18420": {
 			"name": "Bonecrusher",
-			"mainHand": -7.48
+			"mainHand": -7.48,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -1.07
+				}
+			}
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
@@ -535,7 +601,12 @@
 		},
 		"18481": {
 			"name": "Skullcracking Mace",
-			"mainHand": -25.4
+			"mainHand": -25.4,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -21.57
+				}
+			}
 		},
 		"18491": {
 			"name": "Lorespinner",
@@ -543,7 +614,12 @@
 		},
 		"18502": {
 			"name": "Monstrous Glaive",
-			"mainHand": -23.54
+			"mainHand": -23.54,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -15.9
+				}
+			}
 		},
 		"18531": {
 			"name": "Unyielding Maul",
@@ -571,7 +647,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -46.25
+			"mainHand": -46.25,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -41.8
+				}
+			}
 		},
 		"19099": {
 			"name": "Glacial Blade",
@@ -667,7 +748,12 @@
 		},
 		"22314": {
 			"name": "Huntsman's Harpoon",
-			"mainHand": -12.99
+			"mainHand": -12.99,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -5.24
+				}
+			}
 		},
 		"22315": {
 			"name": "Hammer of Revitalization",
@@ -679,7 +765,12 @@
 		},
 		"22322": {
 			"name": "The Jaw Breaker",
-			"mainHand": -44.11
+			"mainHand": -44.11,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -42.83
+				}
+			}
 		},
 		"22333": {
 			"name": "Hammer of Divine Might",
@@ -899,7 +990,12 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -57.96
+			"mainHand": -57.96,
+			"inFight": {
+				"family:Plant": {
+					"mainHand": -52.28
+				}
+			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
@@ -939,7 +1035,12 @@
 		},
 		"275700": {
 			"name": "Glaive Thrower Muffler",
-			"mainHand": -59.06
+			"mainHand": -59.06,
+			"inFight": {
+				"mobType:Mechanical": {
+					"mainHand": -55.88
+				}
+			}
 		},
 		"275701": {
 			"name": "Copper Plated Pipe",
@@ -947,7 +1048,12 @@
 		},
 		"275742": {
 			"name": "Demonbane Blade",
-			"mainHand": -34.49
+			"mainHand": -34.49,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -24.94
+				}
+			}
 		},
 		"275836": {
 			"name": "Acolyte Blade",
@@ -959,7 +1065,12 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -60.81
+			"mainHand": -60.81,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -55.72
+				}
+			}
 		},
 		"276397": {
 			"name": "Hand of the Zealous",
@@ -967,11 +1078,21 @@
 		},
 		"276398": {
 			"name": "Scarlet Malice",
-			"mainHand": -51.22
+			"mainHand": -51.22,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -48.04
+				}
+			}
 		},
 		"276403": {
 			"name": "Scarlet Bonebreaker",
-			"mainHand": -26.68
+			"mainHand": -26.68,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -22.22
+				}
+			}
 		},
 		"276404": {
 			"name": "Masterwork Crimson Hammer",
@@ -979,7 +1100,12 @@
 		},
 		"276419": {
 			"name": "Lightcrest Hammer",
-			"mainHand": -46.74
+			"mainHand": -46.74,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -37.84
+				}
+			}
 		},
 		"276732": {
 			"name": "Alcaz Willcrusher",
@@ -987,7 +1113,12 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -56.27
+			"mainHand": -56.27,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -51.8
+				}
+			}
 		},
 		"276903": {
 			"name": "Shimmerwine Shanker",
@@ -999,7 +1130,12 @@
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",
-			"mainHand": -6.59
+			"mainHand": -6.59,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": 0.57
+				}
+			}
 		},
 		"280018": {
 			"name": "Hammer of Thundering Hooves",
@@ -1071,7 +1207,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -41.62
+			"mainHand": -41.62,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -38.43
+				}
+			}
 		},
 		"286645": {
 			"name": "Reforged Atal'ai Spear",
