@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T17:28:25.566Z",
-	"inputs": "ec15124783bac9bd",
+	"generatedAt": "2026-11-28T20:33:17.567Z",
+	"inputs": "26a67efb17bc9494",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -123,8 +123,8 @@
 			"offHand": -25.86,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -105.61,
-					"offHand": -21.19
+					"offHand": -21.19,
+					"mainHand": -105.61
 				}
 			}
 		},
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -27.42,
 			"mainHand": -52.82,
+			"offHand": -27.42,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -49.02,
@@ -289,8 +289,8 @@
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
-			"mainHand": -70.37,
-			"offHand": -16.59
+			"offHand": -16.59,
+			"mainHand": -70.37
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -64.96,
-			"offHand": -11.21
+			"offHand": -11.21,
+			"mainHand": -64.96
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -441,8 +441,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -27.61,
-			"offHand": -34.44
+			"offHand": -34.44,
+			"mainHand": -27.61
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -59.75,
-			"offHand": -39.01
+			"offHand": -39.01,
+			"mainHand": -59.75
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -713,8 +713,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -40.43,
 			"offHand": -20.92,
+			"mainHand": -40.43,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -34.77,
@@ -779,8 +779,8 @@
 			"offHand": -18.26,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -14.09,
-					"mainHand": -54.17
+					"mainHand": -54.17,
+					"offHand": -14.09
 				}
 			}
 		},
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -39.92,
-			"mainHand": -41.79
+			"mainHand": -41.79,
+			"offHand": -39.92
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -21.52,
-			"mainHand": -80.86
+			"mainHand": -80.86,
+			"offHand": -21.52
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -827,8 +827,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -24.37,
-			"mainHand": -18.9
+			"mainHand": -18.9,
+			"offHand": -24.37
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -877,8 +877,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -32.92,
-			"mainHand": -44.09
+			"mainHand": -44.09,
+			"offHand": -32.92
 		},
 		"20070": {
 			"name": "Sageclaw",
@@ -1032,8 +1032,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": -23.86,
-			"mainHand": 12.08
+			"mainHand": 12.08,
+			"offHand": -23.86
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1045,13 +1045,13 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"offHand": 1.78,
-			"mainHand": -38.22
+			"mainHand": -38.22,
+			"offHand": 1.78
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 16.64,
-			"offHand": -11.55
+			"offHand": -11.55,
+			"mainHand": 16.64
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1118,8 +1118,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -40.97,
-			"offHand": -32.32
+			"offHand": -32.32,
+			"mainHand": -40.97
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1150,8 +1150,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -39.44,
 			"mainHand": -52.27,
+			"offHand": -39.44,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -31.96,
@@ -1212,8 +1212,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -32.52,
-			"offHand": -24.75
+			"offHand": -24.75,
+			"mainHand": -32.52
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1275,8 +1275,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -28.39,
-			"mainHand": -44.12
+			"mainHand": -44.12,
+			"offHand": -28.39
 		},
 		"284230": {
 			"name": "Rage Paw",

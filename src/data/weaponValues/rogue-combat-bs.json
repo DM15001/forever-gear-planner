@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T17:08:33.190Z",
-	"inputs": "0f7bd845126d4517",
+	"generatedAt": "2026-11-28T19:55:28.569Z",
+	"inputs": "d7f2f1d2c2049914",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -17.54,
-			"offHand": -8.67
+			"offHand": -8.67,
+			"mainHand": -17.54
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.76,
 			"offHand": -13.59,
+			"mainHand": -39.76,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.49,
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.29,
-			"mainHand": -25.31
+			"mainHand": -25.31,
+			"offHand": -3.29
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -58.2,
-			"offHand": -24.53
+			"offHand": -24.53,
+			"mainHand": -58.2
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -34.6,
-			"offHand": -19.36
+			"offHand": -19.36,
+			"mainHand": -34.6
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,12 +470,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.33,
-					"mainHand": -12.61
+					"mainHand": -12.61,
+					"offHand": -4.33
 				}
 			}
 		},
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -13,
-			"offHand": -8.93
+			"offHand": -8.93,
+			"mainHand": -13
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -11.65,
-			"mainHand": -13.75
+			"mainHand": -13.75,
+			"offHand": -11.65
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -15.23,
-			"mainHand": -29.13
+			"mainHand": -29.13,
+			"offHand": -15.23
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -625,8 +625,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": -2.28,
-			"mainHand": 12.8
+			"mainHand": 12.8,
+			"offHand": -2.28
 		},
 		"272598": {
 			"name": "Premier High Warlord's Left Claw",
@@ -654,8 +654,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 12.8,
-			"offHand": -2.28
+			"offHand": -2.28,
+			"mainHand": 12.8
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -752,8 +752,8 @@
 			"offHand": -18.55,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -12.51,
-					"mainHand": -31.56
+					"mainHand": -31.56,
+					"offHand": -12.51
 				}
 			}
 		},
@@ -801,8 +801,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -32.37,
-			"offHand": -11.4
+			"offHand": -11.4,
+			"mainHand": -32.37
 		},
 		"281587": {
 			"name": "Greatflank Flayer",
