@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T21:57:12.044Z",
-	"inputs": "3d535eefa67690d0",
+	"generatedAt": "2026-11-29T04:22:06.619Z",
+	"inputs": "7d33e960cb954900",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -27.69,
-			"mainHand": -78.63
+			"mainHand": -78.63,
+			"offHand": -27.69
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -44.98,
-			"offHand": -48.95
+			"offHand": -48.95,
+			"mainHand": -44.98
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -223,8 +223,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -34.68,
-			"mainHand": -75.5
+			"mainHand": -75.5,
+			"offHand": -34.68
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -279,8 +279,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -27.28,
-			"mainHand": -51.59
+			"mainHand": -51.59,
+			"offHand": -27.28
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -52.14,
-			"mainHand": -16.51
+			"mainHand": -16.51,
+			"offHand": -52.14
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -442,13 +442,13 @@
 		},
 		"15217": {
 			"name": "Widow Blade",
-			"offHand": -48.5,
-			"mainHand": -64.17
+			"mainHand": -64.17,
+			"offHand": -48.5
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -53.64,
-			"offHand": -56.96
+			"offHand": -56.96,
+			"mainHand": -53.64
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -491,8 +491,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -92.46,
-			"offHand": -32.38
+			"offHand": -32.38,
+			"mainHand": -92.46
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -672,8 +672,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -41.4,
-			"offHand": -32.73
+			"offHand": -32.73,
+			"mainHand": -41.4
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.65,
-					"offHand": -18.66
+					"offHand": -18.66,
+					"mainHand": -39.65
 				}
 			}
 		},
@@ -804,13 +804,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -57.2,
-			"offHand": -20.21
+			"offHand": -20.21,
+			"mainHand": -57.2
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -72.27,
-			"offHand": -25.16
+			"offHand": -25.16,
+			"mainHand": -72.27
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -829,8 +829,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -34.99,
-			"offHand": -61.07
+			"offHand": -61.07,
+			"mainHand": -34.99
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -927,8 +927,8 @@
 		},
 		"260213": {
 			"name": "Great Bear Claw",
-			"mainHand": -41.84,
-			"offHand": -53.22
+			"offHand": -53.22,
+			"mainHand": -41.84
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.83,
-			"offHand": -43.91
+			"offHand": -43.91,
+			"mainHand": 15.83
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1035,13 +1035,13 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -14.13,
-			"mainHand": -19.48
+			"mainHand": -19.48,
+			"offHand": -14.13
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -62.91,
 			"mainHand": -34.25,
+			"offHand": -62.91,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -58.83,
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -57.9,
 			"mainHand": -45.2,
+			"offHand": -57.9,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,

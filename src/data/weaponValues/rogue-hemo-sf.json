@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T23:32:55.917Z",
-	"inputs": "9b63540d8a7c3bbc",
+	"generatedAt": "2026-11-29T05:17:12.484Z",
+	"inputs": "a60ac8f880ef797e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -433,15 +433,15 @@
 			"offHand": -7.09,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -23.15,
-					"offHand": 2.39
+					"offHand": 2.39,
+					"mainHand": -23.15
 				}
 			}
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -39.77,
-			"offHand": -23.32
+			"offHand": -23.32,
+			"mainHand": -39.77
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -527,8 +527,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -16.73,
-			"mainHand": -74.17
+			"mainHand": -74.17,
+			"offHand": -16.73
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -591,8 +591,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"mainHand": -57.66,
-			"offHand": -20.97
+			"offHand": -20.97,
+			"mainHand": -57.66
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"mainHand": -59.14,
 			"offHand": -15.98,
+			"mainHand": -59.14,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -54.58,
@@ -616,8 +616,8 @@
 			"offHand": -9.67,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -41.92,
-					"offHand": -5.05
+					"offHand": -5.05,
+					"mainHand": -41.92
 				}
 			}
 		},
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -53.26,
-			"offHand": -19.62
+			"offHand": -19.62,
+			"mainHand": -53.26
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -842,8 +842,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -47.32,
-			"offHand": -9.58
+			"offHand": -9.58,
+			"mainHand": -47.32
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -930,8 +930,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -38.61,
-			"offHand": -11.68
+			"offHand": -11.68,
+			"mainHand": -38.61
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -1041,8 +1041,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -31.26,
-			"offHand": 2.2
+			"offHand": 2.2,
+			"mainHand": -31.26
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1051,8 +1051,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": -0.59,
-			"offHand": -3.61
+			"offHand": -3.61,
+			"mainHand": -0.59
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -21.85,
 			"mainHand": -49.46,
+			"offHand": -21.85,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.05,
@@ -1223,8 +1223,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"offHand": -14.04,
-			"mainHand": -46.94
+			"mainHand": -46.94,
+			"offHand": -14.04
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1233,13 +1233,13 @@
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"offHand": -12.48,
-			"mainHand": -33.83
+			"mainHand": -33.83,
+			"offHand": -12.48
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -86.52,
-			"offHand": -22.04
+			"offHand": -22.04,
+			"mainHand": -86.52
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -1271,8 +1271,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -50.59,
-			"offHand": -16.97
+			"offHand": -16.97,
+			"mainHand": -50.59
 		},
 		"284230": {
 			"name": "Rage Paw",

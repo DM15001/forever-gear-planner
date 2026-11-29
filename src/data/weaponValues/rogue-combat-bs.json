@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T22:22:28.454Z",
-	"inputs": "9548af7d8f9b772a",
+	"generatedAt": "2026-11-29T04:40:53.447Z",
+	"inputs": "45444c046149afce",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -11.72,
-			"mainHand": -38.2
+			"mainHand": -38.2,
+			"offHand": -11.72
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -20.55,
-			"mainHand": -36.31
+			"mainHand": -36.31,
+			"offHand": -20.55
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -116,8 +116,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -23.48,
-			"offHand": -16.67
+			"offHand": -16.67,
+			"mainHand": -23.48
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -25.31,
-			"offHand": -3.29
+			"offHand": -3.29,
+			"mainHand": -25.31
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -6.82,
-			"mainHand": -29.84
+			"mainHand": -29.84,
+			"offHand": -6.82
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -34.6,
-			"offHand": -19.36
+			"offHand": -19.36,
+			"mainHand": -34.6
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -18.64,
 			"offHand": -10.37,
+			"mainHand": -18.64,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.61,
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -13,
-			"offHand": -8.93
+			"offHand": -8.93,
+			"mainHand": -13
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -13.75,
-			"offHand": -11.65
+			"offHand": -11.65,
+			"mainHand": -13.75
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.06,
-			"offHand": -21.85
+			"offHand": -21.85,
+			"mainHand": -46.06
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.07,
-					"offHand": -12.18
+					"offHand": -12.18,
+					"mainHand": -28.07
 				}
 			}
 		},

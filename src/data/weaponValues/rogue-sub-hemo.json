@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-28T22:56:37.442Z",
-	"inputs": "02f658d834801b85",
+	"generatedAt": "2026-11-29T05:14:35.404Z",
+	"inputs": "572e11f22ed77e02",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -19.12,
-			"mainHand": -52.57
+			"mainHand": -52.57,
+			"offHand": -19.12
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"offHand": -8.68,
-			"mainHand": -56.24
+			"mainHand": -56.24,
+			"offHand": -8.68
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -381,8 +381,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -20.92,
-			"mainHand": -62.26
+			"mainHand": -62.26,
+			"offHand": -20.92
 		},
 		"13015": {
 			"name": "Serathil",
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -19.98,
-			"mainHand": -57.87
+			"mainHand": -57.87,
+			"offHand": -19.98
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -424,8 +424,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -15.89,
-			"mainHand": -34.93
+			"mainHand": -34.93,
+			"offHand": -15.89
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -440,8 +440,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"offHand": -32.19,
-			"mainHand": -36.11
+			"mainHand": -36.11,
+			"offHand": -32.19
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -527,8 +527,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -19.37,
-			"mainHand": -69.81
+			"mainHand": -69.81,
+			"offHand": -19.37
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"offHand": -22.12,
 			"mainHand": -53.31,
+			"offHand": -22.12,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -48.88,
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -27.56,
-			"mainHand": -61.46
+			"mainHand": -61.46,
+			"offHand": -27.56
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -46.33,
-			"offHand": -28.21
+			"offHand": -28.21,
+			"mainHand": -46.33
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -669,8 +669,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -26.8,
-			"mainHand": -33.1
+			"mainHand": -33.1,
+			"offHand": -26.8
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -712,8 +712,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"offHand": -20.13,
 			"mainHand": -38.68,
+			"offHand": -20.13,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -33.38,
@@ -842,8 +842,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -15.09,
-			"mainHand": -40.01
+			"mainHand": -40.01,
+			"offHand": -15.09
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -852,8 +852,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -40.01,
-			"offHand": -15.09
+			"offHand": -15.09,
+			"mainHand": -40.01
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -30.61,
 			"mainHand": -43.63,
+			"offHand": -30.61,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -31.85,
@@ -1289,8 +1289,8 @@
 			"offHand": -5.77,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -1.28,
-					"mainHand": -19.31
+					"mainHand": -19.31,
+					"offHand": -1.28
 				}
 			}
 		},
