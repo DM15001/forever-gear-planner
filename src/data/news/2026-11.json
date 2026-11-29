@@ -2,6 +2,57 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-11-29",
+			"summary": "Blizzard has posted no new hotfix notes since 25 November. WoWSims set or adjusted proc rates for eleven weapons, took the Ahn'Qiraj spell ranks out of its Warlock rotations and changed the food in its Mage presets.",
+			"sections": [
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Proc rates for four more weapons",
+							"text": "Blight (about 0.9 procs per minute), Bludgeon of the Grinning Dog (2.85), Soul Breaker (1.85) and Ebon Hilt of Marduk (1.95) now have a proc rate in the simulator, so their effects can be valued at last.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Small proc rate corrections on seven weapons",
+							"text": "Hand of Edward the Odd, Kang the Decapitator, Sword of Zeal, Supercharger Battle Axe and Wraith Scythe proc slightly more often than before; Pendulum of Doom and Linken's Sword of Mastery slightly less. The steps are small, so rankings should barely move.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Warlock rotations drop the Ahn'Qiraj spell ranks",
+							"text": "The Affliction and Destruction presets now cast Shadow Bolt rank 9, Corruption rank 6 and Immolate rank 7 instead of the top ranks, whose books only come with Ahn'Qiraj. Simulated Warlock damage comes out a little lower and matches what is castable today.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Warlock",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Mage presets eat different food",
+							"text": "All six Mage presets switched to another food buff. Nothing else in their gear, talents or rotation changed.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Mage",
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-11-28",
 			"summary": "Blizzard has posted no new hotfix notes since 25 November. WoWSims lowered the block value of 16 shields, set proc rates for Demonfork and Seeping Willow and adjusted its Warlock presets. Gear Planner: Ahn'Qiraj glove and cloak enchants are out until the raid opens; the fight card on Build plan shows game icons.",
 			"sections": [
