@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T11:15:37.533Z",
-	"inputs": "5acd4fe39d96aafa",
+	"generatedAt": "2026-11-29T14:00:37.908Z",
+	"inputs": "33bea28beec51417",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,12 +46,12 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -8.92,
-			"mainHand": -26.98
+			"mainHand": -26.98,
+			"offHand": -8.92
 		},
 		"6622": {
 			"name": "Sword of Zeal",
-			"mainHand": -17.27
+			"mainHand": -17.1
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -19.12,
-			"mainHand": -52.57
+			"mainHand": -52.57,
+			"offHand": -19.12
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -42.75,
-			"offHand": -10.31
+			"offHand": -10.31,
+			"mainHand": -42.75
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -230,7 +230,7 @@
 		},
 		"11902": {
 			"name": "Linken's Sword of Mastery",
-			"mainHand": -55.44
+			"mainHand": -56.1
 		},
 		"11906": {
 			"name": "Beastsmasher",
@@ -243,10 +243,10 @@
 		},
 		"11920": {
 			"name": "Wraith Scythe",
-			"mainHand": -47.7,
+			"mainHand": -47.17,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -40.19
+					"mainHand": -39.34
 				}
 			}
 		},
@@ -424,8 +424,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -15.89,
-			"mainHand": -34.93
+			"mainHand": -34.93,
+			"offHand": -15.89
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -440,8 +440,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -36.11,
-			"offHand": -32.19
+			"offHand": -32.19,
+			"mainHand": -36.11
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -472,7 +472,7 @@
 		},
 		"13408": {
 			"name": "Soul Breaker",
-			"mainHand": -64.5
+			"mainHand": -59.07
 		},
 		"13952": {
 			"name": "Iceblade Hacker",
@@ -508,7 +508,7 @@
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
-			"mainHand": -38.97
+			"mainHand": -33.89
 		},
 		"15216": {
 			"name": "Rune Sword",
@@ -551,8 +551,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"mainHand": -70.5,
-			"offHand": -30.74
+			"offHand": -30.74,
+			"mainHand": -70.5
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -561,8 +561,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"mainHand": -57.88,
-			"offHand": -31.35
+			"offHand": -31.35,
+			"mainHand": -57.88
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -571,8 +571,8 @@
 		},
 		"15240": {
 			"name": "Demon's Claw",
-			"mainHand": -48.95,
-			"offHand": -28.92
+			"offHand": -28.92,
+			"mainHand": -48.95
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
@@ -581,8 +581,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"mainHand": -37.94,
-			"offHand": -21.59
+			"offHand": -21.59,
+			"mainHand": -37.94
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -61.46,
-			"offHand": -27.56
+			"offHand": -27.56,
+			"mainHand": -61.46
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -712,8 +712,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -38.68,
 			"offHand": -20.13,
+			"mainHand": -38.68,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -33.38,
@@ -812,8 +812,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -11.42,
-			"mainHand": -16.23
+			"mainHand": -16.23,
+			"offHand": -11.42
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -852,8 +852,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -15.09,
-			"mainHand": -40.01
+			"mainHand": -40.01,
+			"offHand": -15.09
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -862,8 +862,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -30.52,
-			"mainHand": -44.89
+			"mainHand": -44.89,
+			"offHand": -30.52
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -872,8 +872,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -30.52,
-			"mainHand": -44.89
+			"mainHand": -44.89,
+			"offHand": -30.52
 		},
 		"20070": {
 			"name": "Sageclaw",
@@ -959,8 +959,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -47.24,
-			"offHand": -20.52
+			"offHand": -20.52,
+			"mainHand": -47.24
 		},
 		"260209": {
 			"name": "Truesong's Hammer",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -30.61,
 			"mainHand": -43.63,
+			"offHand": -30.61,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -31.85,
@@ -1098,8 +1098,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -18.35,
 			"mainHand": -38.03,
+			"offHand": -18.35,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -28.77,
@@ -1114,8 +1114,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -29.28,
-			"mainHand": -44.19
+			"mainHand": -44.19,
+			"offHand": -29.28
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1187,8 +1187,8 @@
 			"offHand": -17.26,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -34.31,
-					"offHand": -10.96
+					"offHand": -10.96,
+					"mainHand": -34.31
 				}
 			}
 		},
@@ -1203,8 +1203,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -17.2,
-			"mainHand": -38.92
+			"mainHand": -38.92,
+			"offHand": -17.2
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1213,8 +1213,8 @@
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
-			"offHand": -9.61,
-			"mainHand": -44.54
+			"mainHand": -44.54,
+			"offHand": -9.61
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
@@ -1223,8 +1223,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"offHand": -19.77,
-			"mainHand": -41.69
+			"mainHand": -41.69,
+			"offHand": -19.77
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1238,13 +1238,13 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -78.45,
-			"offHand": -28.99
+			"offHand": -28.99,
+			"mainHand": -78.45
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -11.49,
-			"mainHand": -34.25
+			"mainHand": -34.25,
+			"offHand": -11.49
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",

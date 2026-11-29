@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T09:38:42.072Z",
-	"inputs": "b8ac33fec8a88a72",
+	"generatedAt": "2026-11-29T12:42:04.744Z",
+	"inputs": "60448b8d94a4567a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -42,12 +42,12 @@
 		},
 		"6622": {
 			"name": "Sword of Zeal",
-			"mainHand": -6.33
+			"mainHand": -6.16
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -13.84,
-			"mainHand": -82.68
+			"mainHand": -82.68,
+			"offHand": -13.84
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -129,8 +129,8 @@
 		},
 		"10847": {
 			"name": "Dragon's Call",
-			"mainHand": -15.53,
-			"offHand": -44.26
+			"offHand": -44.26,
+			"mainHand": -15.53
 		},
 		"11086": {
 			"name": "Jang'thraze the Protector",
@@ -186,14 +186,14 @@
 		},
 		"11902": {
 			"name": "Linken's Sword of Mastery",
-			"mainHand": -49.14
+			"mainHand": -49.61
 		},
 		"11920": {
 			"name": "Wraith Scythe",
-			"mainHand": -40.14,
+			"mainHand": -40.1,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -32.64
+					"mainHand": -32.3
 				}
 			}
 		},
@@ -207,15 +207,15 @@
 			"offHand": -50.69,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -50.69,
-					"mainHand": -38.69
+					"mainHand": -38.69,
+					"offHand": -50.69
 				}
 			}
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -77.6,
-			"offHand": -14.17
+			"offHand": -14.17,
+			"mainHand": -77.6
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -45.77,
-			"offHand": -37.34
+			"offHand": -37.34,
+			"mainHand": -45.77
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -52.14,
-			"mainHand": -16.51
+			"mainHand": -16.51,
+			"offHand": -52.14
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -398,7 +398,7 @@
 		},
 		"13408": {
 			"name": "Soul Breaker",
-			"mainHand": -58.07
+			"mainHand": -54.4
 		},
 		"13474": {
 			"name": "Farmer Dalson's Shotgun",
@@ -433,7 +433,7 @@
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
-			"mainHand": -27.86
+			"mainHand": -23.27
 		},
 		"15216": {
 			"name": "Rune Sword",
@@ -442,13 +442,13 @@
 		},
 		"15217": {
 			"name": "Widow Blade",
-			"offHand": -48.5,
-			"mainHand": -64.17
+			"mainHand": -64.17,
+			"offHand": -48.5
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -53.64,
-			"offHand": -56.96
+			"offHand": -56.96,
+			"mainHand": -53.64
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -45.91,
-			"mainHand": -54.52
+			"mainHand": -54.52,
+			"offHand": -45.91
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -648,8 +648,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -29.61,
-			"mainHand": -77.29
+			"mainHand": -77.29,
+			"offHand": -29.61
 		},
 		"17753": {
 			"name": "Verdant Keeper's Aim",
@@ -703,8 +703,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"offHand": -53.13,
-			"mainHand": -41.2
+			"mainHand": -41.2,
+			"offHand": -53.13
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.65,
-					"offHand": -18.66
+					"offHand": -18.66,
+					"mainHand": -39.65
 				}
 			}
 		},
@@ -781,8 +781,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -55.48,
-			"offHand": -25.98
+			"offHand": -25.98,
+			"mainHand": -55.48
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -991,8 +991,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"offHand": -14.13,
-			"mainHand": -19.48
+			"mainHand": -19.48,
+			"offHand": -14.13
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1044,8 +1044,8 @@
 			"mainHand": -34.25,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -22.02,
-					"offHand": -58.83
+					"offHand": -58.83,
+					"mainHand": -22.02
 				}
 			}
 		},
@@ -1055,8 +1055,8 @@
 			"offHand": -31.56,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -64.79,
-					"offHand": -27.73
+					"offHand": -27.73,
+					"mainHand": -64.79
 				}
 			}
 		},
@@ -1067,8 +1067,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -35.3,
-			"offHand": -60.47
+			"offHand": -60.47,
+			"mainHand": -35.3
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1225,8 +1225,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -92.82,
-			"offHand": -65.49
+			"offHand": -65.49,
+			"mainHand": -92.82
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

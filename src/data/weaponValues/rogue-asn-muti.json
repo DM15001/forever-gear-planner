@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T09:48:49.158Z",
-	"inputs": "aae86aed992c3114",
+	"generatedAt": "2026-11-29T12:19:13.207Z",
+	"inputs": "2a30d01e9102de35",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.68,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -3.68
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -33.13,
-			"offHand": -12.99
+			"offHand": -12.99,
+			"mainHand": -33.13
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -24.32,
-			"offHand": -5.55
+			"offHand": -5.55,
+			"mainHand": -24.32
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -14.73,
-			"mainHand": -37.2
+			"mainHand": -37.2,
+			"offHand": -14.73
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -23.82,
-			"offHand": -4.68
+			"offHand": -4.68,
+			"mainHand": -23.82
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -17.35,
-			"mainHand": -46.3
+			"mainHand": -46.3,
+			"offHand": -17.35
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -299,8 +299,8 @@
 			"offHand": -14.33,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.32,
-					"offHand": -7.08
+					"offHand": -7.08,
+					"mainHand": -28.32
 				}
 			}
 		},

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T09:55:37.414Z",
-	"inputs": "d464ec118dd59a76",
+	"generatedAt": "2026-11-29T12:26:31.839Z",
+	"inputs": "98e173a829b22637",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -12.98,
-			"offHand": -9.44
+			"offHand": -9.44,
+			"mainHand": -12.98
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -25.31,
-			"offHand": -3.29
+			"offHand": -3.29,
+			"mainHand": -25.31
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -24.53,
-			"mainHand": -58.2
+			"mainHand": -58.2,
+			"offHand": -24.53
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -19.36,
-			"mainHand": -34.6
+			"mainHand": -34.6,
+			"offHand": -19.36
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,12 +470,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.33,
-					"mainHand": -12.61
+					"mainHand": -12.61,
+					"offHand": -4.33
 				}
 			}
 		},
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -13,
-			"offHand": -8.93
+			"offHand": -8.93,
+			"mainHand": -13
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.13,
-			"offHand": -15.23
+			"offHand": -15.23,
+			"mainHand": -29.13
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.06,
-			"offHand": -21.85
+			"offHand": -21.85,
+			"mainHand": -46.06
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -654,8 +654,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 12.8,
-			"offHand": -2.28
+			"offHand": -2.28,
+			"mainHand": 12.8
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
