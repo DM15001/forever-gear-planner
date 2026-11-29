@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T14:01:23.820Z",
-	"inputs": "e5b32e7681146188",
+	"generatedAt": "2026-11-29T16:36:53.878Z",
+	"inputs": "e44dc1111f49d6e9",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -102.8,
-			"offHand": -18.92
+			"offHand": -18.92,
+			"mainHand": -102.8
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -32.69,
-			"mainHand": -122.94
+			"mainHand": -122.94,
+			"offHand": -32.69
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -23.98,
-			"mainHand": -121.68
+			"mainHand": -121.68,
+			"offHand": -23.98
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -24.4,
 			"mainHand": -59.88,
+			"offHand": -24.4,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -20.77,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -58.63,
-			"offHand": -2.37
+			"offHand": -2.37,
+			"mainHand": -58.63
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -24.17,
-			"mainHand": -86.33
+			"mainHand": -86.33,
+			"offHand": -24.17
 		},
 		"13015": {
 			"name": "Serathil",
@@ -405,13 +405,13 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"mainHand": -68.31,
-			"offHand": -20.18
+			"offHand": -20.18,
+			"mainHand": -68.31
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -73.74,
-			"offHand": -19.24
+			"offHand": -19.24,
+			"mainHand": -73.74
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"mainHand": -46.25,
 			"offHand": -11.03,
+			"mainHand": -46.25,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -31.91,
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -14.41,
-			"mainHand": -105.51
+			"mainHand": -105.51,
+			"offHand": -14.41
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"offHand": -18.79,
-			"mainHand": -43.17
+			"mainHand": -43.17,
+			"offHand": -18.79
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -68.12,
-			"offHand": -9.76
+			"offHand": -9.76,
+			"mainHand": -68.12
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -779,8 +779,8 @@
 			"offHand": -17.71,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -14.32,
-					"mainHand": -63.22
+					"mainHand": -63.22,
+					"offHand": -14.32
 				}
 			}
 		},
@@ -1055,8 +1055,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1095,8 +1095,8 @@
 			"mainHand": -48.88,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -21.95,
-					"mainHand": -35.89
+					"mainHand": -35.89,
+					"offHand": -21.95
 				}
 			}
 		},
@@ -1106,8 +1106,8 @@
 			"mainHand": -109.09,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -23.52,
-					"mainHand": -99.53
+					"mainHand": -99.53,
+					"offHand": -23.52
 				}
 			}
 		},
@@ -1165,8 +1165,8 @@
 			"offHand": -18.46,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -13.91,
-					"mainHand": -50.09
+					"mainHand": -50.09,
+					"offHand": -13.91
 				}
 			}
 		},
@@ -1227,8 +1227,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -53.78,
-			"offHand": -15.55
+			"offHand": -15.55,
+			"mainHand": -53.78
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",

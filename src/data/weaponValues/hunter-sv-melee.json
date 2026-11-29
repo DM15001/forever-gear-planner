@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T12:42:04.744Z",
-	"inputs": "60448b8d94a4567a",
+	"generatedAt": "2026-11-29T14:36:12.608Z",
+	"inputs": "257dbe51dca78ac8",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.68,
-			"offHand": -13.84
+			"offHand": -13.84,
+			"mainHand": -82.68
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -74.82,
-					"offHand": -14.49
+					"offHand": -14.49,
+					"mainHand": -74.82
 				}
 			}
 		},
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -48.95,
-			"mainHand": -44.98
+			"mainHand": -44.98,
+			"offHand": -48.95
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -264,8 +264,8 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"offHand": -41.61,
-			"mainHand": -62.01
+			"mainHand": -62.01,
+			"offHand": -41.61
 		},
 		"12774": {
 			"name": "Dawn's Edge",
@@ -279,8 +279,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -51.59,
-			"offHand": -27.28
+			"offHand": -27.28,
+			"mainHand": -51.59
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -37.34,
-			"mainHand": -45.77
+			"mainHand": -45.77,
+			"offHand": -37.34
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -442,18 +442,18 @@
 		},
 		"15217": {
 			"name": "Widow Blade",
-			"mainHand": -64.17,
-			"offHand": -48.5
+			"offHand": -48.5,
+			"mainHand": -64.17
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -29.16,
-			"mainHand": -63.33
+			"mainHand": -63.33,
+			"offHand": -29.16
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -661,8 +661,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"offHand": -47.85,
 			"mainHand": -30.93,
+			"offHand": -47.85,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -26.76,
@@ -703,8 +703,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"mainHand": -41.2,
-			"offHand": -53.13
+			"offHand": -53.13,
+			"mainHand": -41.2
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -829,8 +829,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -61.07,
-			"mainHand": -34.99
+			"mainHand": -34.99,
+			"offHand": -61.07
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -43.91,
-			"mainHand": 15.83
+			"mainHand": 15.83,
+			"offHand": -43.91
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -23.91,
-			"mainHand": -32.75
+			"mainHand": -32.75,
+			"offHand": -23.91
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1035,13 +1035,13 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -19.48,
-			"offHand": -14.13
+			"offHand": -14.13,
+			"mainHand": -19.48
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -62.91,
 			"mainHand": -34.25,
+			"offHand": -62.91,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -58.83,
@@ -1051,8 +1051,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -73.84,
 			"offHand": -31.56,
+			"mainHand": -73.84,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -27.73,
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -45.2,
 			"offHand": -57.9,
+			"mainHand": -45.2,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,
@@ -1136,8 +1136,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -72.08,
-			"offHand": -27.4
+			"offHand": -27.4,
+			"mainHand": -72.08
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",

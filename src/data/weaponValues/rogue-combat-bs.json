@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T12:26:31.839Z",
-	"inputs": "98e173a829b22637",
+	"generatedAt": "2026-11-29T15:01:35.235Z",
+	"inputs": "97e3714210cc7781",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -13.59,
 			"mainHand": -39.76,
+			"offHand": -13.59,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -9.28,
-					"mainHand": -35.49
+					"mainHand": -35.49,
+					"offHand": -9.28
 				}
 			}
 		},
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.29,
-			"mainHand": -25.31
+			"mainHand": -25.31,
+			"offHand": -3.29
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -11.65,
-			"mainHand": -13.75
+			"mainHand": -13.75,
+			"offHand": -11.65
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -12.18,
-					"mainHand": -28.07
+					"mainHand": -28.07,
+					"offHand": -12.18
 				}
 			}
 		},
