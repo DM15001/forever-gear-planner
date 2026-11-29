@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T04:22:06.619Z",
-	"inputs": "7d33e960cb954900",
+	"generatedAt": "2026-11-29T07:47:34.404Z",
+	"inputs": "87901a7842f59d5a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -13.84,
-			"mainHand": -82.68
+			"mainHand": -82.68,
+			"offHand": -13.84
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -78.63,
-			"offHand": -27.69
+			"offHand": -27.69,
+			"mainHand": -78.63
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -279,8 +279,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -51.59,
-			"offHand": -27.28
+			"offHand": -27.28,
+			"mainHand": -51.59
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -49.23,
-			"offHand": -64.1
+			"offHand": -64.1,
+			"mainHand": -49.23
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -672,8 +672,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"offHand": -32.73,
-			"mainHand": -41.4
+			"mainHand": -41.4,
+			"offHand": -32.73
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -703,8 +703,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"offHand": -53.13,
-			"mainHand": -41.2
+			"mainHand": -41.2,
+			"offHand": -53.13
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -18.66,
-					"mainHand": -39.65
+					"mainHand": -39.65,
+					"offHand": -18.66
 				}
 			}
 		},
@@ -769,8 +769,8 @@
 			"mainHand": -59.78,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -55.24,
-					"offHand": -22.03
+					"offHand": -22.03,
+					"mainHand": -55.24
 				}
 			}
 		},
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -43.91,
-			"mainHand": 15.83
+			"mainHand": 15.83,
+			"offHand": -43.91
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1035,13 +1035,13 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -19.48,
-			"offHand": -14.13
+			"offHand": -14.13,
+			"mainHand": -19.48
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -34.25,
 			"offHand": -62.91,
+			"mainHand": -34.25,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -58.83,

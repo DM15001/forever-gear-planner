@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T04:40:53.447Z",
-	"inputs": "45444c046149afce",
+	"generatedAt": "2026-11-29T07:47:12.105Z",
+	"inputs": "f0db9c62de5fefc9",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.76,
 			"offHand": -13.59,
+			"mainHand": -39.76,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.49,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.2,
-			"offHand": -11.72
+			"offHand": -11.72,
+			"mainHand": -38.2
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -116,8 +116,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -16.67,
-			"mainHand": -23.48
+			"mainHand": -23.48,
+			"offHand": -16.67
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.29,
-			"mainHand": -25.31
+			"mainHand": -25.31,
+			"offHand": -3.29
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -19.36,
-			"mainHand": -34.6
+			"mainHand": -34.6,
+			"offHand": -19.36
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.61,
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -21.85,
-			"mainHand": -46.06
+			"mainHand": -46.06,
+			"offHand": -21.85
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -12.18,
-					"mainHand": -28.07
+					"mainHand": -28.07,
+					"offHand": -12.18
 				}
 			}
 		},
@@ -832,8 +832,8 @@
 			"offHand": -4.84,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -17.15,
-					"offHand": -0.51
+					"offHand": -0.51,
+					"mainHand": -17.15
 				}
 			}
 		},

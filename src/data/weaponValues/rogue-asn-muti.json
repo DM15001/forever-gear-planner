@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T04:21:58.874Z",
-	"inputs": "064c90df3c30f61e",
+	"generatedAt": "2026-11-29T07:17:21.643Z",
+	"inputs": "de67eb2442d2b1cf",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.68,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -3.68
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -10.89,
 			"mainHand": -34.65,
+			"offHand": -10.89,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -30.6,
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -16.68,
-			"mainHand": -40.1
+			"mainHand": -40.1,
+			"offHand": -16.68
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.24,
-			"offHand": -16.16
+			"offHand": -16.16,
+			"mainHand": -40.24
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -151,12 +151,12 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -12.02,
 			"mainHand": -37.58,
+			"offHand": -12.02,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -33.52,
-					"offHand": -7.91
+					"offHand": -7.91,
+					"mainHand": -33.52
 				}
 			}
 		},
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -20.58,
-			"offHand": -4.75
+			"offHand": -4.75,
+			"mainHand": -20.58
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -4.68,
-			"mainHand": -23.82
+			"mainHand": -23.82,
+			"offHand": -4.68
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -241,8 +241,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -33.7,
-			"offHand": -11.55
+			"offHand": -11.55,
+			"mainHand": -33.7
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -277,8 +277,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -4.06,
-			"offHand": 7.53
+			"offHand": 7.53,
+			"mainHand": -4.06
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -299,15 +299,15 @@
 			"offHand": -14.33,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.32,
-					"offHand": -7.08
+					"offHand": -7.08,
+					"mainHand": -28.32
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -36.52,
-			"offHand": -9.72
+			"offHand": -9.72,
+			"mainHand": -36.52
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.6,
 			"offHand": -12.79,
+			"mainHand": -38.6,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.9,
@@ -359,12 +359,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -19.92,
 			"offHand": -2.83,
+			"mainHand": -19.92,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -15.84,
-					"offHand": 1.29
+					"offHand": 1.29,
+					"mainHand": -15.84
 				}
 			}
 		},
