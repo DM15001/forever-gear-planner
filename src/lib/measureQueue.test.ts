@@ -13,6 +13,10 @@ describe('which builds a WoWSims update touches', () => {
 	it('ignores tests, documents and the interface', () => {
 		for (const path of ['sim/mage/fire_test.go', 'sim/mage/TestFire.results', 'docs/rulings/x.md', 'ui/features/gear/picker.tsx', 'ui/sim/thing.ts', '.github/workflows/ci.yml', 'tools/database/main.go', 'package.json', 'vite.config.mts']) expect(touches(path)).toBe('none');
 	});
+	it('ignores the Armory import worker, which is deployed apart from the simulator', () => {
+		for (const path of ['workers/armory/src/index.ts', 'workers/armory/package.json', 'workers/armory/wrangler.jsonc', 'workers/armory/src/test-fixtures/equipment.json']) expect(touches(path)).toBe('none');
+		expect(affected(['workers/armory/src/character.ts'])).toEqual([]);
+	});
 	it('takes anything it does not know as everybody', () => {
 		expect(touches('brand-new-folder/file.go')).toBe('all');
 	});
@@ -91,6 +95,8 @@ describe('which builds a WoWSims update touches', () => {
 		// A place's name or an item's picture: nobody.
 		expect(run(db({ zones: [{ id: 1, name: 'B' }] }))).toEqual({ effects: [], weights: [], weapons: [] });
 		expect(run(edit('items', 10, { icon: 'x', sources: [1] }))).toEqual({ effects: [], weights: [], weapons: [] });
+		// The spells that put an enchant on an item, which only the interface's import reads: nobody.
+		expect(run(edit('enchants', 1, { applySpellIds: [3, 4] }))).toEqual({ effects: [], weights: [], weapons: [] });
 		// Food the shaman's set-up eats: the shaman, in every measurement.
 		expect(run(edit('consumables', 500, { stats: [10] }))).toEqual({ effects: ['sham'], weights: ['sham'], weapons: ['sham'] });
 		// A piece the mage's set-up wears.

@@ -67,7 +67,8 @@ export function touches(path) {
 	if (top === 'assets' && second === 'db_inputs') return /^(questie_db|questie_quests|atlasloot_db|spell_store_inputs)\.json$/.test(third) ? 'none' : 'all';
 	if (top === 'assets') return 'none';
 	if (top === 'proto' || path === 'go.mod' || path === 'go.sum') return 'all';
-	const harmless = ['docs', '.github', 'cmd', 'tools', 'schemas', '.vscode', '.devcontainer'];
+	// workers/: the Cloudflare Worker behind the site's Armory import, deployed on its own and not part of lib.wasm.
+	const harmless = ['docs', '.github', 'cmd', 'tools', 'schemas', '.vscode', '.devcontainer', 'workers'];
 	const harmlessFiles = /^(skills-lock\.json|package(-lock)?\.json|makefile|Dockerfile|docker-compose\.yml|tsconfig\.json|buf\.yaml|LICENSE|gitconfig|pre-commit|upgrade\.sh|\.gitignore|\.gitattributes|\.editorconfig|\.prettierrc.*|[\w.-]+\.config\.m?[jt]s|vitest\.[\w.]+|test-locales\.mjs)$/;
 	if (harmless.includes(top) || (second === undefined && harmlessFiles.test(top))) return 'none';
 	return 'all';
@@ -295,8 +296,11 @@ export function dbTouches(beforeText, afterText, list = specs, useOf = buildUse)
 	const [before, after] = [JSON.parse(beforeText), JSON.parse(afterText)];
 	const changed = { items: [], enchants: [], consumables: [], randomSuffixes: [] };
 	const keyOf = entry => String(entry?.id ?? `${entry?.effectId}/${entry?.itemId}/${entry?.spellId}`);
-	// Pictures and where an item comes from do not change what it is worth.
-	const text = entry => JSON.stringify(entry, (key, value) => (key === 'icon' || key === 'sources' ? undefined : value));
+	// Pictures and where an item comes from do not change what it is worth. Nor do an enchant's applySpellIds (the
+	// spells that put it on an item): only the interface's import reads them to recognise an enchant; the simulator's
+	// code under sim/ does not use them (checked 2026-11-29; a change there counts as every build anyway).
+	const IGNORED = new Set(['icon', 'sources', 'applySpellIds']);
+	const text = entry => JSON.stringify(entry, (key, value) => (IGNORED.has(key) ? undefined : value));
 	for (const part of new Set([...Object.keys(before), ...Object.keys(after)])) {
 		if (DB_QUIET.has(part)) continue;
 		const [old, now] = [before[part], after[part]];
