@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T16:36:53.878Z",
-	"inputs": "e44dc1111f49d6e9",
+	"generatedAt": "2026-11-29T21:32:38.934Z",
+	"inputs": "566d6a99dbc01a63",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -18.92,
-			"mainHand": -102.8
+			"mainHand": -102.8,
+			"offHand": -18.92
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -121.68,
-			"offHand": -23.98
+			"offHand": -23.98,
+			"mainHand": -121.68
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -59.88,
 			"offHand": -24.4,
+			"mainHand": -59.88,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -20.77,
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -15.67,
-			"mainHand": -67.4
+			"mainHand": -67.4,
+			"offHand": -15.67
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -19.24,
-			"mainHand": -73.74
+			"mainHand": -73.74,
+			"offHand": -19.24
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -105.51,
-			"offHand": -14.41
+			"offHand": -14.41,
+			"mainHand": -105.51
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"mainHand": -43.17,
-			"offHand": -18.79
+			"offHand": -18.79,
+			"mainHand": -43.17
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -552,8 +552,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"mainHand": -88.52,
-			"offHand": -32.34
+			"offHand": -32.34,
+			"mainHand": -88.52
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -24.5,
-			"mainHand": -80.95
+			"mainHand": -80.95,
+			"offHand": -24.5
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"offHand": -9.76,
-			"mainHand": -68.12
+			"mainHand": -68.12,
+			"offHand": -9.76
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -779,8 +779,8 @@
 			"offHand": -17.71,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -63.22,
-					"offHand": -14.32
+					"offHand": -14.32,
+					"mainHand": -63.22
 				}
 			}
 		},
@@ -799,8 +799,8 @@
 			"offHand": -13.36,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -10.61,
-					"mainHand": -70.81
+					"mainHand": -70.81,
+					"offHand": -10.61
 				}
 			}
 		},
@@ -852,8 +852,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -18.34,
-			"mainHand": -91.95
+			"mainHand": -91.95,
+			"offHand": -18.34
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -1050,13 +1050,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1095,8 +1095,8 @@
 			"mainHand": -48.88,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -35.89,
-					"offHand": -21.95
+					"offHand": -21.95,
+					"mainHand": -35.89
 				}
 			}
 		},
@@ -1106,8 +1106,8 @@
 			"mainHand": -109.09,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -99.53,
-					"offHand": -23.52
+					"offHand": -23.52,
+					"mainHand": -99.53
 				}
 			}
 		},
@@ -1275,8 +1275,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -54.09,
-			"offHand": -21.9
+			"offHand": -21.9,
+			"mainHand": -54.09
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1289,8 +1289,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -15.1,
 			"mainHand": -96.35,
+			"offHand": -15.1,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -10.58,

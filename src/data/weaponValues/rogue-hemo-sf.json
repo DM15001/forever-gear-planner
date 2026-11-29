@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T15:48:04.487Z",
-	"inputs": "e1360e19f1e381be",
+	"generatedAt": "2026-11-29T20:57:56.622Z",
+	"inputs": "0f88491037459afa",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -60.15,
-			"offHand": -13.36
+			"offHand": -13.36,
+			"mainHand": -60.15
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -46.51,
-			"offHand": -9.59
+			"offHand": -9.59,
+			"mainHand": -46.51
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -56.77,
 			"offHand": -17.57,
+			"mainHand": -56.77,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -53.11,
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -63.17,
-			"offHand": -16.11
+			"offHand": -16.11,
+			"mainHand": -63.17
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -424,8 +424,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -40.47,
-			"offHand": -13.3
+			"offHand": -13.3,
+			"mainHand": -40.47
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -440,8 +440,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -39.77,
-			"offHand": -23.32
+			"offHand": -23.32,
+			"mainHand": -39.77
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -453,8 +453,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -30.56,
-			"offHand": -10.58
+			"offHand": -10.58,
+			"mainHand": -30.56
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -561,8 +561,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"offHand": -22.43,
-			"mainHand": -65.29
+			"mainHand": -65.29,
+			"offHand": -22.43
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -571,8 +571,8 @@
 		},
 		"15240": {
 			"name": "Demon's Claw",
-			"offHand": -20.26,
-			"mainHand": -55.99
+			"mainHand": -55.99,
+			"offHand": -20.26
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
@@ -581,8 +581,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -17.54,
-			"mainHand": -45.53
+			"mainHand": -45.53,
+			"offHand": -17.54
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -591,8 +591,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"offHand": -20.97,
-			"mainHand": -57.66
+			"mainHand": -57.66,
+			"offHand": -20.97
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -616,15 +616,15 @@
 			"offHand": -9.67,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -5.05,
-					"mainHand": -41.92
+					"mainHand": -41.92,
+					"offHand": -5.05
 				}
 			}
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -69.9,
-			"offHand": -20.27
+			"offHand": -20.27,
+			"mainHand": -69.9
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -53.26,
-			"offHand": -19.62
+			"offHand": -19.62,
+			"mainHand": -53.26
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -745,8 +745,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"mainHand": -68.52,
-			"offHand": -15.4
+			"offHand": -15.4,
+			"mainHand": -68.52
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -755,8 +755,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"offHand": -13.58,
 			"mainHand": -44.57,
+			"offHand": -13.58,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -35.43,
@@ -790,8 +790,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -5.69,
 			"mainHand": -54.95,
+			"offHand": -5.69,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -52.25,
@@ -832,8 +832,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -22.58,
-			"offHand": -9.63
+			"offHand": -9.63,
+			"mainHand": -22.58
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -862,8 +862,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -50.72,
-			"offHand": -20.64
+			"offHand": -20.64,
+			"mainHand": -50.72
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1041,8 +1041,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -31.26,
-			"offHand": 2.2
+			"offHand": 2.2,
+			"mainHand": -31.26
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1051,8 +1051,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": -0.59,
-			"offHand": -3.61
+			"offHand": -3.61,
+			"mainHand": -0.59
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1087,12 +1087,12 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -49.46,
 			"offHand": -21.85,
+			"mainHand": -49.46,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -15.72,
-					"mainHand": -36.05
+					"mainHand": -36.05,
+					"offHand": -15.72
 				}
 			}
 		},
@@ -1114,8 +1114,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -20.14,
-			"mainHand": -50.53
+			"mainHand": -50.53,
+			"offHand": -20.14
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1161,8 +1161,8 @@
 			"offHand": -14.7,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -10.09,
-					"mainHand": -43.82
+					"mainHand": -43.82,
+					"offHand": -10.09
 				}
 			}
 		},
@@ -1223,8 +1223,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"offHand": -14.04,
-			"mainHand": -46.94
+			"mainHand": -46.94,
+			"offHand": -14.04
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1243,8 +1243,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -40.2,
-			"offHand": -8.91
+			"offHand": -8.91,
+			"mainHand": -40.2
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",

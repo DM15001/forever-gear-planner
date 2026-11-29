@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T14:55:39.872Z",
-	"inputs": "00a14ba858803ee5",
+	"generatedAt": "2026-11-29T19:58:26.936Z",
+	"inputs": "d8f79fc16e2b5e53",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -22.88,
-			"offHand": -3.68
+			"offHand": -3.68,
+			"mainHand": -22.88
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -33.13,
-			"offHand": -12.99
+			"offHand": -12.99,
+			"mainHand": -33.13
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -34.65,
 			"offHand": -10.89,
+			"mainHand": -34.65,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -30.6,
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -4.86,
-			"mainHand": -19.99
+			"mainHand": -19.99,
+			"offHand": -4.86
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"mainHand": -37.6,
-			"offHand": -12.7
+			"offHand": -12.7,
+			"mainHand": -37.6
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -20.58,
-			"offHand": -4.75
+			"offHand": -4.75,
+			"mainHand": -20.58
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -277,8 +277,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": 7.53,
-			"mainHand": -4.06
+			"mainHand": -4.06,
+			"offHand": 7.53
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -363,15 +363,15 @@
 			"offHand": -2.83,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -15.84,
-					"offHand": 1.29
+					"offHand": 1.29,
+					"mainHand": -15.84
 				}
 			}
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -14.43,
-			"mainHand": -49.57
+			"mainHand": -49.57,
+			"offHand": -14.43
 		}
 	},
 	"failed": [],
