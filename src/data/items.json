@@ -3238,7 +3238,7 @@
 				"name": "Focus (18803)",
 				"kind": "proc",
 				"durationMs": 4000,
-				"ppm": 1
+				"ppm": 1.15
 			}
 		]
 	},
@@ -3502,7 +3502,7 @@
 				"name": "Rend (17153)",
 				"kind": "proc",
 				"durationMs": 15000,
-				"ppm": 0.95
+				"ppm": 1
 			}
 		]
 	},
@@ -9183,7 +9183,7 @@
 					"physicalDamage": 10,
 					"armorNoMods": 150
 				},
-				"ppm": 1.95
+				"ppm": 2
 			}
 		]
 	},
@@ -16718,7 +16718,8 @@
 			{
 				"name": "Blight (9796)",
 				"kind": "proc",
-				"durationMs": 60000
+				"durationMs": 60000,
+				"ppm": 0.9
 			}
 		],
 		"sources": [
@@ -21973,7 +21974,7 @@
 			{
 				"name": "Fatal Wound (10373)",
 				"kind": "proc",
-				"ppm": 1
+				"ppm": 0.95
 			},
 			{
 				"name": "Pendulum of Doom (1293881)",
@@ -23296,7 +23297,7 @@
 			{
 				"name": "Lightning Bolt (13527)",
 				"kind": "proc",
-				"ppm": 1.8
+				"ppm": 1.85
 			}
 		],
 		"sources": [
@@ -43448,7 +43449,8 @@
 		"effects": [
 			{
 				"name": "Bludgeon (1300209)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 2.85
 			}
 		],
 		"sources": [
@@ -50119,7 +50121,7 @@
 			{
 				"name": "Lightning Bolt (18089)",
 				"kind": "proc",
-				"ppm": 2
+				"ppm": 1.95
 			}
 		],
 		"sources": [
@@ -50505,7 +50507,7 @@
 			{
 				"name": "Drain Life (16414)",
 				"kind": "proc",
-				"ppm": 3.65
+				"ppm": 3.8
 			}
 		],
 		"sources": [
@@ -63941,7 +63943,8 @@
 			{
 				"name": "Soul Breaker (17506)",
 				"kind": "proc",
-				"durationMs": 10000
+				"durationMs": 10000,
+				"ppm": 1.85
 			}
 		],
 		"sources": [
@@ -72495,7 +72498,8 @@
 			{
 				"name": "Corruption (18656)",
 				"kind": "proc",
-				"durationMs": 9000
+				"durationMs": 9000,
+				"ppm": 1.95
 			}
 		],
 		"sources": [

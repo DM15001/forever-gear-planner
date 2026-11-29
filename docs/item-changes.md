@@ -2,6 +2,23 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-11-29: WoWSims 160e0d4c35
+
+11 other changes
+
+**Other changes (11)**
+- Hand of Edward the Odd (2243, epic 62, weapon): effects
+- Kang the Decapitator (2291, epic 49, weapon): effects
+- Sword of Zeal (6622, rare 63, weapon): effects
+- Blight (7959, rare 50, weapon): effects
+- Pendulum of Doom (9425, rare 44, weapon): effects
+- Supercharger Battle Axe (9486, rare 28, weapon): effects
+- Bludgeon of the Grinning Dog (10627, rare 47, weapon): effects
+- Linken's Sword of Mastery (11902, rare 56, weapon): effects
+- Wraith Scythe (11920, rare 56, weapon): effects
+- Soul Breaker (13408, rare 57, weapon): effects
+- Ebon Hilt of Marduk (14576, rare 59, weapon): effects
+
 ## 2026-11-28: WoWSims cc90c0baf4
 
 2 other changes
