@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T07:17:21.643Z",
-	"inputs": "de67eb2442d2b1cf",
+	"generatedAt": "2026-11-29T09:48:49.158Z",
+	"inputs": "aae86aed992c3114",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -22.88,
-			"offHand": -3.68
+			"offHand": -3.68,
+			"mainHand": -22.88
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -12.99,
-			"mainHand": -33.13
+			"mainHand": -33.13,
+			"offHand": -12.99
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -16.16,
-			"mainHand": -40.24
+			"mainHand": -40.24,
+			"offHand": -16.16
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -50.49,
-			"offHand": -21.59
+			"offHand": -21.59,
+			"mainHand": -50.49
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -37.2,
-			"offHand": -14.73
+			"offHand": -14.73,
+			"mainHand": -37.2
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -151,12 +151,12 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -37.58,
 			"offHand": -12.02,
+			"mainHand": -37.58,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -7.91,
-					"mainHand": -33.52
+					"mainHand": -33.52,
+					"offHand": -7.91
 				}
 			}
 		},
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -4.75,
-			"mainHand": -20.58
+			"mainHand": -20.58,
+			"offHand": -4.75
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -4.68,
-			"mainHand": -23.82
+			"mainHand": -23.82,
+			"offHand": -4.68
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -241,8 +241,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -11.55,
-			"mainHand": -33.7
+			"mainHand": -33.7,
+			"offHand": -11.55
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -46.3,
-			"offHand": -17.35
+			"offHand": -17.35,
+			"mainHand": -46.3
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -277,8 +277,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": 7.53,
-			"mainHand": -4.06
+			"mainHand": -4.06,
+			"offHand": 7.53
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -299,15 +299,15 @@
 			"offHand": -14.33,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -7.08,
-					"mainHand": -28.32
+					"mainHand": -28.32,
+					"offHand": -7.08
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -9.72,
-			"mainHand": -36.52
+			"mainHand": -36.52,
+			"offHand": -9.72
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -12.79,
 			"mainHand": -38.6,
+			"offHand": -12.79,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.9,
@@ -359,8 +359,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -2.83,
 			"mainHand": -19.92,
+			"offHand": -2.83,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": 1.29,
