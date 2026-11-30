@@ -89,6 +89,14 @@ export function plannedGear(character: Character, data?: Pick<GameData, 'itemByI
 		const revert = character.plan?.[second] !== undefined ? second : character.plan?.[first] !== undefined ? first : undefined;
 		if (revert !== undefined) gear[revert] = character.gear[revert];
 	}
+	// A two-hander leaves no room for an off hand. A plan that names one of the two without clearing the other
+	// (an older plan, or a pick that forgot it) is read the way it was meant: what was planned stays, the other hand goes.
+	const mainPlanned = character.plan?.[MAIN_HAND] !== undefined;
+	const offPlanned = character.plan?.[OFF_HAND] !== undefined && character.plan[OFF_HAND] !== EMPTY_SLOT;
+	if ((mainPlanned || offPlanned) && gear[OFF_HAND] && data.itemById.get(gear[MAIN_HAND]?.id ?? -1)?.weapon?.hand === 'twoHand') {
+		if (offPlanned && !mainPlanned) gear[MAIN_HAND] = null;
+		else gear[OFF_HAND] = null;
+	}
 	return gear;
 }
 

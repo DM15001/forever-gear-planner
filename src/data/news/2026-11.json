@@ -24,6 +24,14 @@
 					"title": "Gear Planner",
 					"items": [
 						{
+							"title": "Fixed: a staff and an off hand in the same plan",
+							"text": "Planning a two-handed weapon on Customize left the off hand in the plan, so the plan showed and counted both. A two-hander now empties the off hand there as well, and plans that already had both are read correctly: the planned weapon stays, the other hand goes.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						},
+						{
 							"title": "Customize tells you when a pick is locked",
 							"text": "Planning an item by hand on Customize locks that slot, so a reset and the simulator check keep it. A note now says so right after the pick, with \"Undo\" to take it back and \"Unlock\" to keep the item without the lock.",
 							"source": "Gear Planner",

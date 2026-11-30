@@ -470,3 +470,31 @@ describe('a weapon with a bonus against one kind of creature', () => {
 		expect(dataFor(base, undefined, undefined).simValues.weapons?.byItem.get(11684)?.mainHand).toBe(-14.09);
 	});
 });
+
+describe('a plan with a two-hander', () => {
+	const items = new Map<number, unknown>([
+		[1, { id: 1, weapon: { hand: 'oneHand' } }],
+		[2, { id: 2 }],
+		[3, { id: 3, weapon: { hand: 'twoHand' } }],
+		[4, { id: 4 }],
+	]);
+	const data = { itemById: items } as unknown as GameData;
+	const main = GEAR_SLOTS.findIndex(slot => slot.key === 'mainHand');
+	const off = GEAR_SLOTS.findIndex(slot => slot.key === 'offHand');
+	const wearing = (mainId: number, offId: number | null) => GEAR_SLOTS.map((_, index) => (index === main ? { id: mainId } : index === off && offId ? { id: offId } : null));
+	it('has no off hand, even when the plan forgot to clear it', () => {
+		const planned = plannedGear({ gear: wearing(1, 2), plan: { [main]: 3 } } as unknown as Character, data);
+		expect(planned[main]).toEqual({ id: 3 });
+		expect(planned[off]).toBeNull();
+	});
+	it('gives way to an off hand planned under a worn two-hander', () => {
+		const planned = plannedGear({ gear: wearing(3, null), plan: { [off]: 4 } } as unknown as Character, data);
+		expect(planned[main]).toBeNull();
+		expect(planned[off]).toEqual({ id: 4 });
+	});
+	it('leaves a one-hander and its off hand alone', () => {
+		const planned = plannedGear({ gear: wearing(1, 2), plan: { [off]: 4 } } as unknown as Character, data);
+		expect(planned[main]).toEqual({ id: 1 });
+		expect(planned[off]).toEqual({ id: 4 });
+	});
+});

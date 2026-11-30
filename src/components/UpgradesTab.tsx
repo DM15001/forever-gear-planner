@@ -8,7 +8,7 @@ import { formatDps, unit } from '../lib/format';
 import type { GameData } from '../lib/gameData';
 import { type Guide, type GuideMark, guideMarks, guidePlan, markLabel, swapDelta } from '../lib/guides';
 import { applicableEnchants } from '../lib/enchants';
-import { lockedSlots, EVERYTHING, type Candidate, clash, type Gear, oneRandomRoll, pairedSlot, plannedGear, scoreSet, setChanges, setStandings, slotCandidates, slotInUse, type SourceFilter, usableSources, withItem } from '../lib/scoring';
+import { lockedSlots, EMPTY_SLOT, EVERYTHING, type Candidate, clash, type Gear, oneRandomRoll, pairedSlot, plannedGear, scoreSet, setChanges, setStandings, slotCandidates, slotInUse, type SourceFilter, usableSources, withItem } from '../lib/scoring';
 import { simClient } from '../lib/sim/client';
 import { measureWeights, weightRuns } from '../lib/sim/live';
 import { conditionalLines, matchesFight, pieceStats, STAT_LABELS, statLine, wowheadItemUrl, wowheadData, wowheadEnchantUrl, wowheadEnchantData } from '../lib/stats';
@@ -172,6 +172,13 @@ export function UpgradesTab({ spec, character, data, onChange, filter, onFilterC
 	};
 	const planItem = (index: number, itemId: number) => {
 		const next: Record<number, number> = { ...character.plan, [index]: itemId };
+		// A two-hander empties the off hand, and an off hand under a two-hander empties the main hand: the other
+		// slot is written into the plan too, or the plan would hold a staff and an off hand at once.
+		withItem(gear, index, itemId, data).forEach((piece, slot) => {
+			if (slot === index || piece?.id === gear[slot]?.id) return;
+			if (piece?.id && piece.id === character.gear[slot]?.id) delete next[slot];
+			else next[slot] = piece?.id ?? EMPTY_SLOT;
+		});
 		// The layout of 26 Nov (first tried on Dev), where Customize comes before the simulator check: an item picked by hand is locked, so the check builds around it.
 		const picked = NEW_LAYOUT ? [...new Set([...(character.planLocks ?? []), index])] : character.planLocks;
 		// A ring or trinket that excludes the planned one in the other slot takes its place.
