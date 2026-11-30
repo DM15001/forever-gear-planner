@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T23:37:11.118Z",
-	"inputs": "a2ee10b39ccecba9",
+	"generatedAt": "2026-11-30T08:36:36.643Z",
+	"inputs": "86e8d56c97e8590e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -33.46,
-			"mainHand": -111.99
+			"mainHand": -111.99,
+			"offHand": -33.46
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -110.09,
-			"offHand": -23.94
+			"offHand": -23.94,
+			"mainHand": -110.09
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -22.3,
-			"mainHand": -62.05
+			"mainHand": -62.05,
+			"offHand": -22.3
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -415,8 +415,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -66.85,
-			"offHand": -32.23
+			"offHand": -32.23,
+			"mainHand": -66.85
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -15.1,
-			"mainHand": -97.27
+			"mainHand": -97.27,
+			"offHand": -15.1
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -552,8 +552,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"mainHand": -80.87,
-			"offHand": -34.3
+			"offHand": -34.3,
+			"mainHand": -80.87
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -795,8 +795,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -65.43,
 			"offHand": -10.25,
+			"mainHand": -65.43,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -62.67,
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -80.86,
-			"offHand": -21.52
+			"offHand": -21.52,
+			"mainHand": -80.86
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -847,8 +847,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -27.75,
-			"mainHand": -105.75
+			"mainHand": -105.75,
+			"offHand": -27.75
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1019,8 +1019,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": -12.37,
-			"mainHand": -53.42
+			"mainHand": -53.42,
+			"offHand": -12.37
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1050,18 +1050,18 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 16.64,
-			"offHand": -11.55
+			"offHand": -11.55,
+			"mainHand": 16.64
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 16.64,
-			"offHand": -11.55
+			"offHand": -11.55,
+			"mainHand": 16.64
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -53.42,
-			"offHand": -12.37
+			"offHand": -12.37,
+			"mainHand": -53.42
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1095,8 +1095,8 @@
 			"mainHand": -39.08,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -24.09,
-					"offHand": -29.2
+					"offHand": -29.2,
+					"mainHand": -24.09
 				}
 			}
 		},
@@ -1165,8 +1165,8 @@
 			"offHand": -36.34,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -45.29,
-					"offHand": -31.7
+					"offHand": -31.7,
+					"mainHand": -45.29
 				}
 			}
 		},
@@ -1212,8 +1212,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"offHand": -24.75,
-			"mainHand": -32.52
+			"mainHand": -32.52,
+			"offHand": -24.75
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1227,8 +1227,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"offHand": -19.85,
-			"mainHand": -46.38
+			"mainHand": -46.38,
+			"offHand": -19.85
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1293,8 +1293,8 @@
 			"offHand": -17.51,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -86.26,
-					"offHand": -12.82
+					"offHand": -12.82,
+					"mainHand": -86.26
 				}
 			}
 		},

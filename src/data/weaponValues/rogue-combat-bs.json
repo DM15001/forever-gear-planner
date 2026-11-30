@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T23:05:52.243Z",
-	"inputs": "39743bcddf6160c8",
+	"generatedAt": "2026-11-30T08:01:59.002Z",
+	"inputs": "665de77c036ddcb9",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -8.18,
-			"mainHand": -25.91
+			"mainHand": -25.91,
+			"offHand": -8.18
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.2,
-			"offHand": -11.72
+			"offHand": -11.72,
+			"mainHand": -38.2
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -29.84,
-			"offHand": -6.82
+			"offHand": -6.82,
+			"mainHand": -29.84
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -58.2,
-			"offHand": -24.53
+			"offHand": -24.53,
+			"mainHand": -58.2
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.61,
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.13,
-			"offHand": -15.23
+			"offHand": -15.23,
+			"mainHand": -29.13
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -21.85,
-			"mainHand": -46.06
+			"mainHand": -46.06,
+			"offHand": -21.85
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -688,15 +688,15 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.07,
-					"offHand": -12.18
+					"offHand": -12.18,
+					"mainHand": -28.07
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -15.06,
-			"mainHand": -36
+			"mainHand": -36,
+			"offHand": -15.06
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -801,8 +801,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -11.4,
-			"mainHand": -32.37
+			"mainHand": -32.37,
+			"offHand": -11.4
 		},
 		"281587": {
 			"name": "Greatflank Flayer",

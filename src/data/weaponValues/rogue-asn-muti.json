@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T22:44:25.686Z",
-	"inputs": "b0599e6622cee50f",
+	"generatedAt": "2026-11-30T07:59:41.330Z",
+	"inputs": "2baeb94e73c576dc",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.68,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -3.68
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,13 +22,13 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -12.99,
-			"mainHand": -33.13
+			"mainHand": -33.13,
+			"offHand": -12.99
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -48.02,
-			"offHand": -16.15
+			"offHand": -16.15,
+			"mainHand": -48.02
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -40.1,
-			"offHand": -16.68
+			"offHand": -16.68,
+			"mainHand": -40.1
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -16.16,
-			"mainHand": -40.24
+			"mainHand": -40.24,
+			"offHand": -16.16
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -37.2,
-			"offHand": -14.73
+			"offHand": -14.73,
+			"mainHand": -37.2
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -17.35,
-			"mainHand": -46.3
+			"mainHand": -46.3,
+			"offHand": -17.35
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -277,8 +277,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": 7.53,
-			"mainHand": -4.06
+			"mainHand": -4.06,
+			"offHand": 7.53
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -306,8 +306,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -9.72,
-			"mainHand": -36.52
+			"mainHand": -36.52,
+			"offHand": -9.72
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -12.79,
 			"mainHand": -38.6,
+			"offHand": -12.79,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.9,
@@ -370,8 +370,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -49.57,
-			"offHand": -14.43
+			"offHand": -14.43,
+			"mainHand": -49.57
 		}
 	},
 	"failed": [],
