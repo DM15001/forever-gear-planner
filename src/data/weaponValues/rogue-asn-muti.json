@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T19:58:26.936Z",
-	"inputs": "d8f79fc16e2b5e53",
+	"generatedAt": "2026-11-29T22:44:25.686Z",
+	"inputs": "b0599e6622cee50f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -10.89,
 			"mainHand": -34.65,
+			"offHand": -10.89,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -30.6,
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.24,
-			"offHand": -16.16
+			"offHand": -16.16,
+			"mainHand": -40.24
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -12.7,
-			"mainHand": -37.6
+			"mainHand": -37.6,
+			"offHand": -12.7
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -4.75,
-			"mainHand": -20.58
+			"mainHand": -20.58,
+			"offHand": -4.75
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -46.3,
-			"offHand": -17.35
+			"offHand": -17.35,
+			"mainHand": -46.3
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -277,8 +277,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -4.06,
-			"offHand": 7.53
+			"offHand": 7.53,
+			"mainHand": -4.06
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -306,8 +306,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -36.52,
-			"offHand": -9.72
+			"offHand": -9.72,
+			"mainHand": -36.52
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.6,
 			"offHand": -12.79,
+			"mainHand": -38.6,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.9,
@@ -363,8 +363,8 @@
 			"offHand": -2.83,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 1.29,
-					"mainHand": -15.84
+					"mainHand": -15.84,
+					"offHand": 1.29
 				}
 			}
 		},

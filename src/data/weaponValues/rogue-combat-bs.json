@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T20:08:04.495Z",
-	"inputs": "41bf69840dd30761",
+	"generatedAt": "2026-11-29T23:05:52.243Z",
+	"inputs": "39743bcddf6160c8",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.91,
-			"offHand": -8.18
+			"offHand": -8.18,
+			"mainHand": -25.91
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -11.72,
-			"mainHand": -38.2
+			"mainHand": -38.2,
+			"offHand": -11.72
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -18.64,
 			"offHand": -10.37,
+			"mainHand": -18.64,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.61,
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -15.23,
-			"mainHand": -29.13
+			"mainHand": -29.13,
+			"offHand": -15.23
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.06,
-			"offHand": -21.85
+			"offHand": -21.85,
+			"mainHand": -46.06
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -688,15 +688,15 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -12.18,
-					"mainHand": -28.07
+					"mainHand": -28.07,
+					"offHand": -12.18
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -36,
-			"offHand": -15.06
+			"offHand": -15.06,
+			"mainHand": -36
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -801,8 +801,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -32.37,
-			"offHand": -11.4
+			"offHand": -11.4,
+			"mainHand": -32.37
 		},
 		"281587": {
 			"name": "Greatflank Flayer",
@@ -832,8 +832,8 @@
 			"offHand": -4.84,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -0.51,
-					"mainHand": -17.15
+					"mainHand": -17.15,
+					"offHand": -0.51
 				}
 			}
 		},

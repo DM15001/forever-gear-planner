@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T19:45:55.288Z",
-	"inputs": "b810ed4bc5d519ab",
+	"generatedAt": "2026-11-29T22:21:56.856Z",
+	"inputs": "a889274802a4fdea",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.68,
-			"offHand": -13.84
+			"offHand": -13.84,
+			"mainHand": -82.68
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -60.04,
-			"offHand": -23.14
+			"offHand": -23.14,
+			"mainHand": -60.04
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -44.98,
-			"offHand": -48.95
+			"offHand": -48.95,
+			"mainHand": -44.98
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -49.23,
-			"offHand": -64.1
+			"offHand": -64.1,
+			"mainHand": -49.23
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -627,8 +627,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -19.77,
-			"offHand": -54.1
+			"offHand": -54.1,
+			"mainHand": -19.77
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -672,8 +672,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -41.4,
-			"offHand": -32.73
+			"offHand": -32.73,
+			"mainHand": -41.4
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -698,13 +698,13 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -34.73,
-			"mainHand": -58.02
+			"mainHand": -58.02,
+			"offHand": -34.73
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"mainHand": -41.2,
-			"offHand": -53.13
+			"offHand": -53.13,
+			"mainHand": -41.2
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -18.66,
-					"mainHand": -39.65
+					"mainHand": -39.65,
+					"offHand": -18.66
 				}
 			}
 		},
@@ -786,8 +786,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -55.84,
-			"mainHand": -15.19
+			"mainHand": -15.19,
+			"offHand": -55.84
 		},
 		"19107": {
 			"name": "Bloodseeker",
@@ -824,8 +824,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -56.89,
-			"mainHand": -18.44
+			"mainHand": -18.44,
+			"offHand": -56.89
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -917,8 +917,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -83.48,
-			"offHand": -34.6
+			"offHand": -34.6,
+			"mainHand": -83.48
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -32.75,
-			"offHand": -23.91
+			"offHand": -23.91,
+			"mainHand": -32.75
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1112,8 +1112,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -27.41,
 			"mainHand": -73.49,
+			"offHand": -27.41,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -68.95,
@@ -1141,8 +1141,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -25.68,
-			"offHand": -50.84
+			"offHand": -50.84,
+			"mainHand": -25.68
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",

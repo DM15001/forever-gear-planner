@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-29T20:50:32.195Z",
-	"inputs": "c7a1e4ac22cc4831",
+	"generatedAt": "2026-11-29T23:37:11.118Z",
+	"inputs": "a2ee10b39ccecba9",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -111.99,
-			"offHand": -33.46
+			"offHand": -33.46,
+			"mainHand": -111.99
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -23.94,
-			"mainHand": -110.09
+			"mainHand": -110.09,
+			"offHand": -23.94
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -317,13 +317,13 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -83.12,
-			"offHand": -24
+			"offHand": -24,
+			"mainHand": -83.12
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -62.05,
-			"offHand": -22.3
+			"offHand": -22.3,
+			"mainHand": -62.05
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -410,13 +410,13 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -65.73,
-			"offHand": -35.21
+			"offHand": -35.21,
+			"mainHand": -65.73
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -32.23,
-			"mainHand": -66.85
+			"mainHand": -66.85,
+			"offHand": -32.23
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -97.27,
-			"offHand": -15.1
+			"offHand": -15.1,
+			"mainHand": -97.27
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -779,8 +779,8 @@
 			"offHand": -18.26,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -54.17,
-					"offHand": -14.09
+					"offHand": -14.09,
+					"mainHand": -54.17
 				}
 			}
 		},
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -21.52,
-			"mainHand": -80.86
+			"mainHand": -80.86,
+			"offHand": -21.52
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -911,8 +911,8 @@
 			"offHand": -26.21,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -68.84,
-					"offHand": -24.34
+					"offHand": -24.34,
+					"mainHand": -68.84
 				}
 			}
 		},
@@ -963,8 +963,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -35.42,
-			"mainHand": -113.49
+			"mainHand": -113.49,
+			"offHand": -35.42
 		},
 		"260209": {
 			"name": "Truesong's Hammer",
@@ -1019,8 +1019,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -53.42,
-			"offHand": -12.37
+			"offHand": -12.37,
+			"mainHand": -53.42
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1032,8 +1032,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 12.08,
-			"offHand": -23.86
+			"offHand": -23.86,
+			"mainHand": 12.08
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1050,18 +1050,18 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": -11.55,
-			"mainHand": 16.64
+			"mainHand": 16.64,
+			"offHand": -11.55
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -11.55,
-			"mainHand": 16.64
+			"mainHand": 16.64,
+			"offHand": -11.55
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -12.37,
-			"mainHand": -53.42
+			"mainHand": -53.42,
+			"offHand": -12.37
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1095,8 +1095,8 @@
 			"mainHand": -39.08,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -29.2,
-					"mainHand": -24.09
+					"mainHand": -24.09,
+					"offHand": -29.2
 				}
 			}
 		},
@@ -1118,8 +1118,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -32.32,
-			"mainHand": -40.97
+			"mainHand": -40.97,
+			"offHand": -32.32
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1275,8 +1275,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -28.39,
-			"mainHand": -44.12
+			"mainHand": -44.12,
+			"offHand": -28.39
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1293,8 +1293,8 @@
 			"offHand": -17.51,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -12.82,
-					"mainHand": -86.26
+					"mainHand": -86.26,
+					"offHand": -12.82
 				}
 			}
 		},
