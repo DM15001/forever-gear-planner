@@ -4324,7 +4324,15 @@
 		"only": "twoHand",
 		"stats": {
 			"strength": 25
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2057,
+				"npcId": 10498,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"effectId": 8216,

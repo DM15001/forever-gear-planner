@@ -28,6 +28,26 @@
 				},
 				"ppm": 1.05
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2017,
+				"npcId": 10558,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 250023,
+				"zoneKind": "world"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 250027,
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -399,6 +419,32 @@
 				"procChance": 0.15,
 				"icdMs": 20000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 796,
+				"npcId": 4303,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 1337,
+				"npcId": 7011,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16591,
+				"npcId": 257910,
+				"zoneKind": "world"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16591,
+				"npcId": 263380,
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -741,6 +787,13 @@
 				"name": "Insight (18820)",
 				"kind": "onUse",
 				"durationMs": 12000
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -2907,7 +2960,14 @@
 			"agility": 4,
 			"stamina": 5,
 			"armor": 21
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 2098,
@@ -3427,7 +3487,14 @@
 			"intellect": 11,
 			"shadowDamage": 10,
 			"armor": 45
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 2278,
@@ -3707,7 +3774,14 @@
 			"stamina": 5,
 			"intellect": 12,
 			"armor": 44
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 2801,
@@ -3876,6 +3950,14 @@
 			{
 				"name": "Frost Arrow (1316319)",
 				"kind": "proc"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 250023,
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -58297,7 +58379,14 @@
 			"dps": 15.24,
 			"damageMin": 25,
 			"damageMax": 48
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 12992,
@@ -58788,7 +58877,14 @@
 			"dps": 41.97,
 			"damageMin": 127,
 			"damageMax": 191
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 13019,
@@ -58843,7 +58939,14 @@
 			"dps": 20.85,
 			"damageMin": 30,
 			"damageMax": 57
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 13021,
@@ -59158,6 +59261,14 @@
 				"kind": "proc",
 				"durationMs": 20000,
 				"ppm": 1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 33,
+				"npcId": 818,
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -59571,6 +59682,13 @@
 				"kind": "proc",
 				"ppm": 0.9
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -59637,6 +59755,13 @@
 				"kind": "proc",
 				"durationMs": 14000,
 				"ppm": 0.9
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -60089,7 +60214,14 @@
 			"stamina": 4,
 			"intellect": 4,
 			"spirit": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 13085,
@@ -60292,26 +60424,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 10,
-				"npcId": 604,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 721,
-				"npcId": 6233,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260804,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 271351,
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -60914,7 +61027,14 @@
 			"dps": 17.4,
 			"damageMin": 31,
 			"damageMax": 59
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"otherName": "World Drop",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 13138,
@@ -68055,9 +68175,8 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 1176,
-				"npcId": 7267,
-				"zoneKind": "dungeon"
+				"otherName": "World Drop",
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -105916,7 +106035,21 @@
 			"healingPower": 9,
 			"spellDamage": 9,
 			"armor": 209
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 361,
+				"npcId": 7126,
+				"zoneKind": "world"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 1477,
+				"npcId": 8580,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 17013,
@@ -131752,6 +131885,20 @@
 		},
 		"classes": [
 			7
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 8258,
+				"name": "The Darkreaver Menace",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 97169,
+				"name": "The Darkreaver Menace",
+				"faction": "alliance"
+			}
 		]
 	},
 	{
@@ -156323,10 +156470,20 @@
 			"spirit": 7,
 			"armor": 36
 		},
+		"classes": [
+			4
+		],
 		"effects": [
 			{
 				"name": "Filcher's Cowl (443632)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 80455,
+				"name": "Biding Our Time"
 			}
 		]
 	},
@@ -156350,12 +156507,6 @@
 				"kind": "crafted",
 				"profession": "Enchanting",
 				"spellId": 1249128
-			},
-			{
-				"kind": "drop",
-				"zoneId": 1477,
-				"npcId": 221943,
-				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -167521,8 +167672,9 @@
 			},
 			{
 				"kind": "drop",
-				"otherName": "World Drop",
-				"zoneKind": "world"
+				"zoneId": 719,
+				"npcId": 4829,
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -172684,7 +172836,14 @@
 			"healingPower": 9,
 			"spellDamage": 9,
 			"spirit": 8
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86777,
+				"name": "Master Feardred"
+			}
+		]
 	},
 	{
 		"id": 260166,
@@ -172704,7 +172863,14 @@
 			"dps": 40.43,
 			"damageMin": 106,
 			"damageMax": 160
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86777,
+				"name": "Master Feardred"
+			}
+		]
 	},
 	{
 		"id": 260167,
@@ -172719,7 +172885,14 @@
 			"stamina": 15,
 			"spirit": 8,
 			"armor": 94
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86777,
+				"name": "Master Feardred"
+			}
+		]
 	},
 	{
 		"id": 260168,
@@ -172733,7 +172906,14 @@
 			"strength": 7,
 			"stamina": 9,
 			"armor": 34
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86813,
+				"name": "Potential Panacea"
+			}
+		]
 	},
 	{
 		"id": 260169,
@@ -172748,7 +172928,14 @@
 			"healingPower": 9,
 			"spellDamage": 9,
 			"armor": 51
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86813,
+				"name": "Potential Panacea"
+			}
+		]
 	},
 	{
 		"id": 260171,
@@ -172760,7 +172947,14 @@
 		"stats": {
 			"agility": 10,
 			"spirit": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86813,
+				"name": "Potential Panacea"
+			}
+		]
 	},
 	{
 		"id": 260172,
@@ -172780,7 +172974,15 @@
 			"dps": 31.1,
 			"damageMin": 39,
 			"damageMax": 73
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91685,
+				"name": "Ley of the Land",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260178,
@@ -172793,7 +172995,15 @@
 			"strength": 18,
 			"stamina": 9,
 			"armor": 497
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91685,
+				"name": "Ley of the Land",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260179,
@@ -172808,7 +173018,15 @@
 			"spellDamage": 13,
 			"spirit": 11,
 			"armor": 77
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91685,
+				"name": "Ley of the Land",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260180,
@@ -172828,7 +173046,15 @@
 			"dps": 31.1,
 			"damageMin": 39,
 			"damageMax": 73
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89037,
+				"name": "Murloc Thieves",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260181,
@@ -172841,7 +173067,15 @@
 			"strength": 18,
 			"stamina": 9,
 			"armor": 497
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89037,
+				"name": "Murloc Thieves",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260182,
@@ -172856,7 +173090,15 @@
 			"spellDamage": 13,
 			"spirit": 11,
 			"armor": 77
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89037,
+				"name": "Murloc Thieves",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260183,
@@ -172872,7 +173114,14 @@
 			"spellDamage": 8,
 			"spirit": 6,
 			"armor": 69
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86814,
+				"name": "Blackmaw Counter-Offensive"
+			}
+		]
 	},
 	{
 		"id": 260184,
@@ -172886,7 +173135,14 @@
 			"agility": 8,
 			"stamina": 9,
 			"armor": 324
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86814,
+				"name": "Blackmaw Counter-Offensive"
+			}
+		]
 	},
 	{
 		"id": 260185,
@@ -172902,7 +173158,14 @@
 			"healingPower": 9,
 			"spellDamage": 9,
 			"armor": 225
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 86814,
+				"name": "Blackmaw Counter-Offensive"
+			}
+		]
 	},
 	{
 		"id": 260186,
@@ -172923,6 +173186,14 @@
 				"name": "Shadow Bolt (16784)",
 				"kind": "proc"
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91548,
+				"name": "Vek'zol",
+				"faction": "horde"
+			}
 		]
 	},
 	{
@@ -172937,7 +173208,15 @@
 			"stamina": 16,
 			"shadowDamage": 23,
 			"armor": 58
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91548,
+				"name": "Vek'zol",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260196,
@@ -172951,7 +173230,15 @@
 			"strength": 12,
 			"agility": 14,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91548,
+				"name": "Vek'zol",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260201,
@@ -172968,7 +173255,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89053,
+				"name": "Your Final Reward",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260205,
@@ -172988,6 +173283,14 @@
 			{
 				"name": "Ancient Power (1318159)",
 				"kind": "proc"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89053,
+				"name": "Your Final Reward",
+				"faction": "alliance"
 			}
 		]
 	},
@@ -173011,7 +173314,15 @@
 			"dps": 31.78,
 			"damageMin": 63,
 			"damageMax": 95
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89053,
+				"name": "Your Final Reward",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260208,
@@ -173026,7 +173337,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 88813,
+				"name": "The Head of the Serpent",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260209,
@@ -173045,7 +173364,15 @@
 			"dps": 32.88,
 			"damageMin": 64,
 			"damageMax": 120
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 88813,
+				"name": "The Head of the Serpent",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 260210,
@@ -173064,7 +173391,21 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89015,
+				"name": "Deadliest Catch",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 91611,
+				"name": "Deadliest Catch",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260211,
@@ -173079,7 +173420,21 @@
 			"agility": 13,
 			"stamina": 13,
 			"armor": 100
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89015,
+				"name": "Deadliest Catch",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 91611,
+				"name": "Deadliest Catch",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260212,
@@ -173095,7 +173450,21 @@
 			"spellDamage": 12,
 			"spirit": 17,
 			"armor": 65
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 89015,
+				"name": "Deadliest Catch",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 91611,
+				"name": "Deadliest Catch",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 260213,
@@ -173116,7 +173485,14 @@
 			"dps": 35.89,
 			"damageMin": 60,
 			"damageMax": 112
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92069,
+				"name": "Claws That Rend, Tusks that Gore"
+			}
+		]
 	},
 	{
 		"id": 260214,
@@ -173138,7 +173514,14 @@
 			"dps": 34.69,
 			"damageMin": 69,
 			"damageMax": 104
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92069,
+				"name": "Claws That Rend, Tusks that Gore"
+			}
+		]
 	},
 	{
 		"id": 260215,
@@ -173160,7 +173543,14 @@
 			"dps": 46.66,
 			"damageMin": 126,
 			"damageMax": 190
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92069,
+				"name": "Claws That Rend, Tusks that Gore"
+			}
+		]
 	},
 	{
 		"id": 260216,
@@ -173174,7 +173564,14 @@
 			"stamina": 13,
 			"bonusArmor": 100
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92065,
+				"name": "Blackmaw Reclamation"
+			}
+		]
 	},
 	{
 		"id": 260217,
@@ -173188,7 +173585,14 @@
 			"intellect": 8,
 			"spirit": 7
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92065,
+				"name": "Blackmaw Reclamation"
+			}
+		]
 	},
 	{
 		"id": 260218,
@@ -173202,7 +173606,14 @@
 			"intellect": 14,
 			"mp5": 4
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92065,
+				"name": "Blackmaw Reclamation"
+			}
+		]
 	},
 	{
 		"id": 260219,
@@ -173216,7 +173627,14 @@
 			"spirit": 10,
 			"critRating": 7
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92065,
+				"name": "Blackmaw Reclamation"
+			}
+		]
 	},
 	{
 		"id": 260308,
@@ -173233,6 +173651,13 @@
 			{
 				"name": "Mod Speed 05 (1284734)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93269,
+				"name": "Top of the Post"
 			}
 		]
 	},
@@ -173453,6 +173878,14 @@
 				"name": "Defender of the Barkskin (1318514)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "vendor",
+				"npcId": 256629,
+				"npcName": "Dala Fairmaw",
+				"zoneId": 616
+			}
 		]
 	},
 	{
@@ -173526,6 +173959,13 @@
 				"name": "Irresistible Scent (1296664)",
 				"kind": "onUse",
 				"durationMs": 20000
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91696,
+				"name": "Open Season"
 			}
 		]
 	},
@@ -173726,7 +174166,15 @@
 			"dps": 15.47,
 			"damageMin": 20,
 			"damageMax": 38
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 679,
+				"name": "Call to Arms",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270070,
@@ -173747,7 +174195,15 @@
 			"dps": 14.88,
 			"damageMin": 19,
 			"damageMax": 37
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 202,
+				"name": "Colonel Kurzen",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270071,
@@ -173767,7 +174223,15 @@
 			"dps": 29.01,
 			"damageMin": 88,
 			"damageMax": 132
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 202,
+				"name": "Colonel Kurzen",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270072,
@@ -173780,7 +174244,15 @@
 		"stats": {
 			"agility": 12,
 			"armor": 69
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 504,
+				"name": "Crushridge Warmongers",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270073,
@@ -173794,7 +174266,15 @@
 			"strength": 8,
 			"stamina": 3,
 			"armor": 101
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 673,
+				"name": "Foul Magics",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270074,
@@ -173852,7 +174332,15 @@
 			"agility": 5,
 			"stamina": 3,
 			"armor": 48
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 611,
+				"name": "The Curse of the Tides",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270077,
@@ -173867,7 +174355,15 @@
 			"agility": 6,
 			"stamina": 8,
 			"armor": 202
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 611,
+				"name": "The Curse of the Tides",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270078,
@@ -173908,7 +174404,15 @@
 		"stats": {
 			"intellect": 17,
 			"armor": 54
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 680,
+				"name": "The Real Threat",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270080,
@@ -173922,7 +174426,15 @@
 			"strength": 7,
 			"agility": 5,
 			"armor": 48
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 685,
+				"name": "WANTED: Otto and Falconcrest",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270081,
@@ -173964,7 +174476,15 @@
 			"healingPower": 13,
 			"spellDamage": 13,
 			"armor": 55
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 646,
+				"name": "Trol'kalar",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270083,
@@ -173978,7 +174498,15 @@
 			"agility": 13,
 			"stamina": 9,
 			"armor": 101
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 646,
+				"name": "Trol'kalar",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270084,
@@ -173997,7 +174525,14 @@
 			"dps": 34.98,
 			"damageMin": 36,
 			"damageMax": 68
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 208,
+				"name": "Big Game Hunter"
+			}
+		]
 	},
 	{
 		"id": 270085,
@@ -174018,7 +174553,14 @@
 			"dps": 32.57,
 			"damageMin": 62,
 			"damageMax": 94
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 208,
+				"name": "Big Game Hunter"
+			}
+		]
 	},
 	{
 		"id": 270086,
@@ -174033,7 +174575,15 @@
 			"healingPower": 4,
 			"spellDamage": 4,
 			"armor": 35
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 1166,
+				"name": "Overlord Mok'Morokk's Concern",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270087,
@@ -174047,7 +174597,15 @@
 			"strength": 10,
 			"agility": 7,
 			"armor": 136
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 1166,
+				"name": "Overlord Mok'Morokk's Concern",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270088,
@@ -174068,7 +174626,15 @@
 			"dps": 17.82,
 			"damageMin": 27,
 			"damageMax": 51
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 762,
+				"name": "An Ambassador of Evil",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270089,
@@ -174082,7 +174648,15 @@
 			"strength": 7,
 			"agility": 11,
 			"armor": 76
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 762,
+				"name": "An Ambassador of Evil",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270090,
@@ -174097,7 +174671,14 @@
 			"spellDamage": 14,
 			"spirit": 12,
 			"armor": 51
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 613,
+				"name": "Cracking Maury's Foot"
+			}
+		]
 	},
 	{
 		"id": 270091,
@@ -174111,7 +174692,14 @@
 			"agility": 8,
 			"stamina": 5,
 			"armor": 52
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 613,
+				"name": "Cracking Maury's Foot"
+			}
+		]
 	},
 	{
 		"id": 270092,
@@ -174131,7 +174719,14 @@
 			"dps": 26.73,
 			"damageMin": 35,
 			"damageMax": 66
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 608,
+				"name": "The Bloodsail Buccaneers"
+			}
+		]
 	},
 	{
 		"id": 270093,
@@ -174146,7 +174741,14 @@
 			"healingPower": 6,
 			"spellDamage": 6,
 			"armor": 48
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 608,
+				"name": "The Bloodsail Buccaneers"
+			}
+		]
 	},
 	{
 		"id": 270094,
@@ -174160,7 +174762,15 @@
 			"agility": 9,
 			"spirit": 9,
 			"armor": 84
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 1172,
+				"name": "The Brood of Onyxia",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270095,
@@ -174201,7 +174811,15 @@
 			"strength": 14,
 			"stamina": 10,
 			"armor": 446
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 206,
+				"name": "Mai'Zoth",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270097,
@@ -174215,7 +174833,15 @@
 			"agility": 17,
 			"stamina": 6,
 			"armor": 222
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 206,
+				"name": "Mai'Zoth",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270098,
@@ -174273,7 +174899,20 @@
 			"attackPower": 6,
 			"rangedAttackPower": 6,
 			"armor": 55
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 614,
+				"name": "The Captain's Chest",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 8551,
+				"name": "The Captain's Chest"
+			}
+		]
 	},
 	{
 		"id": 270101,
@@ -174287,7 +174926,14 @@
 			"strength": 10,
 			"stamina": 10,
 			"armor": 90
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 836,
+				"name": "Rescue OOX-09/HL!"
+			}
+		]
 	},
 	{
 		"id": 270102,
@@ -174301,7 +174947,14 @@
 			"strength": 5,
 			"agility": 10,
 			"armor": 59
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 648,
+				"name": "Rescue OOX-17/TN!"
+			}
+		]
 	},
 	{
 		"id": 270103,
@@ -174315,7 +174968,14 @@
 			"agility": 10,
 			"spirit": 5,
 			"armor": 122
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 648,
+				"name": "Rescue OOX-17/TN!"
+			}
+		]
 	},
 	{
 		"id": 270104,
@@ -174329,7 +174989,15 @@
 			"stamina": 12,
 			"intellect": 8,
 			"armor": 91
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 3062,
+				"name": "Dark Heart",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270105,
@@ -174343,7 +175011,15 @@
 			"strength": 3,
 			"agility": 11,
 			"armor": 210
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 3062,
+				"name": "Dark Heart",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270106,
@@ -174362,7 +175038,15 @@
 			"dps": 26.91,
 			"damageMin": 33,
 			"damageMax": 63
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7850,
+				"name": "Dark Vessels",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270107,
@@ -174381,7 +175065,15 @@
 			"dps": 23.32,
 			"damageMin": 44,
 			"damageMax": 82
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7850,
+				"name": "Dark Vessels",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270108,
@@ -174400,7 +175092,15 @@
 			"dps": 38.87,
 			"damageMin": 83,
 			"damageMax": 126
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7850,
+				"name": "Dark Vessels",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270109,
@@ -174413,7 +175113,19 @@
 			"stamina": 11,
 			"healingPower": 4,
 			"spellDamage": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 618,
+				"name": "Facing Negolash"
+			},
+			{
+				"kind": "quest",
+				"questId": 8554,
+				"name": "Facing Negolash"
+			}
+		]
 	},
 	{
 		"id": 270110,
@@ -174427,7 +175139,19 @@
 			"agility": 8,
 			"intellect": 8,
 			"armor": 119
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 618,
+				"name": "Facing Negolash"
+			},
+			{
+				"kind": "quest",
+				"questId": 8554,
+				"name": "Facing Negolash"
+			}
+		]
 	},
 	{
 		"id": 270111,
@@ -174441,7 +175165,15 @@
 			"strength": 17,
 			"agility": 11,
 			"armor": 118
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7847,
+				"name": "Return to Primal Torntusk",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270112,
@@ -174459,7 +175191,15 @@
 			"type": "offHand",
 			"hand": "offHand",
 			"speed": 2
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 2994,
+				"name": "Saving Sharpbeak",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270113,
@@ -174474,7 +175214,14 @@
 			"healingPower": 16,
 			"spellDamage": 16,
 			"armor": 65
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7701,
+				"name": "WANTED: Overseer Maltorius"
+			}
+		]
 	},
 	{
 		"id": 270114,
@@ -174489,7 +175236,14 @@
 			"agility": 13,
 			"spirit": 8,
 			"armor": 118
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 3463,
+				"name": "Set Them Ablaze!"
+			}
+		]
 	},
 	{
 		"id": 270115,
@@ -174527,7 +175281,14 @@
 			"intellect": 12,
 			"defenseRating": 7,
 			"armor": 126
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 3528,
+				"name": "The God Hakkar"
+			}
+		]
 	},
 	{
 		"id": 270118,
@@ -174541,7 +175302,15 @@
 			"stamina": 16,
 			"intellect": 24,
 			"armor": 77
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 4242,
+				"name": "Abandoned Hope",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270119,
@@ -174555,7 +175324,15 @@
 			"attackPower": 14,
 			"rangedAttackPower": 14,
 			"critRating": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7201,
+				"name": "The Last Element",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270120,
@@ -174570,7 +175347,14 @@
 			"intellect": 12,
 			"spirit": 11,
 			"armor": 225
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 4201,
+				"name": "The Love Potion"
+			}
+		]
 	},
 	{
 		"id": 270121,
@@ -174585,7 +175369,14 @@
 			"stamina": 9,
 			"spirit": 8,
 			"armor": 252
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 4201,
+				"name": "The Love Potion"
+			}
+		]
 	},
 	{
 		"id": 270122,
@@ -174600,7 +175391,14 @@
 			"stamina": 12,
 			"spirit": 9,
 			"armor": 126
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 4491,
+				"name": "A Little Help From My Friends"
+			}
+		]
 	},
 	{
 		"id": 270123,
@@ -174616,7 +175414,21 @@
 			"spellDamage": 20,
 			"hitRating": 5,
 			"armor": 117
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 4126,
+				"name": "Hurley Blackbreath",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 4134,
+				"name": "Lost Thunderbrew Recipe",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270124,
@@ -174630,7 +175442,21 @@
 			"strength": 10,
 			"agility": 10,
 			"armor": 71
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7488,
+				"name": "Lethtendris's Web",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 7489,
+				"name": "Lethtendris's Web",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270125,
@@ -174644,7 +175470,21 @@
 			"agility": 14,
 			"intellect": 9,
 			"armor": 148
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7488,
+				"name": "Lethtendris's Web",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 7489,
+				"name": "Lethtendris's Web",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270126,
@@ -174659,7 +175499,15 @@
 			"healingPower": 13,
 			"spellDamage": 13,
 			"spirit": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 4132,
+				"name": "Operation: Death to Angerforge",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270127,
@@ -174675,7 +175523,14 @@
 			"spellDamage": 14,
 			"armor": 65,
 			"mp5": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7441,
+				"name": "Pusillin and the Elder Azj'Tordin"
+			}
+		]
 	},
 	{
 		"id": 270225,
@@ -174703,7 +175558,15 @@
 				"ForestGrassland"
 			]
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7862,
+				"name": "Job Opening: Guard Captain of Revantusk Village",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 270226,
@@ -174730,6 +175593,13 @@
 					"intellect": 16,
 					"spirit": 16
 				}
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 630,
+				"name": "Message in a Bottle"
 			}
 		]
 	},
@@ -174952,7 +175822,15 @@
 				"ForestGrassland"
 			]
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 2994,
+				"name": "Saving Sharpbeak",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 270276,
@@ -174980,7 +175858,15 @@
 				"ForestGrassland"
 			]
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 2994,
+				"name": "Saving Sharpbeak",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 271095,
@@ -175563,7 +176449,15 @@
 			"intellect": 5,
 			"spirit": 5,
 			"armor": 25
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98824,
+				"name": "Prehistoric Prism",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 271718,
@@ -175590,31 +176484,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16550,
-				"npcId": 258905,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16550,
-				"npcId": 260042,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16550,
-				"npcId": 260243,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16550,
-				"npcId": 263886,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16550,
-				"npcId": 258924,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -175632,7 +176502,15 @@
 			"intellect": 5,
 			"spirit": 5,
 			"armor": 25
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98823,
+				"name": "Earthen Echo",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 271720,
@@ -175747,7 +176625,8 @@
 			{
 				"kind": "quest",
 				"questId": 93196,
-				"name": "Khan Jehn"
+				"name": "Khan Jehn",
+				"faction": "horde"
 			}
 		]
 	},
@@ -175771,7 +176650,14 @@
 			"dps": 37.34,
 			"damageMin": 95,
 			"damageMax": 143
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93128,
+				"name": "Khan Jehn"
+			}
+		]
 	},
 	{
 		"id": 271802,
@@ -175798,8 +176684,7 @@
 			{
 				"kind": "quest",
 				"questId": 93128,
-				"name": "Khan Jehn",
-				"faction": "horde"
+				"name": "Khan Jehn"
 			}
 		]
 	},
@@ -175825,7 +176710,15 @@
 			"dps": 27.76,
 			"damageMin": 66,
 			"damageMax": 100
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93196,
+				"name": "Khan Jehn",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 271804,
@@ -175854,7 +176747,8 @@
 			{
 				"kind": "quest",
 				"questId": 93196,
-				"name": "Khan Jehn"
+				"name": "Khan Jehn",
+				"faction": "horde"
 			}
 		]
 	},
@@ -175874,7 +176768,14 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93128,
+				"name": "Khan Jehn"
+			}
+		]
 	},
 	{
 		"id": 271806,
@@ -175942,7 +176843,14 @@
 			"agility": 4,
 			"stamina": 11,
 			"armor": 31
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93574,
+				"name": "Corpsefeeder's Carapace"
+			}
+		]
 	},
 	{
 		"id": 271811,
@@ -175959,7 +176867,14 @@
 			"attackPower": 8,
 			"rangedAttackPower": 8,
 			"armor": 199
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93574,
+				"name": "Corpsefeeder's Carapace"
+			}
+		]
 	},
 	{
 		"id": 271812,
@@ -175975,7 +176890,14 @@
 			"intellect": 11,
 			"spirit": 10,
 			"armor": 51
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93574,
+				"name": "Corpsefeeder's Carapace"
+			}
+		]
 	},
 	{
 		"id": 271903,
@@ -178782,7 +179704,14 @@
 			"dps": 32.57,
 			"damageMin": 67,
 			"damageMax": 102
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96060,
+				"name": "Tempered Expectations"
+			}
+		]
 	},
 	{
 		"id": 272180,
@@ -178802,7 +179731,14 @@
 			"dps": 25.05,
 			"damageMin": 36,
 			"damageMax": 68
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96060,
+				"name": "Tempered Expectations"
+			}
+		]
 	},
 	{
 		"id": 272181,
@@ -178824,7 +179760,14 @@
 			"dps": 16.7,
 			"damageMin": 21,
 			"damageMax": 39
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96060,
+				"name": "Tempered Expectations"
+			}
+		]
 	},
 	{
 		"id": 272184,
@@ -178837,7 +179780,14 @@
 		"stats": {
 			"strength": 6,
 			"stamina": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93609,
+				"name": "Forlorn Necklace"
+			}
+		]
 	},
 	{
 		"id": 272185,
@@ -178851,7 +179801,14 @@
 			"healingPower": 13,
 			"spellDamage": 4,
 			"spirit": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93609,
+				"name": "Forlorn Necklace"
+			}
+		]
 	},
 	{
 		"id": 272186,
@@ -178868,7 +179825,14 @@
 			"attackPower": 14,
 			"rangedAttackPower": 14,
 			"armor": 56
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93404,
+				"name": "Rot and Regret"
+			}
+		]
 	},
 	{
 		"id": 272187,
@@ -178883,7 +179847,14 @@
 			"intellect": 9,
 			"spirit": 9,
 			"armor": 236
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93404,
+				"name": "Rot and Regret"
+			}
+		]
 	},
 	{
 		"id": 272393,
@@ -193627,7 +194598,15 @@
 			"spirit": 9,
 			"attackPower": 20,
 			"rangedAttackPower": 20
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96077,
+				"name": "Belle's Ring",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 273804,
@@ -196527,7 +197506,15 @@
 			"stamina": 7,
 			"spirit": 8,
 			"armor": 37
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95611,
+				"name": "Rites of Respect",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274042,
@@ -199138,6 +200125,13 @@
 				"kind": "proc",
 				"ppm": 2
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91923,
+				"name": "Celastrus the Bitter"
+			}
 		]
 	},
 	{
@@ -199169,6 +200163,13 @@
 				"kind": "proc",
 				"ppm": 1.1
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91923,
+				"name": "Celastrus the Bitter"
+			}
 		]
 	},
 	{
@@ -199199,6 +200200,13 @@
 				"name": "Grass Killer (1293518)",
 				"kind": "proc",
 				"ppm": 1.9
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91923,
+				"name": "Celastrus the Bitter"
 			}
 		]
 	},
@@ -199441,7 +200449,14 @@
 			"dps": 34.67,
 			"damageMin": 41,
 			"damageMax": 77
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96558,
+				"name": "Soldier's Solace"
+			}
+		]
 	},
 	{
 		"id": 274384,
@@ -199455,7 +200470,14 @@
 			"intellect": 4,
 			"healingPower": 13,
 			"spellDamage": 13
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96558,
+				"name": "Soldier's Solace"
+			}
+		]
 	},
 	{
 		"id": 274385,
@@ -199514,6 +200536,13 @@
 				"name": "Toy Soldier (1293820)",
 				"kind": "onUse",
 				"durationMs": 20000
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96558,
+				"name": "Soldier's Solace"
 			}
 		]
 	},
@@ -200907,7 +201936,15 @@
 			"strength": 10,
 			"stamina": 13,
 			"armor": 373
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92189,
+				"name": "Back to the Grind",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274719,
@@ -200921,7 +201958,15 @@
 			"agility": 14,
 			"intellect": 9,
 			"armor": 102
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 90854,
+				"name": "Leather for Inclement Weather",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274720,
@@ -200935,7 +201980,15 @@
 			"strength": 12,
 			"stamina": 11,
 			"armor": 211
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 90854,
+				"name": "Leather for Inclement Weather",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274721,
@@ -200950,7 +202003,15 @@
 			"healingPower": 21,
 			"spellDamage": 7,
 			"armor": 51
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95769,
+				"name": "Threading a Solution",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274743,
@@ -201461,7 +202522,15 @@
 			"dps": 32.87,
 			"damageMin": 46,
 			"damageMax": 85
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94877,
+				"name": "Saving Sunnyglade",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274920,
@@ -201482,7 +202551,15 @@
 			"dps": 22.31,
 			"damageMin": 39,
 			"damageMax": 73
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94877,
+				"name": "Saving Sunnyglade",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274938,
@@ -201496,7 +202573,15 @@
 			"agility": 11,
 			"spirit": 11,
 			"armor": 110
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94679,
+				"name": "Snargl's Snout",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274939,
@@ -201510,7 +202595,15 @@
 			"strength": 13,
 			"stamina": 8,
 			"armor": 202
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94679,
+				"name": "Snargl's Snout",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274940,
@@ -201530,7 +202623,15 @@
 			"dps": 29.01,
 			"damageMin": 69,
 			"damageMax": 104
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94679,
+				"name": "Snargl's Snout",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274941,
@@ -201545,7 +202646,15 @@
 			"healingPower": 12,
 			"spellDamage": 12,
 			"armor": 53
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94679,
+				"name": "Snargl's Snout",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 274942,
@@ -201559,7 +202668,15 @@
 			"agility": 8,
 			"stamina": 12,
 			"armor": 110
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94533,
+				"name": "Snargl's Snout",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274943,
@@ -201573,7 +202690,15 @@
 			"strength": 11,
 			"intellect": 11,
 			"armor": 202
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94533,
+				"name": "Snargl's Snout",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274944,
@@ -201594,7 +202719,15 @@
 			"dps": 29.01,
 			"damageMin": 74,
 			"damageMax": 111
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94533,
+				"name": "Snargl's Snout",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274946,
@@ -201609,7 +202742,15 @@
 			"spellDamage": 11,
 			"spirit": 11,
 			"armor": 53
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94533,
+				"name": "Snargl's Snout",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274948,
@@ -201630,7 +202771,14 @@
 			"dps": 16.08,
 			"damageMin": 20,
 			"damageMax": 38
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95267,
+				"name": "The Monster Surfaces"
+			}
+		]
 	},
 	{
 		"id": 274952,
@@ -201673,7 +202821,15 @@
 		"stats": {
 			"strength": 7,
 			"blockValue": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94556,
+				"name": "Jom-jom's Escape",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 274962,
@@ -201731,6 +202887,13 @@
 				"kind": "proc",
 				"durationMs": 7000,
 				"ppm": 1.45
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95120,
+				"name": "WANTED: Old Rot-Chum"
 			}
 		]
 	},
@@ -202287,7 +203450,15 @@
 			"healingPower": 13,
 			"spellDamage": 13,
 			"armor": 48
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96015,
+				"name": "A Miner Problem",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275036,
@@ -202390,7 +203561,15 @@
 			"intellect": 6,
 			"healingPower": 9,
 			"spellDamage": 9
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95063,
+				"name": "Bloodmaster's Ring",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 275044,
@@ -202403,7 +203582,15 @@
 			"stamina": 6,
 			"attackPower": 22,
 			"rangedAttackPower": 22
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95063,
+				"name": "Bloodmaster's Ring",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 275045,
@@ -202417,7 +203604,15 @@
 			"agility": 3,
 			"stamina": 10,
 			"defenseRating": 3
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95063,
+				"name": "Bloodmaster's Ring",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 275046,
@@ -202432,7 +203627,15 @@
 			"healingPower": 11,
 			"spellDamage": 4,
 			"armor": 30
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94890,
+				"name": "Bring Me His Head",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275049,
@@ -202450,7 +203653,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94890,
+				"name": "Bring Me His Head",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275050,
@@ -202465,7 +203676,15 @@
 			"healingPower": 11,
 			"spellDamage": 4,
 			"armor": 30
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94768,
+				"name": "Bring Me His Head",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 275051,
@@ -202483,7 +203702,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 94768,
+				"name": "Bring Me His Head",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 275291,
@@ -202506,7 +203733,14 @@
 			"dps": 33.52,
 			"damageMin": 88,
 			"damageMax": 133
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95107,
+				"name": "Deeproar Down"
+			}
+		]
 	},
 	{
 		"id": 275293,
@@ -202527,7 +203761,14 @@
 			"dps": 23.12,
 			"damageMin": 32,
 			"damageMax": 60
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95107,
+				"name": "Deeproar Down"
+			}
+		]
 	},
 	{
 		"id": 275296,
@@ -202563,7 +203804,14 @@
 			"dps": 27.05,
 			"damageMin": 56,
 			"damageMax": 105
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95107,
+				"name": "Deeproar Down"
+			}
+		]
 	},
 	{
 		"id": 275347,
@@ -202586,6 +203834,20 @@
 				"kind": "onUse",
 				"durationMs": 6000
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92591,
+				"name": "Final Death",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 92592,
+				"name": "Final Death",
+				"faction": "horde"
+			}
 		]
 	},
 	{
@@ -202601,7 +203863,14 @@
 			"healingPower": 11,
 			"spellDamage": 11,
 			"armor": 33
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95273,
+				"name": "Water of Hyjal"
+			}
+		]
 	},
 	{
 		"id": 275434,
@@ -202617,7 +203886,14 @@
 			"attackPower": 18,
 			"rangedAttackPower": 18,
 			"armor": 179
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95273,
+				"name": "Water of Hyjal"
+			}
+		]
 	},
 	{
 		"id": 275437,
@@ -202658,7 +203934,15 @@
 			"healingPower": 26,
 			"spellDamage": 9,
 			"armor": 379
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92449,
+				"name": "Blight No More",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275439,
@@ -202679,6 +203963,14 @@
 				"name": "Blunderflame (1296730)",
 				"kind": "proc",
 				"ppm": 1.95
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95027,
+				"name": "Feathers in Flight",
+				"faction": "alliance"
 			}
 		]
 	},
@@ -202701,6 +203993,14 @@
 				"name": "Cremate (1297921)",
 				"kind": "proc",
 				"ppm": 2.3
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92609,
+				"name": "Feathers in Flight",
+				"faction": "horde"
 			}
 		]
 	},
@@ -203281,6 +204581,13 @@
 				"kind": "proc",
 				"durationMs": 30000
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96003,
+				"name": "Drawing Down the Malevolent"
+			}
 		]
 	},
 	{
@@ -203307,6 +204614,13 @@
 				"name": "Reforged Spear (1297357)",
 				"kind": "proc",
 				"durationMs": 14000
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92533,
+				"name": "Twisted Tools"
 			}
 		]
 	},
@@ -203337,6 +204651,13 @@
 				"procChance": 0.05,
 				"icdMs": 100
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92533,
+				"name": "Twisted Tools"
+			}
 		]
 	},
 	{
@@ -203359,7 +204680,14 @@
 			"dps": 34.1,
 			"damageMin": 84,
 			"damageMax": 127
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92533,
+				"name": "Twisted Tools"
+			}
+		]
 	},
 	{
 		"id": 275649,
@@ -203383,6 +204711,13 @@
 				"name": "Brambles (1297378)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93547,
+				"name": "A Thorny Solution"
+			}
 		]
 	},
 	{
@@ -203398,7 +204733,14 @@
 			"spellDamage": 16,
 			"spirit": 11,
 			"armor": 114
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93127,
+				"name": "Summit Sentries"
+			}
+		]
 	},
 	{
 		"id": 275668,
@@ -203412,7 +204754,14 @@
 			"strength": 8,
 			"intellect": 10,
 			"armor": 38
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93127,
+				"name": "Summit Sentries"
+			}
+		]
 	},
 	{
 		"id": 275669,
@@ -203425,7 +204774,15 @@
 		"stats": {
 			"strength": 13,
 			"armor": 95
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96676,
+				"name": "Unsealing Blackthorne Pact",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275671,
@@ -203451,6 +204808,14 @@
 				"kind": "onUse",
 				"durationMs": 10000
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96676,
+				"name": "Unsealing Blackthorne Pact",
+				"faction": "alliance"
+			}
 		]
 	},
 	{
@@ -203465,7 +204830,15 @@
 			"intellect": 8,
 			"healingPower": 11,
 			"spellDamage": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96676,
+				"name": "Unsealing Blackthorne Pact",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275698,
@@ -203486,7 +204859,14 @@
 			"dps": 23.12,
 			"damageMin": 40,
 			"damageMax": 75
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92329,
+				"name": "Drum Up Trouble"
+			}
+		]
 	},
 	{
 		"id": 275700,
@@ -203522,7 +204902,14 @@
 			"dps": 34.67,
 			"damageMin": 43,
 			"damageMax": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92329,
+				"name": "Drum Up Trouble"
+			}
+		]
 	},
 	{
 		"id": 275701,
@@ -203542,7 +204929,14 @@
 			"dps": 45.08,
 			"damageMin": 115,
 			"damageMax": 173
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92329,
+				"name": "Drum Up Trouble"
+			}
+		]
 	},
 	{
 		"id": 275708,
@@ -203557,7 +204951,14 @@
 			"stamina": 11,
 			"armor": 172,
 			"natureResistance": 15
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93444,
+				"name": "Bait the Beast"
+			}
+		]
 	},
 	{
 		"id": 275711,
@@ -203573,7 +204974,14 @@
 			"spellDamage": 8,
 			"armor": 43,
 			"natureResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93444,
+				"name": "Bait the Beast"
+			}
+		]
 	},
 	{
 		"id": 275715,
@@ -203587,7 +204995,15 @@
 			"fireDamage": 18,
 			"spirit": 11,
 			"armor": 46
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93383,
+				"name": "Contents Under Pressure",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275721,
@@ -203637,6 +205053,14 @@
 				"kind": "onUse",
 				"durationMs": 15000
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93383,
+				"name": "Contents Under Pressure",
+				"faction": "alliance"
+			}
 		]
 	},
 	{
@@ -203650,7 +205074,14 @@
 			"stamina": 10,
 			"hitRating": 13,
 			"defenseRating": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93848,
+				"name": "Work Well Done"
+			}
+		]
 	},
 	{
 		"id": 275737,
@@ -203666,7 +205097,14 @@
 			"rangedAttackPower": 26,
 			"hitRating": 13,
 			"armor": 270
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93848,
+				"name": "Work Well Done"
+			}
+		]
 	},
 	{
 		"id": 275738,
@@ -203680,7 +205118,14 @@
 			"healingPower": 15,
 			"spellDamage": 15,
 			"spirit": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 99670,
+				"name": "Return to Jereman"
+			}
+		]
 	},
 	{
 		"id": 275739,
@@ -203695,7 +205140,14 @@
 			"stamina": 7,
 			"spirit": 7,
 			"armor": 75
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93848,
+				"name": "Work Well Done"
+			}
+		]
 	},
 	{
 		"id": 275740,
@@ -203708,7 +205160,14 @@
 			"healingPower": 20,
 			"spellDamage": 7,
 			"spirit": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93848,
+				"name": "Work Well Done"
+			}
+		]
 	},
 	{
 		"id": 275741,
@@ -203724,7 +205183,14 @@
 			"healingPower": 20,
 			"spellDamage": 20,
 			"armor": 202
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93848,
+				"name": "Work Well Done"
+			}
+		]
 	},
 	{
 		"id": 275742,
@@ -203760,7 +205226,15 @@
 			"dps": 45.86,
 			"damageMin": 124,
 			"damageMax": 187
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 91794,
+				"name": "Flags of Our Forebears",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 275824,
@@ -203796,7 +205270,15 @@
 			"spirit": 9,
 			"armor": 41,
 			"frostResistance": 8
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96674,
+				"name": "Ewe Wandered Off",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 275831,
@@ -203808,7 +205290,14 @@
 		"stats": {
 			"agility": 12,
 			"intellect": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96252,
+				"name": "Tarnished Treasures"
+			}
+		]
 	},
 	{
 		"id": 275832,
@@ -203824,7 +205313,14 @@
 			"healingPower": 20,
 			"spellDamage": 20,
 			"armor": 148
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95316,
+				"name": "The Experimental Method"
+			}
+		]
 	},
 	{
 		"id": 275833,
@@ -203842,6 +205338,13 @@
 			{
 				"name": "Bristlecone (1297910)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95316,
+				"name": "The Experimental Method"
 			}
 		]
 	},
@@ -203865,7 +205368,14 @@
 			"dps": 22.71,
 			"damageMin": 28,
 			"damageMax": 53
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95318,
+				"name": "Taste of Ash"
+			}
+		]
 	},
 	{
 		"id": 275837,
@@ -203885,7 +205395,14 @@
 			"dps": 51.25,
 			"damageMin": 86,
 			"damageMax": 160
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96322,
+				"name": "A Revenge Now Bitter"
+			}
+		]
 	},
 	{
 		"id": 275838,
@@ -203897,7 +205414,14 @@
 		"stats": {
 			"strength": 11,
 			"spirit": 6
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96322,
+				"name": "A Revenge Now Bitter"
+			}
+		]
 	},
 	{
 		"id": 275864,
@@ -204313,7 +205837,15 @@
 			"dps": 37.63,
 			"damageMin": 99,
 			"damageMax": 149
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2057,
+				"npcId": 10433,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276071,
@@ -204329,7 +205861,15 @@
 			"stamina": 25,
 			"defenseRating": 8,
 			"armor": 501
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2057,
+				"npcId": 10433,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276072,
@@ -204346,7 +205886,15 @@
 			"spellDamage": 7,
 			"spirit": 12,
 			"armor": 43
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2057,
+				"npcId": 10432,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276073,
@@ -204362,7 +205910,15 @@
 			"spellDamage": 15,
 			"spirit": 6
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2057,
+				"npcId": 10432,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276102,
@@ -204382,7 +205938,15 @@
 			"dps": 31.36,
 			"damageMin": 75,
 			"damageMax": 113
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95912,
+				"name": "WANTED: Blademaster Kaijo",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 276105,
@@ -204397,7 +205961,15 @@
 			"spirit": 10,
 			"hitRating": 5,
 			"armor": 95
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95882,
+				"name": "WANTED: Scoutmaster Vargas",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 276199,
@@ -204648,7 +206220,15 @@
 			"dps": 26.57,
 			"damageMin": 57,
 			"damageMax": 86
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97007,
+				"name": "Wood Remains",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 276333,
@@ -204660,7 +206240,15 @@
 		"stats": {
 			"stamina": 9,
 			"blockValue": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97007,
+				"name": "Wood Remains",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 276334,
@@ -204679,7 +206267,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97007,
+				"name": "Wood Remains",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 276335,
@@ -204700,7 +206296,14 @@
 			"dps": 46.66,
 			"damageMin": 126,
 			"damageMax": 190
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96983,
+				"name": "Yashiro's Windwalk"
+			}
+		]
 	},
 	{
 		"id": 276336,
@@ -204717,7 +206320,14 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96983,
+				"name": "Yashiro's Windwalk"
+			}
+		]
 	},
 	{
 		"id": 276337,
@@ -204738,6 +206348,13 @@
 				"name": "Demonbane (1299440)",
 				"kind": "onUse",
 				"durationMs": 6000
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97010,
+				"name": "Blind Vengeance"
 			}
 		]
 	},
@@ -204775,7 +206392,14 @@
 			"dps": 34.07,
 			"damageMin": 59,
 			"damageMax": 111
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93615,
+				"name": "Kits and Cats"
+			}
+		]
 	},
 	{
 		"id": 276339,
@@ -204790,7 +206414,14 @@
 			"stamina": 13,
 			"defenseRating": 9,
 			"armor": 129
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 93617,
+				"name": "Prey and Predator"
+			}
+		]
 	},
 	{
 		"id": 276340,
@@ -204820,7 +206451,15 @@
 			"healingPower": 26,
 			"spellDamage": 9,
 			"armor": 379
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95026,
+				"name": "Blight No More",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 276394,
@@ -205065,7 +206704,15 @@
 			"dps": 26.37,
 			"damageMin": 44,
 			"damageMax": 82
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2017,
+				"npcId": 11120,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276419,
@@ -205119,7 +206766,15 @@
 			"spellDamage": 10,
 			"spirit": 18,
 			"armor": 288
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2017,
+				"npcId": 11121,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276455,
@@ -205135,7 +206790,15 @@
 			"spellPiercing": 3,
 			"armor": 106,
 			"fireResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2017,
+				"npcId": 11121,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 276456,
@@ -205799,7 +207462,14 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92959,
+				"name": "The Dying Ancients"
+			}
+		]
 	},
 	{
 		"id": 276877,
@@ -205920,7 +207590,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96800,
+				"name": "Past Due",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 276899,
@@ -205933,7 +207611,15 @@
 		"stats": {
 			"stamina": 8,
 			"bonusArmor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96800,
+				"name": "Past Due",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 276900,
@@ -205946,7 +207632,15 @@
 		"stats": {
 			"stamina": 6,
 			"intellect": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96812,
+				"name": "Thicker Than Water",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 276901,
@@ -205961,7 +207655,15 @@
 			"strength": 10,
 			"spirit": 6,
 			"armor": 35
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96812,
+				"name": "Thicker Than Water",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 276902,
@@ -205981,7 +207683,15 @@
 			"dps": 25.18,
 			"damageMin": 49,
 			"damageMax": 92
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96812,
+				"name": "Thicker Than Water",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 276903,
@@ -206027,7 +207737,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96609,
+				"name": "A Taste of Home",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 277117,
@@ -206045,7 +207763,15 @@
 			"armor": 254
 		},
 		"setId": 1,
-		"setName": "The Gladiator"
+		"setName": "The Gladiator",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1584,
+				"npcId": 9028,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 277202,
@@ -206058,7 +207784,15 @@
 			"strength": 9,
 			"agility": 8,
 			"stamina": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 84394,
+				"name": "Greater Friend of the Library",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 277205,
@@ -206119,7 +207853,14 @@
 		"stats": {
 			"stamina": 6,
 			"armor": 26
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 78830,
+				"name": "Terror of the Desert Skies"
+			}
+		]
 	},
 	{
 		"id": 277208,
@@ -206132,7 +207873,14 @@
 			"stamina": 8,
 			"attackPower": 9,
 			"rangedAttackPower": 9
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79242,
+				"name": "No Honor Among Thieves"
+			}
+		]
 	},
 	{
 		"id": 277209,
@@ -206144,7 +207892,14 @@
 		"stats": {
 			"stamina": 4,
 			"intellect": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 78830,
+				"name": "Terror of the Desert Skies"
+			}
+		]
 	},
 	{
 		"id": 277210,
@@ -206181,7 +207936,14 @@
 			"stamina": 10,
 			"intellect": 14,
 			"armor": 49
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95385,
+				"name": "Torn Mystical Scroll"
+			}
+		]
 	},
 	{
 		"id": 277212,
@@ -206235,7 +207997,15 @@
 			"healingPower": 13,
 			"spellDamage": 4,
 			"armor": 47
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96999,
+				"name": "Wrap Return",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 277216,
@@ -206250,7 +208020,15 @@
 			"stamina": 11,
 			"armor": 33,
 			"mp5": 3
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92878,
+				"name": "Lost for Words",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 277217,
@@ -206279,7 +208057,15 @@
 			"stamina": 10,
 			"intellect": 8,
 			"armor": 91
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92878,
+				"name": "Lost for Words",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 277221,
@@ -206293,7 +208079,15 @@
 			"strength": 14,
 			"agility": 10,
 			"armor": 121
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92878,
+				"name": "Lost for Words",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 277222,
@@ -206307,7 +208101,15 @@
 			"stamina": 9,
 			"defenseRating": 6,
 			"armor": 66
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96999,
+				"name": "Wrap Return",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 277223,
@@ -206322,7 +208124,14 @@
 			"healingPower": 11,
 			"spellDamage": 11,
 			"armor": 76
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79242,
+				"name": "No Honor Among Thieves"
+			}
+		]
 	},
 	{
 		"id": 277225,
@@ -206426,7 +208235,14 @@
 			"strength": 14,
 			"stamina": 10,
 			"armor": 355
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79242,
+				"name": "No Honor Among Thieves"
+			}
+		]
 	},
 	{
 		"id": 277236,
@@ -206440,7 +208256,18 @@
 			"stamina": 10,
 			"critRating": 10,
 			"armor": 360
-		}
+		},
+		"classes": [
+			2
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79970,
+				"name": "Aeonas the Vindicated",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 277237,
@@ -206682,7 +208509,15 @@
 			"dps": 32.57,
 			"damageMin": 85,
 			"damageMax": 129
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92858,
+				"name": "WANTED: Ohk'zi",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 277254,
@@ -206727,7 +208562,14 @@
 			"dps": 36.13,
 			"damageMin": 37,
 			"damageMax": 70
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95384,
+				"name": "Partial Mystical Notes"
+			}
+		]
 	},
 	{
 		"id": 277257,
@@ -206876,6 +208718,13 @@
 				"kind": "onUse",
 				"durationMs": 8000
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97271,
+				"name": "Maul or Nothing!"
+			}
 		]
 	},
 	{
@@ -206897,6 +208746,13 @@
 				"name": "Mirage Mirror (1302833)",
 				"kind": "onUse",
 				"durationMs": 10000
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97821,
+				"name": "Mirage Mirror"
 			}
 		]
 	},
@@ -206955,7 +208811,21 @@
 			"dps": 25.93,
 			"damageMin": 43,
 			"damageMax": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97386,
+				"name": "The Offense of Grom'gol",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 97405,
+				"name": "Noise Complaints",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 277980,
@@ -206972,7 +208842,21 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97386,
+				"name": "The Offense of Grom'gol",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 97405,
+				"name": "Noise Complaints",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 277981,
@@ -206985,7 +208869,21 @@
 		"stats": {
 			"agility": 5,
 			"stamina": 8
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97386,
+				"name": "The Offense of Grom'gol",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 97405,
+				"name": "Noise Complaints",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 278157,
@@ -208853,6 +210751,13 @@
 				"kind": "passive",
 				"durationMs": -1
 			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92066,
+				"name": "The Twin Bears"
+			}
 		]
 	},
 	{
@@ -208882,7 +210787,14 @@
 			"areas": [
 				"ForestGrassland"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92066,
+				"name": "The Twin Bears"
+			}
+		]
 	},
 	{
 		"id": 279893,
@@ -208912,7 +210824,14 @@
 			"mobTypes": [
 				"Humanoid"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92070,
+				"name": "A Lost Memento"
+			}
+		]
 	},
 	{
 		"id": 279894,
@@ -209012,7 +210931,15 @@
 			"stamina": 22,
 			"defenseRating": 8,
 			"armor": 566
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95790,
+				"name": "Digestible Research",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 279902,
@@ -209278,7 +211205,15 @@
 			"spellDamage": 10,
 			"armor": 71,
 			"natureResistance": 11
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 95790,
+				"name": "Digestible Research",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 279932,
@@ -209296,7 +211231,15 @@
 			"spellDamage": 10,
 			"armor": 71,
 			"natureResistance": 11
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97049,
+				"name": "Essence of Seeping Slimes",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 280009,
@@ -209363,7 +211306,15 @@
 			"spirit": 14,
 			"critRating": 14,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 253201,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280012,
@@ -209437,7 +211388,15 @@
 			"spirit": 9,
 			"hitRating": 11
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 261813,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280016,
@@ -209530,7 +211489,15 @@
 			"stamina": 24,
 			"critRating": 14,
 			"armor": 301
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 261812,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280020,
@@ -209643,7 +211610,15 @@
 			"dps": 40.11,
 			"damageMin": 102,
 			"damageMax": 154
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 261809,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280024,
@@ -209711,7 +211686,19 @@
 			{
 				"kind": "drop",
 				"zoneId": 16667,
+				"npcId": 261993,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16667,
 				"npcId": 262297,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 272561,
 				"zoneKind": "dungeon"
 			}
 		]
@@ -209732,6 +211719,12 @@
 			"armor": 657
 		},
 		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 261993,
+				"zoneKind": "dungeon"
+			},
 			{
 				"kind": "drop",
 				"zoneId": 16667,
@@ -209766,6 +211759,12 @@
 				"zoneId": 16667,
 				"npcId": 261974,
 				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 272561,
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -209792,6 +211791,12 @@
 			"damageMax": 129
 		},
 		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 261974,
+				"zoneKind": "dungeon"
+			},
 			{
 				"kind": "drop",
 				"zoneId": 16667,
@@ -209825,6 +211830,12 @@
 				"zoneId": 16667,
 				"npcId": 262081,
 				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 272561,
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -209853,6 +211864,12 @@
 				"kind": "drop",
 				"zoneId": 16667,
 				"npcId": 262081,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"npcId": 272561,
 				"zoneKind": "dungeon"
 			}
 		]
@@ -210925,10 +212942,27 @@
 			"damageMin": 30,
 			"damageMax": 57
 		},
+		"classes": [
+			7
+		],
 		"effects": [
 			{
 				"name": "Tidebringer's Claw (1309539)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79442,
+				"name": "The Tempest's Weapons",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 96016,
+				"name": "The Tempest's Weapons",
+				"faction": "alliance"
 			}
 		]
 	},
@@ -210953,10 +212987,27 @@
 			"damageMin": 28,
 			"damageMax": 52
 		},
+		"classes": [
+			7
+		],
 		"effects": [
 			{
 				"name": "Storm's Grasp (1309442)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79442,
+				"name": "The Tempest's Weapons",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 96016,
+				"name": "The Tempest's Weapons",
+				"faction": "alliance"
 			}
 		]
 	},
@@ -210978,7 +213029,24 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"classes": [
+			7
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 79442,
+				"name": "The Tempest's Weapons",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 96016,
+				"name": "The Tempest's Weapons",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281259,
@@ -210991,7 +213059,15 @@
 			"stamina": 13,
 			"spirit": 7,
 			"armor": 330
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 87451,
+				"name": "Memories of Rockard",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281260,
@@ -211005,7 +213081,15 @@
 			"intellect": 12,
 			"spirit": 8,
 			"armor": 37
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 87451,
+				"name": "Memories of Rockard",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281261,
@@ -211019,7 +213103,14 @@
 			"stamina": 9,
 			"intellect": 14,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 87494,
+				"name": "Microcrystal Contamination"
+			}
+		]
 	},
 	{
 		"id": 281262,
@@ -211033,7 +213124,14 @@
 			"strength": 6,
 			"intellect": 15,
 			"armor": 167
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 87494,
+				"name": "Microcrystal Contamination"
+			}
+		]
 	},
 	{
 		"id": 281275,
@@ -211047,7 +213145,15 @@
 			"stamina": 11,
 			"spirit": 11,
 			"armor": 49
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97378,
+				"name": "Mirrorscale",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281276,
@@ -211061,7 +213167,15 @@
 			"agility": 11,
 			"stamina": 11,
 			"armor": 99
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97378,
+				"name": "Mirrorscale",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281277,
@@ -211075,7 +213189,15 @@
 			"stamina": 11,
 			"intellect": 11,
 			"armor": 205
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97378,
+				"name": "Mirrorscale",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281278,
@@ -211088,7 +213210,15 @@
 			"strength": 11,
 			"stamina": 11,
 			"armor": 360
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97378,
+				"name": "Mirrorscale",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281279,
@@ -211101,7 +213231,14 @@
 			"strength": 12,
 			"stamina": 14,
 			"armor": 356
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97490,
+				"name": "Halt the Hail"
+			}
+		]
 	},
 	{
 		"id": 281280,
@@ -211115,7 +213252,14 @@
 			"stamina": 15,
 			"intellect": 10,
 			"armor": 201
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97490,
+				"name": "Halt the Hail"
+			}
+		]
 	},
 	{
 		"id": 281281,
@@ -211128,7 +213272,14 @@
 			"healingPower": 12,
 			"spellDamage": 12,
 			"frostResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97490,
+				"name": "Halt the Hail"
+			}
+		]
 	},
 	{
 		"id": 281286,
@@ -211141,7 +213292,15 @@
 			"intellect": 11,
 			"healingPower": 7,
 			"spellDamage": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97987,
+				"name": "Stormwind's High Order",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281287,
@@ -211153,7 +213312,15 @@
 		"stats": {
 			"strength": 11,
 			"stamina": 6
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97988,
+				"name": "Orgrimmar's Windshapers",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281288,
@@ -211166,7 +213333,21 @@
 			"strength": 7,
 			"stamina": 7,
 			"intellect": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97987,
+				"name": "Stormwind's High Order",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 97988,
+				"name": "Orgrimmar's Windshapers",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281291,
@@ -211228,7 +213409,15 @@
 			"intellect": 16,
 			"spirit": 11,
 			"armor": 56
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98203,
+				"name": "Witch Doctor Ti'ik",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281299,
@@ -211242,7 +213431,15 @@
 			"agility": 17,
 			"stamina": 9,
 			"armor": 131
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98203,
+				"name": "Witch Doctor Ti'ik",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281301,
@@ -211255,7 +213452,15 @@
 			"stamina": 7,
 			"intellect": 9,
 			"armor": 206
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98203,
+				"name": "Witch Doctor Ti'ik",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281302,
@@ -211267,7 +213472,14 @@
 		"stats": {
 			"strength": 7,
 			"spirit": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98205,
+				"name": "Whelps are the Worst!"
+			}
+		]
 	},
 	{
 		"id": 281303,
@@ -211281,7 +213493,14 @@
 			"strength": 6,
 			"intellect": 15,
 			"armor": 245
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98205,
+				"name": "Whelps are the Worst!"
+			}
+		]
 	},
 	{
 		"id": 281308,
@@ -211300,7 +213519,15 @@
 			"dps": 31.36,
 			"damageMin": 72,
 			"damageMax": 109
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98233,
+				"name": "Sword in the Slime",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281312,
@@ -211377,7 +213604,15 @@
 			"dps": 20.6,
 			"damageMin": 24,
 			"damageMax": 46
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98297,
+				"name": "Stopping the Cycle",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281316,
@@ -211437,7 +213672,15 @@
 		"ilvl": 32,
 		"stats": {
 			"stamina": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98310,
+				"name": "Gleaning Our Future",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281321,
@@ -211448,7 +213691,15 @@
 		"ilvl": 32,
 		"stats": {
 			"spirit": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 98310,
+				"name": "Gleaning Our Future",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281538,
@@ -211462,7 +213713,15 @@
 			"strength": 10,
 			"spirit": 14,
 			"armor": 114
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97404,
+				"name": "Too Bad to Bear",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281539,
@@ -211476,7 +213735,15 @@
 			"stamina": 17,
 			"intellect": 17,
 			"armor": 62
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 97404,
+				"name": "Too Bad to Bear",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281586,
@@ -211500,7 +213767,15 @@
 			"dps": 26.37,
 			"damageMin": 44,
 			"damageMax": 82
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92446,
+				"name": "Head Scratcher",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281587,
@@ -211521,7 +213796,15 @@
 			"dps": 39.55,
 			"damageMin": 63,
 			"damageMax": 118
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92446,
+				"name": "Head Scratcher",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281588,
@@ -211543,7 +213826,15 @@
 			"dps": 51.42,
 			"damageMin": 135,
 			"damageMax": 204
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 92446,
+				"name": "Head Scratcher",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 281598,
@@ -211561,6 +213852,14 @@
 				"name": "Hyjal Speed (1311895)",
 				"kind": "passive",
 				"durationMs": -1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 616,
+				"npcId": 263935,
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -211598,7 +213897,15 @@
 			"dps": 54.09,
 			"damageMin": 68,
 			"damageMax": 127
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 616,
+				"npcId": 249226,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 281628,
@@ -211674,7 +213981,15 @@
 			"intellect": 10,
 			"healingPower": 11,
 			"spellDamage": 11
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 84394,
+				"name": "Greater Friend of the Library",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281637,
@@ -211692,7 +214007,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 84394,
+				"name": "Greater Friend of the Library",
+				"faction": "alliance"
+			}
+		]
 	},
 	{
 		"id": 281648,
@@ -212058,7 +214381,15 @@
 			"agility": 17,
 			"stamina": 12,
 			"armor": 122
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 4,
+				"npcId": 8300,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282010,
@@ -212080,7 +214411,15 @@
 			"damageMin": 37,
 			"damageMax": 69
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 4,
+				"npcId": 8303,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282012,
@@ -212198,7 +214537,15 @@
 			"stamina": 13,
 			"armor": 421,
 			"fireResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 4,
+				"npcId": 8304,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282023,
@@ -212279,7 +214626,15 @@
 			"dps": 27.05,
 			"damageMin": 51,
 			"damageMax": 95
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 46,
+				"npcId": 8981,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282048,
@@ -212295,7 +214650,15 @@
 			"stamina": 7,
 			"armor": 67,
 			"fireResistance": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 46,
+				"npcId": 8978,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282049,
@@ -212341,7 +214704,15 @@
 			"dps": 47.45,
 			"damageMin": 136,
 			"damageMax": 205
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 46,
+				"npcId": 8979,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282071,
@@ -212357,7 +214728,15 @@
 			"stamina": 5,
 			"critRating": 14,
 			"armor": 367
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 46,
+				"npcId": 9602,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282074,
@@ -212403,6 +214782,14 @@
 				"name": "Thorns (1312955)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 46,
+				"npcId": 10078,
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -212440,7 +214827,15 @@
 			"dps": 53.09,
 			"damageMin": 148,
 			"damageMax": 223
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 46,
+				"npcId": 8976,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282088,
@@ -212505,7 +214900,15 @@
 			"stamina": 10,
 			"armor": 289,
 			"bonusArmor": 100
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 51,
+				"npcId": 8279,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282283,
@@ -212570,7 +214973,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 3,
+				"npcId": 2744,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282556,
@@ -212913,7 +215324,15 @@
 			"intellect": 12,
 			"hitRating": 10,
 			"armor": 44
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 45,
+				"npcId": 2598,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 282705,
@@ -213093,7 +215512,15 @@
 		"stats": {
 			"stamina": 10,
 			"defenseRating": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 47,
+				"npcId": 8213,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284043,
@@ -213314,7 +215741,15 @@
 		"stats": {
 			"spirit": 10,
 			"critRating": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1847,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284070,
@@ -213348,7 +215783,15 @@
 			"healingPower": 16,
 			"spellDamage": 5,
 			"spirit": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1839,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284086,
@@ -213364,7 +215807,15 @@
 			"spirit": 17,
 			"hitRating": 15,
 			"armor": 141
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1841,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284091,
@@ -213409,7 +215860,15 @@
 			"stamina": 13,
 			"spirit": 6,
 			"hitRating": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1850,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284100,
@@ -213483,7 +215942,15 @@
 			"spellDamage": 12,
 			"spirit": 8,
 			"armor": 33
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10827,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284105,
@@ -213498,7 +215965,15 @@
 			"strength": 13,
 			"agility": 11,
 			"armor": 111
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10817,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284154,
@@ -213513,7 +215988,15 @@
 			"stamina": 14,
 			"armor": 379,
 			"bonusArmor": 106
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10825,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284157,
@@ -213534,7 +216017,15 @@
 			"dps": 37.1,
 			"damageMin": 64,
 			"damageMax": 121
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10824,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284158,
@@ -213551,7 +216042,15 @@
 			"healingPower": 6,
 			"spellDamage": 6,
 			"armor": 181
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10822,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284161,
@@ -213582,7 +216081,15 @@
 			"intellect": 8,
 			"armor": 79,
 			"mp5": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10823,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284197,
@@ -213597,7 +216104,15 @@
 			"stamina": 8,
 			"defenseRating": 5,
 			"armor": 34
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 361,
+				"npcId": 14344,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284199,
@@ -213702,7 +216217,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 361,
+				"npcId": 14340,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284230,
@@ -213722,7 +216245,15 @@
 			"dps": 31.69,
 			"damageMin": 57,
 			"damageMax": 107
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 361,
+				"npcId": 14342,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284231,
@@ -213742,6 +216273,14 @@
 				"kind": "onUse",
 				"durationMs": 15000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 618,
+				"npcId": 10201,
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -213756,7 +216295,15 @@
 			"frostDamage": 16,
 			"frostResistance": 15
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 618,
+				"npcId": 10198,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284257,
@@ -213780,7 +216327,15 @@
 			"dps": 50.61,
 			"damageMin": 145,
 			"damageMax": 219
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 618,
+				"npcId": 10196,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284261,
@@ -213827,6 +216382,14 @@
 				"procChance": 0.1,
 				"icdMs": 20000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 618,
+				"npcId": 10197,
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -213847,6 +216410,14 @@
 				"name": "Mount Speed (1315778)",
 				"kind": "passive",
 				"durationMs": -1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 618,
+				"npcId": 10200,
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -213901,7 +216472,15 @@
 			"armor": 116,
 			"fireResistance": 14,
 			"natureResistance": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 8660,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284282,
@@ -213915,7 +216494,15 @@
 			"strength": 11,
 			"agility": 8,
 			"stamina": 6
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 6118,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284283,
@@ -213938,7 +216525,15 @@
 			"dps": 20.73,
 			"damageMin": 37,
 			"damageMax": 70
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 6648,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284285,
@@ -214194,6 +216789,14 @@
 				"name": "Immolate (1316865)",
 				"kind": "proc",
 				"durationMs": 15000
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 331,
+				"npcId": 3773,
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -214517,6 +217120,14 @@
 				"name": "Ooze Covered Miner (1317446)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1377,
+				"npcId": 14475,
+				"zoneKind": "world"
+			}
 		]
 	},
 	{
@@ -214533,7 +217144,15 @@
 			"intellect": 12,
 			"armor": 58,
 			"natureResistance": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 15,
+				"npcId": 14237,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 285093,
@@ -214891,8 +217510,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 490,
-				"npcId": 6585,
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -215316,7 +217934,18 @@
 			"dps": 49.81,
 			"damageMin": 135,
 			"damageMax": 203
-		}
+		},
+		"classes": [
+			2
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 99187,
+				"name": "The Reliquary of Tyr",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 286428,
@@ -215438,7 +218067,15 @@
 			"mobTypes": [
 				"Elemental"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 440,
+				"npcId": 8200,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286554,
@@ -215516,7 +218153,15 @@
 				"Beast",
 				"Humanoid"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 440,
+				"npcId": 8208,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286569,
@@ -215641,7 +218286,15 @@
 			"mobTypes": [
 				"Humanoid"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1377,
+				"npcId": 14474,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286597,
@@ -215656,7 +218309,15 @@
 			"spellDamage": 6,
 			"spirit": 11
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1377,
+				"npcId": 14478,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286609,
@@ -215734,7 +218395,15 @@
 			"dps": 40.84,
 			"damageMin": 45,
 			"damageMax": 85
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 490,
+				"npcId": 6584,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286614,
@@ -215793,7 +218462,15 @@
 			"stamina": 13,
 			"hitRating": 10,
 			"armor": 334
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 490,
+				"npcId": 6582,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286619,
@@ -215807,7 +218484,15 @@
 		"stats": {
 			"strength": 9,
 			"armor": 80
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 490,
+				"npcId": 6585,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286639,
@@ -215847,7 +218532,15 @@
 			"intellect": 17,
 			"spellPiercing": 5,
 			"armor": 73
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 33,
+				"npcId": 11383,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286641,
@@ -216270,26 +218963,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260796,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16732,
-				"npcId": 260800,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260803,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260804,
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -216354,32 +219028,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260796,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260797,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16732,
-				"npcId": 260800,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260803,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260804,
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -216409,19 +219058,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247001,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247003,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216453,19 +219090,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 247001,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247003,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216495,19 +219120,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 247003,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247001,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216530,13 +219143,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247001,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216561,19 +219168,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 247003,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247001,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216613,7 +219208,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 247001,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216636,19 +219231,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247001,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247003,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216670,7 +219253,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 247003,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216700,19 +219283,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16544,
-				"npcId": 247003,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 246600,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16544,
-				"npcId": 247001,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "dungeon"
 			}
 		]
@@ -216732,7 +219303,15 @@
 			"spellPiercing": 2,
 			"spirit": 17,
 			"armor": 51
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 286998,
@@ -216753,6 +219332,14 @@
 			{
 				"name": "Water Breathing (1324752)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -216804,7 +219391,15 @@
 			"mobTypes": [
 				"Undead"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287001,
@@ -216820,7 +219415,15 @@
 			"intellect": 8,
 			"hitRating": 5,
 			"armor": 93
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287002,
@@ -216851,7 +219454,15 @@
 			"stamina": 5,
 			"critRating": 14,
 			"armor": 156
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287004,
@@ -216870,7 +219481,15 @@
 			"dps": 37.33,
 			"damageMin": 49,
 			"damageMax": 92
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287005,
@@ -216892,6 +219511,14 @@
 				"name": "Dismember (1324687)",
 				"kind": "proc",
 				"ppm": 0.6
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -216929,7 +219556,15 @@
 			"dps": 27.47,
 			"damageMin": 49,
 			"damageMax": 93
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287007,
@@ -216962,7 +219597,15 @@
 			"intellect": 6,
 			"hitRating": 10,
 			"armor": 49
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287009,
@@ -216979,7 +219622,15 @@
 			"rangedAttackPower": 33,
 			"armor": 115,
 			"shadowResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287010,
@@ -217022,7 +219673,15 @@
 			"stamina": 12,
 			"intellect": 10,
 			"armor": 222
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287012,
@@ -217043,7 +219702,15 @@
 			]
 		},
 		"setId": 2135,
-		"setName": "Krol'dok Battlegear"
+		"setName": "Krol'dok Battlegear",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287013,
@@ -217065,7 +219732,15 @@
 			]
 		},
 		"setId": 2135,
-		"setName": "Krol'dok Battlegear"
+		"setName": "Krol'dok Battlegear",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287014,
@@ -217088,7 +219763,15 @@
 			]
 		},
 		"setId": 2135,
-		"setName": "Krol'dok Battlegear"
+		"setName": "Krol'dok Battlegear",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287015,
@@ -217110,7 +219793,15 @@
 			"dps": 41.2,
 			"damageMin": 125,
 			"damageMax": 188
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287016,
@@ -217127,7 +219818,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287017,
@@ -217347,7 +220046,15 @@
 			"healingPower": 9,
 			"spellDamage": 9,
 			"armor": 36
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 287029,
@@ -217363,7 +220070,27 @@
 			"natureDamage": 24,
 			"armor": 142,
 			"mp5": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 247237,
+				"zoneKind": "world"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 250023,
+				"zoneKind": "world"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"npcId": 250027,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 287030,
@@ -217380,7 +220107,15 @@
 			"spellDamage": 10,
 			"spirit": 6,
 			"armor": 153
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 287031,
@@ -217401,7 +220136,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16,
-				"npcId": 250027,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "world"
 			}
 		]
@@ -217420,7 +220155,15 @@
 			"spellDamage": 14,
 			"spirit": 8,
 			"armor": 336
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 287033,
@@ -217435,7 +220178,15 @@
 			"spirit": 9,
 			"expertiseRating": 10,
 			"armor": 417
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 287034,
@@ -217463,13 +220214,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16,
-				"npcId": 255247,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16,
-				"npcId": 255347,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "world"
 			}
 		]
@@ -217506,13 +220251,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16,
-				"npcId": 250023,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16,
-				"npcId": 255247,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "world"
 			}
 		]
@@ -217540,13 +220279,7 @@
 			{
 				"kind": "drop",
 				"zoneId": 16,
-				"npcId": 255247,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16,
-				"npcId": 255347,
+				"otherName": "Multiple NPCs",
 				"zoneKind": "world"
 			}
 		]
@@ -217776,20 +220509,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16732,
-				"npcId": 260800,
-				"zoneKind": "dungeon"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260803,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 11,
-				"npcId": 260809,
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -217947,7 +220667,15 @@
 			"dps": 26.38,
 			"damageMin": 29,
 			"damageMax": 55
-		}
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 7840,
+				"name": "Lard Lost His Lunch",
+				"faction": "horde"
+			}
+		]
 	},
 	{
 		"id": 287075,
@@ -217993,7 +220721,15 @@
 			"dps": 31.21,
 			"damageMin": 41,
 			"damageMax": 77
-		}
+		},
+		"unreleased": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 8282,
+				"name": "Noggle's Lost Satchel"
+			}
+		]
 	},
 	{
 		"id": 287077,

@@ -2,6 +2,112 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-11-30: WoWSims 9bf6d0b81e
+
+356 source gained, 28 source changed, 7 other changes
+
+**Source gained (356)**
+- Destiny (647, epic 57, weapon): drop npc 10558 zone 2017; drop npc 250023 zone 16; drop npc 250027 zone 16
+- Gloves of Holy Might (867, epic 42, hands): drop npc 257910 zone 16591; drop npc 263380 zone 16591; drop npc 4303 zone 796; drop npc 7011 zone 1337
+- Robes of Insight (940, epic 47, chest): drop World Drop
+- Sentry Cloak (2059, rare 24, back): drop World Drop
+- Necromancer Leggings (2277, rare 35, legs): drop World Drop
+- Black Velvet Robes (2800, rare 26, chest): drop World Drop
+- Hurricane (2824, epic 53, ranged): drop npc 250023 zone 16
+- Razor's Edge (12990, rare 23, weapon): drop World Drop
+- Executioner's Cleaver (13018, rare 48, weapon): drop World Drop
+- Skystriker Bow (13020, rare 39, ranged): drop World Drop
+- Serpent Slicer (13035, rare 49, weapon): drop npc 818 zone 33
+- Grim Reaper (13054, rare 40, weapon): drop World Drop
+- Bloodpike (13057, rare 28, weapon): drop World Drop
+- Kaleidoscope Chain (13084, rare 35, neck): drop World Drop
+- Ironweaver (13137, rare 34, ranged): drop World Drop
+- Stonerender Gauntlets (17007, epic 51, hands): drop npc 7126 zone 361; drop npc 8580 zone 1477
+- Skyfury Gauntlets (20133, epic 62, hands): quest "The Darkreaver Menace"; quest "The Darkreaver Menace"
+- Filcher's Cowl (219343, rare 50, back): quest "Biding Our Time"
+- Feardred's Cleansed Amulet (259892, uncommon 52, neck): quest "Master Feardred"
+- Rageroar's Best Club (260166, uncommon 52, weapon): quest "Master Feardred"
+- Adventurer's Lost Boots (260167, uncommon 52, feet): quest "Master Feardred"
+- Mourner's Shroud (260168, uncommon 52, back): quest "Potential Panacea"
+- Amice of Sorrow (260169, uncommon 52, shoulder): quest "Potential Panacea"
+- Timbermaw Prayer Beads (260171, uncommon 52, neck): quest "Potential Panacea"
+- Assassin's Dagger (260172, uncommon 52, weapon): quest "Ley of the Land"
+- Honor Guard's Plate (260178, uncommon 52, chest): quest "Ley of the Land"
+- Barkwoven Belt (260179, uncommon 52, waist): quest "Ley of the Land"
+- Scout's Dagger (260180, uncommon 52, weapon): quest "Murloc Thieves"
+- Sentinel's Plate (260181, uncommon 52, chest): quest "Murloc Thieves"
+- Elunar Belt (260182, uncommon 52, waist): quest "Murloc Thieves"
+- Sacred Bangle (260183, rare 55, wrist): quest "Blackmaw Counter-Offensive"
+- Cliff Walker's Cinch (260184, rare 55, waist): quest "Blackmaw Counter-Offensive"
+- Hippogryph Hide Boots (260185, rare 55, feet): quest "Blackmaw Counter-Offensive"
+- Darkblade (260186, uncommon 55, weapon): quest "Vek'zol"
+- Headdress of the Damned (260195, uncommon 55, head): quest "Vek'zol"
+- Belt of Shadows (260196, uncommon 55, waist): quest "Vek'zol"
+- Highborne Memory Crystal (260201, uncommon 55, weapon): quest "Your Final Reward"
+- Highborne Research Tablet (260205, uncommon 55, trinket): quest "Your Final Reward"
+- Staff of Archmage Selwyn (260207, uncommon 55, weapon): quest "Your Final Reward"
+- Prelate's Orb (260208, uncommon 55, weapon): quest "The Head of the Serpent"
+- Truesong's Hammer (260209, uncommon 55, weapon): quest "The Head of the Serpent"
+- A Bigger Shield (260210, rare 56, weapon): quest "Deadliest Catch"; quest "Deadliest Catch"
+- Panic Hands (260211, rare 56, hands): quest "Deadliest Catch"; quest "Deadliest Catch"
+- Bad Hat (260212, rare 56, head): quest "Deadliest Catch"; quest "Deadliest Catch"
+- Great Bear Claw (260213, uncommon 60, weapon): quest "Claws That Rend, Tusks that Gore"
+- Staff of Wild Beasts (260214, uncommon 60, weapon): quest "Claws That Rend, Tusks that Gore"
+- Wild Malleus (260215, uncommon 60, weapon): quest "Claws That Rend, Tusks that Gore"
+- Ouroboros Ring (260216, rare 62, finger): quest "Blackmaw Reclamation"
+- Eagle's Head Signet (260217, rare 62, finger): quest "Blackmaw Reclamation"
+- Malefactor's End (260218, rare 62, finger): quest "Blackmaw Reclamation"
+- Engraved Band (260219, rare 62, finger): quest "Blackmaw Reclamation"
+- Hyjal Postal Clasp (260308, uncommon 58, trinket): quest "Top of the Post"
+- Defender of the Barkskin (268873, epic 62, trinket): vendor Dala Fairmaw
+- Scented Runewood Brooch (269741, uncommon 58, trinket): quest "Open Season"
+- Mindslicer (270069, uncommon 41, weapon): quest "Call to Arms"
+- Madman's Blade (270070, uncommon 40, weapon): quest "Colonel Kurzen"
+- Dark Hearted Hammer (270071, uncommon 40, weapon): quest "Colonel Kurzen"
+- Alterac Assassin's Gloves (270072, uncommon 40, hands): quest "Crushridge Warmongers"
+- Stromgarde Cuffs (270073, uncommon 40, wrist): quest "Foul Magics"
+- Tidal Bracers (270076, uncommon 40, wrist): quest "The Curse of the Tides"
+- … and 296 more
+
+**Source changed (28)**
+- Moccasins of the White Hare (13099, rare 29, feet): drop npc 260804 zone 11; drop npc 271351 zone 11; drop npc 604 zone 10; drop npc 6233 zone 721 → drop World Drop
+- Bloodwoven Mask (14263, uncommon 48, head): drop npc 7267 zone 1176 → drop World Drop
+- Idol of the Dream (220606, rare 60, ranged): crafted (Enchanting); drop npc 221943 zone 1477 → crafted (Enchanting)
+- Brawler's Leather Helm (252512, rare 30, head): crafted (Leatherworking); drop World Drop → crafted (Leatherworking); drop npc 4829 zone 719
+- Linken's Boots of Iron (271718, rare 38, feet): drop npc 258905 zone 16550; drop npc 258924 zone 16550; drop npc 260042 zone 16550; drop npc 260243 zone 16550; drop npc 263886 zone 16550 → drop Multiple NPCs zone 16550
+- Albinofur Grips (280026, rare 63, hands): drop npc 262297 zone 16667 → drop npc 261993 zone 16667; drop npc 262297 zone 16667; drop npc 272561 zone 16667
+- Crownroar Chestplate (280027, rare 63, chest): drop npc 262297 zone 16667; drop npc 272561 zone 16667 → drop npc 261993 zone 16667; drop npc 262297 zone 16667; drop npc 272561 zone 16667
+- Heartflame Gauntlets (280028, rare 63, hands): drop npc 261974 zone 16667 → drop npc 261974 zone 16667; drop npc 272561 zone 16667
+- Cinderedge Crescent (280029, rare 63, weapon): drop npc 272561 zone 16667 → drop npc 261974 zone 16667; drop npc 272561 zone 16667
+- Sparklance Wand (280031, rare 63, ranged): drop npc 262081 zone 16667 → drop npc 262081 zone 16667; drop npc 272561 zone 16667
+- Bolt's Charged Eyeball (280032, rare 63, trinket): drop npc 262081 zone 16667 → drop npc 262081 zone 16667; drop npc 272561 zone 16667
+- Balanced Knives (285284, uncommon 56, ranged): drop npc 6585 zone 490 → drop World Drop
+- Ancient Cleaver (286983, rare 33, weapon): drop npc 260796 zone 11; drop npc 260800 zone 16732; drop npc 260803 zone 11; drop npc 260804 zone 11 → drop World Drop
+- Abandoned Leggings (286986, rare 31, legs): drop npc 260796 zone 11; drop npc 260797 zone 11; drop npc 260800 zone 16732; drop npc 260803 zone 11; drop npc 260804 zone 11 → drop World Drop
+- Violet Sorcerer's Sandals (286987, rare 33, feet): drop npc 246600 zone 16544; drop npc 247001 zone 16544; drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- Violet Sorcerer's Leggings (286988, rare 34, legs): drop npc 246600 zone 16544; drop npc 247001 zone 16544; drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- Violet Sorcerer's Wraps (286989, rare 33, hands): drop npc 246600 zone 16544; drop npc 247001 zone 16544; drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- Arcane Remnant Leggings (286990, rare 33, legs): drop npc 246600 zone 16544; drop npc 247001 zone 16544 → drop Multiple NPCs zone 16544
+- Roused Nature Footwraps (286991, rare 32, feet): drop npc 246600 zone 16544; drop npc 247001 zone 16544; drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- Suffused Bindings (286993, rare 32, waist): drop npc 247001 zone 16544 → drop Multiple NPCs zone 16544
+- Tattered Kirin Tor Cloak (286994, rare 33, back): drop npc 246600 zone 16544; drop npc 247001 zone 16544; drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- Guardian's Emblem (286995, rare 33, neck): drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- City Guard's Tarnished Blade (286996, rare 34, weapon): drop npc 246600 zone 16544; drop npc 247001 zone 16544; drop npc 247003 zone 16544 → drop Multiple NPCs zone 16544
+- Spearfisher's Waders (287031, rare 58, legs): drop npc 250027 zone 16 → drop Multiple NPCs zone 16
+- Grove Subjugator's Blade (287034, rare 60, weapon): drop npc 255247 zone 16; drop npc 255347 zone 16 → drop Multiple NPCs zone 16
+- Demon Worshipper's Necklace (287035, rare 59, neck): drop npc 250023 zone 16; drop npc 255247 zone 16 → drop Multiple NPCs zone 16
+- Satyr's Touch (287036, rare 59, ranged): drop npc 255247 zone 16; drop npc 255347 zone 16 → drop Multiple NPCs zone 16
+- Excavated Dagger (287068, rare 33, ranged): drop npc 260800 zone 16732; drop npc 260803 zone 11; drop npc 260809 zone 11 → drop World Drop
+
+**Other changes (7)**
+- Filcher's Cowl (219343, rare 50, back): classes
+- Pauldrons of Vindication (277236, rare 45, shoulder): classes
+- Tidebringer's Claw (280605, rare 40, weapon): classes
+- Lightning's Grasp (280607, rare 40, weapon): classes
+- Elementalist's Guard (280696, rare 40, weapon): classes
+- Sword of Mourning (286408, rare 58, weapon): classes
+- Noggle's Razorblade (287076, uncommon 58, ranged): unreleased - → true
+
 ## 2026-11-29: WoWSims 160e0d4c35
 
 11 other changes
