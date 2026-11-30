@@ -8,7 +8,7 @@ import { formatDps, unit } from '../lib/format';
 import type { GameData } from '../lib/gameData';
 import { type Guide, type GuideMark, guideMarks, guidePlan, markLabel, swapDelta } from '../lib/guides';
 import { applicableEnchants } from '../lib/enchants';
-import { EVERYTHING, type Candidate, clash, type Gear, oneRandomRoll, pairedSlot, plannedGear, scoreSet, setChanges, setStandings, slotCandidates, slotInUse, type SourceFilter, usableSources, withItem } from '../lib/scoring';
+import { lockedSlots, EVERYTHING, type Candidate, clash, type Gear, oneRandomRoll, pairedSlot, plannedGear, scoreSet, setChanges, setStandings, slotCandidates, slotInUse, type SourceFilter, usableSources, withItem } from '../lib/scoring';
 import { simClient } from '../lib/sim/client';
 import { measureWeights, weightRuns } from '../lib/sim/live';
 import { conditionalLines, matchesFight, pieceStats, STAT_LABELS, statLine, wowheadItemUrl, wowheadData, wowheadEnchantUrl, wowheadEnchantData } from '../lib/stats';
@@ -77,7 +77,7 @@ export function UpgradesTab({ spec, character, data, onChange, filter, onFilterC
 		skipped: string[];
 	} | null>(null);
 	// The last change that can be taken back: what it was called and how to undo it.
-	const [undo, setUndo] = useState<{ label: string; back: () => void } | null>(null);
+	const [undo, setUndo] = useState<{ label: string; back: () => void; /** A second way out, beside taking it back: keep the change, drop the lock. */ also?: { label: string; act: () => void } } | null>(null);
 	// Measuring the stat weights for this character with the simulator.
 	const [measuring, setMeasuring] = useState<string | null>(null);
 	const [measureError, setMeasureError] = useState<string | null>(null);
@@ -179,16 +179,33 @@ export function UpgradesTab({ spec, character, data, onChange, filter, onFilterC
 		if (other !== undefined && next[other] !== undefined && clash(data.itemById.get(itemId), data.itemById.get(next[other]))) delete next[other];
 		// A weapon that cannot carry the slot's enchant is planned with the best one that fits, as the list counted it.
 		const enchant = withItem(gear, index, itemId, data, { character, spec })[index]?.enchant;
+		// Said out loud, with a way back: the pick is locked, so a reset and the simulator check keep it, and that is easy to miss.
+		const tell = (after: Character) => {
+			const name = data.itemById.get(itemId)?.name ?? 'The item';
+			const place = GEAR_SLOTS[index].label;
+			const fresh = !lockedSlots(character).includes(index);
+			const rest = (after.planLocks ?? []).filter(slot => slot !== index);
+			setUndo({
+				label: fresh
+					? `${name} is planned and locked in ${place}. "Reset to the automatic plan" and the simulator check keep it there until you unlock it`
+					: `${name} is planned in ${place}, which stays locked`,
+				back: () => onChange(character),
+				also: { label: 'Unlock', act: () => onChange({ ...after, planLocks: rest.length ? rest : undefined }) },
+			});
+		};
 		if (enchant && enchant !== gear[index]?.enchant) {
+			const after = { ...character, plan: next, planEnchants: { ...character.planEnchants, [index]: enchant }, planLocks: picked };
 			setGuideNotice(null);
-			setUndo(null);
-			onChange({ ...character, plan: next, planEnchants: { ...character.planEnchants, [index]: enchant }, planLocks: picked });
+			if (NEW_LAYOUT) tell(after);
+			else setUndo(null);
+			onChange(after);
 			return;
 		}
 		if (NEW_LAYOUT) {
+			const after = { ...character, plan: next, planLocks: picked };
 			setGuideNotice(null);
-			setUndo(null);
-			onChange({ ...character, plan: next, planLocks: picked });
+			tell(after);
+			onChange(after);
 			return;
 		}
 		setPlan(next);
@@ -462,6 +479,17 @@ export function UpgradesTab({ spec, character, data, onChange, filter, onFilterC
 					>
 						Undo
 					</button>
+					{undo.also && (
+						<button
+							className="link undo-also"
+							onClick={() => {
+								undo.also!.act();
+								setUndo(null);
+							}}
+						>
+							{undo.also.label}
+						</button>
+					)}
 					<button className="link undo-close" aria-label="Dismiss" onClick={() => setUndo(null)}>
 						×
 					</button>

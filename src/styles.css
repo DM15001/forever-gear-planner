@@ -10116,3 +10116,8 @@ button .slot-icon {
 		transform: translateX(50%);
 	}
 }
+
+/* 30 Nov: the note after a pick on Customize says that the slot is now locked, with "Undo" and "Unlock". */
+.undo-also {
+	margin-left: 0.9rem;
+}

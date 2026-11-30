@@ -45,7 +45,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 						{NEW_LAYOUT ? (
 							<>
 								<li>Open "Content Selection" and go through the list: switch on the dungeons, reputations, sets, PvP and other sources you play. The plan is built from that and rebuilt on every change.</li>
-								<li>"Customize" is optional: it lists the better items for each slot with the gain in front, to pick single ones yourself. What you pick is locked.</li>
+								<li>"Customize" is optional: it lists the better items for each slot with the gain in front, to pick single ones yourself. What you pick is locked: a note says so, with "Undo" and "Unlock" right in it.</li>
 								<li>Open "Build plan": your planned gear, with enchants and professions in the same panel. "Check the plan with the simulator" tests it with real simulations and keeps your locked picks.</li>
 								<li>"Farm it" shows how to get the plan, sorted by dungeon. Press "Got it" when an item drops.</li>
 							</>
