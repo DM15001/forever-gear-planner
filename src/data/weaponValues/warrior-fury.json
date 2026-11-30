@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T00:03:33.477Z",
-	"inputs": "2d19b779bb2eca60",
+	"generatedAt": "2026-11-30T21:46:01.186Z",
+	"inputs": "626b2749a30cb58b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -18.92,
-			"mainHand": -102.8
+			"mainHand": -102.8,
+			"offHand": -18.92
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -72,10 +72,10 @@
 			"name": "Hammer of Expertise",
 			"mainHand": -64.02,
 			"inFight": {
-				"family:FireElemental": {
+				"family:EarthElemental": {
 					"mainHand": -43.78
 				},
-				"family:EarthElemental": {
+				"family:FireElemental": {
 					"mainHand": -43.78
 				},
 				"family:MountainGiant": {
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -32.61,
-			"mainHand": -118.32
+			"mainHand": -118.32,
+			"offHand": -32.61
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -268,8 +268,8 @@
 			"mainHand": -59.88,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -56.25,
-					"offHand": -20.77
+					"offHand": -20.77,
+					"mainHand": -56.25
 				}
 			}
 		},
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -24.82,
-			"mainHand": -96.79
+			"mainHand": -96.79,
+			"offHand": -24.82
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -2.37,
-			"mainHand": -58.63
+			"mainHand": -58.63,
+			"offHand": -2.37
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -67.4,
-			"offHand": -15.67
+			"offHand": -15.67,
+			"mainHand": -67.4
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"mainHand": -86.33,
-			"offHand": -24.17
+			"offHand": -24.17,
+			"mainHand": -86.33
 		},
 		"13015": {
 			"name": "Serathil",
@@ -405,13 +405,13 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"mainHand": -68.31,
-			"offHand": -20.18
+			"offHand": -20.18,
+			"mainHand": -68.31
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -19.24,
-			"mainHand": -73.74
+			"mainHand": -73.74,
+			"offHand": -19.24
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -105.51,
-			"offHand": -14.41
+			"offHand": -14.41,
+			"mainHand": -105.51
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"mainHand": -43.17,
-			"offHand": -18.79
+			"offHand": -18.79,
+			"mainHand": -43.17
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -109.52,
 			"offHand": -26.61,
+			"mainHand": -109.52,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -105.32,
@@ -670,8 +670,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -29.03,
-			"offHand": -15.11
+			"offHand": -15.11,
+			"mainHand": -29.03
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -779,8 +779,8 @@
 			"offHand": -17.71,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -63.22,
-					"offHand": -14.32
+					"offHand": -14.32,
+					"mainHand": -63.22
 				}
 			}
 		},
@@ -799,8 +799,8 @@
 			"offHand": -13.36,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -70.81,
-					"offHand": -10.61
+					"offHand": -10.61,
+					"mainHand": -70.81
 				}
 			}
 		},
@@ -817,13 +817,13 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -15.65,
-			"mainHand": -85.66
+			"mainHand": -85.66,
+			"offHand": -15.65
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -16.02,
-			"mainHand": -85.45
+			"mainHand": -85.45,
+			"offHand": -16.02
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -862,8 +862,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -25.47,
-			"offHand": -12.57
+			"offHand": -12.57,
+			"mainHand": -25.47
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -902,8 +902,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -7.4,
-			"mainHand": -78.82
+			"mainHand": -78.82,
+			"offHand": -7.4
 		},
 		"22322": {
 			"name": "The Jaw Breaker",
@@ -1050,13 +1050,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1073,8 +1073,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1150,12 +1150,12 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -65.38,
 			"offHand": -27.25,
+			"mainHand": -65.38,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -58.1,
-					"offHand": -19.99
+					"offHand": -19.99,
+					"mainHand": -58.1
 				}
 			}
 		},
@@ -1187,8 +1187,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -27.38,
 			"mainHand": -109.48,
+			"offHand": -27.38,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -21.07,
@@ -1232,8 +1232,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -39.45,
-			"offHand": -12.34
+			"offHand": -12.34,
+			"mainHand": -39.45
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1275,8 +1275,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -54.09,
-			"offHand": -21.9
+			"offHand": -21.9,
+			"mainHand": -54.09
 		},
 		"284230": {
 			"name": "Rage Paw",
