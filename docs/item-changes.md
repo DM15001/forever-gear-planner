@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-01: WoWSims 6b3da273bd
+
+1 other changes
+
+**Other changes (1)**
+- The Lobotomizer (19324, epic 60, weapon): effects
+
 ## 2026-12-01: WoWSims b70a5a1b9b
 
 1 other changes
