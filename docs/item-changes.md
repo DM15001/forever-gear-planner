@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-01: WoWSims b70a5a1b9b
+
+1 other changes
+
+**Other changes (1)**
+- Debt Collector (273827, rare 31, weapon): effects
+
 ## 2026-12-01: WoWSims 9b54021b39
 
 71 stats changed, 1 other changes
