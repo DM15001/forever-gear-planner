@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T16:21:26.909Z",
-	"inputs": "80711e1449f4dcb0",
+	"generatedAt": "2026-12-01T18:54:51.137Z",
+	"inputs": "f74cfc6b8508244b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -23.14,
-			"mainHand": -60.04
+			"mainHand": -60.04,
+			"offHand": -23.14
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -74.82,
-					"offHand": -14.49
+					"offHand": -14.49,
+					"mainHand": -74.82
 				}
 			}
 		},
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -27.69,
-			"mainHand": -78.63
+			"mainHand": -78.63,
+			"offHand": -27.69
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -48.95,
-			"mainHand": -44.98
+			"mainHand": -44.98,
+			"offHand": -48.95
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -53.64,
-			"offHand": -56.96
+			"offHand": -56.96,
+			"mainHand": -53.64
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -55.85,
-			"offHand": -50.73
+			"offHand": -50.73,
+			"mainHand": -55.85
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -703,8 +703,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"offHand": -53.13,
-			"mainHand": -41.2
+			"mainHand": -41.2,
+			"offHand": -53.13
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.65,
-					"offHand": -18.66
+					"offHand": -18.66,
+					"mainHand": -39.65
 				}
 			}
 		},
@@ -799,13 +799,13 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -29.86,
-			"mainHand": -56.02
+			"mainHand": -56.21,
+			"offHand": -29.74
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -20.21,
-			"mainHand": -57.2
+			"mainHand": -57.2,
+			"offHand": -20.21
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -23.91,
-			"mainHand": -32.75
+			"mainHand": -32.75,
+			"offHand": -23.91
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1035,8 +1035,8 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -14.13,
-			"mainHand": -19.48
+			"mainHand": -19.48,
+			"offHand": -14.13
 		},
 		"274265": {
 			"name": "Brush Cutter",
@@ -1067,8 +1067,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -35.3,
-			"offHand": -60.47
+			"offHand": -60.47,
+			"mainHand": -35.3
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -45.2,
 			"offHand": -57.9,
+			"mainHand": -45.2,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,
@@ -1136,8 +1136,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -72.08,
-			"offHand": -27.4
+			"offHand": -27.4,
+			"mainHand": -72.08
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1225,8 +1225,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -92.82,
-			"offHand": -65.49
+			"offHand": -65.49,
+			"mainHand": -92.82
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T17:00:25.358Z",
-	"inputs": "ec91d4fc1d8526f5",
+	"generatedAt": "2026-12-01T18:45:09.511Z",
+	"inputs": "f7e7aee7cf8e14fd",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -8.67,
-			"mainHand": -17.54
+			"mainHand": -17.54,
+			"offHand": -8.67
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.91,
-			"offHand": -8.18
+			"offHand": -8.18,
+			"mainHand": -25.91
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.2,
-			"offHand": -11.72
+			"offHand": -11.72,
+			"mainHand": -38.2
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -29.84,
-			"offHand": -6.82
+			"offHand": -6.82,
+			"mainHand": -29.84
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -474,8 +474,8 @@
 			"mainHand": -18.64,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.61,
-					"offHand": -4.33
+					"offHand": -4.33,
+					"mainHand": -12.61
 				}
 			}
 		},
@@ -499,13 +499,13 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -11.65,
-			"mainHand": -13.75
+			"offHand": -12.04,
+			"mainHand": -14.13
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -19.51,
-			"offHand": -9.7
+			"offHand": -9.7,
+			"mainHand": -19.51
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -514,8 +514,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -19.51,
-			"offHand": -9.7
+			"offHand": -9.7,
+			"mainHand": -19.51
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.07,
-					"offHand": -12.18
+					"offHand": -12.18,
+					"mainHand": -28.07
 				}
 			}
 		},
