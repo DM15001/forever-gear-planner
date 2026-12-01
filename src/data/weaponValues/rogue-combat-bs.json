@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T22:48:23.027Z",
-	"inputs": "701e1da8b18205e5",
+	"generatedAt": "2026-12-01T01:31:07.252Z",
+	"inputs": "30bec0bc97a2e375",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.91,
-			"offHand": -8.18
+			"offHand": -8.18,
+			"mainHand": -25.91
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -22.08,
-			"mainHand": -50.22
+			"mainHand": -50.22,
+			"offHand": -22.08
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -13.59,
 			"mainHand": -39.76,
+			"offHand": -13.59,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -35.49,
-					"offHand": -9.28
+					"offHand": -9.28,
+					"mainHand": -35.49
 				}
 			}
 		},
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.2,
-			"offHand": -11.72
+			"offHand": -11.72,
+			"mainHand": -38.2
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -36.31,
-			"offHand": -20.55
+			"offHand": -20.55,
+			"mainHand": -36.31
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -474,8 +474,8 @@
 			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.61,
-					"offHand": -4.33
+					"offHand": -4.33,
+					"mainHand": -12.61
 				}
 			}
 		},
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -21.85,
-			"mainHand": -46.06
+			"mainHand": -46.06,
+			"offHand": -21.85
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -654,8 +654,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 12.8,
-			"offHand": -2.28
+			"offHand": -2.28,
+			"mainHand": 12.8
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -828,8 +828,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -21.46,
 			"offHand": -4.84,
+			"mainHand": -21.46,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -17.15,

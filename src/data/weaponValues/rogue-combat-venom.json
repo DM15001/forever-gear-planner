@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T23:17:21.039Z",
-	"inputs": "cc1226583b555384",
+	"generatedAt": "2026-12-01T01:58:12.761Z",
+	"inputs": "bada73d83ab8660c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -11.09,
-			"mainHand": -73.43
+			"mainHand": -73.43,
+			"offHand": -11.09
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -99.18,
-			"offHand": -22.05
+			"offHand": -22.05,
+			"mainHand": -99.18
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -123,8 +123,8 @@
 			"offHand": -16.29,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -11.65,
-					"mainHand": -81.86
+					"mainHand": -81.86,
+					"offHand": -11.65
 				}
 			}
 		},
@@ -284,8 +284,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -19.4,
-			"mainHand": -87.34
+			"mainHand": -87.34,
+			"offHand": -19.4
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -317,13 +317,13 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -66.24,
-			"offHand": -20.55
+			"offHand": -20.55,
+			"mainHand": -66.24
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -50,
-			"offHand": -14.44
+			"offHand": -14.44,
+			"mainHand": -50
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -20.95,
-			"mainHand": -58.56
+			"mainHand": -58.56,
+			"offHand": -20.95
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -86.26,
 			"offHand": -16.79,
+			"mainHand": -86.26,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -82.05,
@@ -713,8 +713,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -34.4,
 			"offHand": -12.31,
+			"mainHand": -34.4,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -28.85,
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -18.81,
-			"mainHand": -34.57
+			"mainHand": -34.57,
+			"offHand": -18.81
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -8.63,
-			"mainHand": -66
+			"mainHand": -66,
+			"offHand": -8.63
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -948,13 +948,13 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -87.5,
-			"offHand": -16.24
+			"offHand": -16.24,
+			"mainHand": -87.5
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"mainHand": -18.2,
-			"offHand": -13.88
+			"offHand": -13.88,
+			"mainHand": -18.2
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -1154,8 +1154,8 @@
 			"mainHand": -50.3,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -15.75,
-					"mainHand": -42.83
+					"mainHand": -42.83,
+					"offHand": -15.75
 				}
 			}
 		},
@@ -1217,8 +1217,8 @@
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
-			"mainHand": -41.07,
-			"offHand": -5.79
+			"offHand": -5.79,
+			"mainHand": -41.07
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
@@ -1227,8 +1227,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"offHand": -12.43,
-			"mainHand": -37.61
+			"mainHand": -37.61,
+			"offHand": -12.43
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1293,8 +1293,8 @@
 			"offHand": -8.49,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -3.83,
-					"mainHand": -66.27
+					"mainHand": -66.27,
+					"offHand": -3.83
 				}
 			}
 		},
