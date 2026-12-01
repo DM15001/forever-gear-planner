@@ -141,7 +141,7 @@ function switchUnlocked(): boolean {
 	}
 }
 
-/** The site owner's dwarf as a cartoon: chain coif, long red beard, white tabard, big gauntlets, trousers down around his boots. Sunglasses on, a smoke in the mouth, one finger for the world and the other hand pointing up at the Live/Dev switch. Drawn here. */
+/** The site owner's dwarf as a cartoon: chain coif, long red beard, white tabard, big gauntlets, trousers on again. He rides a white tiger with a purple and gold saddle cloth. Sunglasses on, a smoke in the mouth, one finger for the world and the other hand pointing up at the Live/Dev switch. Drawn here; the tiger is an own drawing of the animal, not a copy of a game model. */
 function CheerDwarf() {
 	return (
 		<svg className="cheer-dwarf" viewBox="0 0 180 240" width="180" height="240" aria-hidden="true">
@@ -155,7 +155,28 @@ function CheerDwarf() {
 				<clipPath id="cheer-plate">
 					<rect x="22" y="196" width="136" height="34" rx="8" />
 				</clipPath>
+				<radialGradient id="cheer-frost" cx="0.5" cy="0.5" r="0.5">
+					<stop offset="0" stopColor="#bfe9ff" stopOpacity="0.55" />
+					<stop offset="1" stopColor="#bfe9ff" stopOpacity="0" />
+				</radialGradient>
 			</defs>
+			{/* the white tiger, back to front: a cold glow, the tail, the body, the saddle cloth */}
+			<ellipse className="cheer-bling cheer-bling-2" cx="90" cy="152" rx="88" ry="46" fill="url(#cheer-frost)" />
+			<path d="M138 158 Q174 162 172 128 Q170 108 154 112" fill="none" stroke="#f6f4ee" strokeWidth="10" strokeLinecap="round" />
+			<path d="M152 160 l1 -10 M165 152 l-8 -5 M171 136 l-10 1 M167 120 l-8 5" stroke="#17171c" strokeWidth="3.2" strokeLinecap="round" />
+			<path d="M154 112 q-6 -1 -7 4" fill="none" stroke="#17171c" strokeWidth="10" strokeLinecap="round" />
+			<path d="M30 152 Q30 120 90 120 Q150 120 150 152 Q150 182 90 182 Q30 182 30 152 Z" fill="#f6f4ee" />
+			<path d="M34 142 q9 3 14 11 M32 156 q9 1 14 8 M38 168 q7 0 11 5 M146 142 q-9 3 -14 11 M148 156 q-9 1 -14 8 M142 168 q-7 0 -11 5" fill="none" stroke="#17171c" strokeWidth="3.4" strokeLinecap="round" />
+			<path d="M46 126 Q90 106 134 126 L132 146 Q90 132 48 146 Z" fill="#4a1f70" stroke="url(#cheer-gold)" strokeWidth="2.5" strokeLinejoin="round" />
+			<path d="M52 131 Q90 114 128 131" fill="none" stroke="#ffd100" strokeWidth="1" strokeDasharray="1.5 3" />
+			{/* strong front legs and big paws */}
+			<path d="M54 162 H76 V190 H54 Z M104 162 H126 V190 H104 Z" fill="#f6f4ee" />
+			<path d="M55 170 h8 M67 176 h8 M55 182 h7 M117 170 h8 M105 176 h8 M118 182 h7" stroke="#17171c" strokeWidth="2.8" strokeLinecap="round" />
+			<ellipse cx="65" cy="190" rx="15" ry="6.5" fill="#ffffff" stroke="#cfd4d8" strokeWidth="1" />
+			<ellipse cx="115" cy="190" rx="15" ry="6.5" fill="#ffffff" stroke="#cfd4d8" strokeWidth="1" />
+			<path d="M58 190 v3.5 M65 191 v3.5 M72 190 v3.5 M108 190 v3.5 M115 191 v3.5 M122 190 v3.5" stroke="#9aa3ad" strokeWidth="1.3" strokeLinecap="round" />
+			{/* the rider, a size smaller so the two fit */}
+			<g transform="translate(34.2 4) scale(0.62)">
 			{/* fur coat, worn open */}
 			<path d="M40 96 Q24 140 38 176 L64 176 L64 100 Z M140 96 Q156 140 142 176 L116 176 L116 100 Z" fill="#5b2a86" />
 			<path d="M40 96 Q24 140 38 176 M140 96 Q156 140 142 176 M38 176 H64 M116 176 H142" fill="none" stroke="#f7f3ea" strokeWidth="9" strokeLinecap="round" />
@@ -177,14 +198,6 @@ function CheerDwarf() {
 				<path d="M25 50 L25 22" stroke="#6f8076" strokeWidth="8" strokeLinecap="round" />
 				<path d="M16 50 V46 M34 50 V46" stroke="#4f5d55" strokeWidth="2" strokeLinecap="round" />
 			</g>
-			{/* bare legs, heart boxers, and the trousers down around the boots */}
-			<rect x="66" y="156" width="18" height="22" rx="6" fill="#dba77e" />
-			<rect x="96" y="156" width="18" height="22" rx="6" fill="#dba77e" />
-			<path d="M70 164 l2 1 M78 168 l-2 1 M100 166 l2 1 M108 162 l-2 1" stroke="#b5531f" strokeWidth="1.2" strokeLinecap="round" />
-			<path d="M54 170 Q72 164 90 172 Q108 164 126 170 L124 182 Q90 176 56 182 Z" fill="#7a5a3c" />
-			<path d="M60 174 q6 -3 12 0 M82 176 q8 -3 16 0 M108 174 q6 -3 12 0" fill="none" stroke="#5c4229" strokeWidth="2" strokeLinecap="round" />
-			<ellipse cx="72" cy="184" rx="18" ry="9" fill="#8a7fb8" />
-			<ellipse cx="108" cy="184" rx="18" ry="9" fill="#8a7fb8" />
 			{/* shoulder pads, mail, tabard, belt */}
 			<ellipse cx="54" cy="98" rx="23" ry="14" fill="#f7f3ea" />
 			<ellipse cx="126" cy="98" rx="23" ry="14" fill="#f7f3ea" />
@@ -196,9 +209,6 @@ function CheerDwarf() {
 			<circle cx="74" cy="137.5" r="3.5" fill="#5fc4e8" />
 			<circle cx="90" cy="137.5" r="4.5" fill="#5fc4e8" />
 			<circle cx="106" cy="137.5" r="3.5" fill="#5fc4e8" />
-			{/* heart boxers, in plain sight */}
-			<path d="M60 146 H120 V160 Q120 166 113 166 H96 L90 158 L84 166 H67 Q60 166 60 160 Z" fill="#f7f3ea" stroke="#cfc8b4" strokeWidth="1" />
-			<path d="M70 153 q-3 -4 0 -5 q2 0 2 2 q0 -2 2 -2 q3 1 0 5 l-2 2 Z M106 153 q-3 -4 0 -5 q2 0 2 2 q0 -2 2 -2 q3 1 0 5 l-2 2 Z M88 151 q-2 -3 0 -4 q1.5 0 2 1.5 q0.5 -1.5 2 -1.5 q2 1 0 4 l-2 2 Z" fill="#e8455a" />
 			{/* head, chain coif */}
 			<circle cx="90" cy="60" r="28" fill="#dba77e" />
 			<path d="M60 64 Q56 22 90 22 Q124 22 120 64 L112 58 Q112 40 90 40 Q68 40 68 58 Z" fill="#9aa3ad" />
@@ -241,6 +251,31 @@ function CheerDwarf() {
 			<circle className="cheer-smoke cheer-smoke-2" cx="161" cy="92" r="9" fill="#cfd4d8" />
 			<circle className="cheer-smoke cheer-smoke-3" cx="157" cy="93" r="6" fill="#cfd4d8" />
 			<circle className="cheer-smoke cheer-smoke-2" cx="164" cy="96" r="5" fill="#e3e6e8" />
+			</g>
+			{/* trousers on, knees gripping the tiger's shoulders, boots in gold stirrups */}
+			<path d="M72 106 L55 118 L50 136" fill="none" stroke="#7a5a3c" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
+			<path d="M108 106 L125 118 L130 136" fill="none" stroke="#7a5a3c" strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" />
+			<path d="M58 121 l-3 12 M122 121 l3 12" fill="none" stroke="#5c4229" strokeWidth="1.8" strokeLinecap="round" />
+			<ellipse cx="47" cy="142" rx="12" ry="7" fill="#8a7fb8" />
+			<ellipse cx="133" cy="142" rx="12" ry="7" fill="#8a7fb8" />
+			<path d="M36 148 H58 M122 148 H144" stroke="url(#cheer-gold)" strokeWidth="2.5" strokeLinecap="round" />
+			{/* the chest ruff under the head */}
+			<path d="M66 170 L72 186 L79 177 L85 192 L90 181 L95 192 L101 177 L108 186 L114 170 Z" fill="#ffffff" stroke="#cfd4d8" strokeWidth="1" strokeLinejoin="round" />
+			{/* the tiger's head, in front: calm, eyes of ice */}
+			<g transform="translate(90 151) scale(0.88) translate(-90 -160)">
+				<path d="M66 142 Q60 124 72 126 Q80 128 82 138 Z M114 142 Q120 124 108 126 Q100 128 98 138 Z" fill="#f6f4ee" stroke="#17171c" strokeWidth="2" strokeLinejoin="round" />
+				<path d="M69 138 Q67 131 73 131 Q77 132 78 138 Z M111 138 Q113 131 107 131 Q103 132 102 138 Z" fill="#f0b6c0" />
+				<path d="M60 150 L50 156 L61 162 L53 171 L67 174 Q76 188 90 190 Q104 188 113 174 L127 171 L119 162 L130 156 L120 150 Q112 134 90 134 Q68 134 60 150 Z" fill="#ffffff" stroke="#cfd4d8" strokeWidth="1" strokeLinejoin="round" />
+				<path d="M90 135 v11 M82 136 l2 9 M98 136 l-2 9 M60 153 l10 3 M58 165 l11 0 M120 153 l-10 3 M122 165 l-11 0" stroke="#17171c" strokeWidth="3" strokeLinecap="round" />
+				<path d="M69 158 Q77 151 86 158 Q78 162 69 158 Z M111 158 Q103 151 94 158 Q102 162 111 158 Z" fill="#7fe0ff" stroke="#17171c" strokeWidth="1.8" strokeLinejoin="round" />
+				<ellipse cx="78" cy="157.5" rx="1.5" ry="3" fill="#0a0908" />
+				<ellipse cx="102" cy="157.5" rx="1.5" ry="3" fill="#0a0908" />
+				<path d="M66 153 Q77 149 87 156 M114 153 Q103 149 93 156" fill="none" stroke="#17171c" strokeWidth="2.6" strokeLinecap="round" />
+				<path d="M79 167 Q90 161 101 167 Q103 180 90 184 Q77 180 79 167 Z" fill="#f6f4ee" />
+				<path d="M84 167 H96 L90 174 Z" fill="#e58a9a" stroke="#17171c" strokeWidth="1" strokeLinejoin="round" />
+				<path d="M90 174 V178 Q84 182 80 178 M90 178 Q96 182 100 178" fill="none" stroke="#17171c" strokeWidth="1.6" strokeLinecap="round" />
+				<path d="M76 173 H58 M77 177 L60 182 M104 173 H122 M103 177 L120 182" stroke="#9aa3ad" strokeWidth="0.9" strokeLinecap="round" />
+			</g>
 			{/* name plate, as loud as it gets */}
 			<path d="M10 204 L22 213 L10 222 H170 L158 213 L170 204 Z" fill="#8f6d1c" />
 			<rect x="22" y="196" width="136" height="34" rx="8" fill="#3b1560" stroke="url(#cheer-gold)" strokeWidth="4" />
