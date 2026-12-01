@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T21:24:53.852Z",
-	"inputs": "c2cf85c35030f05a",
+	"generatedAt": "2026-11-30T23:46:14.817Z",
+	"inputs": "d89e9d51177c92b0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -26.98,
-			"offHand": -8.92
+			"offHand": -8.92,
+			"mainHand": -26.98
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -42.75,
-			"offHand": -10.31
+			"offHand": -10.31,
+			"mainHand": -42.75
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"mainHand": -56.24,
-			"offHand": -8.68
+			"offHand": -8.68,
+			"mainHand": -56.24
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -289,8 +289,8 @@
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
-			"offHand": -15.44,
-			"mainHand": -56.14
+			"mainHand": -56.14,
+			"offHand": -15.44
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -433,8 +433,8 @@
 			"offHand": -14.24,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -21.25,
-					"offHand": -4.94
+					"offHand": -4.94,
+					"mainHand": -21.25
 				}
 			}
 		},
@@ -453,8 +453,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -19.82,
-			"mainHand": -24.95
+			"mainHand": -24.95,
+			"offHand": -19.82
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -591,8 +591,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"mainHand": -51.01,
-			"offHand": -31.44
+			"offHand": -31.44,
+			"mainHand": -51.01
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -616,15 +616,15 @@
 			"offHand": -15.44,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -34.82,
-					"offHand": -10.95
+					"offHand": -10.95,
+					"mainHand": -34.82
 				}
 			}
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -27.56,
-			"mainHand": -61.46
+			"mainHand": -61.46,
+			"offHand": -27.56
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -632,8 +632,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"offHand": -11.54,
-			"mainHand": -48.67
+			"mainHand": -48.67,
+			"offHand": -11.54
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"offHand": -28.21,
-			"mainHand": -46.33
+			"mainHand": -46.33,
+			"offHand": -28.21
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -669,8 +669,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -26.8,
-			"mainHand": -33.1
+			"mainHand": -33.1,
+			"offHand": -26.8
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -745,8 +745,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -19.61,
-			"mainHand": -63.17
+			"mainHand": -63.17,
+			"offHand": -19.61
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -755,8 +755,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"offHand": -21.2,
 			"mainHand": -38.1,
+			"offHand": -21.2,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -29.22,
@@ -790,8 +790,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -10.51,
 			"mainHand": -49.01,
+			"offHand": -10.51,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -46.37,
@@ -842,8 +842,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -40.01,
-			"offHand": -15.09
+			"offHand": -15.09,
+			"mainHand": -40.01
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -852,8 +852,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -15.09,
-			"mainHand": -40.01
+			"mainHand": -40.01,
+			"offHand": -15.09
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -862,8 +862,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -30.52,
-			"mainHand": -44.89
+			"mainHand": -44.89,
+			"offHand": -30.52
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1028,8 +1028,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": -12.2,
-			"mainHand": 1.14
+			"mainHand": 1.14,
+			"offHand": -12.2
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -30.61,
 			"mainHand": -43.63,
+			"offHand": -30.61,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -31.85,
@@ -1135,8 +1135,8 @@
 			"offHand": -21.41,
 			"inFight": {
 				"mobType:Mechanical": {
-					"offHand": -16.91,
-					"mainHand": -62.69
+					"mainHand": -62.69,
+					"offHand": -16.91
 				}
 			}
 		},
@@ -1161,8 +1161,8 @@
 			"offHand": -23.44,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -18.98,
-					"mainHand": -37.14
+					"mainHand": -37.14,
+					"offHand": -18.98
 				}
 			}
 		},
@@ -1183,12 +1183,12 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -17.26,
 			"mainHand": -40.56,
+			"offHand": -17.26,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -10.96,
-					"mainHand": -34.31
+					"mainHand": -34.31,
+					"offHand": -10.96
 				}
 			}
 		},
@@ -1218,8 +1218,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -8.32,
-			"mainHand": -21.47
+			"mainHand": -21.47,
+			"offHand": -8.32
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -1228,8 +1228,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -19.02,
-			"mainHand": -33.51
+			"mainHand": -33.51,
+			"offHand": -19.02
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1238,8 +1238,8 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"offHand": -28.99,
-			"mainHand": -78.45
+			"mainHand": -78.45,
+			"offHand": -28.99
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",

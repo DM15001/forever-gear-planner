@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T20:32:25.636Z",
-	"inputs": "94168237be225291",
+	"generatedAt": "2026-11-30T22:54:04.139Z",
+	"inputs": "274b6515ad5a5eaf",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -59.26,
-			"offHand": -25.27
+			"offHand": -25.27,
+			"mainHand": -59.26
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -23.14,
-			"mainHand": -60.04
+			"mainHand": -60.04,
+			"offHand": -23.14
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -78.63,
-			"offHand": -27.69
+			"offHand": -27.69,
+			"mainHand": -78.63
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -207,8 +207,8 @@
 			"offHand": -50.69,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -50.69,
-					"mainHand": -38.69
+					"mainHand": -38.69,
+					"offHand": -50.69
 				}
 			}
 		},
@@ -269,8 +269,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -40.99,
-			"mainHand": -42.93
+			"mainHand": -42.93,
+			"offHand": -40.99
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -64.1,
-			"mainHand": -49.23
+			"mainHand": -49.23,
+			"offHand": -64.1
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -698,8 +698,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -34.73,
-			"mainHand": -58.02
+			"mainHand": -58.02,
+			"offHand": -34.73
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -36.37,
 			"mainHand": -44.97,
+			"offHand": -36.37,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -38.59,
@@ -765,8 +765,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -26.85,
 			"mainHand": -59.78,
+			"offHand": -26.85,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -55.24,
@@ -829,8 +829,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -34.99,
-			"offHand": -61.07
+			"offHand": -61.07,
+			"mainHand": -34.99
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -32.75,
-			"offHand": -23.91
+			"offHand": -23.91,
+			"mainHand": -32.75
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1035,24 +1035,24 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -14.13,
-			"mainHand": -19.48
+			"mainHand": -19.48,
+			"offHand": -14.13
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -34.25,
 			"offHand": -62.91,
+			"mainHand": -34.25,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -58.83,
-					"mainHand": -22.02
+					"mainHand": -22.02,
+					"offHand": -58.83
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -73.84,
 			"offHand": -31.56,
+			"mainHand": -73.84,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -27.73,
@@ -1062,8 +1062,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -71.3,
-			"offHand": -24.14
+			"offHand": -24.14,
+			"mainHand": -71.3
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1230,12 +1230,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -15.4,
 			"mainHand": -59.92,
+			"offHand": -15.4,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -11.93,
-					"mainHand": -56.69
+					"mainHand": -56.69,
+					"offHand": -11.93
 				}
 			}
 		},

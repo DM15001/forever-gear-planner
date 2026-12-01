@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T19:53:13.763Z",
-	"inputs": "947fad6738eb4f3f",
+	"generatedAt": "2026-11-30T22:48:14.872Z",
+	"inputs": "4757d97b2cf8036f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -27,8 +27,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -48.02,
-			"offHand": -16.15
+			"offHand": -16.15,
+			"mainHand": -48.02
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.24,
-			"offHand": -16.16
+			"offHand": -16.16,
+			"mainHand": -40.24
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -21.59,
-			"mainHand": -50.49
+			"mainHand": -50.49,
+			"offHand": -21.59
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -14.73,
-			"mainHand": -37.2
+			"mainHand": -37.2,
+			"offHand": -14.73
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -151,8 +151,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -12.02,
 			"mainHand": -37.58,
+			"offHand": -12.02,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -33.52,
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -12.7,
-			"mainHand": -37.6
+			"mainHand": -37.6,
+			"offHand": -12.7
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -256,8 +256,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.3,
-			"offHand": -17.35
+			"offHand": -17.35,
+			"mainHand": -46.3
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -299,8 +299,8 @@
 			"offHand": -14.33,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.32,
-					"offHand": -7.08
+					"offHand": -7.08,
+					"mainHand": -28.32
 				}
 			}
 		},
@@ -363,8 +363,8 @@
 			"offHand": -2.83,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -15.84,
-					"offHand": 1.29
+					"offHand": 1.29,
+					"mainHand": -15.84
 				}
 			}
 		},

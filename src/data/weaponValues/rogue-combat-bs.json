@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-11-30T20:33:04.783Z",
-	"inputs": "35cb44540bc51218",
+	"generatedAt": "2026-11-30T22:48:23.027Z",
+	"inputs": "701e1da8b18205e5",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -8.67,
-			"mainHand": -17.54
+			"mainHand": -17.54,
+			"offHand": -8.67
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -8.18,
-			"mainHand": -25.91
+			"mainHand": -25.91,
+			"offHand": -8.18
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -11.72,
-			"mainHand": -38.2
+			"mainHand": -38.2,
+			"offHand": -11.72
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -20.55,
-			"mainHand": -36.31
+			"mainHand": -36.31,
+			"offHand": -20.55
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -9.44,
-			"mainHand": -12.98
+			"mainHand": -12.98,
+			"offHand": -9.44
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.29,
-			"mainHand": -25.31
+			"mainHand": -25.31,
+			"offHand": -3.29
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.61,
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -8.93,
-			"mainHand": -13
+			"mainHand": -13,
+			"offHand": -8.93
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -11.65,
-			"mainHand": -13.75
+			"mainHand": -13.75,
+			"offHand": -11.65
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -15.23,
-			"mainHand": -29.13
+			"mainHand": -29.13,
+			"offHand": -15.23
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -654,8 +654,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -2.28,
-			"mainHand": 12.8
+			"mainHand": 12.8,
+			"offHand": -2.28
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.07,
-					"offHand": -12.18
+					"offHand": -12.18,
+					"mainHand": -28.07
 				}
 			}
 		},
