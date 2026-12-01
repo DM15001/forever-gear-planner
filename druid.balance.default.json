@@ -82,6 +82,7 @@
     "rotation": {
       "type": "TypeAPL",
       "prepullActions": [
+        {"action":{"castSpell":{"spellId":{"itemId":13937}}},"doAtValue":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"ley to wrath"}}}}},
         {"action":{"condition":{"spellIsKnown":{"spellId":{"spellId":1259705}}},"groupReference":{"groupName":"Read Leyline, then Wrath twice"}},"doAtValue":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"ley to wrath"}}}}},
         {"action":{"groupReference":{"groupName":"Read Leyline, then Wrath twice"}},"doAtValue":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"wrath to pull"}}}},"rhs":{"const":{"val":"0.05s"}}}}},
         {"action":{"groupReference":{"groupName":"Read Leyline, then Wrath twice"}},"doAtValue":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"wrath flight"}}}},"rhs":{"const":{"val":"0.05s"}}}}}

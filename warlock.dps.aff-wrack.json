@@ -162,6 +162,7 @@
     "rotation": {
       "type": "TypeAPL",
       "prepullActions": [
+        {"action":{"castSpell":{"spellId":{"itemId":13937}}},"doAtValue":{"math":{"op":"OpMul","lhs":{"math":{"op":"OpAdd","lhs":{"spellCastTime":{"spellId":{"spellId":11661,"rank":9}}},"rhs":{"spellTravelTime":{"spellId":{"spellId":11661,"rank":9}}}}},"rhs":{"const":{"val":"-0.9"}}}}},
         {"action":{"castSpell":{"spellId":{"spellId":11661,"rank":9}}},"doAtValue":{"math":{"op":"OpMul","lhs":{"math":{"op":"OpAdd","lhs":{"spellCastTime":{"spellId":{"spellId":11661,"rank":9}}},"rhs":{"spellTravelTime":{"spellId":{"spellId":11661,"rank":9}}}}},"rhs":{"const":{"val":"-0.9"}}}}},
         {"action":{"petAttack":{}},"doAtValue":{"const":{"val":"-1s"}}}
       ],
