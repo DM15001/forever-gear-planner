@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T13:18:07.302Z",
-	"inputs": "92cd6d9bc69287c8",
+	"generatedAt": "2026-12-01T17:23:07.653Z",
+	"inputs": "40d6d786a2ec2941",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -11.09,
-			"mainHand": -73.43
+			"mainHand": -73.43,
+			"offHand": -11.09
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -123,8 +123,8 @@
 			"offHand": -16.29,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -81.86,
-					"offHand": -11.65
+					"offHand": -11.65,
+					"mainHand": -81.86
 				}
 			}
 		},
@@ -289,8 +289,8 @@
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
-			"offHand": -13.27,
-			"mainHand": -54.2
+			"mainHand": -54.2,
+			"offHand": -13.27
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": 0.19,
-			"mainHand": -47.14
+			"mainHand": -47.14,
+			"offHand": 0.19
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -420,13 +420,13 @@
 		},
 		"13204": {
 			"name": "Bashguuder",
-			"offHand": -16.69,
-			"mainHand": -49.82
+			"mainHand": -49.82,
+			"offHand": -16.69
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -80.89,
-			"offHand": -19.18
+			"offHand": -19.18,
+			"mainHand": -80.89
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -441,8 +441,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -28.98,
-			"offHand": -23.17
+			"offHand": -23.17,
+			"mainHand": -28.98
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -4.95,
-			"mainHand": -72.63
+			"mainHand": -72.63,
+			"offHand": -4.95
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -562,8 +562,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"offHand": -23.45,
-			"mainHand": -56.7
+			"mainHand": -56.7,
+			"offHand": -23.45
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -827,8 +827,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -13.51,
-			"mainHand": -19.02
+			"mainHand": -19.02,
+			"offHand": -13.51
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -847,13 +847,13 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -87.2,
-			"offHand": -16.66
+			"offHand": -16.66,
+			"mainHand": -87.2
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -71.08,
-			"offHand": -9.64
+			"offHand": -9.64,
+			"mainHand": -71.08
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -867,13 +867,13 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -42.06,
-			"offHand": -21.93
+			"offHand": -21.93,
+			"mainHand": -42.06
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"mainHand": -22.91,
-			"offHand": -15.21
+			"offHand": -15.21,
+			"mainHand": -22.91
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -948,8 +948,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -16.24,
-			"mainHand": -87.5
+			"mainHand": -87.5,
+			"offHand": -16.24
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1060,8 +1060,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": 2.05,
-			"mainHand": -46.15
+			"mainHand": -46.15,
+			"offHand": 2.05
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1073,8 +1073,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"offHand": -2.59,
-			"mainHand": 10.92
+			"mainHand": 10.92,
+			"offHand": -2.59
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1118,8 +1118,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -41.88,
-			"offHand": -20.32
+			"offHand": -20.32,
+			"mainHand": -41.88
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1150,8 +1150,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -23.22,
 			"mainHand": -50.3,
+			"offHand": -23.22,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -15.75,
@@ -1165,8 +1165,8 @@
 			"offHand": -18.49,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -13.84,
-					"mainHand": -36.81
+					"mainHand": -36.81,
+					"offHand": -13.84
 				}
 			}
 		},
@@ -1212,8 +1212,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"offHand": -12.96,
-			"mainHand": -30.81
+			"mainHand": -30.81,
+			"offHand": -12.96
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1232,13 +1232,13 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -10.37,
-			"mainHand": -27.94
+			"mainHand": -27.94,
+			"offHand": -10.37
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"mainHand": -24.21,
-			"offHand": -13.28
+			"offHand": -13.28,
+			"mainHand": -24.21
 		},
 		"280077": {
 			"name": "Fist of Revelation",
@@ -1293,8 +1293,8 @@
 			"offHand": -8.49,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -66.27,
-					"offHand": -3.83
+					"offHand": -3.83,
+					"mainHand": -66.27
 				}
 			}
 		},

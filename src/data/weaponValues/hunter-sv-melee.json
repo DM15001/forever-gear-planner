@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T13:10:11.118Z",
-	"inputs": "c848f19b9634761e",
+	"generatedAt": "2026-12-01T16:21:26.909Z",
+	"inputs": "80711e1449f4dcb0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -59.26,
-			"offHand": -25.27
+			"offHand": -25.27,
+			"mainHand": -59.26
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -13.84,
-			"mainHand": -82.68
+			"mainHand": -82.68,
+			"offHand": -13.84
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -14.49,
-					"mainHand": -74.82
+					"mainHand": -74.82,
+					"offHand": -14.49
 				}
 			}
 		},
@@ -269,8 +269,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -40.99,
-			"mainHand": -42.93
+			"mainHand": -42.93,
+			"offHand": -40.99
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -37.34,
-			"mainHand": -45.77
+			"mainHand": -45.77,
+			"offHand": -37.34
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -461,8 +461,8 @@
 		},
 		"15221": {
 			"name": "Holy War Sword",
-			"offHand": -47.62,
-			"mainHand": -43.54
+			"mainHand": -43.54,
+			"offHand": -47.62
 		},
 		"15236": {
 			"name": "Moon Cleaver",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -64.1,
-			"mainHand": -49.23
+			"mainHand": -49.23,
+			"offHand": -64.1
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -54.52,
-			"offHand": -45.91
+			"offHand": -45.91,
+			"mainHand": -54.52
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -36.37,
 			"mainHand": -44.97,
+			"offHand": -36.37,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -38.59,
@@ -769,8 +769,8 @@
 			"mainHand": -59.78,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -22.03,
-					"mainHand": -55.24
+					"mainHand": -55.24,
+					"offHand": -22.03
 				}
 			}
 		},
@@ -804,8 +804,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -57.2,
-			"offHand": -20.21
+			"offHand": -20.21,
+			"mainHand": -57.2
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -1035,8 +1035,8 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -19.48,
-			"offHand": -14.13
+			"offHand": -14.13,
+			"mainHand": -19.48
 		},
 		"274265": {
 			"name": "Brush Cutter",
@@ -1067,8 +1067,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -60.47,
-			"mainHand": -35.3
+			"mainHand": -35.3,
+			"offHand": -60.47
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -57.9,
 			"mainHand": -45.2,
+			"offHand": -57.9,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,
@@ -1136,8 +1136,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -27.4,
-			"mainHand": -72.08
+			"mainHand": -72.08,
+			"offHand": -27.4
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
