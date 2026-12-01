@@ -5640,7 +5640,7 @@ summary.breakdown-toggle:focus-visible {
 	left: 50%;
 	top: 50%;
 	z-index: 60;
-	margin: -120px 0 0 -90px;
+	margin: -120px 0 0 -130px;
 	pointer-events: none;
 	filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.6));
 	transform-origin: 50% 100%;
@@ -5675,7 +5675,7 @@ summary.breakdown-toggle:focus-visible {
 	left: 50%;
 	top: 50%;
 	z-index: 59;
-	margin: -120px 0 0 -406px;
+	margin: -120px 0 0 -446px;
 	pointer-events: none;
 	filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.6));
 	animation: cheer-arrive 4s ease-out both;
@@ -8784,7 +8784,7 @@ details.content-fold,
 	left: 50%;
 	top: 50%;
 	z-index: 59;
-	margin: -120px 0 0 96px;
+	margin: -120px 0 0 136px;
 	pointer-events: none;
 	filter: drop-shadow(0 6px 14px rgb(0 0 0 / 0.6));
 	animation: cheer-arrive-right 4s ease-out both;
