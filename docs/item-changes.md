@@ -2,6 +2,76 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-01: WoWSims 9b54021b39
+
+71 stats changed, 1 other changes
+
+**Stats changed (71)**
+- Lifestone (833, epic 56, trinket): stat39 0 → 15
+- Blackskull Shield (1169, epic 46, weapon): stat39 0 → 15
+- Ring of Saviors (1447, epic 46, finger): stat39 0 → 12
+- Death Speaker Scepter (2816, rare 33, weapon): stat39 0 → 12
+- Commander's Crest (6320, rare 26, weapon): stat39 0 → 4
+- Baron's Scepter (6323, rare 26, weapon): stat39 0 → 4
+- Savage Trodders (6459, rare 23, feet): stat39 0 → 6
+- Slime-encrusted Pads (6461, rare 25, shoulder): stat39 0 → 10
+- Leech Pants (6910, rare 29, legs): stat39 0 → 5
+- Bloodmage Mantle (7684, rare 35, shoulder): stat39 0 → 9
+- Spaulders of a Lost Age (9430, rare 45, shoulder): stat39 0 → 15
+- Big Bad Pauldrons (9476, rare 50, shoulder): stat39 0 → 12
+- Lifeblood Amulet (9641, rare 50, neck): stat39 0 → 8
+- Shard of the Splithooves (10659, uncommon 57, trinket): stat39 0 → 6
+- Demon's Blood (10779, uncommon 60, trinket): stat39 0 → 11
+- Atal'alarion's Tusk Ring (10798, rare 51, waist): stat39 0 → 8
+- Savage Gladiator Leggings (11728, rare 57, legs): stat39 0 → 6
+- Blood-Etched Blade (11922, rare 57, weapon): stat39 0 → 8
+- Band of the Penitent (13217, uncommon 61, finger): stat39 0 → 6
+- Foresight Girdle (13387, rare 61, waist): stat39 0 → 15
+- Subterranean Cape (14149, rare 18, back): stat39 0 → 5
+- Mirah's Song (15806, rare 61, weapon): stat39 0 → 8
+- Helm of Valor (16731, rare 62, head): stat39 0 → 8
+- Resurgence Rod (17743, rare 53, weapon): stat39 0 → 11
+- Branchclaw Gauntlets (17770, uncommon 49, hands): stat39 0 → 4
+- Stormpike Insignia Rank 2 (17900, uncommon 60, trinket): stat39 0 → 9
+- Stormpike Insignia Rank 3 (17901, uncommon 60, trinket): stat39 0 → 9
+- Stormpike Insignia Rank 4 (17902, rare 60, trinket): stat39 0 → 18
+- Stormpike Insignia Rank 5 (17903, rare 60, trinket): stat39 0 → 25
+- Stormpike Insignia Rank 6 (17904, epic 60, trinket): stat39 0 → 30
+- Frostwolf Insignia Rank 2 (17905, uncommon 60, trinket): stat39 0 → 9
+- Frostwolf Insignia Rank 3 (17906, uncommon 60, trinket): stat39 0 → 9
+- Frostwolf Insignia Rank 4 (17907, rare 60, trinket): stat39 0 → 18
+- Frostwolf Insignia Rank 5 (17908, rare 60, trinket): stat39 0 → 25
+- Frostwolf Insignia Rank 6 (17909, epic 60, trinket): stat39 0 → 30
+- Unbridled Leggings (18298, rare 56, legs): stat39 0 → 15
+- Ring of Demonic Potency (18315, rare 59, finger): stat39 0 → 12
+- Fervent Helm (18319, rare 58, head): stat39 0 → 12
+- Stoneflower Staff (18353, rare 61, weapon): stat39 0 → 18
+- Fluctuating Cloak (18382, rare 62, back): stat39 0 → 15
+- Onyxia Blood Talisman (18406, epic 65, trinket): stat39 0 → 12
+- Milli's Shield (18535, rare 59, weapon): stat39 0 → 15
+- Tome of Sacrifice (18602, rare 60, weapon): stat39 0 → 12
+- Innervating Band (18701, rare 59, finger): stat39 0 → 6
+- Necromantic Band (18760, rare 62, finger): stat39 0 → 17
+- Darkmoon Ring (19302, rare 55, finger): stat39 0 → 14
+- Tattered Hakkari Cape (20219, rare 59, back): stat39 0 → 12
+- Ukko's Ring of Darkness (21687, epic 76, finger): stat39 0 → 18
+- Bracers of Heroism (226863, rare 65, wrist): stat39 0 → 6
+- Belt of Heroism (226864, rare 65, waist): stat39 0 → 14
+- Warpwood Bracers (270124, rare 57, wrist): stat39 0 → 9
+- Blightleaf Rope (273039, rare 34, waist): stat39 0 → 5
+- Tendonscraper Dagger (273053, rare 33, weapon): stat39 0 → 8
+- Toy Soldier (274386, uncommon 58, trinket): stat39 0 → 16
+- Bloodslash Axe (274598, rare 39, weapon): stat39 0 → 6
+- Undying Headdress (274644, rare 48, head): stat39 0 → 8
+- Souvenir Sea Shell (274749, rare 35, neck): stat39 0 → 5
+- Bloodsport Band (275044, rare 45, finger): stat39 0 → 5
+- Ring of Nature's Cycles (275740, rare 61, finger): stat39 0 → 9
+- Wrex's Pinky Ring (276734, rare 52, finger): stat39 0 → 9
+- … and 11 more
+
+**Other changes (1)**
+- Baron's Scepter (6323, rare 26, weapon): effects
+
 ## 2026-11-30: WoWSims 9bf6d0b81e
 
 356 source gained, 28 source changed, 7 other changes

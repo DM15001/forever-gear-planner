@@ -282,6 +282,9 @@
 		"quality": "epic",
 		"ilvl": 56,
 		"reqLvl": 51,
+		"stats": {
+			"stat39": 15
+		},
 		"unique": true,
 		"effects": [
 			{
@@ -1003,7 +1006,8 @@
 			"expertiseRating": 10,
 			"blockValue": 30,
 			"armor": 1795,
-			"bonusArmor": 100
+			"bonusArmor": 100,
+			"stat39": 15
 		},
 		"weapon": {
 			"type": "shield",
@@ -1266,7 +1270,8 @@
 		"ilvl": 46,
 		"reqLvl": 41,
 		"stats": {
-			"stamina": 15
+			"stamina": 15,
+			"stat39": 12
 		},
 		"unique": true,
 		"effects": [
@@ -3889,7 +3894,8 @@
 		"reqLvl": 28,
 		"stats": {
 			"healingPower": 68,
-			"shadowDamage": 28
+			"shadowDamage": 28,
+			"stat39": 12
 		},
 		"weapon": {
 			"type": "mace",
@@ -8383,7 +8389,8 @@
 			"strength": 5,
 			"stamina": 3,
 			"blockValue": 12,
-			"armor": 585
+			"armor": 585,
+			"stat39": 4
 		},
 		"weapon": {
 			"type": "shield",
@@ -8437,7 +8444,8 @@
 		"reqLvl": 21,
 		"stats": {
 			"strength": 2,
-			"stamina": 3
+			"stamina": 3,
+			"stat39": 4
 		},
 		"weapon": {
 			"type": "mace",
@@ -8447,12 +8455,6 @@
 			"damageMin": 28,
 			"damageMax": 52
 		},
-		"effects": [
-			{
-				"name": "Benevolence (1292142)",
-				"kind": "passive"
-			}
-		],
 		"sources": [
 			{
 				"kind": "drop",
@@ -8965,7 +8967,8 @@
 		"reqLvl": 18,
 		"stats": {
 			"stamina": 7,
-			"armor": 134
+			"armor": 134,
+			"stat39": 6
 		},
 		"sources": [
 			{
@@ -9010,7 +9013,8 @@
 		"reqLvl": 20,
 		"stats": {
 			"armor": 32,
-			"mp5": 3
+			"mp5": 3,
+			"stat39": 10
 		},
 		"sources": [
 			{
@@ -10800,7 +10804,8 @@
 			"healingPower": 5,
 			"spellDamage": 5,
 			"armor": 41,
-			"mp5": 5
+			"mp5": 5,
+			"stat39": 5
 		},
 		"sources": [
 			{
@@ -14807,7 +14812,8 @@
 			"intellect": 9,
 			"healingPower": 9,
 			"spellDamage": 9,
-			"armor": 38
+			"armor": 38,
+			"stat39": 9
 		},
 		"sources": [
 			{
@@ -22229,7 +22235,8 @@
 			"stamina": 10,
 			"healingPower": 12,
 			"spellDamage": 12,
-			"armor": 205
+			"armor": 205,
+			"stat39": 15
 		},
 		"sources": [
 			{
@@ -23067,7 +23074,8 @@
 		"stats": {
 			"strength": 12,
 			"stamina": 12,
-			"armor": 396
+			"armor": 396,
+			"stat39": 12
 		},
 		"sources": [
 			{
@@ -24341,7 +24349,8 @@
 		"ilvl": 50,
 		"reqLvl": 45,
 		"stats": {
-			"stamina": 14
+			"stamina": 14,
+			"stat39": 8
 		},
 		"sources": [
 			{
@@ -43756,7 +43765,8 @@
 		"quality": "uncommon",
 		"ilvl": 57,
 		"stats": {
-			"mp5": 6
+			"mp5": 6,
+			"stat39": 6
 		},
 		"versus": [
 			{
@@ -45131,7 +45141,8 @@
 		"ilvl": 60,
 		"stats": {
 			"defenseRating": 4,
-			"shadowResistance": 15
+			"shadowResistance": 15,
+			"stat39": 11
 		},
 		"sources": [
 			{
@@ -45754,7 +45765,8 @@
 		"stats": {
 			"strength": 18,
 			"stamina": 8,
-			"armor": 302
+			"armor": 302,
+			"stat39": 8
 		},
 		"sources": [
 			{
@@ -48173,7 +48185,8 @@
 			"strength": 12,
 			"agility": 18,
 			"stamina": 19,
-			"armor": 296
+			"armor": 296,
+			"stat39": 6
 		},
 		"setId": 1,
 		"setName": "The Gladiator",
@@ -50643,7 +50656,8 @@
 		"stats": {
 			"stamina": 12,
 			"healingPower": 66,
-			"spellDamage": 66
+			"spellDamage": 66,
+			"stat39": 8
 		},
 		"weapon": {
 			"type": "dagger",
@@ -62067,7 +62081,8 @@
 		"quality": "uncommon",
 		"ilvl": 61,
 		"stats": {
-			"critRating": 14
+			"critRating": 14,
+			"stat39": 6
 		},
 		"sources": [
 			{
@@ -63506,7 +63521,8 @@
 		"ilvl": 61,
 		"reqLvl": 56,
 		"stats": {
-			"armor": 202
+			"armor": 202,
+			"stat39": 15
 		},
 		"randomSuffixOptions": [
 			13002,
@@ -66692,7 +66708,8 @@
 		"reqLvl": 13,
 		"stats": {
 			"strength": 3,
-			"armor": 17
+			"armor": 17,
+			"stat39": 5
 		},
 		"sources": [
 			{
@@ -95618,7 +95635,8 @@
 		"ilvl": 61,
 		"stats": {
 			"strength": 9,
-			"agility": 9
+			"agility": 9,
+			"stat39": 8
 		},
 		"weapon": {
 			"type": "sword",
@@ -105118,7 +105136,8 @@
 			"strength": 15,
 			"agility": 9,
 			"stamina": 27,
-			"armor": 526
+			"armor": 526,
+			"stat39": 8
 		},
 		"setId": 189,
 		"setName": "Battlegear of Valor",
@@ -108956,7 +108975,8 @@
 		"stats": {
 			"healingPower": 112,
 			"spellDamage": 37,
-			"mp5": 11
+			"mp5": 11,
+			"stat39": 11
 		},
 		"weapon": {
 			"type": "staff",
@@ -109418,7 +109438,8 @@
 			"strength": 9,
 			"stamina": 5,
 			"armor": 295,
-			"mp5": 4
+			"mp5": 4,
+			"stat39": 4
 		},
 		"sources": [
 			{
@@ -109681,7 +109702,8 @@
 		"quality": "uncommon",
 		"ilvl": 60,
 		"stats": {
-			"frostResistance": 5
+			"frostResistance": 5,
+			"stat39": 9
 		},
 		"unique": true,
 		"sources": [
@@ -109705,7 +109727,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 12,
-			"frostResistance": 5
+			"frostResistance": 5,
+			"stat39": 9
 		},
 		"unique": true,
 		"sources": [
@@ -109729,7 +109752,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 12,
-			"frostResistance": 8
+			"frostResistance": 8,
+			"stat39": 18
 		},
 		"unique": true,
 		"sources": [
@@ -109753,7 +109777,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 12,
-			"frostResistance": 10
+			"frostResistance": 10,
+			"stat39": 25
 		},
 		"unique": true,
 		"sources": [
@@ -109777,7 +109802,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 24,
-			"frostResistance": 10
+			"frostResistance": 10,
+			"stat39": 30
 		},
 		"unique": true,
 		"sources": [
@@ -109800,7 +109826,8 @@
 		"quality": "uncommon",
 		"ilvl": 60,
 		"stats": {
-			"frostResistance": 5
+			"frostResistance": 5,
+			"stat39": 9
 		},
 		"unique": true,
 		"sources": [
@@ -109824,7 +109851,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 12,
-			"frostResistance": 5
+			"frostResistance": 5,
+			"stat39": 9
 		},
 		"unique": true,
 		"sources": [
@@ -109848,7 +109876,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 12,
-			"frostResistance": 8
+			"frostResistance": 8,
+			"stat39": 18
 		},
 		"unique": true,
 		"sources": [
@@ -109872,7 +109901,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 12,
-			"frostResistance": 10
+			"frostResistance": 10,
+			"stat39": 25
 		},
 		"unique": true,
 		"sources": [
@@ -109896,7 +109926,8 @@
 		"ilvl": 60,
 		"stats": {
 			"dodgeRating": 24,
-			"frostResistance": 10
+			"frostResistance": 10,
+			"stat39": 30
 		},
 		"unique": true,
 		"sources": [
@@ -110448,7 +110479,8 @@
 			"strength": 11,
 			"stamina": 18,
 			"defenseRating": 9,
-			"armor": 140
+			"armor": 140,
+			"stat39": 15
 		},
 		"sources": [
 			{
@@ -110841,7 +110873,8 @@
 		"reqLvl": 54,
 		"stats": {
 			"stamina": 10,
-			"defenseRating": 7
+			"defenseRating": 7,
+			"stat39": 12
 		},
 		"sources": [
 			{
@@ -110932,7 +110965,8 @@
 		"stats": {
 			"stamina": 14,
 			"parryRating": 15,
-			"armor": 279
+			"armor": 279,
+			"stat39": 12
 		},
 		"randomSuffixOptions": [
 			12986,
@@ -111599,7 +111633,8 @@
 			"healingPower": 70,
 			"spellDamage": 70,
 			"critRating": 14,
-			"bonusArmor": 110
+			"bonusArmor": 110,
+			"stat39": 18
 		},
 		"weapon": {
 			"type": "staff",
@@ -112108,7 +112143,8 @@
 		"ilvl": 62,
 		"reqLvl": 57,
 		"stats": {
-			"armor": 44
+			"armor": 44,
+			"stat39": 15
 		},
 		"randomSuffixOptions": [
 			13002,
@@ -112724,7 +112760,8 @@
 		"stats": {
 			"defenseRating": 8,
 			"parryRating": 15,
-			"fireResistance": 25
+			"fireResistance": 25,
+			"stat39": 12
 		},
 		"unique": true,
 		"sources": [
@@ -115861,7 +115898,8 @@
 			"spellDamage": 5,
 			"blockValue": 37,
 			"armor": 2026,
-			"bonusArmor": 90
+			"bonusArmor": 90,
+			"stat39": 15
 		},
 		"weapon": {
 			"type": "shield",
@@ -116051,7 +116089,8 @@
 		"ilvl": 60,
 		"stats": {
 			"stamina": 12,
-			"shadowDamage": 13
+			"shadowDamage": 13,
+			"stat39": 12
 		},
 		"weapon": {
 			"type": "offHand",
@@ -117100,7 +117139,8 @@
 		"reqLvl": 54,
 		"stats": {
 			"agility": 15,
-			"stamina": 9
+			"stamina": 9,
+			"stat39": 6
 		},
 		"unique": true,
 		"sources": [
@@ -118147,7 +118187,8 @@
 		"ilvl": 62,
 		"reqLvl": 57,
 		"stats": {
-			"shadowResistance": 15
+			"shadowResistance": 15,
+			"stat39": 17
 		},
 		"unique": true,
 		"sources": [
@@ -122427,7 +122468,8 @@
 		"ilvl": 55,
 		"reqLvl": 50,
 		"stats": {
-			"stamina": 14
+			"stamina": 14,
+			"stat39": 14
 		},
 		"sources": [
 			{
@@ -134561,7 +134603,8 @@
 		"stats": {
 			"strength": 11,
 			"stamina": 10,
-			"armor": 42
+			"armor": 42,
+			"stat39": 12
 		},
 		"unreleased": true,
 		"sources": [
@@ -143097,7 +143140,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 13,
-			"shadowResistance": 20
+			"shadowResistance": 20,
+			"stat39": 18
 		},
 		"unique": true,
 		"unreleased": true,
@@ -158305,7 +158349,8 @@
 			"strength": 11,
 			"agility": 5,
 			"stamina": 14,
-			"armor": 296
+			"armor": 296,
+			"stat39": 6
 		},
 		"classes": [
 			1
@@ -158341,7 +158386,8 @@
 			"strength": 15,
 			"agility": 10,
 			"stamina": 14,
-			"armor": 380
+			"armor": 380,
+			"stat39": 14
 		},
 		"classes": [
 			1
@@ -175441,7 +175487,8 @@
 		"stats": {
 			"strength": 10,
 			"agility": 10,
-			"armor": 71
+			"armor": 71,
+			"stat39": 9
 		},
 		"sources": [
 			{
@@ -190502,7 +190549,8 @@
 			"intellect": 10,
 			"healingPower": 7,
 			"spellDamage": 7,
-			"armor": 28
+			"armor": 28,
+			"stat39": 5
 		},
 		"sources": [
 			{
@@ -190863,7 +190911,8 @@
 		"stats": {
 			"stamina": 5,
 			"healingPower": 36,
-			"spellDamage": 36
+			"spellDamage": 36,
+			"stat39": 8
 		},
 		"weapon": {
 			"type": "dagger",
@@ -200525,6 +200574,9 @@
 		"slot": "trinket",
 		"quality": "uncommon",
 		"ilvl": 58,
+		"stats": {
+			"stat39": 16
+		},
 		"fightTags": {
 			"areas": [
 				"StrongholdsCities"
@@ -200954,7 +201006,8 @@
 		"reqLvl": 34,
 		"stats": {
 			"strength": 5,
-			"stamina": 5
+			"stamina": 5,
+			"stat39": 6
 		},
 		"weapon": {
 			"type": "axe",
@@ -201547,7 +201600,8 @@
 			"intellect": 8,
 			"attackPower": 26,
 			"rangedAttackPower": 26,
-			"armor": 235
+			"armor": 235,
+			"stat39": 8
 		},
 		"sources": [
 			{
@@ -202119,7 +202173,8 @@
 		"ilvl": 35,
 		"reqLvl": 30,
 		"stats": {
-			"stamina": 10
+			"stamina": 10,
+			"stat39": 5
 		},
 		"sources": [
 			{
@@ -203581,7 +203636,8 @@
 		"stats": {
 			"stamina": 6,
 			"attackPower": 22,
-			"rangedAttackPower": 22
+			"rangedAttackPower": 22,
+			"stat39": 5
 		},
 		"sources": [
 			{
@@ -205159,7 +205215,8 @@
 		"stats": {
 			"healingPower": 20,
 			"spellDamage": 7,
-			"spirit": 14
+			"spirit": 14,
+			"stat39": 9
 		},
 		"sources": [
 			{
@@ -207088,7 +207145,8 @@
 		"reqLvl": 47,
 		"stats": {
 			"agility": 11,
-			"stamina": 9
+			"stamina": 9,
+			"stat39": 9
 		},
 		"unique": true,
 		"sources": [
@@ -207610,7 +207668,8 @@
 		"reqLvl": 1,
 		"stats": {
 			"stamina": 8,
-			"bonusArmor": 50
+			"bonusArmor": 50,
+			"stat39": 9
 		},
 		"sources": [
 			{
@@ -207852,7 +207911,8 @@
 		"ilvl": 40,
 		"stats": {
 			"stamina": 6,
-			"armor": 26
+			"armor": 26,
+			"stat39": 8
 		},
 		"sources": [
 			{
@@ -208175,7 +208235,8 @@
 		"reqLvl": 40,
 		"stats": {
 			"armor": 248,
-			"mp5": 5
+			"mp5": 5,
+			"stat39": 127
 		}
 	},
 	{
@@ -208351,7 +208412,8 @@
 		"reqLvl": 40,
 		"stats": {
 			"strength": 10,
-			"armor": 300
+			"armor": 300,
+			"stat39": 12
 		}
 	},
 	{
@@ -208581,7 +208643,8 @@
 		"stats": {
 			"blockValue": 13,
 			"armor": 642,
-			"bonusArmor": 76
+			"bonusArmor": 76,
+			"stat39": 5
 		},
 		"weapon": {
 			"type": "shield",
@@ -210202,7 +210265,8 @@
 			"strength": 10,
 			"healingPower": 101,
 			"spellDamage": 33,
-			"spirit": 18
+			"spirit": 18,
+			"stat39": 22
 		},
 		"weapon": {
 			"type": "staff",
@@ -216080,7 +216144,8 @@
 		"stats": {
 			"intellect": 8,
 			"armor": 79,
-			"mp5": 5
+			"mp5": 5,
+			"stat39": 29
 		},
 		"sources": [
 			{
@@ -217859,7 +217924,8 @@
 		"reqLvl": 21,
 		"stats": {
 			"healingPower": 12,
-			"spellDamage": 4
+			"spellDamage": 4,
+			"stat39": 8
 		},
 		"weapon": {
 			"type": "offHand",
@@ -220045,7 +220111,8 @@
 			"stamina": 13,
 			"healingPower": 9,
 			"spellDamage": 9,
-			"armor": 36
+			"armor": 36,
+			"stat39": 14
 		},
 		"sources": [
 			{
@@ -220314,7 +220381,8 @@
 			"healingPower": 22,
 			"spellDamage": 7,
 			"spirit": 17,
-			"armor": 58
+			"armor": 58,
+			"stat39": 18
 		}
 	},
 	{
@@ -220660,7 +220728,8 @@
 		"ilvl": 49,
 		"reqLvl": 1,
 		"stats": {
-			"stamina": 5
+			"stamina": 5,
+			"stat39": 2
 		},
 		"weapon": {
 			"speed": 1.6,
