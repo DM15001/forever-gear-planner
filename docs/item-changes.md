@@ -2,6 +2,15 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-01: WoWSims 6fc57db2c2
+
+3 other changes
+
+**Other changes (3)**
+- Grimclaw (1481, rare 27, weapon): effects
+- Claw of the Shadowmancer (2912, rare 32, weapon): effects
+- Julie's Dagger (6660, rare 55, weapon): effects
+
 ## 2026-12-01: WoWSims 6b3da273bd
 
 1 other changes
