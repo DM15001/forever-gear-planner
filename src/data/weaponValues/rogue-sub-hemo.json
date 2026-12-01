@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T02:05:21.188Z",
-	"inputs": "9df9488f59c1c9a5",
+	"generatedAt": "2026-12-01T11:19:33.983Z",
+	"inputs": "735a8102d20dbd23",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
-			"offHand": -17.5,
-			"mainHand": -75.26
+			"mainHand": -75.26,
+			"offHand": -17.5
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -52.57,
-			"offHand": -19.12
+			"offHand": -19.12,
+			"mainHand": -52.57
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -42.75,
-			"offHand": -10.31
+			"offHand": -10.31,
+			"mainHand": -42.75
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"mainHand": -56.24,
-			"offHand": -8.68
+			"offHand": -8.68,
+			"mainHand": -56.24
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -440,8 +440,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -36.11,
-			"offHand": -32.19
+			"offHand": -32.19,
+			"mainHand": -36.11
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -61.46,
-			"offHand": -27.56
+			"offHand": -27.56,
+			"mainHand": -61.46
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -745,8 +745,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"mainHand": -63.17,
-			"offHand": -19.61
+			"offHand": -19.61,
+			"mainHand": -63.17
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -790,8 +790,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -10.51,
 			"mainHand": -49.01,
+			"offHand": -10.51,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -46.37,
@@ -832,8 +832,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -14.38,
-			"mainHand": -17.67
+			"mainHand": -17.67,
+			"offHand": -14.38
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -842,8 +842,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -40.01,
-			"offHand": -15.09
+			"offHand": -15.09,
+			"mainHand": -40.01
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -857,13 +857,13 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -25.7,
-			"mainHand": -28.16
+			"mainHand": -28.16,
+			"offHand": -25.7
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -30.52,
-			"mainHand": -44.89
+			"mainHand": -44.89,
+			"offHand": -30.52
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -872,8 +872,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -30.52,
-			"mainHand": -44.89
+			"mainHand": -44.89,
+			"offHand": -30.52
 		},
 		"20070": {
 			"name": "Sageclaw",
@@ -1041,8 +1041,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -27.15,
-			"offHand": -1.36
+			"offHand": -1.36,
+			"mainHand": -27.15
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1187,8 +1187,8 @@
 			"offHand": -17.26,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -34.31,
-					"offHand": -10.96
+					"offHand": -10.96,
+					"mainHand": -34.31
 				}
 			}
 		},
@@ -1228,8 +1228,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -33.51,
-			"offHand": -19.02
+			"offHand": -19.02,
+			"mainHand": -33.51
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1289,8 +1289,8 @@
 			"offHand": -5.77,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -1.28,
-					"mainHand": -19.31
+					"mainHand": -19.31,
+					"offHand": -1.28
 				}
 			}
 		},

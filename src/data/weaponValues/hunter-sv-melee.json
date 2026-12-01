@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T01:17:30.178Z",
-	"inputs": "94d443d17c972ddd",
+	"generatedAt": "2026-12-01T09:44:54.967Z",
+	"inputs": "240995e9f306a464",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,18 +46,18 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -13.84,
-			"mainHand": -82.68
+			"mainHand": -82.68,
+			"offHand": -13.84
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -83.51,
-			"offHand": -29.6
+			"offHand": -29.6,
+			"mainHand": -83.51
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -23.14,
-			"mainHand": -60.04
+			"mainHand": -60.04,
+			"offHand": -23.14
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -78.63,
-			"offHand": -27.69
+			"offHand": -27.69,
+			"mainHand": -78.63
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -160,8 +160,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.78,
-			"mainHand": -75.29
+			"mainHand": -75.29,
+			"offHand": -13.78
 		},
 		"11702": {
 			"name": "Grizzle's Skinner",
@@ -199,7 +199,7 @@
 		},
 		"11922": {
 			"name": "Blood-Etched Blade",
-			"mainHand": -100.93
+			"mainHand": -100.92
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
@@ -269,8 +269,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -42.93,
-			"offHand": -40.99
+			"offHand": -40.99,
+			"mainHand": -42.93
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -37.34,
-			"mainHand": -45.77
+			"mainHand": -45.77,
+			"offHand": -37.34
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -447,13 +447,13 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -63.33,
-			"offHand": -29.16
+			"offHand": -29.16,
+			"mainHand": -63.33
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -49.23,
-			"offHand": -64.1
+			"offHand": -64.1,
+			"mainHand": -49.23
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -583,8 +583,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -43.56,
-			"offHand": -26.89
+			"mainHand": -43.49,
+			"offHand": -26.95
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"mainHand": -44.97,
 			"offHand": -36.37,
+			"mainHand": -44.97,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -38.59,
@@ -786,8 +786,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -55.84,
-			"mainHand": -15.19
+			"mainHand": -15.19,
+			"offHand": -55.84
 		},
 		"19107": {
 			"name": "Bloodseeker",
@@ -804,13 +804,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -57.2,
-			"offHand": -20.21
+			"offHand": -20.21,
+			"mainHand": -57.2
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -25.16,
-			"mainHand": -72.27
+			"mainHand": -72.27,
+			"offHand": -25.16
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -32.75,
-			"offHand": -23.91
+			"offHand": -23.91,
+			"mainHand": -32.75
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1044,15 +1044,15 @@
 			"mainHand": -34.25,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -22.02,
-					"offHand": -58.83
+					"offHand": -58.83,
+					"mainHand": -22.02
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -31.56,
 			"mainHand": -73.84,
+			"offHand": -31.56,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -27.73,
@@ -1067,8 +1067,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -35.3,
-			"offHand": -60.47
+			"offHand": -60.47,
+			"mainHand": -35.3
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1136,8 +1136,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -27.4,
-			"mainHand": -72.08
+			"mainHand": -72.08,
+			"offHand": -27.4
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",

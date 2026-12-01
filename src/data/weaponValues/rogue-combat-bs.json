@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T01:31:07.252Z",
-	"inputs": "30bec0bc97a2e375",
+	"generatedAt": "2026-12-01T10:30:57.759Z",
+	"inputs": "1039e8e955686b24",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -17.54,
-			"offHand": -8.67
+			"offHand": -8.67,
+			"mainHand": -17.54
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -8.18,
-			"mainHand": -25.91
+			"mainHand": -25.91,
+			"offHand": -8.18
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -20.55,
-			"mainHand": -36.31
+			"mainHand": -36.31,
+			"offHand": -20.55
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -12.98,
-			"offHand": -9.44
+			"offHand": -9.44,
+			"mainHand": -12.98
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -25.31,
-			"offHand": -3.29
+			"offHand": -3.29,
+			"mainHand": -25.31
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -58.2,
-			"offHand": -24.53
+			"offHand": -24.53,
+			"mainHand": -58.2
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -18.64,
 			"offHand": -10.37,
+			"mainHand": -18.64,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -4.33,
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -13,
-			"offHand": -8.93
+			"offHand": -8.93,
+			"mainHand": -13
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -13.75,
-			"offHand": -11.65
+			"offHand": -11.65,
+			"mainHand": -13.75
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.13,
-			"offHand": -15.23
+			"offHand": -15.23,
+			"mainHand": -29.13
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -625,8 +625,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": 12.8,
-			"offHand": -2.28
+			"offHand": -2.28,
+			"mainHand": 12.8
 		},
 		"272598": {
 			"name": "Premier High Warlord's Left Claw",
@@ -695,8 +695,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -36,
-			"offHand": -15.06
+			"offHand": -15.06,
+			"mainHand": -36
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -801,8 +801,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -32.37,
-			"offHand": -11.4
+			"offHand": -11.4,
+			"mainHand": -32.37
 		},
 		"281587": {
 			"name": "Greatflank Flayer",
@@ -828,8 +828,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -4.84,
 			"mainHand": -21.46,
+			"offHand": -4.84,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -17.15,
