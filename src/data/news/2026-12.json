@@ -1,0 +1,79 @@
+{
+	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
+	"entries": [
+		{
+			"date": "2026-12-01",
+			"summary": "Blizzard has posted no new hotfix notes since 25 November; a new game build was spotted after the weekly maintenance. WoWSims now tracks health regeneration on 71 items, adjusted two weapon procs and updated its Warrior and Enhancement Shaman rotations.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Weekly maintenance brought a new build, no notes yet",
+							"text": "A new game build (1.60.1.71139) was detected on 1 December after the weekly maintenance. Blizzard has not posted hotfix or patch notes for it so far, so what it changes is not known yet.",
+							"url": "https://theforeverera.com/en/hotfixes/",
+							"source": "The Forever Era",
+							"tags": [
+								"World"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Health regeneration is now an item stat",
+							"text": "The simulator added health restored every 5 seconds as a stat of its own and filled it in on 71 items, from Lifestone, Demon's Blood and the Alterac Valley insignias to Stoneflower Staff and Onyxia Blood Talisman, plus the \"of Regeneration\" random suffix. It does not change damage or healing output, so rankings stay as they were.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Small proc changes: The Lobotomizer and Debt Collector",
+							"text": "The Lobotomizer's Brain Damage proc is now set a little lower, at about 0.5 procs per minute instead of 0.55. Debt Collector's proc buff now also carries its health regeneration next to the mana regeneration.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Warrior rotations use the Gnomish Battle Chicken",
+							"text": "The Arms and Fury presets now also use the Gnomish Battle Chicken trinket among their cooldowns, timed so that a use fits in at the end of the fight. Nothing else in their rotations changed.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Warrior",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Enhancement Shaman drinks its mana potion later",
+							"text": "The Enhancement preset now waits until mana falls below 60% before using a mana potion, instead of 80%.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Five engine updates",
+							"text": "The simulator's engine was updated five times since yesterday's news. Two of the updates touched no item data at all; all builds also got a small technical format change for the new stat that does not alter their results.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}
