@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T09:44:54.967Z",
-	"inputs": "240995e9f306a464",
+	"generatedAt": "2026-12-01T13:10:11.118Z",
+	"inputs": "c848f19b9634761e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -25.27,
-			"mainHand": -59.26
+			"mainHand": -59.26,
+			"offHand": -25.27
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.68,
-			"offHand": -13.84
+			"offHand": -13.84,
+			"mainHand": -82.68
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -60.04,
-			"offHand": -23.14
+			"offHand": -23.14,
+			"mainHand": -60.04
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -74.82,
-					"offHand": -14.49
+					"offHand": -14.49,
+					"mainHand": -74.82
 				}
 			}
 		},
@@ -160,8 +160,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -75.29,
-			"offHand": -13.78
+			"offHand": -13.78,
+			"mainHand": -75.29
 		},
 		"11702": {
 			"name": "Grizzle's Skinner",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -45.77,
-			"offHand": -37.34
+			"offHand": -37.34,
+			"mainHand": -45.77
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -53.64,
-			"offHand": -56.96
+			"offHand": -56.96,
+			"mainHand": -53.64
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -461,8 +461,8 @@
 		},
 		"15221": {
 			"name": "Holy War Sword",
-			"mainHand": -43.54,
-			"offHand": -47.62
+			"offHand": -47.62,
+			"mainHand": -43.54
 		},
 		"15236": {
 			"name": "Moon Cleaver",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -45.91,
-			"mainHand": -54.52
+			"mainHand": -54.52,
+			"offHand": -45.91
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -765,12 +765,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -59.78,
 			"offHand": -26.85,
+			"mainHand": -59.78,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -55.24,
-					"offHand": -22.03
+					"offHand": -22.03,
+					"mainHand": -55.24
 				}
 			}
 		},
@@ -804,13 +804,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -20.21,
-			"mainHand": -57.2
+			"mainHand": -57.2,
+			"offHand": -20.21
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -72.27,
-			"offHand": -25.16
+			"offHand": -25.16,
+			"mainHand": -72.27
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1051,8 +1051,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -73.84,
 			"offHand": -31.56,
+			"mainHand": -73.84,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -27.73,
@@ -1136,8 +1136,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -72.08,
-			"offHand": -27.4
+			"offHand": -27.4,
+			"mainHand": -72.08
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",

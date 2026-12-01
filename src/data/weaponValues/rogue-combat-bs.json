@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T10:30:57.759Z",
-	"inputs": "1039e8e955686b24",
+	"generatedAt": "2026-12-01T12:52:15.763Z",
+	"inputs": "20a073901fd0a3ca",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -50.22,
-			"offHand": -22.08
+			"offHand": -22.08,
+			"mainHand": -50.22
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -48,8 +48,8 @@
 			"offHand": -13.59,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -9.28,
-					"mainHand": -35.49
+					"mainHand": -35.49,
+					"offHand": -9.28
 				}
 			}
 		},
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -29.84,
-			"offHand": -6.82
+			"offHand": -6.82,
+			"mainHand": -29.84
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -474,8 +474,8 @@
 			"mainHand": -18.64,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.33,
-					"mainHand": -12.61
+					"mainHand": -12.61,
+					"offHand": -4.33
 				}
 			}
 		},
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -8.93,
-			"mainHand": -13
+			"mainHand": -13,
+			"offHand": -8.93
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -15.23,
-			"mainHand": -29.13
+			"mainHand": -29.13,
+			"offHand": -15.23
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -688,15 +688,15 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -12.18,
-					"mainHand": -28.07
+					"mainHand": -28.07,
+					"offHand": -12.18
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -15.06,
-			"mainHand": -36
+			"mainHand": -36,
+			"offHand": -15.06
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -801,8 +801,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -11.4,
-			"mainHand": -32.37
+			"mainHand": -32.37,
+			"offHand": -11.4
 		},
 		"281587": {
 			"name": "Greatflank Flayer",

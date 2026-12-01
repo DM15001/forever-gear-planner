@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T11:19:33.983Z",
-	"inputs": "735a8102d20dbd23",
+	"generatedAt": "2026-12-01T14:29:46.938Z",
+	"inputs": "8bde442e91513dd4",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
-			"mainHand": -75.26,
-			"offHand": -17.5
+			"offHand": -17.5,
+			"mainHand": -75.26
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -26.98,
-			"offHand": -8.92
+			"offHand": -8.92,
+			"mainHand": -26.98
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"offHand": -8.68,
-			"mainHand": -56.24
+			"mainHand": -56.24,
+			"offHand": -8.68
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -57.87,
-			"offHand": -19.98
+			"offHand": -19.98,
+			"mainHand": -57.87
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -424,8 +424,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -34.93,
-			"offHand": -15.89
+			"offHand": -15.89,
+			"mainHand": -34.93
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -581,8 +581,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"mainHand": -37.94,
-			"offHand": -21.59
+			"offHand": -21.59,
+			"mainHand": -37.94
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"mainHand": -53.31,
 			"offHand": -22.12,
+			"mainHand": -53.31,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -48.88,
@@ -712,8 +712,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -38.68,
 			"offHand": -20.13,
+			"mainHand": -38.68,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -33.38,
@@ -755,8 +755,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"mainHand": -38.1,
 			"offHand": -21.2,
+			"mainHand": -38.1,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -29.22,
@@ -790,8 +790,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -49.01,
 			"offHand": -10.51,
+			"mainHand": -49.01,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -46.37,
@@ -812,8 +812,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -11.42,
-			"mainHand": -16.23
+			"mainHand": -16.23,
+			"offHand": -11.42
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -832,8 +832,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -17.67,
-			"offHand": -14.38
+			"offHand": -14.38,
+			"mainHand": -17.67
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -1041,8 +1041,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"offHand": -1.36,
-			"mainHand": -27.15
+			"mainHand": -27.15,
+			"offHand": -1.36
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -30.61,
 			"mainHand": -43.63,
+			"offHand": -30.61,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -31.85,
@@ -1109,8 +1109,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -13.28,
-			"mainHand": -38.75
+			"mainHand": -38.75,
+			"offHand": -13.28
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1135,8 +1135,8 @@
 			"offHand": -21.41,
 			"inFight": {
 				"mobType:Mechanical": {
-					"mainHand": -62.69,
-					"offHand": -16.91
+					"offHand": -16.91,
+					"mainHand": -62.69
 				}
 			}
 		},
@@ -1161,8 +1161,8 @@
 			"offHand": -23.44,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -37.14,
-					"offHand": -18.98
+					"offHand": -18.98,
+					"mainHand": -37.14
 				}
 			}
 		},
@@ -1228,8 +1228,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -19.02,
-			"mainHand": -33.51
+			"mainHand": -33.51,
+			"offHand": -19.02
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1238,8 +1238,8 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -78.45,
-			"offHand": -28.99
+			"offHand": -28.99,
+			"mainHand": -78.45
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
