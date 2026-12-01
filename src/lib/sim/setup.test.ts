@@ -46,7 +46,7 @@ describe('rotation in words', () => {
 	it('describes the enhancement rotation', () => {
 		const text = describeRotation(player('enhancement-shaman').rotation, setup);
 		expect(text.prepull[0]).toMatchObject({ text: 'Cast Water Shield', when: 'the pull timer is at -5.5s' });
-		expect(text.priority[0]).toMatchObject({ text: 'Cast resource potion', when: 'current mana percent < 80%' });
+		expect(text.priority[0]).toMatchObject({ text: 'Cast resource potion', when: 'current mana percent < 60%' });
 		expect(text.priority[2]).toMatchObject({ text: 'Cast Water Shield', when: 'not aura is active: Water Shield' });
 	});
 });
