@@ -1373,7 +1373,8 @@
 		"effects": [
 			{
 				"name": "Shadow Bolt (1292158)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 1.95
 			}
 		],
 		"sources": [
@@ -4154,7 +4155,7 @@
 				"name": "Fireball (16415)",
 				"kind": "proc",
 				"durationMs": 8000,
-				"ppm": 0.95
+				"ppm": 1
 			}
 		]
 	},
@@ -121140,7 +121141,7 @@
 			{
 				"name": "Frost Blast (18398)",
 				"kind": "proc",
-				"ppm": 1.3
+				"ppm": 1.35
 			}
 		],
 		"sources": [
@@ -195187,7 +195188,7 @@
 			{
 				"name": "Lightning Bolt (1292679)",
 				"kind": "proc",
-				"ppm": 1.8
+				"ppm": 1.85
 			}
 		],
 		"sources": [

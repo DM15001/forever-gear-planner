@@ -2,6 +2,16 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-02: WoWSims 79ece1ad1b
+
+4 other changes
+
+**Other changes (4)**
+- Shadowfang (1482, rare 24, weapon): effects
+- Taran Icebreaker (2915, epic 52, weapon): effects
+- Glacial Blade (19099, rare 65, weapon): effects
+- Twilight Maul (273841, rare 28, weapon): effects
+
 ## 2026-12-02: WoWSims 7b061ed23e
 
 2 other changes

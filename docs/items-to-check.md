@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (43)
+## In a build's top 10 for a slot (42)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -45,7 +45,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Pylon Poker](https://www.wowhead.com/forever/item=287046) (287046, rare 61, weapon): no source; 1 build, best #6 (Druid: Feral Cat)
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #8 (Warrior: Fury (Pre-BiS))
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
-- [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #9 (Warlock: SM/Ruin)
 - [Scarlet Kris](https://www.wowhead.com/forever/item=5267) (5267, rare 63, weapon): no source; 1 build, best #10 (Rogue: Asn Muti)
 - [Blade of Senseless Slaughter](https://www.wowhead.com/forever/item=284101) (284101, rare 62, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 1 build, best #10 (Mage: Arcane)
@@ -53,7 +52,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 - [Bow of Searing Arrows](https://www.wowhead.com/forever/item=2825) (2825, epic 42, ranged): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 
-## Other rare and epic items (263)
+## Other rare and epic items (264)
 
 - [Blade of Hanna](https://www.wowhead.com/forever/item=2801) (2801, epic 64, weapon): no source
 - [Ecks'av's Tribal Guardian](https://www.wowhead.com/forever/item=211940) (211940, rare 64, weapon): no source
@@ -82,6 +81,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [The Needler](https://www.wowhead.com/forever/item=13060) (13060, rare 60, weapon): no source
 - [Hammer of the Fallen Thane](https://www.wowhead.com/forever/item=227935) (227935, rare 59, weapon): no source
 - [Helm of Narv](https://www.wowhead.com/forever/item=2245) (2245, epic 59, head): no source
+- [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source
 - [Skullflame Shield](https://www.wowhead.com/forever/item=1168) (1168, epic 59, weapon): no source
 - [Burrow Barricade](https://www.wowhead.com/forever/item=274418) (274418, rare 58, weapon): no source
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source
