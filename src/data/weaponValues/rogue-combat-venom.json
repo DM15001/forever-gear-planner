@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T23:13:11.157Z",
-	"inputs": "3b196492a8831dbd",
+	"generatedAt": "2026-12-02T08:02:55.757Z",
+	"inputs": "a641c671f26ba8d0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -119,8 +119,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.29,
 			"mainHand": -86.05,
+			"offHand": -16.29,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -81.86,
@@ -148,8 +148,8 @@
 		},
 		"10804": {
 			"name": "Fist of the Damned",
-			"offHand": -19.89,
-			"mainHand": -55.4
+			"mainHand": -55.4,
+			"offHand": -19.89
 		},
 		"10805": {
 			"name": "Eater of the Dead",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -85.61,
-			"offHand": -13.64
+			"offHand": -13.64,
+			"mainHand": -85.61
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -45.94,
 			"offHand": -18.63,
+			"mainHand": -45.94,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -42.22,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": 0.19,
-			"mainHand": -47.14
+			"mainHand": -47.14,
+			"offHand": 0.19
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -50,
-			"offHand": -14.44
+			"offHand": -14.44,
+			"mainHand": -50
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -337,8 +337,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -7.61,
-			"mainHand": -66.62
+			"mainHand": -66.62,
+			"offHand": -7.61
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -17.62,
-			"mainHand": -49.41
+			"mainHand": -49.41,
+			"offHand": -17.62
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -425,8 +425,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -80.89,
-			"offHand": -19.18
+			"offHand": -19.18,
+			"mainHand": -80.89
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -4.95,
-			"mainHand": -72.63
+			"mainHand": -72.63,
+			"offHand": -4.95
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -779,8 +779,8 @@
 			"offHand": -12.22,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -40.47,
-					"offHand": -8.06
+					"offHand": -8.06,
+					"mainHand": -40.47
 				}
 			}
 		},
@@ -799,15 +799,15 @@
 			"offHand": -8.03,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -44.11,
-					"offHand": -5.22
+					"offHand": -5.22,
+					"mainHand": -44.11
 				}
 			}
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.32,
 			"mainHand": -71.34,
+			"offHand": -10.32,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -3.8,
@@ -827,13 +827,13 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -13.51,
-			"mainHand": -19.02
+			"mainHand": -19.02,
+			"offHand": -13.51
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"offHand": -16.35,
-			"mainHand": -18.5
+			"mainHand": -18.5,
+			"offHand": -16.35
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -862,13 +862,13 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -15.21,
-			"mainHand": -22.91
+			"mainHand": -22.91,
+			"offHand": -15.21
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -21.93,
-			"mainHand": -42.06
+			"mainHand": -42.06,
+			"offHand": -21.93
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1060,8 +1060,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": 2.05,
-			"mainHand": -46.15
+			"mainHand": -46.15,
+			"offHand": 2.05
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1095,8 +1095,8 @@
 			"mainHand": -39.08,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -25.41,
-					"offHand": -16.53
+					"offHand": -16.53,
+					"mainHand": -25.41
 				}
 			}
 		},
@@ -1154,8 +1154,8 @@
 			"offHand": -23.22,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -42.83,
-					"offHand": -15.75
+					"offHand": -15.75,
+					"mainHand": -42.83
 				}
 			}
 		},
