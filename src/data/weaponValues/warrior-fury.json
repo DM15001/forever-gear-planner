@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T14:40:46.394Z",
-	"inputs": "a1503a8bc624ea17",
+	"generatedAt": "2026-12-02T17:47:17.518Z",
+	"inputs": "57c17bc5c722b0da",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -32.69,
-			"mainHand": -122.94
+			"mainHand": -122.94,
+			"offHand": -32.69
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -32.61,
-			"mainHand": -118.32
+			"mainHand": -118.32,
+			"offHand": -32.61
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -23.98,
-			"mainHand": -121.68
+			"mainHand": -121.68,
+			"offHand": -23.98
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -24.4,
 			"mainHand": -59.88,
+			"offHand": -24.4,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -20.77,
@@ -294,8 +294,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -24.82,
-			"mainHand": -96.79
+			"mainHand": -96.79,
+			"offHand": -24.82
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -322,13 +322,13 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -67.4,
-			"offHand": -15.67
+			"offHand": -15.67,
+			"mainHand": -67.4
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -57.91,
-			"offHand": -23.07
+			"offHand": -23.07,
+			"mainHand": -57.91
 		},
 		"12781": {
 			"name": "Serenity",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -11.03,
 			"mainHand": -46.25,
+			"offHand": -11.03,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -31.91,
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -105.51,
-			"offHand": -14.41
+			"offHand": -14.41,
+			"mainHand": -105.51
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -80.95,
-			"offHand": -24.5
+			"offHand": -24.5,
+			"mainHand": -80.95
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -109.52,
 			"offHand": -26.61,
+			"mainHand": -109.52,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -105.32,
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -68.12,
-			"offHand": -9.76
+			"offHand": -9.76,
+			"mainHand": -68.12
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -779,8 +779,8 @@
 			"offHand": -17.71,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -63.22,
-					"offHand": -14.32
+					"offHand": -14.32,
+					"mainHand": -63.22
 				}
 			}
 		},
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"mainHand": -43.81,
-			"offHand": -17.2
+			"offHand": -17.2,
+			"mainHand": -43.81
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -15.65,
-			"mainHand": -85.66
+			"mainHand": -85.45,
+			"offHand": -16.02
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -872,8 +872,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -12.57,
-			"mainHand": -25.47
+			"mainHand": -25.47,
+			"offHand": -12.57
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -1019,8 +1019,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -54.31,
-			"offHand": 0.48
+			"offHand": 0.48,
+			"mainHand": -54.31
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1055,8 +1055,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1073,8 +1073,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1095,8 +1095,8 @@
 			"mainHand": -48.88,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -35.89,
-					"offHand": -21.95
+					"offHand": -21.95,
+					"mainHand": -35.89
 				}
 			}
 		},
@@ -1237,8 +1237,8 @@
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"mainHand": -33.02,
-			"offHand": -13.9
+			"offHand": -13.9,
+			"mainHand": -33.02
 		},
 		"280077": {
 			"name": "Fist of Revelation",
@@ -1300,8 +1300,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -32.11,
-			"mainHand": -126
+			"mainHand": -126,
+			"offHand": -32.11
 		}
 	},
 	"failed": [],

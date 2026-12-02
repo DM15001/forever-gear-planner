@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T13:04:12.917Z",
-	"inputs": "a5b035c16de972cf",
+	"generatedAt": "2026-12-02T15:26:28.528Z",
+	"inputs": "176974a26db66b57",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,18 +12,18 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.68,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -3.68
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -5.6,
-			"mainHand": -22.95
+			"mainHand": -22.95,
+			"offHand": -5.6
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -12.98,
-			"mainHand": -32.82
+			"mainHand": -32.82,
+			"offHand": -12.98
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -10.89,
 			"mainHand": -34.65,
+			"offHand": -10.89,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -30.6,
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -16.68,
-			"mainHand": -40.1
+			"mainHand": -40.1,
+			"offHand": -16.68
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.24,
-			"offHand": -16.16
+			"offHand": -16.16,
+			"mainHand": -40.24
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -107,8 +107,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -2.26,
-			"mainHand": -20.29
+			"mainHand": -20.29,
+			"offHand": -2.26
 		},
 		"13964": {
 			"name": "Witchblade",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -5.55,
-			"mainHand": -24.32
+			"mainHand": -24.32,
+			"offHand": -5.55
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -14.73,
-			"mainHand": -37.2
+			"mainHand": -37.2,
+			"offHand": -14.73
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -151,8 +151,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -37.58,
 			"offHand": -12.02,
+			"mainHand": -37.58,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -33.52,
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -12.7,
-			"mainHand": -37.6
+			"mainHand": -37.6,
+			"offHand": -12.7
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -194,8 +194,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -20.33,
-			"offHand": -5.45
+			"mainHand": -20.58,
+			"offHand": -4.75
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -23.82,
-			"offHand": -4.68
+			"offHand": -4.68,
+			"mainHand": -23.82
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -23.82,
-			"offHand": -4.68
+			"offHand": -4.68,
+			"mainHand": -23.82
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.6,
 			"offHand": -12.79,
+			"mainHand": -38.6,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.9,
@@ -363,8 +363,8 @@
 			"offHand": -2.83,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -15.84,
-					"offHand": 1.29
+					"offHand": 1.29,
+					"mainHand": -15.84
 				}
 			}
 		},

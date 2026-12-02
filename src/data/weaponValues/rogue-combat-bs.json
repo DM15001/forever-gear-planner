@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T13:02:09.290Z",
-	"inputs": "7133d3bc9eb391f2",
+	"generatedAt": "2026-12-02T15:50:48.108Z",
+	"inputs": "41f438d8dd120eb1",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -8.67,
-			"mainHand": -17.54
+			"mainHand": -17.54,
+			"offHand": -8.67
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -13.59,
 			"mainHand": -39.76,
+			"offHand": -13.59,
 			"inFight": {
 				"mobType:Demon": {
 					"offHand": -9.28,
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.29,
-			"mainHand": -25.31
+			"mainHand": -25.31,
+			"offHand": -3.29
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -19.36,
-			"mainHand": -34.6
+			"mainHand": -34.6,
+			"offHand": -19.36
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,24 +470,24 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.33,
-					"mainHand": -12.61
+					"mainHand": -12.61,
+					"offHand": -4.33
 				}
 			}
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -13.16,
-			"offHand": -9.27
+			"mainHand": -13,
+			"offHand": -8.93
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -8.93,
-			"mainHand": -13
+			"mainHand": -13,
+			"offHand": -8.93
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -14.13,
-			"offHand": -12.04
+			"offHand": -12.04,
+			"mainHand": -14.13
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -21.85,
-			"mainHand": -46.06
+			"mainHand": -46.06,
+			"offHand": -21.85
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -801,8 +801,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -32.37,
-			"offHand": -11.4
+			"offHand": -11.4,
+			"mainHand": -32.37
 		},
 		"281587": {
 			"name": "Greatflank Flayer",
