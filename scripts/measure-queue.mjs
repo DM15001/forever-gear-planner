@@ -66,6 +66,10 @@ export function touches(path) {
 	// which are judged themselves; base stats and the like count as everybody.
 	if (top === 'assets' && second === 'db_inputs') return /^(questie_db|questie_quests|atlasloot_db|spell_store_inputs)\.json$/.test(third) ? 'none' : 'all';
 	if (top === 'assets') return 'none';
+	// A class's own messages (talents, options): only api.proto and ui.proto import these files, and no shared simulator
+	// code reads their fields, so a change there reaches that class's builds alone. Every other proto file is everybody.
+	const classProto = top === 'proto' && /^(\w+)\.proto$/.exec(second ?? '');
+	if (classProto && third === undefined && CLASSES.includes(classProto[1])) return classProto[1];
 	if (top === 'proto' || path === 'go.mod' || path === 'go.sum') return 'all';
 	// workers/: the Cloudflare Worker behind the site's Armory import, deployed on its own and not part of lib.wasm.
 	const harmless = ['docs', '.github', 'cmd', 'tools', 'schemas', '.vscode', '.devcontainer', 'workers'];

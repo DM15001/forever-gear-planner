@@ -17,6 +17,14 @@ describe('which builds a WoWSims update touches', () => {
 		for (const path of ['workers/armory/src/index.ts', 'workers/armory/package.json', 'workers/armory/wrangler.jsonc', 'workers/armory/src/test-fixtures/equipment.json']) expect(touches(path)).toBe('none');
 		expect(affected(['workers/armory/src/character.ts'])).toEqual([]);
 	});
+	it('gives a class proto file to its class alone, and keeps the shared proto files as everybody', () => {
+		expect(touches('proto/priest.proto')).toBe('priest');
+		expect(touches('proto/warrior.proto')).toBe('warrior');
+		for (const path of ['proto/common.proto', 'proto/api.proto', 'proto/apl.proto', 'proto/buffs.proto', 'proto/spell.proto', 'proto/db.proto', 'proto/test.proto']) expect(touches(path)).toBe('all');
+		const priest = affected(['proto/priest.proto', 'sim/priest/healer/healer.go', 'ui/specs/priest/healer/spec.ts']);
+		expect(priest.length).toBeGreaterThan(0);
+		expect(priest.every((id: string) => id.startsWith('priest'))).toBe(true);
+	});
 	it('takes anything it does not know as everybody', () => {
 		expect(touches('brand-new-folder/file.go')).toBe('all');
 	});
