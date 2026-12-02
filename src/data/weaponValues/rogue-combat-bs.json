@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T10:49:08.261Z",
-	"inputs": "893100a2f7e61157",
+	"generatedAt": "2026-12-02T13:02:09.290Z",
+	"inputs": "7133d3bc9eb391f2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.91,
-			"offHand": -8.18
+			"offHand": -8.18,
+			"mainHand": -25.91
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.76,
 			"offHand": -13.59,
+			"mainHand": -39.76,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -35.49,
-					"offHand": -9.28
+					"offHand": -9.28,
+					"mainHand": -35.49
 				}
 			}
 		},
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -9.44,
-			"mainHand": -12.98
+			"mainHand": -12.98,
+			"offHand": -9.44
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -34.6,
-			"offHand": -19.36
+			"offHand": -19.36,
+			"mainHand": -34.6
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,12 +470,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -18.64,
 			"offHand": -10.37,
+			"mainHand": -18.64,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.61,
-					"offHand": -4.33
+					"offHand": -4.33,
+					"mainHand": -12.61
 				}
 			}
 		},
@@ -514,8 +514,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -19.51,
-			"offHand": -9.7
+			"offHand": -9.7,
+			"mainHand": -19.51
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.13,
-			"offHand": -15.23
+			"offHand": -15.23,
+			"mainHand": -29.13
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.06,
-			"offHand": -21.85
+			"offHand": -21.85,
+			"mainHand": -46.06
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.07,
-					"offHand": -12.18
+					"offHand": -12.18,
+					"mainHand": -28.07
 				}
 			}
 		},
