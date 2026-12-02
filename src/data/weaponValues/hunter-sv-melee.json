@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-01T18:54:51.137Z",
-	"inputs": "f74cfc6b8508244b",
+	"generatedAt": "2026-12-01T22:56:40.961Z",
+	"inputs": "5d42067b4511ddf2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.68,
-			"offHand": -13.84
+			"mainHand": -82.67,
+			"offHand": -13.64
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -60.04,
-			"offHand": -23.14
+			"offHand": -23.14,
+			"mainHand": -60.04
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -78.63,
-			"offHand": -27.69
+			"offHand": -27.69,
+			"mainHand": -78.63
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -44.98,
-			"offHand": -48.95
+			"offHand": -48.95,
+			"mainHand": -44.98
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -45.77,
-			"offHand": -37.34
+			"offHand": -37.34,
+			"mainHand": -45.77
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -50.73,
-			"mainHand": -55.85
+			"mainHand": -55.85,
+			"offHand": -50.73
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -698,8 +698,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"mainHand": -58.02,
-			"offHand": -34.73
+			"offHand": -34.73,
+			"mainHand": -58.02
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"mainHand": -44.97,
 			"offHand": -36.37,
+			"mainHand": -44.97,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -38.59,
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -18.66,
-					"mainHand": -39.65
+					"mainHand": -39.65,
+					"offHand": -18.66
 				}
 			}
 		},
@@ -769,8 +769,8 @@
 			"mainHand": -59.78,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -55.24,
-					"offHand": -22.03
+					"offHand": -22.03,
+					"mainHand": -55.24
 				}
 			}
 		},
@@ -804,8 +804,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -57.2,
-			"offHand": -20.21
+			"offHand": -20.21,
+			"mainHand": -57.2
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -829,8 +829,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -61.07,
-			"mainHand": -34.99
+			"mainHand": -34.99,
+			"offHand": -61.07
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1040,12 +1040,12 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -62.91,
 			"mainHand": -34.25,
+			"offHand": -62.91,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -58.83,
-					"mainHand": -22.02
+					"mainHand": -22.02,
+					"offHand": -58.83
 				}
 			}
 		},
@@ -1225,8 +1225,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -65.49,
-			"mainHand": -92.82
+			"mainHand": -92.82,
+			"offHand": -65.49
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
