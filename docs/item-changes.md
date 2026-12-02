@@ -2,6 +2,14 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-02: WoWSims 7b061ed23e
+
+2 other changes
+
+**Other changes (2)**
+- Lapidis Tankard of Tidesippe (4696, rare 59, weapon): effects
+- Skum's Bucket (273137, rare 22, weapon): effects
+
 ## 2026-12-01: WoWSims 6fc57db2c2
 
 3 other changes
