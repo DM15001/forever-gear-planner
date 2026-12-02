@@ -37,7 +37,16 @@
       ]
     },
     "consumables": {
-      "foodId": 250066,
+      "flaskId": 13511,
+      "foodId": 249870,
+      "conjuredId": 12662,
+      "mhImbueId": 20747,
+      "elixirIds": [
+        250333,
+        250337,
+        250341,
+        250329
+      ],
       "resourcePotId": 13444
     },
     "bonusStats": {
@@ -88,5 +97,8 @@
       }
     ]
   },
-  "targetDummies": 9
+  "targetDummies": 1,
+  "healingSettings": {
+    "groupSize": 10
+  }
 }

@@ -67,7 +67,7 @@
         "holyNovaHealTargets": 5
       }
     },
-    "talentsString": "00520101133-33505003030121531",
+    "talentsString": "00500502103-33505003030121531",
     "profession1": "Tailoring",
     "profession2": "Enchanting",
     "cooldowns": {
@@ -100,5 +100,8 @@
       }
     ]
   },
-  "targetDummies": 9
+  "targetDummies": 1,
+  "healingSettings": {
+    "groupSize": 10
+  }
 }
