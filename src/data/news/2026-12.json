@@ -2,6 +2,199 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-02",
+			"summary": "Blizzard posted the notes for the 1 December hotfix: every character gets more health from Stamina, enemies in level 50+ dungeons and in the open world hit harder, and there are fixes for seven classes, several items and dungeon bosses. WoWSims fine-tuned a handful of weapon procs and two caster presets.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "More health for everyone",
+							"text": "Each point of Stamina above 20 now gives 15 health instead of 10. Blizzard reckons that is about 25% more health while leveling and about 35% for a level 60 character in dungeon or honor gear, which makes Stamina on gear noticeably more valuable for survival. The change is aimed mainly at slowing down burst kills in PvP.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"PvP",
+								"World"
+							]
+						},
+						{
+							"title": "Food, bandages, potions and drinks restore 25% more",
+							"text": "Bandages, food and healing potions (Rejuvenation and Discolored potions included) heal for 25% more, and drinks give 25% more mana.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"PvP"
+							]
+						},
+						{
+							"title": "Enemies hit harder to match",
+							"text": "To go with the extra health, enemies in dungeons of level 50 and above deal 10% more damage and all enemies in the open world deal 20% more. Lower-level dungeons stay as they were.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons",
+								"World"
+							]
+						},
+						{
+							"title": "Mage: several double-dipping bugs fixed",
+							"text": "Frostfire Bolt no longer gets twice the bonus from Arcane Blast stacks, Clearcasting no longer rolls twice at max rank (and lower ranks no longer roll for it at all), and a second Pyroblast cast right after the first no longer profits from leftover Heating Up stacks. Fingers of Frost now rolls once per Blizzard wave instead of once per target hit. Expect somewhat lower damage for Arcane, Frostfire and Fire builds that leaned on these; in PvP, Frigid Power is now a Magic effect and can be dispelled.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Mage",
+								"PvP"
+							]
+						},
+						{
+							"title": "Warlock fixes",
+							"text": "Succubus and Incubus now have the right spell crit chance, Bane of Havoc keeps working when you switch targets or the first target despawns, and the Demonic Sacrifice buff survives a relog while a Demonic Pact pet is out. Wrack no longer puts itself on your action bars.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Warlock"
+							]
+						},
+						{
+							"title": "Druid and Priest fixes",
+							"text": "Druid: Demoralizing Roar now tags the enemy for you, and a failed Feral Charge in cat form (no path or no line of sight) no longer drops Prowl. Priest: a Soulstone can be used after Spirit of Redemption ends, and Shadow Focus now also helps Mana Burn land.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Druid",
+								"Priest"
+							]
+						},
+						{
+							"title": "Rogue and Shaman fixes",
+							"text": "Rogue: Sap can no longer raise weapon skill, and Hack and Slash comes back properly after a resurrection in a battleground. Shaman: Windfury Totem's attack power bonus now applies to the extra attack as intended.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Rogue",
+								"Shaman"
+							]
+						},
+						{
+							"title": "Undermine belt and Don Rodrigo's Band open to more classes",
+							"text": "The Magician's Cord bought with Undermine Reals can now also be worn by Priests and Warlocks, and Don Rodrigo's Band has lost its class restriction. Don Julio's Band and Don Rodrigo's Band now count as one pair of which you can wear only one, so plan a different second ring.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Priest",
+								"Warlock"
+							]
+						},
+						{
+							"title": "Item fixes: bleeds and Plated Armorfish",
+							"text": "Bleeds from weapons such as Barman Shanker are no longer partly reduced by the target's armor, which makes them a bit stronger against armored enemies. The armor from Plated Armorfish is no longer multiplied by Bear Form or Dire Bear Form.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Druid"
+							]
+						},
+						{
+							"title": "Dungeon bosses respawn after a reset",
+							"text": "Immol'thar and Tsu'zee in Dire Maul, Rattlegore in Scholomance and Timmy the Cruel and Ramstein the Gorger in Stratholme now come back when the dungeon is reset, so farming them in repeated runs works again. In Stratholme the loot from Jarien and Sothos goes to the whole party instead of only to whoever opened the chest, and the gates around Baron Rivendare open and close properly.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Other dungeon and world fixes",
+							"text": "Creatures outside Blackmaw Hold leash at a sensible distance, the Sewer Grate lever in the City of Dalaran no longer stays dead for long stretches, and the Muculet Rot effect in the Wetlands Excavation Site was toned down. Blackthorne's Ward on the Summit of Eternity can no longer be dispelled normally and now really reduces damage taken, Executor Asharell's corpse stays long enough to loot, and the Timbermaw quest giver Furze can no longer be attacked.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons",
+								"World"
+							]
+						},
+						{
+							"title": "Undead: Touch of the Grave respects crowd control",
+							"text": "Touch of the Grave no longer triggers on targets that are under breakable crowd control or rooted, for example in a Frost Nova.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Races",
+								"PvP"
+							]
+						},
+						{
+							"title": "Profession recipe fixes",
+							"text": "Cooking: Pincer Bites and Skywall Souffle now need Mild Spices instead of Simple Flour, and the souffle needs only one Small Egg. Engineering: the SAF-T Tabs and SAF-T Copper Bomb patterns now ask for Linen Cloth; they had wrongly listed Linen Cloak.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions"
+							]
+						},
+						{
+							"title": "Quest fixes",
+							"text": "The Model 4711-FTZ Power Source is removed from your bags after finishing \"Tanaris Field Sampling\", and spying on Jaina in \"The Return of the King?\" in Dustwallow Marsh can no longer fail.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Drink effects on weapons follow the hotfix",
+							"text": "The mana from the drink effects of Lapidis Tankard of Tidesippe and Skum's Bucket went up by 25% in the simulator, in line with the 1 December hotfix for drinks.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Proc rates fine-tuned on seven weapons",
+							"text": "Grimclaw, Claw of the Shadowmancer, Julie's Dagger, Shadowfang, Taran Icebreaker, Glacial Blade and Twilight Maul had their proc rates nudged by about 0.05 procs per minute, some up and some down. The effect on weapon rankings is small.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Elemental Shaman and Arcane Fire Mage presets",
+							"text": "The Elemental preset now uses the Greater Arcane Elixir instead of the plain Arcane Elixir. The Arcane Fire Mage rotation got a timing condition tied to Fire Blast's cooldown on one of its top priorities.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman",
+								"Mage",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Six engine updates",
+							"text": "The simulator's engine was updated six times since yesterday's news; three of the updates changed no item data.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-01",
 			"summary": "Blizzard has posted no new hotfix notes since 25 November; a new game build was spotted after the weekly maintenance. WoWSims now tracks health regeneration on 71 items, adjusted two weapon procs and updated its Warrior and Enhancement Shaman rotations.",
 			"sections": [
