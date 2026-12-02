@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T08:49:49.200Z",
-	"inputs": "0c18c9cf96e4daf9",
+	"generatedAt": "2026-12-02T11:48:41.128Z",
+	"inputs": "d9212eeaead8b043",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,7 +12,7 @@
 	"weapons": {
 		"809": {
 			"name": "Bloodrazor",
-			"mainHand": -37.23
+			"mainHand": -37.12
 		},
 		"810": {
 			"name": "Hammer of the Northern Wind",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -32.69,
-			"mainHand": -122.94
+			"mainHand": -122.94,
+			"offHand": -32.69
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -121.68,
-			"offHand": -23.98
+			"offHand": -23.98,
+			"mainHand": -121.68
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -59.88,
 			"offHand": -24.4,
+			"mainHand": -59.88,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -20.77,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -2.37,
-			"mainHand": -58.63
+			"mainHand": -58.63,
+			"offHand": -2.37
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -342,7 +342,7 @@
 		},
 		"12791": {
 			"name": "Barman Shanker",
-			"mainHand": -86.68
+			"mainHand": -86.4
 		},
 		"12792": {
 			"name": "Volcanic Hammer",
@@ -356,7 +356,7 @@
 		},
 		"12795": {
 			"name": "Blood Talon",
-			"mainHand": -98.64
+			"mainHand": -98.6
 		},
 		"12797": {
 			"name": "Frostguard",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -11.03,
 			"mainHand": -46.25,
+			"offHand": -11.03,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -31.91,
@@ -464,7 +464,7 @@
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
-			"offHand": -14.84
+			"offHand": -14.74
 		},
 		"13401": {
 			"name": "The Cruel Hand of Timmy",
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -17.2,
-			"mainHand": -43.81
+			"mainHand": -43.81,
+			"offHand": -17.2
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -1050,13 +1050,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1073,8 +1073,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1095,8 +1095,8 @@
 			"mainHand": -48.88,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -21.95,
-					"mainHand": -35.89
+					"mainHand": -35.89,
+					"offHand": -21.95
 				}
 			}
 		},
@@ -1150,8 +1150,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -27.25,
 			"mainHand": -65.38,
+			"offHand": -27.25,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -19.99,
@@ -1165,8 +1165,8 @@
 			"offHand": -18.46,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -13.91,
-					"mainHand": -50.09
+					"mainHand": -50.09,
+					"offHand": -13.91
 				}
 			}
 		},
@@ -1293,8 +1293,8 @@
 			"offHand": -15.1,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -92.14,
-					"offHand": -10.58
+					"offHand": -10.58,
+					"mainHand": -92.14
 				}
 			}
 		},

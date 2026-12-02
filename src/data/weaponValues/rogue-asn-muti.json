@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T07:30:18.924Z",
-	"inputs": "ea7abb9d161cd1da",
+	"generatedAt": "2026-12-02T10:23:33.826Z",
+	"inputs": "166afe9bd97b8402",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -40.1,
-			"offHand": -16.68
+			"offHand": -16.68,
+			"mainHand": -40.1
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -94,7 +94,7 @@
 		},
 		"12791": {
 			"name": "Barman Shanker",
-			"mainHand": -26.03
+			"mainHand": -25.8
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -306,8 +306,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -36.52,
-			"offHand": -9.72
+			"offHand": -9.72,
+			"mainHand": -36.52
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.6,
 			"offHand": -12.79,
+			"mainHand": -38.6,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.9,
