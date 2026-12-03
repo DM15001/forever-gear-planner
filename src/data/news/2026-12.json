@@ -2,6 +2,102 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-03",
+			"summary": "Blizzard has posted no new hotfix notes since 1 December. A raid preview shows how Barrow Deeps, Hyjal Summit and Onyxia's Lair will be set up. WoWSims changed the consumables of its Mage presets, reworked the Affliction Warlock rotation and gave Icy Chill a proc rate.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Raid preview: Barrow Deeps, Hyjal Summit and Onyxia's Lair",
+							"text": "Blizzard showed the first raids in a video. Barrow Deeps is a new 10-player raid with 8 bosses; its last wing stays locked until the first five bosses are down, and each of them drops a fragment for a Broach of the Wardens that can only be forged with enough reputation with The Watchers. Hyjal Summit is a new 20-player raid, and Onyxia's Lair comes back as a 40-player raid without changes. No opening date was given.",
+							"url": "https://www.wowhead.com/forever/news/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser-384036",
+							"source": "Wowhead",
+							"tags": [
+								"Dungeons",
+								"Upcoming"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Mage presets: new consumables",
+							"text": "All six Mage presets now use Wizard Oil instead of Brilliant Wizard Oil, Lobster Stew instead of Baked Salmon, Greater Mageblood Elixir instead of the plain one, and add Elixir of the Phalanx. The Frostfire preset swaps its Scroll of Imbue Precision for Greater Flame, the two Frost presets for Greater Frost.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Mage",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Warlock rotations reworked",
+							"text": "The Affliction rotation was rebuilt: its cooldowns now wait until the damage-over-time spells are on the target, and Corruption and Siphon Life are refreshed shortly before they run out instead of only after. The Demonology Shadow rotation got smaller adjustments.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Warlock",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Icy Chill enchant now has a proc rate",
+							"text": "Enchant Weapon - Icy Chill is now modelled with about one proc per minute; before, the simulator had no proc data for it.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Two weapon consumables removed",
+							"text": "Consecrated Sharpening Stone and Blessed Wizard Oil can no longer be picked in the simulator.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Priest race spells and Shadowmeld added to the spell list",
+							"text": "The simulator's data now lists the Priest race spells (Desperate Prayer, Starshards, Touch of Weakness, Devouring Plague, Shadowguard and others) and Shadowmeld, a sign that they are being modelled.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Priest",
+								"Races",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Assassination Rogue preset swaps two pieces",
+							"text": "The Mutilate preset now wears Stormshroud Armor with Darkmantle Pants instead of Darkmantle Tunic with Stormshroud Pants; the rotation is unchanged.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Rogue",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Six engine updates",
+							"text": "The simulator's engine was updated six times since yesterday's news; most of the updates changed no item data.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-02",
 			"summary": "Blizzard posted the notes for the 1 December hotfix: every character gets more health from Stamina, enemies in level 50+ dungeons and in the open world hit harder, and there are fixes for seven classes, several items and dungeon bosses. WoWSims fine-tuned a handful of weapon procs and two caster presets.",
 			"sections": [
