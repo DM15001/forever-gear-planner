@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T14:49:38.916Z",
-	"inputs": "bb74dda4aad7d1d7",
+	"generatedAt": "2026-12-03T17:26:25.649Z",
+	"inputs": "7cf98dee2f6ff98f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -17.04,
-			"mainHand": -42.19
+			"mainHand": -42.19,
+			"offHand": -17.04
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -363,8 +363,8 @@
 			"offHand": -4.06,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 0.03,
-					"mainHand": -18.07
+					"mainHand": -18.07,
+					"offHand": 0.03
 				}
 			}
 		},

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T16:31:52.872Z",
-	"inputs": "d24c099ac20bcbc5",
+	"generatedAt": "2026-12-03T18:47:15.480Z",
+	"inputs": "8d0b6506b77de3fe",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -121.68,
-			"offHand": -23.98
+			"offHand": -23.98,
+			"mainHand": -121.68
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -2.37,
-			"mainHand": -58.63
+			"mainHand": -58.63,
+			"offHand": -2.37
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,13 +322,13 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -67.4,
-			"offHand": -15.67
+			"offHand": -15.67,
+			"mainHand": -67.4
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -57.91,
-			"offHand": -23.07
+			"offHand": -23.07,
+			"mainHand": -57.91
 		},
 		"12781": {
 			"name": "Serenity",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"mainHand": -46.25,
 			"offHand": -11.03,
+			"mainHand": -46.25,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -31.91,
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -14.41,
-			"mainHand": -105.51
+			"mainHand": -105.51,
+			"offHand": -14.41
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -24.5,
-			"mainHand": -80.95
+			"mainHand": -80.95,
+			"offHand": -24.5
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -26.61,
 			"mainHand": -109.52,
+			"offHand": -26.61,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -105.32,
@@ -624,8 +624,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -28.74,
-			"mainHand": -82
+			"mainHand": -82,
+			"offHand": -28.74
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -68.12,
-			"offHand": -9.76
+			"offHand": -9.76,
+			"mainHand": -68.12
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -728,8 +728,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"offHand": -15.47,
-			"mainHand": -70.7
+			"mainHand": -70.7,
+			"offHand": -15.47
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -16.02,
-			"mainHand": -85.45
+			"mainHand": -85.45,
+			"offHand": -16.02
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -847,8 +847,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -110.09,
-			"offHand": -26.92
+			"offHand": -26.92,
+			"mainHand": -110.09
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1014,8 +1014,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1032,8 +1032,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": 4.2,
-			"mainHand": 9.68
+			"mainHand": 9.68,
+			"offHand": 4.2
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1095,8 +1095,8 @@
 			"mainHand": -48.88,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -21.95,
-					"mainHand": -35.89
+					"mainHand": -35.89,
+					"offHand": -21.95
 				}
 			}
 		},
@@ -1150,8 +1150,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -65.38,
 			"offHand": -27.25,
+			"mainHand": -65.38,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -19.99,
@@ -1227,8 +1227,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -53.78,
-			"offHand": -15.55
+			"offHand": -15.55,
+			"mainHand": -53.78
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",

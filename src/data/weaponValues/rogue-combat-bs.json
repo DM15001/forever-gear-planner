@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T14:55:36.614Z",
-	"inputs": "9f7e84b3f2fee7ad",
+	"generatedAt": "2026-12-03T17:30:02.347Z",
+	"inputs": "fb3c19363a078638",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -13.59,
 			"mainHand": -39.76,
+			"offHand": -13.59,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -9.28,
-					"mainHand": -35.49
+					"mainHand": -35.49,
+					"offHand": -9.28
 				}
 			}
 		},
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.29,
-			"mainHand": -25.31
+			"mainHand": -25.31,
+			"offHand": -3.29
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -14.13,
-			"offHand": -12.04
+			"offHand": -12.04,
+			"mainHand": -14.13
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -37.15,
-			"offHand": -16.7
+			"offHand": -16.7,
+			"mainHand": -37.15
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.13,
-			"offHand": -15.23
+			"offHand": -15.23,
+			"mainHand": -29.13
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.06,
-			"offHand": -21.85
+			"offHand": -21.85,
+			"mainHand": -46.06
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -688,8 +688,8 @@
 			"offHand": -18.22,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -12.18,
-					"mainHand": -28.07
+					"mainHand": -28.07,
+					"offHand": -12.18
 				}
 			}
 		},

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T16:32:00.118Z",
-	"inputs": "885624d2e04113b9",
+	"generatedAt": "2026-12-03T18:23:43.976Z",
+	"inputs": "9a055dd9ff20bde0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"offHand": -8.68,
-			"mainHand": -56.24
+			"mainHand": -56.24,
+			"offHand": -8.68
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -294,8 +294,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -27.54,
-			"offHand": -16.47
+			"offHand": -16.47,
+			"mainHand": -27.54
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -57.87,
-			"offHand": -19.98
+			"offHand": -19.98,
+			"mainHand": -57.87
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -429,8 +429,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"mainHand": -33.68,
 			"offHand": -14.24,
+			"mainHand": -33.68,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -21.25,
@@ -551,8 +551,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"mainHand": -70.5,
-			"offHand": -30.74
+			"offHand": -30.74,
+			"mainHand": -70.5
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -561,8 +561,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"mainHand": -57.88,
-			"offHand": -31.35
+			"offHand": -31.35,
+			"mainHand": -57.88
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -571,8 +571,8 @@
 		},
 		"15240": {
 			"name": "Demon's Claw",
-			"mainHand": -48.95,
-			"offHand": -28.92
+			"offHand": -28.92,
+			"mainHand": -48.95
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"mainHand": -53.31,
 			"offHand": -22.12,
+			"mainHand": -53.31,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -48.88,
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -61.46,
-			"offHand": -27.56
+			"offHand": -27.56,
+			"mainHand": -61.46
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -632,8 +632,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -48.67,
-			"offHand": -11.54
+			"offHand": -11.54,
+			"mainHand": -48.67
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -46.33,
-			"offHand": -28.21
+			"offHand": -28.21,
+			"mainHand": -46.33
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -755,8 +755,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"mainHand": -38.1,
 			"offHand": -21.2,
+			"mainHand": -38.1,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -29.22,
@@ -790,8 +790,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -10.51,
 			"mainHand": -49.01,
+			"offHand": -10.51,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -46.37,
@@ -822,8 +822,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -24.74,
-			"offHand": -24.36
+			"offHand": -24.36,
+			"mainHand": -24.74
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -842,13 +842,13 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -15.09,
-			"mainHand": -40.01
+			"mainHand": -40.01,
+			"offHand": -15.09
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -9.95,
-			"mainHand": -23.22
+			"mainHand": -23.22,
+			"offHand": -9.95
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -857,8 +857,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -25.7,
-			"mainHand": -28.16
+			"mainHand": -28.16,
+			"offHand": -25.7
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -867,8 +867,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -25.7,
-			"mainHand": -28.16
+			"mainHand": -28.16,
+			"offHand": -25.7
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -930,8 +930,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -15.84,
-			"mainHand": -31.2
+			"mainHand": -31.2,
+			"offHand": -15.84
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -1051,8 +1051,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -12.2,
-			"mainHand": 1.14
+			"mainHand": 1.14,
+			"offHand": -12.2
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -43.63,
 			"offHand": -30.61,
+			"mainHand": -43.63,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -31.85,
@@ -1098,8 +1098,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -18.35,
 			"mainHand": -38.03,
+			"offHand": -18.35,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -28.77,
@@ -1114,8 +1114,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -29.28,
-			"mainHand": -44.19
+			"mainHand": -44.19,
+			"offHand": -29.28
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1228,8 +1228,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -19.02,
-			"mainHand": -33.51
+			"mainHand": -33.51,
+			"offHand": -19.02
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1238,13 +1238,13 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"offHand": -28.99,
-			"mainHand": -78.45
+			"mainHand": -78.45,
+			"offHand": -28.99
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -11.49,
-			"mainHand": -34.25
+			"mainHand": -34.25,
+			"offHand": -11.49
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",
@@ -1271,8 +1271,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -25.43,
-			"mainHand": -43.02
+			"mainHand": -43.02,
+			"offHand": -25.43
 		},
 		"284230": {
 			"name": "Rage Paw",
