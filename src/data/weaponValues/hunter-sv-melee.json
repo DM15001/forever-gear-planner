@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T08:25:24.351Z",
-	"inputs": "02de8af0bdcebfc5",
+	"generatedAt": "2026-12-03T12:37:23.445Z",
+	"inputs": "c572d141844a5f4c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.67,
-			"offHand": -13.64
+			"offHand": -13.64,
+			"mainHand": -82.67
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -60.04,
-			"offHand": -23.14
+			"offHand": -23.14,
+			"mainHand": -60.04
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -14.49,
-					"mainHand": -74.82
+					"mainHand": -74.82,
+					"offHand": -14.49
 				}
 			}
 		},
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -44.98,
-			"offHand": -48.95
+			"offHand": -48.95,
+			"mainHand": -44.98
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -279,8 +279,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -27.28,
-			"mainHand": -51.59
+			"mainHand": -51.59,
+			"offHand": -27.28
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -37.34,
-			"mainHand": -45.77
+			"mainHand": -45.77,
+			"offHand": -37.34
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -52.14,
-			"mainHand": -16.51
+			"mainHand": -16.51,
+			"offHand": -52.14
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -45.91,
-			"mainHand": -54.52
+			"mainHand": -54.52,
+			"offHand": -45.91
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -50.73,
-			"mainHand": -55.85
+			"mainHand": -55.85,
+			"offHand": -50.73
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -36.37,
 			"mainHand": -44.97,
+			"offHand": -36.37,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -38.59,
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.65,
-					"offHand": -18.66
+					"offHand": -18.66,
+					"mainHand": -39.65
 				}
 			}
 		},
@@ -765,12 +765,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -26.85,
 			"mainHand": -59.78,
+			"offHand": -26.85,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -22.03,
-					"mainHand": -55.24
+					"mainHand": -55.24,
+					"offHand": -22.03
 				}
 			}
 		},
@@ -804,13 +804,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -20.21,
-			"mainHand": -57.2
+			"mainHand": -57.2,
+			"offHand": -20.21
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -25.16,
-			"mainHand": -72.27
+			"mainHand": -72.27,
+			"offHand": -25.16
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -927,8 +927,8 @@
 		},
 		"260213": {
 			"name": "Great Bear Claw",
-			"mainHand": -41.84,
-			"offHand": -53.22
+			"offHand": -53.22,
+			"mainHand": -41.84
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -43.91,
-			"mainHand": 15.83
+			"mainHand": 15.83,
+			"offHand": -43.91
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -23.91,
-			"mainHand": -32.75
+			"mainHand": -32.75,
+			"offHand": -23.91
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1035,8 +1035,8 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -19.48,
-			"offHand": -14.13
+			"offHand": -14.13,
+			"mainHand": -19.48
 		},
 		"274265": {
 			"name": "Brush Cutter",
@@ -1051,8 +1051,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -73.84,
 			"offHand": -31.56,
+			"mainHand": -73.84,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -27.73,
@@ -1067,8 +1067,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -35.3,
-			"offHand": -60.47
+			"offHand": -60.47,
+			"mainHand": -35.3
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1225,8 +1225,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -65.49,
-			"mainHand": -92.82
+			"mainHand": -92.82,
+			"offHand": -65.49
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

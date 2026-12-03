@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-02T23:15:38.423Z",
-	"inputs": "145f802c0456c316",
+	"generatedAt": "2026-12-03T11:51:09.115Z",
+	"inputs": "8d7746518f202fc2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -24.08,
-			"offHand": -5.29
+			"offHand": -5.29,
+			"mainHand": -24.08
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -35.31,
 			"offHand": -12.41,
+			"mainHand": -35.31,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -31.28,
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -42.19,
-			"offHand": -17.04
+			"offHand": -17.04,
+			"mainHand": -42.19
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -155,8 +155,8 @@
 			"offHand": -13.45,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -33.07,
-					"offHand": -9.38
+					"offHand": -9.38,
+					"mainHand": -33.07
 				}
 			}
 		},
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -22.88,
-			"offHand": -5.48
+			"offHand": -5.48,
+			"mainHand": -22.88
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -47.77,
-			"offHand": -18.79
+			"offHand": -18.79,
+			"mainHand": -47.77
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -363,8 +363,8 @@
 			"offHand": -4.06,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 0.03,
-					"mainHand": -18.07
+					"mainHand": -18.07,
+					"offHand": 0.03
 				}
 			}
 		},
