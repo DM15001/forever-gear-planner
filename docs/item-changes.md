@@ -2,6 +2,14 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-03: WoWSims 13263d284a
+
+2 other changes
+
+**Other changes (2)**
+- Chains of the Lich (23125, rare 60, neck): unreleased - → true
+- Scorn's Icy Choker (23169, rare 35, neck): unreleased - → true
+
 ## 2026-12-02: WoWSims 79ece1ad1b
 
 4 other changes
