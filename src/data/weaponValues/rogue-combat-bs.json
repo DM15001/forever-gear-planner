@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T12:30:06.923Z",
-	"inputs": "05155926ad639148",
+	"generatedAt": "2026-12-03T14:55:36.614Z",
+	"inputs": "9f7e84b3f2fee7ad",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.76,
 			"offHand": -13.59,
+			"mainHand": -39.76,
 			"inFight": {
 				"mobType:Demon": {
 					"offHand": -9.28,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -36.31,
-			"offHand": -20.55
+			"offHand": -20.55,
+			"mainHand": -36.31
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -470,12 +470,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -10.37,
 			"mainHand": -18.64,
+			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.33,
-					"mainHand": -12.61
+					"mainHand": -12.61,
+					"offHand": -4.33
 				}
 			}
 		},
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -8.93,
-			"mainHand": -13
+			"mainHand": -13,
+			"offHand": -8.93
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -12.04,
-			"mainHand": -14.13
+			"mainHand": -14.13,
+			"offHand": -12.04
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -16.7,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -16.7
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -21.85,
-			"mainHand": -46.06
+			"mainHand": -46.06,
+			"offHand": -21.85
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -654,8 +654,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -2.28,
-			"mainHand": 12.8
+			"mainHand": 12.8,
+			"offHand": -2.28
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",

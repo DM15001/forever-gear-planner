@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T11:51:09.115Z",
-	"inputs": "8d7746518f202fc2",
+	"generatedAt": "2026-12-03T14:49:38.916Z",
+	"inputs": "bb74dda4aad7d1d7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -5.29,
-			"mainHand": -24.08
+			"mainHand": -24.08,
+			"offHand": -5.29
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -12.41,
 			"mainHand": -35.31,
+			"offHand": -12.41,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -31.28,
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -16.98,
-			"mainHand": -41.18
+			"mainHand": -41.18,
+			"offHand": -16.98
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -155,8 +155,8 @@
 			"offHand": -13.45,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -9.38,
-					"mainHand": -33.07
+					"mainHand": -33.07,
+					"offHand": -9.38
 				}
 			}
 		},
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -5.48,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -5.48
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -18.79,
-			"mainHand": -47.77
+			"mainHand": -47.77,
+			"offHand": -18.79
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -277,8 +277,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": 3.36,
-			"mainHand": -4.81
+			"mainHand": -4.81,
+			"offHand": 3.36
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -363,8 +363,8 @@
 			"offHand": -4.06,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -18.07,
-					"offHand": 0.03
+					"offHand": 0.03,
+					"mainHand": -18.07
 				}
 			}
 		},
