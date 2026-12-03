@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T18:47:15.480Z",
-	"inputs": "8d0b6506b77de3fe",
+	"generatedAt": "2026-12-03T22:26:00.445Z",
+	"inputs": "9d3984bed4ad46da",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -102.8,
-			"offHand": -18.92
+			"offHand": -18.92,
+			"mainHand": -102.8
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -32.61,
-			"mainHand": -118.32
+			"mainHand": -118.32,
+			"offHand": -32.61
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -23.98,
-			"mainHand": -121.68
+			"mainHand": -121.68,
+			"offHand": -23.98
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -58.63,
-			"offHand": -2.37
+			"offHand": -2.37,
+			"mainHand": -58.63
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"offHand": -18.79,
-			"mainHand": -43.17
+			"mainHand": -43.17,
+			"offHand": -18.79
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -552,8 +552,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"offHand": -32.34,
-			"mainHand": -88.52
+			"mainHand": -88.52,
+			"offHand": -32.34
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -80.95,
-			"offHand": -24.5
+			"offHand": -24.5,
+			"mainHand": -80.95
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -592,8 +592,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"offHand": -25.48,
-			"mainHand": -57.48
+			"mainHand": -57.48,
+			"offHand": -25.48
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -109.52,
 			"offHand": -26.61,
+			"mainHand": -109.52,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -105.32,
@@ -624,8 +624,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -82,
-			"offHand": -28.74
+			"offHand": -28.74,
+			"mainHand": -82
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"offHand": -9.76,
-			"mainHand": -68.12
+			"mainHand": -68.12,
+			"offHand": -9.76
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -779,8 +779,8 @@
 			"offHand": -17.71,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -14.32,
-					"mainHand": -63.22
+					"mainHand": -63.22,
+					"offHand": -14.32
 				}
 			}
 		},
@@ -799,8 +799,8 @@
 			"offHand": -13.36,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -70.81,
-					"offHand": -10.61
+					"offHand": -10.61,
+					"mainHand": -70.81
 				}
 			}
 		},
@@ -867,8 +867,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -47.48,
-			"offHand": -22.25
+			"offHand": -22.25,
+			"mainHand": -47.48
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1032,8 +1032,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1055,8 +1055,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1073,8 +1073,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 9.68,
-			"offHand": 4.2
+			"offHand": 4.2,
+			"mainHand": 9.68
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1095,15 +1095,15 @@
 			"mainHand": -48.88,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -35.89,
-					"offHand": -21.95
+					"offHand": -21.95,
+					"mainHand": -35.89
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -28.49,
 			"mainHand": -109.09,
+			"offHand": -28.49,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -23.52,
@@ -1150,8 +1150,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -27.25,
 			"mainHand": -65.38,
+			"offHand": -27.25,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -19.99,
@@ -1232,8 +1232,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -39.45,
-			"offHand": -12.34
+			"offHand": -12.34,
+			"mainHand": -39.45
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1289,8 +1289,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -96.35,
 			"offHand": -15.1,
+			"mainHand": -96.35,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -10.58,

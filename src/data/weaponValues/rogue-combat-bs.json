@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T17:30:02.347Z",
-	"inputs": "fb3c19363a078638",
+	"generatedAt": "2026-12-03T21:19:13.029Z",
+	"inputs": "d6ac4d7d68bf411f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -8.67,
-			"mainHand": -17.54
+			"mainHand": -17.54,
+			"offHand": -8.67
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -50.22,
-			"offHand": -22.08
+			"offHand": -22.08,
+			"mainHand": -50.22
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.76,
 			"offHand": -13.59,
+			"mainHand": -39.76,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.49,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -20.55,
-			"mainHand": -36.31
+			"mainHand": -36.31,
+			"offHand": -20.55
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -24.53,
-			"mainHand": -58.2
+			"mainHand": -58.2,
+			"offHand": -24.53
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -474,8 +474,8 @@
 			"offHand": -10.37,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.61,
-					"offHand": -4.33
+					"offHand": -4.33,
+					"mainHand": -12.61
 				}
 			}
 		},
@@ -569,8 +569,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -15.23,
-			"mainHand": -29.13
+			"mainHand": -29.13,
+			"offHand": -15.23
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -695,8 +695,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -15.06,
-			"mainHand": -36
+			"mainHand": -36,
+			"offHand": -15.06
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -832,8 +832,8 @@
 			"offHand": -4.84,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -0.51,
-					"mainHand": -17.15
+					"mainHand": -17.15,
+					"offHand": -0.51
 				}
 			}
 		},
