@@ -5,15 +5,15 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (42)
+## In a build's top 10 for a slot (41)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
 - [Staff of Sorrow](https://www.wowhead.com/forever/item=280082) (280082, rare 57, weapon): no source; 15 builds, best #3 (Elemental Shaman, Warlock: SM/Ruin, Warlock: Destro, Warlock: Aff (Wrack), …)
 - [Furbolg Rib Protector](https://www.wowhead.com/forever/item=280084) (280084, rare 57, chest): no source; 10 builds, best #2 (Enhancement Shaman, Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS), Hunter: Marksmanship, …)
 - [Truesight Rifle](https://www.wowhead.com/forever/item=280083) (280083, rare 57, ranged): no source; 9 builds, best #1 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS), Rogue: Combat SS, Rogue: Combat BS, …)
+- [Shadowblade](https://www.wowhead.com/forever/item=2163) (2163, epic 53, weapon): no source; 7 builds, best #1 (Rogue: Combat BS, Rogue: Combat Venom, Rogue: Asn Muti, Rogue: Subtlety Hemo, …)
 - [Escape Plan](https://www.wowhead.com/forever/item=287026) (287026, rare 54, ranged): no source; 7 builds, best #3 (Rogue: Combat SS, Rogue: Combat BS, Rogue: Combat Venom, Rogue: Asn Muti, …)
-- [Shadowblade](https://www.wowhead.com/forever/item=2163) (2163, epic 53, weapon): no source; 6 builds, best #1 (Rogue: Combat BS, Rogue: Asn Muti, Rogue: Subtlety Hemo, Hunter: Marksmanship, …)
 - [Flurry Axe](https://www.wowhead.com/forever/item=871) (871, epic 47, weapon): no source; 6 builds, best #1 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Hemo, …)
 - [Sword of Zeal](https://www.wowhead.com/forever/item=6622) (6622, rare 63, weapon): no source; 6 builds, best #2 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Hemo, …)
 - [Alcor's Sunrazor](https://www.wowhead.com/forever/item=14555) (14555, epic 63, weapon): no source; 6 builds, best #2 (Rogue: Combat SS, Rogue: Combat BS, Rogue: Combat Venom, Rogue: Asn Muti, …)
@@ -48,11 +48,10 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Scarlet Kris](https://www.wowhead.com/forever/item=5267) (5267, rare 63, weapon): no source; 1 build, best #10 (Rogue: Asn Muti)
 - [Blade of Senseless Slaughter](https://www.wowhead.com/forever/item=284101) (284101, rare 62, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 1 build, best #10 (Mage: Arcane)
-- [Hanzo Sword](https://www.wowhead.com/forever/item=8190) (8190, rare 55, weapon): no source; 1 build, best #10 (Rogue: Combat SS)
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 - [Bow of Searing Arrows](https://www.wowhead.com/forever/item=2825) (2825, epic 42, ranged): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 
-## Other rare and epic items (264)
+## Other rare and epic items (265)
 
 - [Blade of Hanna](https://www.wowhead.com/forever/item=2801) (2801, epic 64, weapon): no source
 - [Ecks'av's Tribal Guardian](https://www.wowhead.com/forever/item=211940) (211940, rare 64, weapon): no source
@@ -101,6 +100,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Lord Alexander's Battle Axe](https://www.wowhead.com/forever/item=13003) (13003, rare 56, weapon): no source
 - [Windrunner Legguards](https://www.wowhead.com/forever/item=13130) (13130, rare 56, legs): no source
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source
+- [Hanzo Sword](https://www.wowhead.com/forever/item=8190) (8190, rare 55, weapon): no source
 - [Julie's Dagger](https://www.wowhead.com/forever/item=6660) (6660, rare 55, weapon): no source
 - [Stockade Pauldrons](https://www.wowhead.com/forever/item=14552) (14552, epic 55, shoulder): no source
 - [Sul'thraze the Lasher](https://www.wowhead.com/forever/item=9372) (9372, epic 55, weapon): no source
