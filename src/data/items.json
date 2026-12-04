@@ -156420,6 +156420,27 @@
 		]
 	},
 	{
+		"id": 210781,
+		"name": "Phoenix Bindings",
+		"icon": "inv_bracer_25a",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "rare",
+		"ilvl": 30,
+		"reqLvl": 25,
+		"stats": {
+			"fireDamage": 13,
+			"armor": 21
+		},
+		"sources": [
+			{
+				"kind": "crafted",
+				"profession": "Tailoring",
+				"spellId": 428424
+			}
+		]
+	},
+	{
 		"id": 211940,
 		"name": "Ecks'av's Tribal Guardian",
 		"icon": "inv_weapon_halberd_04",
@@ -156531,6 +156552,33 @@
 				"kind": "quest",
 				"questId": 80455,
 				"name": "Biding Our Time"
+			}
+		]
+	},
+	{
+		"id": 219345,
+		"name": "Infernal Lasso",
+		"icon": "spell_nature_slow",
+		"slot": "trinket",
+		"quality": "rare",
+		"ilvl": 50,
+		"reqLvl": 50,
+		"stats": {
+			"healingPower": 8,
+			"spellDamage": 8
+		},
+		"effects": [
+			{
+				"name": "Infernal Lasso (443265)",
+				"kind": "onUse",
+				"durationMs": 12000
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 81919,
+				"name": "Brought to Heel"
 			}
 		]
 	},

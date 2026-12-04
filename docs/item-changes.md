@@ -2,6 +2,14 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-04: WoWSims 13d3ef6925
+
+2 new items
+
+**New items (2)**
+- Phoenix Bindings (210781, rare 30, wrist): crafted (Tailoring)
+- Infernal Lasso (219345, rare 50, trinket): quest "Brought to Heel"
+
 ## 2026-12-03: WoWSims 13263d284a
 
 2 other changes
