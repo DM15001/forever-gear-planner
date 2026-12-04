@@ -2,6 +2,129 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-04",
+			"summary": "Blizzard posted a small hotfix dated 3 December with fixes for Retribution Paladins, Rogues and Demonology Warlocks, Dire Maul Tribute buffs and Stratholme. WoWSims added Dark Rune, relabelled nine Tier 1 set bonuses and gave the Elemental Shaman preset an extra elixir.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Dire Maul Tribute buffs no longer survive death",
+							"text": "The buffs from a Dire Maul Tribute run were staying on characters after they died. They are now lost on death as intended, so plan world-buffed runs accordingly.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons",
+								"World"
+							]
+						},
+						{
+							"title": "Retribution Paladin fixes",
+							"text": "Eye for an Eye now hits the enemy that struck the Paladin instead of the current target, and no longer goes off when a heal-over-time effect crits on the Paladin. Sanctified Judgements gave back too much mana when combined with Benediction; that is corrected, so expect slightly less mana return with both talents.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Paladin"
+							]
+						},
+						{
+							"title": "Rogue fixes",
+							"text": "Relentless Strikes was always working as if it had all five talent points; it now follows the points actually spent, which matters for Assassination builds that take fewer than five. Preparation now properly resets the cooldown of Shank for Subtlety.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Rogue"
+							]
+						},
+						{
+							"title": "Warlock: Demonic Aegis keeps the armor buff",
+							"text": "With Demonic Aegis talented, Demon Skin and Demon Armor dropped off whenever the Warlock entered or left an instance. They now stay up.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Warlock"
+							]
+						},
+						{
+							"title": "Stratholme: outer gate opens after Baron Rivendare",
+							"text": "The outer portcullis now opens when Baron Rivendare dies or resets, so groups are no longer stuck behind it.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Discombobulator Ray dismounts again",
+							"text": "The Engineering gadget was not knocking its targets off their mounts; it does now.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Professions",
+								"PvP"
+							]
+						},
+						{
+							"title": "Quest and world fixes",
+							"text": "A Crumpled-Up Note no longer drops for Horde players in Blackrock Depths. In the Stranglethorn Fishing Extravaganza, Tastyfish schools keep appearing until the event ends, even after the winners are announced. Stormwind also got a crier who announces the death of Rend Blackhand.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests",
+								"World"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Dark Rune added",
+							"text": "Dark Rune can now be picked as a consumable in the simulator, so mana users can include its mana gain in their runs.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Tier 1 set bonuses relabelled",
+							"text": "Nine Tier 1 set bonuses carry new names in the simulator's data, which points to redesigned bonuses: Guardian Druid 3-piece (now Challenging Roar) and 5-piece (Barkskin), Restoration Druid 3-piece (Rebirth), Hunter 3-piece (all traps), Mage 5-piece (Arcane Power, Combustion, Fingers of Frost), Elemental Shaman 5-piece (Lightning Mastery), Arms/Fury Warrior 5-piece (Bloodrage), and Protection Warrior 3-piece (Challenging Shout) and 5-piece (Last Stand). The sets come from raids that are not open yet.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Upcoming",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Elemental Shaman preset adds Elixir of Fire Power",
+							"text": "The Elemental Shaman preset now also uses an Elixir of Fire Power next to its other elixirs.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Nine engine updates",
+							"text": "The simulator's engine was updated nine times since yesterday's news; none of them changed item data.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-03",
 			"summary": "Blizzard has posted no new hotfix notes since 1 December. A raid preview shows how Barrow Deeps, Hyjal Summit and Onyxia's Lair will be set up. WoWSims changed the consumables of its Mage presets, reworked the Affliction Warlock rotation and gave Icy Chill a proc rate.",
 			"sections": [
