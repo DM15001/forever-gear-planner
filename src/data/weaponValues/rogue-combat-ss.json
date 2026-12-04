@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-04T00:08:51.237Z",
-	"inputs": "ebd2e99319adad79",
+	"generatedAt": "2026-12-04T06:57:40.327Z",
+	"inputs": "41f82ef683d56966",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -22.06,
-			"mainHand": -109.53
+			"mainHand": -109.53,
+			"offHand": -22.06
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,12 +264,12 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -25.21,
 			"mainHand": -52.01,
+			"offHand": -25.21,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -21.42,
-					"mainHand": -48.21
+					"mainHand": -48.21,
+					"offHand": -21.42
 				}
 			}
 		},
@@ -410,13 +410,13 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -65.32,
-			"offHand": -32.15
+			"offHand": -32.15,
+			"mainHand": -65.32
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -29,
-			"mainHand": -65.88
+			"mainHand": -65.88,
+			"offHand": -29
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -592,8 +592,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"mainHand": -51.41,
-			"offHand": -32.62
+			"offHand": -32.62,
+			"mainHand": -51.41
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -827,8 +827,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -22.27,
-			"mainHand": -15.89
+			"mainHand": -15.89,
+			"offHand": -22.27
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -847,13 +847,13 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -25.23,
-			"mainHand": -105.11
+			"mainHand": -105.11,
+			"offHand": -25.23
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -87.67,
-			"offHand": -17.8
+			"offHand": -17.8,
+			"mainHand": -87.67
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -867,8 +867,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -41.17,
-			"offHand": -30.84
+			"offHand": -30.84,
+			"mainHand": -41.17
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1050,8 +1050,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": -8.96,
-			"mainHand": 18.53
+			"mainHand": 18.53,
+			"offHand": -8.96
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1118,8 +1118,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -30.09,
-			"mainHand": -40.12
+			"mainHand": -40.12,
+			"offHand": -30.09
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1293,8 +1293,8 @@
 			"offHand": -16.15,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -85.86,
-					"offHand": -11.45
+					"offHand": -11.45,
+					"mainHand": -85.86
 				}
 			}
 		},

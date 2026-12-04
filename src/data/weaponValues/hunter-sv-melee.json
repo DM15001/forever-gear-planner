@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T23:22:48.566Z",
-	"inputs": "5200864865e76413",
+	"generatedAt": "2026-12-04T06:39:56.905Z",
+	"inputs": "3cdf5137a2c1276a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -59.26,
-			"offHand": -25.27
+			"offHand": -25.27,
+			"mainHand": -59.26
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -77.6,
-			"offHand": -14.17
+			"offHand": -14.17,
+			"mainHand": -77.6
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -52.14,
-			"mainHand": -16.51
+			"mainHand": -16.51,
+			"offHand": -52.14
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -56.96,
-			"mainHand": -53.64
+			"mainHand": -53.64,
+			"offHand": -56.96
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -50.73,
-			"mainHand": -55.85
+			"mainHand": -55.85,
+			"offHand": -50.73
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -814,8 +814,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -20.21,
-			"mainHand": -57.2
+			"mainHand": -57.2,
+			"offHand": -20.21
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -927,8 +927,8 @@
 		},
 		"260213": {
 			"name": "Great Bear Claw",
-			"offHand": -53.22,
-			"mainHand": -41.84
+			"mainHand": -41.84,
+			"offHand": -53.22
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -23.91,
-			"mainHand": -32.75
+			"mainHand": -32.75,
+			"offHand": -23.91
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1035,17 +1035,17 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -19.48,
-			"offHand": -14.13
+			"offHand": -14.13,
+			"mainHand": -19.48
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -62.91,
 			"mainHand": -34.25,
+			"offHand": -62.91,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -58.83,
-					"mainHand": -22.02
+					"mainHand": -22.02,
+					"offHand": -58.83
 				}
 			}
 		},
@@ -1062,8 +1062,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -24.14,
-			"mainHand": -71.3
+			"mainHand": -71.3,
+			"offHand": -24.14
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -57.9,
 			"mainHand": -45.2,
+			"offHand": -57.9,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,
@@ -1131,13 +1131,13 @@
 		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"offHand": -44.25,
-			"mainHand": -10.39
+			"mainHand": -10.39,
+			"offHand": -44.25
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -72.08,
-			"offHand": -27.4
+			"offHand": -27.4,
+			"mainHand": -72.08
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
