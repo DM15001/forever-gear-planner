@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-04T10:17:37.534Z",
-	"inputs": "58d4574a30ae6ade",
+	"generatedAt": "2026-12-04T13:05:36.408Z",
+	"inputs": "12aadfd24d288e70",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -20.03,
-			"mainHand": -94.43
+			"mainHand": -94.43,
+			"offHand": -20.03
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -118.06,
-			"offHand": -30.93
+			"offHand": -30.93,
+			"mainHand": -118.06
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -123,8 +123,8 @@
 			"offHand": -25.76,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -104.05,
-					"offHand": -21.08
+					"offHand": -21.08,
+					"mainHand": -104.05
 				}
 			}
 		},
@@ -268,8 +268,8 @@
 			"mainHand": -52.01,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -48.21,
-					"offHand": -21.42
+					"offHand": -21.42,
+					"mainHand": -48.21
 				}
 			}
 		},
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -8.29,
-			"mainHand": -62.71
+			"mainHand": -62.71,
+			"offHand": -8.29
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -20.3,
-			"mainHand": -61.03
+			"mainHand": -61.03,
+			"offHand": -20.3
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -415,8 +415,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -65.88,
-			"offHand": -29
+			"offHand": -29,
+			"mainHand": -65.88
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"mainHand": -36.14,
 			"offHand": -13.3,
+			"mainHand": -36.14,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -20.89,
@@ -562,8 +562,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"offHand": -29.68,
-			"mainHand": -64.5
+			"mainHand": -64.5,
+			"offHand": -29.68
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -790,13 +790,13 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -37.2,
-			"mainHand": -40.63
+			"mainHand": -40.63,
+			"offHand": -37.2
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -64.3,
 			"offHand": -6.57,
+			"mainHand": -64.3,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -61.53,
@@ -810,8 +810,8 @@
 			"mainHand": -84.8,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -78.81,
-					"offHand": -13.59
+					"offHand": -13.59,
+					"mainHand": -78.81
 				}
 			}
 		},
@@ -827,13 +827,13 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -15.89,
-			"offHand": -22.27
+			"offHand": -22.27,
+			"mainHand": -15.89
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"offHand": -33.85,
-			"mainHand": -21.92
+			"mainHand": -21.92,
+			"offHand": -33.85
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -911,8 +911,8 @@
 			"offHand": -24.94,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -68.38,
-					"offHand": -23.07
+					"offHand": -23.07,
+					"mainHand": -68.38
 				}
 			}
 		},
@@ -1019,8 +1019,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -52.99,
-			"offHand": -9.5
+			"offHand": -9.5,
+			"mainHand": -52.99
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1060,8 +1060,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -52.99,
-			"offHand": -9.5
+			"offHand": -9.5,
+			"mainHand": -52.99
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1113,13 +1113,13 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -103.95,
-			"offHand": -23.45
+			"offHand": -23.45,
+			"mainHand": -103.95
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -30.09,
-			"mainHand": -40.12
+			"mainHand": -40.12,
+			"offHand": -30.09
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1165,8 +1165,8 @@
 			"offHand": -34.44,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -29.8,
-					"mainHand": -45.74
+					"mainHand": -45.74,
+					"offHand": -29.8
 				}
 			}
 		},
@@ -1212,13 +1212,13 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -31.37,
-			"offHand": -22.41
+			"offHand": -22.41,
+			"mainHand": -31.37
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
-			"offHand": -6.81,
-			"mainHand": -56.21
+			"mainHand": -56.21,
+			"offHand": -6.81
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",

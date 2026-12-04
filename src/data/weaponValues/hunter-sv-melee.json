@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-04T09:19:49.465Z",
-	"inputs": "4d92500ae4682133",
+	"generatedAt": "2026-12-04T11:53:35.972Z",
+	"inputs": "8442b55efb1d429d",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -60.04,
-			"offHand": -23.14
+			"offHand": -23.14,
+			"mainHand": -60.04
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -78.63,
-			"offHand": -27.69
+			"offHand": -27.69,
+			"mainHand": -78.63
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -279,8 +279,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -27.28,
-			"mainHand": -51.59
+			"mainHand": -51.59,
+			"offHand": -27.28
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -418,8 +418,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"mainHand": -63.02,
-			"offHand": -17.52
+			"offHand": -17.52,
+			"mainHand": -63.02
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -452,8 +452,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -63.33,
-			"offHand": -29.16
+			"offHand": -29.16,
+			"mainHand": -63.33
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -698,8 +698,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -34.73,
-			"mainHand": -58.02
+			"mainHand": -58.02,
+			"offHand": -34.73
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -765,8 +765,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -59.78,
 			"offHand": -26.85,
+			"mainHand": -59.78,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -55.24,
@@ -829,8 +829,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -61.07,
-			"mainHand": -34.99
+			"mainHand": -34.99,
+			"offHand": -61.07
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -43.91,
-			"mainHand": 15.83
+			"mainHand": 15.83,
+			"offHand": -43.91
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1035,8 +1035,8 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -19.48,
-			"offHand": -14.13
+			"offHand": -14.13,
+			"mainHand": -19.48
 		},
 		"274265": {
 			"name": "Brush Cutter",
@@ -1051,8 +1051,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -73.84,
 			"offHand": -31.56,
+			"mainHand": -73.84,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -27.73,
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -57.9,
 			"mainHand": -45.2,
+			"offHand": -57.9,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,
@@ -1131,8 +1131,8 @@
 		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"offHand": -44.25,
-			"mainHand": -10.39
+			"mainHand": -10.39,
+			"offHand": -44.25
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
