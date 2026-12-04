@@ -90,6 +90,7 @@
       ],
       "priorityList": [
         {"action":{"condition":{"cmp":{"op":"OpLt","lhs":{"currentManaPercent":{}},"rhs":{"const":{"val":"80%"}}}},"castSpell":{"spellId":{"otherId":"OtherActionResourcePotion"}}}},
+        {"action":{"condition":{"and":{"vals":[{"selectedConjured":{"conjuredId":{"itemId":20520}}},{"cmp":{"op":"OpLt","lhs":{"currentManaPercent":{}},"rhs":{"const":{"val":"70%"}}}}]}},"castSpell":{"spellId":{"itemId":20520}}}},
         {"action":{"condition":{"cmp":{"op":"OpLt","lhs":{"currentManaPercent":{}},"rhs":{"const":{"val":"70%"}}}},"castSpell":{"spellId":{"itemId":12662}}}},
         {"action":{"condition":{"cmp":{"op":"OpLt","lhs":{"currentManaPercent":{}},"rhs":{"const":{"val":"50%"}}}},"castSpell":{"spellId":{"spellId":1325256,"rank":4}}}},
         {"hide":true,"action":{"condition":{"not":{"val":{"auraIsActive":{"auraId":{"spellId":408510},"includeReactionTime":true}}}},"castSpell":{"spellId":{"spellId":408510}}}},
