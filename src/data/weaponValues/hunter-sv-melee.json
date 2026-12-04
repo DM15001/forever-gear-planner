@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-04T06:39:56.905Z",
-	"inputs": "3cdf5137a2c1276a",
+	"generatedAt": "2026-12-04T09:19:49.465Z",
+	"inputs": "4d92500ae4682133",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -23.14,
-			"mainHand": -60.04
+			"mainHand": -60.04,
+			"offHand": -23.14
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -74.82,
-					"offHand": -14.49
+					"offHand": -14.49,
+					"mainHand": -74.82
 				}
 			}
 		},
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -27.69,
-			"mainHand": -78.63
+			"mainHand": -78.63,
+			"offHand": -27.69
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -207,8 +207,8 @@
 			"offHand": -50.69,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -38.69,
-					"offHand": -50.69
+					"offHand": -50.69,
+					"mainHand": -38.69
 				}
 			}
 		},
@@ -279,8 +279,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -51.59,
-			"offHand": -27.28
+			"offHand": -27.28,
+			"mainHand": -51.59
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -452,8 +452,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -29.16,
-			"mainHand": -63.33
+			"mainHand": -63.33,
+			"offHand": -29.16
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -750,8 +750,8 @@
 			"mainHand": -41.71,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.65,
-					"offHand": -18.66
+					"offHand": -18.66,
+					"mainHand": -39.65
 				}
 			}
 		},
@@ -765,8 +765,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -26.85,
 			"mainHand": -59.78,
+			"offHand": -26.85,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -55.24,
@@ -814,8 +814,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -57.2,
-			"offHand": -20.21
+			"offHand": -20.21,
+			"mainHand": -57.2
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -927,8 +927,8 @@
 		},
 		"260213": {
 			"name": "Great Bear Claw",
-			"mainHand": -41.84,
-			"offHand": -53.22
+			"offHand": -53.22,
+			"mainHand": -41.84
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.83,
-			"offHand": -43.91
+			"offHand": -43.91,
+			"mainHand": 15.83
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -32.75,
-			"offHand": -23.91
+			"offHand": -23.91,
+			"mainHand": -32.75
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1035,35 +1035,35 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -14.13,
-			"mainHand": -19.48
+			"mainHand": -19.48,
+			"offHand": -14.13
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -34.25,
 			"offHand": -62.91,
+			"mainHand": -34.25,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -22.02,
-					"offHand": -58.83
+					"offHand": -58.83,
+					"mainHand": -22.02
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -31.56,
 			"mainHand": -73.84,
+			"offHand": -31.56,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -64.79,
-					"offHand": -27.73
+					"offHand": -27.73,
+					"mainHand": -64.79
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -71.3,
-			"offHand": -24.14
+			"offHand": -24.14,
+			"mainHand": -71.3
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1101,8 +1101,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -45.2,
 			"offHand": -57.9,
+			"mainHand": -45.2,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -39.59,
@@ -1131,8 +1131,8 @@
 		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"mainHand": -10.39,
-			"offHand": -44.25
+			"offHand": -44.25,
+			"mainHand": -10.39
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",

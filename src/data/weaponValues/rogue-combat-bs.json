@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-04T06:49:07.168Z",
-	"inputs": "906a3fce189249f3",
+	"generatedAt": "2026-12-04T09:18:09.704Z",
+	"inputs": "4159cb1a60f7c7c2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.47,
-			"mainHand": -17.66
+			"mainHand": -17.66,
+			"offHand": -9.47
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -49.31,
-			"offHand": -21.46
+			"offHand": -21.46,
+			"mainHand": -49.31
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -48,8 +48,8 @@
 			"mainHand": -38.82,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -34.53,
-					"offHand": -8.44
+					"offHand": -8.44,
+					"mainHand": -34.53
 				}
 			}
 		},
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -29.85,
-			"offHand": -6.99
+			"offHand": -6.99,
+			"mainHand": -29.85
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -33.64,
-			"offHand": -18.74
+			"offHand": -18.74,
+			"mainHand": -33.64
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -474,8 +474,8 @@
 			"offHand": -9.66,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -3.61,
-					"mainHand": -11.39
+					"mainHand": -11.39,
+					"offHand": -3.61
 				}
 			}
 		},
@@ -654,8 +654,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 12.09,
-			"offHand": -0.2
+			"offHand": -0.2,
+			"mainHand": 12.09
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -688,15 +688,15 @@
 			"offHand": -19.01,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -27.03,
-					"offHand": -12.97
+					"offHand": -12.97,
+					"mainHand": -27.03
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -35.06,
-			"offHand": -14.44
+			"offHand": -14.44,
+			"mainHand": -35.06
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -828,8 +828,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -5.24,
 			"mainHand": -20.11,
+			"offHand": -5.24,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -15.8,

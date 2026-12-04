@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-04T06:41:50.766Z",
-	"inputs": "3be288e9adc85c89",
+	"generatedAt": "2026-12-04T09:12:11.181Z",
+	"inputs": "4f1cb0defa8ecc0f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -17.04,
-			"mainHand": -42.19
+			"mainHand": -42.19,
+			"offHand": -17.04
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -151,8 +151,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -13.45,
 			"mainHand": -37.11,
+			"offHand": -13.45,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -33.07,
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"mainHand": -39.68,
-			"offHand": -15
+			"offHand": -15,
+			"mainHand": -39.68
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -183,8 +183,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -26.02,
 			"offHand": -9.05,
+			"mainHand": -26.02,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -20.36,
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -21.77,
-			"offHand": -6.16
+			"offHand": -6.16,
+			"mainHand": -21.77
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -22.88,
-			"offHand": -5.48
+			"offHand": -5.48,
+			"mainHand": -22.88
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -5.48,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -5.48
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -363,8 +363,8 @@
 			"offHand": -4.06,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -18.07,
-					"offHand": 0.03
+					"offHand": 0.03,
+					"mainHand": -18.07
 				}
 			}
 		},
