@@ -115,7 +115,8 @@
         {"name":"Use Cooldowns","value":{"or":{"vals":[{"variableRef":{"name":"Multi Target"}},{"dotIsActive":{"spellId":{"spellId":10448,"rank":5}}}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "distanceFromTarget": 20,
     "healingModel": {
     }

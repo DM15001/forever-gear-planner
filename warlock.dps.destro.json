@@ -197,8 +197,10 @@
         {"name":"in 5y range of 3T","value":{"and":{"vals":[{"cmp":{"op":"OpGe","lhs":{"numberTargets":{}},"rhs":{"const":{"val":"3"}}}},{"cmp":{"op":"OpLe","lhs":{"unitDistance":{"sourceUnit":{"type":"CurrentTarget"}}},"rhs":{"const":{"val":"5"}}}},{"cmp":{"op":"OpLe","lhs":{"unitDistance":{"sourceUnit":{"type":"NextTarget"}}},"rhs":{"const":{"val":"5"}}}},{"cmp":{"op":"OpLe","lhs":{"unitDistance":{"sourceUnit":{"type":"PreviousTarget"}}},"rhs":{"const":{"val":"5"}}}}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "channelClipDelayMs": 100,
+    "channelClipDelayMaxMs": 250,
     "distanceFromTarget": 20,
     "healingModel": {
     }

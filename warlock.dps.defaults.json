@@ -82,8 +82,10 @@
         "specRotationJson": "{\"rotation\":\"WarlockRotationDemoFireBrand\"}"
       }
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "channelClipDelayMs": 100,
+    "channelClipDelayMaxMs": 250,
     "distanceFromTarget": 20,
     "healingModel": {
     }

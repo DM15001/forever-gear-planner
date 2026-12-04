@@ -150,7 +150,8 @@
         {"name":"Maul leaves rage for a nearby Primal Bite","value":{"or":{"vals":[{"not":{"val":{"spellIsKnown":{"spellId":{"spellId":1238070,"rank":3}}}}},{"cmp":{"op":"OpGt","lhs":{"spellTimeToReady":{"spellId":{"spellId":1238070,"rank":3}}},"rhs":{"const":{"val":"1.5s"}}}},{"cmp":{"op":"OpGe","lhs":{"math":{"op":"OpSub","lhs":{"currentRage":{}},"rhs":{"spellCurrentCost":{"spellId":{"spellId":9881,"tag":1,"rank":7}}}}},"rhs":{"spellCurrentCost":{"spellId":{"spellId":1238070,"rank":3}}}}}]}}}
       ]
     },
-    "reactionTimeMs": 250,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "inFrontOfTarget": true,
     "distanceFromTarget": 25,
     "healingModel": {

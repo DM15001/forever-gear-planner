@@ -197,8 +197,10 @@
         {"name":"Searing Pain for Brand","value":{"and":{"vals":[{"or":{"vals":[{"not":{"val":{"auraIsActive":{"sourceUnit":{"type":"Target"},"auraId":{"spellId":1293696},"includeReactionTime":true}}}},{"cmp":{"op":"OpLt","lhs":{"auraRemainingTime":{"sourceUnit":{"type":"Target"},"auraId":{"spellId":1293696}}},"rhs":{"const":{"val":"2.5s"}}}}]}},{"not":{"val":{"spellIsCasting":{"spellId":{"spellId":17923}}}}},{"not":{"val":{"variableRef":{"name":"in 5y range of 3T"}}}}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "channelClipDelayMs": 100,
+    "channelClipDelayMaxMs": 250,
     "distanceFromTarget": 20,
     "healingModel": {
     }

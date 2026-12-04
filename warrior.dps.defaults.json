@@ -92,7 +92,8 @@
         "specRotationJson": "{\"spec\":\"DpsWarriorSpecFury\",\"useOverpower\":true,\"sunderArmor\":\"WarriorSunderHelp\",\"useRend\":true,\"useStanceDance\":true,\"useHamstring\":true}"
       }
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "distanceFromTarget": 25,
     "healingModel": {
     }

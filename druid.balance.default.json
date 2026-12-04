@@ -114,8 +114,10 @@
         {"name":"no mana potion needed","value":{"or":{"vals":[{"cmp":{"op":"OpLt","lhs":{"math":{"op":"OpMul","lhs":{"const":{"val":"73.3"}},"rhs":{"variableRef":{"name":"potion window"}}}},"rhs":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpMul","lhs":{"currentManaRegen":{}},"rhs":{"variableRef":{"name":"potion window"}}}},"rhs":{"currentMana":{}}}},"rhs":{"const":{"val":"-1000"}}}}}},{"and":{"vals":[{"cmp":{"op":"OpLt","lhs":{"variableRef":{"name":"rune ready in"}},"rhs":{"variableRef":{"name":"potion window"}}}},{"cmp":{"op":"OpLt","lhs":{"math":{"op":"OpMul","lhs":{"const":{"val":"73.3"}},"rhs":{"variableRef":{"name":"potion window"}}}},"rhs":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpMul","lhs":{"currentManaRegen":{}},"rhs":{"variableRef":{"name":"potion window"}}}},"rhs":{"currentMana":{}}}},"rhs":{"const":{"val":"200"}}}}}}]}}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "channelClipDelayMs": 100,
+    "channelClipDelayMaxMs": 250,
     "distanceFromTarget": 20,
     "healingModel": {
     }

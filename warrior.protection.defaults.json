@@ -99,7 +99,8 @@
     "rotation": {
       "type": "TypeAuto"
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "inFrontOfTarget": true,
     "healingModel": {
       "hps": 760,

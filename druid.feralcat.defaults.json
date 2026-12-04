@@ -190,7 +190,8 @@
         {"name":"Bleed-immune Bite is ready","value":{"and":{"vals":[{"auraIsActive":{"auraId":{"spellId":768}}},{"targetIsBleedImmune":{}},{"cmp":{"op":"OpGe","lhs":{"currentComboPoints":{}},"rhs":{"variableRef":{"name":"Bleed-immune Bite CP"}}}},{"cmp":{"op":"OpGe","lhs":{"currentEnergy":{}},"rhs":{"variableRef":{"name":"Bleed-immune Bite energy"}}}}]}}}
       ]
     },
-    "reactionTimeMs": 250,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "distanceFromTarget": 25,
     "healingModel": {
     }

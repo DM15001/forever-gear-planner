@@ -202,8 +202,10 @@
         {"name":"Waiting Costs Blood Fury","value":{"or":{"vals":[{"cmp":{"op":"OpLt","lhs":{"remainingTime":{}},"rhs":{"variableRef":{"name":"Amp Agony Wait"}}}},{"and":{"vals":[{"cmp":{"op":"OpGe","lhs":{"remainingTime":{}},"rhs":{"spellFullCooldown":{"spellId":{"spellId":20572}}}}},{"cmp":{"op":"OpLt","lhs":{"math":{"op":"OpSub","lhs":{"remainingTime":{}},"rhs":{"variableRef":{"name":"Amp Agony Wait"}}}},"rhs":{"spellFullCooldown":{"spellId":{"spellId":20572}}}}}]}},{"and":{"vals":[{"cmp":{"op":"OpGe","lhs":{"remainingTime":{}},"rhs":{"math":{"op":"OpMul","lhs":{"const":{"val":"2"}},"rhs":{"spellFullCooldown":{"spellId":{"spellId":20572}}}}}}},{"cmp":{"op":"OpLt","lhs":{"math":{"op":"OpSub","lhs":{"remainingTime":{}},"rhs":{"variableRef":{"name":"Amp Agony Wait"}}}},"rhs":{"math":{"op":"OpMul","lhs":{"const":{"val":"2"}},"rhs":{"spellFullCooldown":{"spellId":{"spellId":20572}}}}}}}]}},{"and":{"vals":[{"cmp":{"op":"OpGe","lhs":{"remainingTime":{}},"rhs":{"math":{"op":"OpMul","lhs":{"const":{"val":"3"}},"rhs":{"spellFullCooldown":{"spellId":{"spellId":20572}}}}}}},{"cmp":{"op":"OpLt","lhs":{"math":{"op":"OpSub","lhs":{"remainingTime":{}},"rhs":{"variableRef":{"name":"Amp Agony Wait"}}}},"rhs":{"math":{"op":"OpMul","lhs":{"const":{"val":"3"}},"rhs":{"spellFullCooldown":{"spellId":{"spellId":20572}}}}}}}]}}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "channelClipDelayMs": 100,
+    "channelClipDelayMaxMs": 250,
     "distanceFromTarget": 20,
     "healingModel": {
     }

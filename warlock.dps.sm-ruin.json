@@ -183,8 +183,10 @@
         {"name":"DPET Non DoT","value":{"max":{"vals":[{"spellExpectedDpet":{"spellId":{"spellId":11661}}},{"spellExpectedDpet":{"spellId":{"spellId":17923}}},{"spellExpectedDpet":{"spellId":{"spellId":17926}}}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "channelClipDelayMs": 100,
+    "channelClipDelayMaxMs": 250,
     "distanceFromTarget": 20,
     "healingModel": {
     }

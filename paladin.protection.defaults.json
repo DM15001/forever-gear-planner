@@ -121,7 +121,8 @@
         {"action":{"castSpell":{"spellId":{"spellId":10314,"rank":6}}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "inFrontOfTarget": true,
     "distanceFromTarget": 5,
     "healingModel": {

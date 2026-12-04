@@ -163,7 +163,8 @@
         {"name":"Defensive Cooldown Active","value":{"or":{"vals":[{"auraIsActive":{"auraId":{"spellId":12975}}},{"auraIsActive":{"auraId":{"spellId":871}}},{}]}}}
       ]
     },
-    "reactionTimeMs": 100,
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
     "inFrontOfTarget": true,
     "healingModel": {
       "hps": 760,
