@@ -25,6 +25,12 @@ describe('which builds a WoWSims update touches', () => {
 		expect(priest.length).toBeGreaterThan(0);
 		expect(priest.every((id: string) => id.startsWith('priest'))).toBe(true);
 	});
+	it('ignores the desktop web server and the deployed API version number, which are not in lib.wasm', () => {
+		for (const path of ['sim/web/main.go', 'sim/web/bulk.go', 'sim/web/async_progress.go', 'sim/web/dist.go.tmpl', '.deployedprotoversion']) expect(touches(path)).toBe('none');
+		expect(affected(['sim/web/main.go', 'sim/web/bulk.go', '.deployedprotoversion'])).toEqual([]);
+		// The simulator code next to it stays shared.
+		for (const path of ['sim/wasm/main.go', 'sim/core/bulk/batch.go', 'sim/webhook.go', 'sim/core/api.go']) expect(touches(path)).toBe('all');
+	});
 	it('takes anything it does not know as everybody', () => {
 		expect(touches('brand-new-folder/file.go')).toBe('all');
 	});

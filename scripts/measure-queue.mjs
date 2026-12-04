@@ -56,6 +56,9 @@ export function touches(path) {
 	if (path === 'sim/siml/llm_head.txt' || path === 'sim/siml/gen/repinned.txt') return 'none';
 	if (top === 'sim') {
 		if (CLASSES.includes(second)) return second;
+		// sim/web: the desktop web server (`go build ./sim/web`), a package main. Go cannot import a main package, so
+		// none of it is in lib.wasm (built from sim/wasm), which is all the measurements run.
+		if (second === 'web') return 'none';
 		return 'all'; // core, common, siml, encounters, lib, wasm, register_all.go: shared by every class
 	}
 	if (top === 'ui') return second === 'specs' && CLASSES.includes(third) ? third : 'none'; // a class's presets; the rest is interface
@@ -75,6 +78,9 @@ export function touches(path) {
 	const harmless = ['docs', '.github', 'cmd', 'tools', 'schemas', '.vscode', '.devcontainer', 'workers'];
 	const harmlessFiles = /^(skills-lock\.json|package(-lock)?\.json|makefile|Dockerfile|docker-compose\.yml|tsconfig\.json|buf\.yaml|LICENSE|gitconfig|pre-commit|upgrade\.sh|\.gitignore|\.gitattributes|\.editorconfig|\.prettierrc.*|[\w.-]+\.config\.m?[jt]s|vitest\.[\w.]+|test-locales\.mjs)$/;
 	if (harmless.includes(top) || (second === undefined && harmlessFiles.test(top))) return 'none';
+	// The API version number, copied by WoWSims' deploy workflow from sim/core/TestProtoVersioning.results for the
+	// interface's settings migration; nothing under sim/ reads it (a raise comes with proto/ changes, judged themselves).
+	if (path === '.deployedprotoversion') return 'none';
 	return 'all';
 }
 
