@@ -1,5 +1,5 @@
 {
-	"seq": 115,
+	"seq": 116,
 	"effects": {
 		"druid-balance": 114,
 		"druid-cat": 114,
@@ -28,14 +28,20 @@
 		"rogue-combat-venom": 114,
 		"rogue-hemo-sf": 114,
 		"rogue-sub-hemo": 114,
-		"warlock-affliction": 114,
-		"warlock-demo-fire": 114,
-		"warlock-demo-shadow": 114,
-		"warlock-destruction": 114,
-		"warlock-sm-ruin": 114,
+		"warlock-affliction": 116,
+		"warlock-demo-fire": 116,
+		"warlock-demo-shadow": 116,
+		"warlock-destruction": 116,
+		"warlock-sm-ruin": 116,
 		"warrior-arms": 114,
 		"warrior-fury": 114
 	},
-	"weights": {},
+	"weights": {
+		"warlock-affliction": 116,
+		"warlock-demo-fire": 116,
+		"warlock-demo-shadow": 116,
+		"warlock-destruction": 116,
+		"warlock-sm-ruin": 116
+	},
 	"weapons": {}
 }
