@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T21:01:53.756Z",
-	"inputs": "1248868b185ba98f",
+	"generatedAt": "2026-12-03T23:14:48.798Z",
+	"inputs": "ca811859176a3db7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -43,8 +43,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -42.19,
-			"offHand": -17.04
+			"offHand": -17.04,
+			"mainHand": -42.19
 		},
 		"10828": {
 			"name": "Dire Nail",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -41.18,
-			"offHand": -16.98
+			"offHand": -16.98,
+			"mainHand": -41.18
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -6.62,
-			"mainHand": -23.16
+			"mainHand": -23.16,
+			"offHand": -6.62
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -5.48,
-			"mainHand": -22.88
+			"mainHand": -22.88,
+			"offHand": -5.48
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -241,8 +241,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -34.36,
-			"offHand": -13.49
+			"offHand": -13.49,
+			"mainHand": -34.36
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -251,8 +251,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -47.77,
-			"offHand": -18.79
+			"offHand": -18.79,
+			"mainHand": -47.77
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -319,8 +319,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -13.93,
 			"mainHand": -38.36,
+			"offHand": -13.93,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.69,
@@ -363,8 +363,8 @@
 			"offHand": -4.06,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 0.03,
-					"mainHand": -18.07
+					"mainHand": -18.07,
+					"offHand": 0.03
 				}
 			}
 		},

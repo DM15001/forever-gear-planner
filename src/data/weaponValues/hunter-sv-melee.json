@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T21:04:42.325Z",
-	"inputs": "43a9847427abfcdd",
+	"generatedAt": "2026-12-03T23:22:48.566Z",
+	"inputs": "5200864865e76413",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -13.64,
-			"mainHand": -82.67
+			"mainHand": -82.67,
+			"offHand": -13.64
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -87,8 +87,8 @@
 			"offHand": -17.99,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -14.49,
-					"mainHand": -74.82
+					"mainHand": -74.82,
+					"offHand": -14.49
 				}
 			}
 		},
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -44.98,
-			"offHand": -48.95
+			"offHand": -48.95,
+			"mainHand": -44.98
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -14.17,
-			"mainHand": -77.6
+			"mainHand": -77.6,
+			"offHand": -14.17
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -223,8 +223,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -34.68,
-			"mainHand": -75.5
+			"mainHand": -75.5,
+			"offHand": -34.68
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -16.51,
-			"offHand": -52.14
+			"offHand": -52.14,
+			"mainHand": -16.51
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -452,8 +452,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -63.33,
-			"offHand": -29.16
+			"offHand": -29.16,
+			"mainHand": -63.33
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -55.85,
-			"offHand": -50.73
+			"offHand": -50.73,
+			"mainHand": -55.85
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -786,8 +786,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -55.84,
-			"mainHand": -15.19
+			"mainHand": -15.19,
+			"offHand": -55.84
 		},
 		"19107": {
 			"name": "Bloodseeker",
@@ -1040,8 +1040,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -34.25,
 			"offHand": -62.91,
+			"mainHand": -34.25,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -58.83,
@@ -1051,12 +1051,12 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -73.84,
 			"offHand": -31.56,
+			"mainHand": -73.84,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -27.73,
-					"mainHand": -64.79
+					"mainHand": -64.79,
+					"offHand": -27.73
 				}
 			}
 		},

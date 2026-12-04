@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-03T22:11:47.145Z",
-	"inputs": "5b349ffe9db00614",
+	"generatedAt": "2026-12-04T00:20:01.331Z",
+	"inputs": "6970365ce44bff10",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -42.75,
-			"offHand": -10.31
+			"offHand": -10.31,
+			"mainHand": -42.75
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -57.87,
-			"offHand": -19.98
+			"offHand": -19.98,
+			"mainHand": -57.87
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -453,8 +453,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -19.82,
-			"mainHand": -24.95
+			"mainHand": -24.95,
+			"offHand": -19.82
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -498,8 +498,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"mainHand": -33.64,
-			"offHand": -21.48
+			"offHand": -21.48,
+			"mainHand": -33.64
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -551,8 +551,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"mainHand": -70.5,
-			"offHand": -30.74
+			"offHand": -30.74,
+			"mainHand": -70.5
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -581,8 +581,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -21.59,
-			"mainHand": -37.94
+			"mainHand": -37.94,
+			"offHand": -21.59
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"mainHand": -53.31,
 			"offHand": -22.12,
+			"mainHand": -53.31,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -48.88,
@@ -712,8 +712,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"offHand": -20.13,
 			"mainHand": -38.68,
+			"offHand": -20.13,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -33.38,
@@ -770,8 +770,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -16.97,
 			"mainHand": -50.35,
+			"offHand": -16.97,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -44.04,
@@ -827,13 +827,13 @@
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"mainHand": -24.74,
-			"offHand": -24.36
+			"offHand": -24.36,
+			"mainHand": -24.74
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -17.98,
-			"offHand": -14.65
+			"offHand": -14.65,
+			"mainHand": -17.98
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -842,13 +842,13 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -15.09,
-			"mainHand": -40.01
+			"mainHand": -40.01,
+			"offHand": -15.09
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -23.22,
-			"offHand": -9.95
+			"offHand": -9.95,
+			"mainHand": -23.22
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -857,8 +857,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -28.16,
-			"offHand": -25.7
+			"offHand": -25.7,
+			"mainHand": -28.16
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -1051,8 +1051,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 1.14,
-			"offHand": -12.2
+			"offHand": -12.2,
+			"mainHand": 1.14
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1087,8 +1087,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -30.61,
 			"mainHand": -43.63,
+			"offHand": -30.61,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -31.85,
@@ -1238,8 +1238,8 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -78.45,
-			"offHand": -28.99
+			"offHand": -28.99,
+			"mainHand": -78.45
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
