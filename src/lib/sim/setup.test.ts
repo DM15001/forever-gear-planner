@@ -47,7 +47,8 @@ describe('rotation in words', () => {
 		const text = describeRotation(player('enhancement-shaman').rotation, setup);
 		expect(text.prepull[0]).toMatchObject({ text: 'Cast Water Shield', when: 'the pull timer is at -5.5s' });
 		expect(text.priority[0]).toMatchObject({ text: 'Cast resource potion', when: 'current mana percent < 60%' });
-		expect(text.priority[2]).toMatchObject({ text: 'Cast Water Shield', when: 'not aura is active: Water Shield' });
+		// WoWSims casts Dark Rune and Demonic Rune before refreshing the shield.
+		expect(text.priority[3]).toMatchObject({ text: 'Cast Water Shield', when: 'not aura is active: Water Shield' });
 	});
 });
 
