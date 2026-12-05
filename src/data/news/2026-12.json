@@ -3,8 +3,106 @@
 	"entries": [
 		{
 			"date": "2026-12-05",
-			"summary": "Gear Planner: \"Use\" under Enchants works again, and jumping to a slot on Customize lands on the slot.",
+			"summary": "Blizzard's hotfix dated 4 December lowers Hunter damage across all specs and fixes a boss in Blackmaw Hold. WoWSims gave its presets a slower reaction time, built Dark Rune into Druid and Shaman rotations and added two items. Gear Planner: \"Use\" under Enchants works again, and jumping to a slot on Customize lands on the slot.",
 			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Hunter damage lowered across all specs",
+							"text": "The hotfix dated 4 December cuts Hunter damage, also to tone down their burst in PvP. Arcane Shot does about 30% less damage on every rank, Hunter's Mark gives 90 ranged attack power at its top rank instead of 143, Trueshot Aura gives 90 instead of 100, and Lone Wolf adds 15% damage without a pet instead of 20%. Lower ranks of Hunter's Mark and Trueshot Aura drop in step.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Hunter",
+								"PvP"
+							]
+						},
+						{
+							"title": "Hunter: Strider Kick, Volley and Summon Hawk",
+							"text": "Strider Kick now shares its cooldown with Aimed Shot and Multi-Shot, so the three can no longer be used back to back; the tooltips will be corrected later. Volley got a 30 second cooldown, and Summon Hawk does about 25% less damage to make up for a pet damage gain an earlier fix caused by accident.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Hunter"
+							]
+						},
+						{
+							"title": "Blackmaw Hold: Elder Bloodmane no longer purges player buffs",
+							"text": "Elder Bloodmane's Purge can no longer strip buffs from players, so world buffs and other long buffs are safe on that boss.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Quest fix: The Great Masquerade",
+							"text": "Reginald Windsor can no longer be sapped or similarly disabled while the quest event is running.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Presets now react at a human pace",
+							"text": "All presets changed their reaction time from a fixed 0.1 seconds (0.25 for Feral cat) to a spread of 0.15 to 0.35 seconds, and casters and Hunters may now clip a channel by up to 0.25 seconds. Simulated damage of reactive rotations can come out slightly lower than before.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Dark Rune built into Druid and Shaman rotations",
+							"text": "The Feral cat, Elemental and Enhancement presets now use a Dark Rune by themselves when it is the chosen consumable: Shamans below 70% mana, the cat after its tea when enough mana is missing. Dark Rune also appears in the consumable list of the other mana users.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Druid",
+								"Shaman",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Rogue, Warrior and Affliction rotation touch-ups",
+							"text": "Rogue presets now also take Cold Blood into account for one of their finisher conditions, the Warrior presets reworded their Sunder Armor conditions, and the Affliction preset checks that Nightfall is talented before reacting to Shadow Trance.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Rogue",
+								"Warrior",
+								"Warlock"
+							]
+						},
+						{
+							"title": "Two new items",
+							"text": "The item list gained Phoenix Bindings, rare cloth bracers from Tailoring with 13 fire spell damage, and Infernal Lasso, a level 50 trinket from the quest Brought to Heel with 8 spell damage and healing and an on-use effect.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Professions",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Seven engine updates",
+							"text": "The simulator's engine was updated seven times since yesterday's news; apart from the two new items none of them changed item data.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				},
 				{
 					"title": "Gear Planner",
 					"items": [
