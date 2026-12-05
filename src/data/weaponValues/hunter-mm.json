@@ -1,286 +1,286 @@
 {
-	"generatedAt": "2026-12-04T11:23:49.480Z",
-	"inputs": "78a52764c9bbff0b",
+	"generatedAt": "2026-12-05T05:35:01.711Z",
+	"inputs": "1655d3228beed6a7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
-		"dps": 1007.9,
+		"dps": 918.3,
 		"mainHand": 250619,
 		"ranged": 19107
 	},
 	"weapons": {
 		"2099": {
 			"name": "Dwarven Hand Cannon",
-			"ranged": 12.61
+			"ranged": 13.48
 		},
 		"2824": {
 			"name": "Hurricane",
-			"ranged": -0.01
+			"ranged": -1.18
 		},
 		"11628": {
 			"name": "Houndmaster's Bow",
-			"ranged": -1.47,
+			"ranged": -2.65,
 			"inFight": {
 				"mobType:Beast": {
-					"ranged": 2.02
+					"ranged": 0.7
 				}
 			}
 		},
 		"11629": {
 			"name": "Houndmaster's Rifle",
-			"ranged": -2.95,
+			"ranged": -3.57,
 			"inFight": {
 				"mobType:Beast": {
-					"ranged": 0.5
+					"ranged": -0.26
 				}
 			}
 		},
 		"12651": {
 			"name": "Blackcrow",
-			"ranged": -6.68
+			"ranged": -7.76
 		},
 		"12653": {
 			"name": "Riphook",
-			"ranged": 6.02
+			"ranged": 4.81
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
-			"ranged": -4.76
+			"ranged": -5.57
 		},
 		"13023": {
 			"name": "Eaglehorn Long Bow",
-			"ranged": 16.02
+			"ranged": 14.1
 		},
 		"13040": {
 			"name": "Heartseeking Crossbow",
-			"ranged": -3.48
+			"ranged": -4.54
 		},
 		"13139": {
 			"name": "Guttbuster",
-			"ranged": -10.66
+			"ranged": -11.23
 		},
 		"13146": {
 			"name": "Shell Launcher Shotgun",
-			"ranged": 6.73
+			"ranged": 5.45
 		},
 		"13380": {
 			"name": "Willey's Portable Howitzer",
-			"ranged": -3.54
+			"ranged": -2.72
 		},
 		"13474": {
 			"name": "Farmer Dalson's Shotgun",
-			"ranged": -8.05
+			"ranged": -8.35
 		},
 		"15288": {
 			"name": "Blasthorn Bow",
-			"ranged": -13.28
+			"ranged": -13.9
 		},
 		"15289": {
 			"name": "Archstrike Bow",
-			"ranged": -2.26
+			"ranged": -2.88
 		},
 		"15291": {
 			"name": "Harpy Needler",
-			"ranged": -23.93
+			"ranged": -23.83
 		},
 		"15294": {
 			"name": "Siege Bow",
-			"ranged": -20.38
+			"ranged": -20.04
 		},
 		"15295": {
 			"name": "Quillfire Bow",
-			"ranged": -14.03
+			"ranged": -14.16
 		},
 		"15296": {
 			"name": "Hawkeye Bow",
-			"ranged": 2.72
+			"ranged": 1.87
 		},
 		"15323": {
 			"name": "Percussion Shotgun",
-			"ranged": -20.2
+			"ranged": -20.07
 		},
 		"15324": {
 			"name": "Burnside Rifle",
-			"ranged": -16.79
+			"ranged": -17.29
 		},
 		"15325": {
 			"name": "Sharpshooter Harquebus",
-			"ranged": -6.28
+			"ranged": -6.96
 		},
 		"15995": {
 			"name": "Thorium Rifle",
-			"ranged": -16.54
+			"ranged": -17.05
 		},
 		"16004": {
 			"name": "Dark Iron Rifle",
-			"ranged": -11.67
+			"ranged": -12.07
 		},
 		"16007": {
 			"name": "Flawless Arcanite Rifle",
-			"ranged": -6.34
+			"ranged": -5.93
 		},
 		"16622": {
 			"name": "Thornflinger",
-			"ranged": -8.31
+			"ranged": -8.48
 		},
 		"16992": {
 			"name": "Smokey's Explosive Launcher",
-			"ranged": -13.14
+			"ranged": -13.49
 		},
 		"16996": {
 			"name": "Gorewood Bow",
-			"ranged": 1.42
+			"ranged": 0.08
 		},
 		"17717": {
 			"name": "Megashot Rifle",
-			"ranged": -7.6
+			"ranged": -8.5
 		},
 		"17753": {
 			"name": "Verdant Keeper's Aim",
-			"ranged": -7.22
+			"ranged": -8.3
 		},
 		"18323": {
 			"name": "Satyr's Bow",
-			"ranged": -2.14,
+			"ranged": -3.64,
 			"inFight": {
 				"mobType:Elemental": {
-					"ranged": -0.42
+					"ranged": -1.99
 				}
 			}
 		},
 		"18388": {
 			"name": "Stoneshatter",
-			"ranged": 1.91,
+			"ranged": -0.3,
 			"inFight": {
 				"family:EarthElemental": {
-					"ranged": 11.85
+					"ranged": 9.27
 				}
 			}
 		},
 		"18460": {
 			"name": "Unsophisticated Hand Cannon",
-			"ranged": -12.09
+			"ranged": -12.79
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
-			"ranged": -0.79
+			"ranged": -1.79
 		},
 		"18680": {
 			"name": "Ancient Bone Bow",
-			"ranged": 6.44
+			"ranged": 5.63
 		},
 		"18729": {
 			"name": "Screeching Bow",
-			"ranged": -1.09
+			"ranged": -1.81
 		},
 		"18738": {
 			"name": "Carapace Spine Crossbow",
-			"ranged": -4.49
+			"ranged": -4.26
 		},
 		"18755": {
 			"name": "Xorothian Firestick",
-			"ranged": -0.39
+			"ranged": -1.63
 		},
 		"19114": {
 			"name": "Highland Bow",
-			"ranged": -18.46
+			"ranged": -18.99
 		},
 		"19558": {
 			"name": "Outrider's Bow",
-			"ranged": 6.72
+			"ranged": 4.8
 		},
 		"19559": {
 			"name": "Outrider's Bow",
-			"ranged": -6.5
+			"ranged": -7.87
 		},
 		"19562": {
 			"name": "Outrunner's Bow",
-			"ranged": 6.72
+			"ranged": 4.8
 		},
 		"19563": {
 			"name": "Outrunner's Bow",
-			"ranged": -6.5
+			"ranged": -7.87
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
-			"ranged": -1.23
+			"ranged": -0.5
 		},
 		"259891": {
 			"name": "Berdun's Trusty Rifle",
-			"ranged": -32.98
+			"ranged": -31.47
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
-			"ranged": -19.59
+			"ranged": -19.78
 		},
 		"272594": {
 			"name": "Premier High Warlord's Recurve",
-			"ranged": 28.72
+			"ranged": 26.29
 		},
 		"272595": {
 			"name": "Premier High Warlord's Crossbow",
-			"ranged": 18.08
+			"ranged": 18.02
 		},
 		"272599": {
 			"name": "Premier High Warlord's Street Sweeper",
-			"ranged": 18.08
+			"ranged": 18.02
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
-			"ranged": 28.72
+			"ranged": 26.29
 		},
 		"272842": {
 			"name": "Premier Grand Marshal's Repeater",
-			"ranged": 18.08
+			"ranged": 18.02
 		},
 		"272846": {
 			"name": "Premier Grand Marshal's Hand Cannon",
-			"ranged": 18.08
+			"ranged": 18.02
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
-			"ranged": -18.57,
+			"ranged": -17.66,
 			"inFight": {
 				"mobType:Beast": {
-					"ranged": -16.88
+					"ranged": -16.04
 				}
 			}
 		},
 		"275439": {
 			"name": "Blunderflame Bone Bow",
-			"ranged": -8.87
+			"ranged": -8.08
 		},
 		"275441": {
 			"name": "Cremation Longbow",
-			"ranged": -6.06
+			"ranged": -5.65
 		},
 		"276332": {
 			"name": "Abigail's Hope",
-			"ranged": -16.58
+			"ranged": -16.78
 		},
 		"276902": {
 			"name": "Youngster's First Bow",
-			"ranged": -16.91
+			"ranged": -16.72
 		},
 		"280020": {
 			"name": "Deep Jungle Rifle",
-			"ranged": -1.59
+			"ranged": -1.97
 		},
 		"280083": {
 			"name": "Truesight Rifle",
-			"ranged": -0.87
+			"ranged": -1.38
 		},
 		"282029": {
 			"name": "Reaver's Repeater",
-			"ranged": -11.33
+			"ranged": -11.76
 		},
 		"284050": {
 			"name": "High Elf's Recurve",
-			"ranged": -20.01
+			"ranged": -20.42
 		},
 		"287026": {
 			"name": "Escape Plan",
-			"ranged": -2.66
+			"ranged": -3.09
 		}
 	},
 	"failed": []
