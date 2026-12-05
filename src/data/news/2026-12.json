@@ -2,6 +2,25 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-05",
+			"summary": "Gear Planner: jumping to a slot on Customize now lands on the slot, not below its heading.",
+			"sections": [
+				{
+					"title": "Gear Planner",
+					"items": [
+						{
+							"title": "Customize: the slot strip jumps to the right place",
+							"text": "Clicking a slot in the strip at the top of Customize scrolled a little too far: the slot's heading and planned item ended up hidden behind the strip. It now stops with the heading just under it, at every window width. Thanks to Novium for the report.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-04",
 			"summary": "Blizzard posted a small hotfix dated 3 December with fixes for Retribution Paladins, Rogues and Demonology Warlocks, Dire Maul Tribute buffs and Stratholme. WoWSims added Dark Rune, relabelled nine Tier 1 set bonuses and gave the Elemental Shaman preset an extra elixir.",
 			"sections": [

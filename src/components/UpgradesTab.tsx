@@ -277,6 +277,17 @@ export function UpgradesTab({ spec, character, data, onChange, filter, onFilterC
 			if (frame) cancelAnimationFrame(frame);
 		};
 	}, []);
+	// A jump to a slot stops under the sticky bar, however tall that bar is at this width: its height goes into
+	// a CSS variable that the slot headings use as their scroll margin.
+	useEffect(() => {
+		const bar = nav.current?.closest<HTMLElement>('.slot-bar');
+		if (!bar || typeof ResizeObserver === 'undefined') return;
+		const tell = () => document.documentElement.style.setProperty('--slot-bar-height', `${Math.round(bar.getBoundingClientRect().height)}px`);
+		const watch = new ResizeObserver(tell);
+		watch.observe(bar);
+		tell();
+		return () => watch.disconnect();
+	}, []);
 	useEffect(() => {
 		const bar = nav.current;
 		const chip = here ? bar?.querySelector<HTMLElement>(`[data-slot="${here}"]`) : null;

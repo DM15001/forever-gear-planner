@@ -10121,3 +10121,9 @@ button .slot-icon {
 .undo-also {
 	margin-left: 0.9rem;
 }
+
+/* 5 Dec: a click on a slot in the strip lands with the slot's heading just under the sticky bar. The anchor is
+   the heading, not the section, so the margin has to sit there; the bar's height comes from UpgradesTab. */
+:root:root .upgrade-slot h3[id^='slot-'] {
+	scroll-margin-top: calc(var(--slot-bar-height, 11.5rem) + 1.5rem);
+}
