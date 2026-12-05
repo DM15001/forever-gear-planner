@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-05T08:27:49.387Z",
-	"inputs": "3e3eb3c35330a9ce",
+	"generatedAt": "2026-12-05T09:44:51.354Z",
+	"inputs": "e58f462227ded4a2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -18.2,
-			"offHand": -10.76
+			"offHand": -10.76,
+			"mainHand": -18.2
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.95,
-			"mainHand": -26.65
+			"mainHand": -26.65,
+			"offHand": -9.95
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -17.05,
 			"mainHand": -40.51,
+			"offHand": -17.05,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.87,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -15.18,
-			"mainHand": -41.03
+			"mainHand": -41.03,
+			"offHand": -15.18
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -24.47,
-			"mainHand": -39.97
+			"mainHand": -39.97,
+			"offHand": -24.47
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -30.64,
-			"offHand": -8.73
+			"offHand": -8.73,
+			"mainHand": -30.64
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -22.38,
-			"mainHand": -36.24
+			"mainHand": -36.24,
+			"offHand": -22.38
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -10.31,
-			"mainHand": -14.51
+			"mainHand": -14.51,
+			"offHand": -10.31
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -16.6,
-			"offHand": -13.32
+			"offHand": -13.32,
+			"mainHand": -16.6
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -38.32,
-			"offHand": -20.15
+			"offHand": -20.15,
+			"mainHand": -38.32
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -592,8 +592,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -28.85,
-			"mainHand": -48.18
+			"mainHand": -48.18,
+			"offHand": -28.85
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -625,8 +625,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": -0.41,
-			"mainHand": 10.13
+			"mainHand": 10.13,
+			"offHand": -0.41
 		},
 		"272598": {
 			"name": "Premier High Warlord's Left Claw",
