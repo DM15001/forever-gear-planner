@@ -54,6 +54,10 @@ export function touches(path) {
 	if (path === FOCUS_FILE) return 'focus'; // the focus bar: whoever switches one on (focusTouches below)
 	// Prose of WoWSims' text format for presets: the guide for writing it, and the record of names that were given a new meaning.
 	if (path === 'sim/siml/llm_head.txt' || path === 'sim/siml/gen/repinned.txt') return 'none';
+	// The generator of the name table (sim/siml/gen) and the command that runs it (sim/siml/cmd, package main). Only that
+	// command imports the generator, so neither is in lib.wasm; what they write, names.json, is judged by itself. Whether
+	// the simulator imports the generator after all is checked on the commits themselves (simlToolImported below).
+	if (/^sim\/siml\/(gen|cmd)\//.test(path)) return 'siml-tool';
 	if (top === 'sim') {
 		if (CLASSES.includes(second)) return second;
 		// sim/web: the desktop web server (`go build ./sim/web`), a package main. Go cannot import a main package, so
@@ -87,7 +91,7 @@ export function touches(path) {
 /** The builds an update touches, from the list of changed files. A change of the item database alone counts as every build here. */
 export function affected(paths) {
 	const hit = new Set(paths.map(touches));
-	if (['all', 'db', 'db-twin', 'spells', 'names', 'focus'].some(kind => hit.has(kind))) return specs.map(spec => spec.id);
+	if (['all', 'db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool'].some(kind => hit.has(kind))) return specs.map(spec => spec.id);
 	return specs.filter(spec => hit.has(String(spec.className).toLowerCase())).map(spec => spec.id);
 }
 
@@ -96,6 +100,16 @@ const SPELL_FILE = 'sim/core/spelldata/spells_auto_gen.go';
 const NAMES_FILE = 'sim/siml/names.json';
 const FOCUS_FILE = 'sim/core/focus.go';
 const FOCUS_SWITCH = 'EnableFocusBar(';
+const SIML_TOOL_IMPORT = '"github.com/wowsims/forever/sim/siml/';
+
+/**
+ * Whether code that goes into lib.wasm imports the name-table generator or its command. Takes the Go files that import
+ * something under sim/siml/ (before and after the update) with what they import, and returns true when a file outside
+ * the generator and the command, and not a test, imports sim/siml/gen or sim/siml/cmd.
+ */
+export function simlToolImported(importers) {
+	return importers.some(({ path, imports }) => !/^sim\/siml\/(gen|cmd)\//.test(path) && !path.endsWith('_test.go') && /sim\/siml\/(gen|cmd)\b/.test(imports));
+}
 // The game's number for the class a spell belongs to.
 const SPELL_FAMILY = { 3: 'mage', 4: 'warrior', 5: 'warlock', 6: 'priest', 7: 'druid', 8: 'rogue', 9: 'hunter', 10: 'paladin', 11: 'shaman' };
 
@@ -387,8 +401,25 @@ if (command === 'add') {
 			const quiet = every.filter(sameCode);
 			const paths = every.filter(path => !quiet.includes(path));
 			const kinds = [...new Set(paths.map(touches))].filter(kind => kind !== 'none');
-			const rest = paths.filter(path => !['db', 'db-twin', 'spells', 'names', 'focus'].includes(touches(path)));
+			const rest = paths.filter(path => !['db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool'].includes(touches(path)));
 			ids = affected(rest);
+			if (kinds.includes('siml-tool') && ids.length < specs.length) {
+				// Who imports the generator, before and after the update: if the simulator does, it counts as everybody.
+				const importers = [from, to].flatMap(commit => {
+					try {
+						const found = execFileSync('git', ['-C', repo, 'grep', '-F', SIML_TOOL_IMPORT, commit, '--', 'sim'], { encoding: 'utf8', maxBuffer: 64 << 20, stdio: ['ignore', 'pipe', 'ignore'] });
+						return found.split('\n').filter(Boolean).map(line => {
+							const rest = line.slice(line.indexOf(':') + 1);
+							return { path: rest.slice(0, rest.indexOf(':')), imports: rest.slice(rest.indexOf(':') + 1) };
+						});
+					} catch (error) {
+						if (error.status === 1) return [];
+						throw error;
+					}
+				});
+				if (simlToolImported(importers)) ids = specs.map(spec => spec.id);
+				spellNote = simlToolImported(importers) ? 'the simulator imports the name-table generator' : 'the name-table generator is not in the simulator';
+			}
 			if (kinds.includes('focus') && ids.length < specs.length) {
 				// Who switches a focus bar on, before and after the update.
 				const callers = [from, to].flatMap(commit => {
@@ -403,7 +434,7 @@ if (command === 'add') {
 				const classes = focusTouches(callers);
 				const more = classes === 'all' ? specs : specs.filter(spec => classes.includes(String(spec.className).toLowerCase()));
 				ids = [...new Set([...ids, ...more.map(spec => spec.id)])];
-				spellNote = classes === 'all' ? 'shared code uses the focus bar' : `the focus bar is used by ${classes.join(', ') || 'nobody'}`;
+				spellNote += `${spellNote ? '; ' : ''}${classes === 'all' ? 'shared code uses the focus bar' : `the focus bar is used by ${classes.join(', ') || 'nobody'}`}`;
 			}
 			if (kinds.includes('spells') && ids.length < specs.length) {
 				const classes = spellTouches(show(from, SPELL_FILE), show(to, SPELL_FILE));

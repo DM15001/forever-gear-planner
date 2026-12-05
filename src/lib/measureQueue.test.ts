@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error a plain script without types
-import { affected, dbTouches, focusTouches, goCode, namesTouches, spellTouches, touches } from '../../scripts/measure-queue.mjs';
+import { affected, dbTouches, focusTouches, goCode, namesTouches, simlToolImported, spellTouches, touches } from '../../scripts/measure-queue.mjs';
 
 describe('which builds a WoWSims update touches', () => {
 	it('reads a class from its folder, in the simulator and in the presets', () => {
@@ -31,6 +31,20 @@ describe('which builds a WoWSims update touches', () => {
 		// The simulator code next to it stays shared.
 		for (const path of ['sim/wasm/main.go', 'sim/core/bulk/batch.go', 'sim/webhook.go', 'sim/core/api.go']) expect(touches(path)).toBe('all');
 	});
+	it('leaves out the name-table generator and its command unless the simulator imports them', () => {
+		for (const path of ['sim/siml/gen/generate.go', 'sim/siml/gen/naming.go', 'sim/siml/cmd/simlnames/main.go']) expect(touches(path)).toBe('siml-tool');
+		// Without the commits to look at, it counts as everybody.
+		expect(affected(['sim/siml/gen/naming.go']).length).toBeGreaterThan(30);
+		// Only the command imports the generator: not in lib.wasm.
+		expect(simlToolImported([{ path: 'sim/siml/cmd/simlnames/main.go', imports: '\t"github.com/wowsims/forever/sim/siml/gen"' }])).toBe(false);
+		expect(simlToolImported([{ path: 'sim/siml/gen/naming_test.go', imports: '\t"github.com/wowsims/forever/sim/siml/gen"' }])).toBe(false);
+		expect(simlToolImported([{ path: 'sim/siml/build_test.go', imports: '\t"github.com/wowsims/forever/sim/siml/gen"' }])).toBe(false);
+		// The simulator's own code importing it, or the rest of sim/siml (the format itself), stays everybody.
+		expect(simlToolImported([{ path: 'sim/siml/build.go', imports: '\t"github.com/wowsims/forever/sim/siml/gen"' }])).toBe(true);
+		expect(simlToolImported([{ path: 'sim/core/apl.go', imports: 'import "github.com/wowsims/forever/sim/siml/cmd/simlnames"' }])).toBe(true);
+		expect(simlToolImported([{ path: 'sim/core/apl.go', imports: '\t"github.com/wowsims/forever/sim/siml"' }])).toBe(false);
+		expect(touches('sim/siml/build.go')).toBe('all');
+	});
 	it('takes anything it does not know as everybody', () => {
 		expect(touches('brand-new-folder/file.go')).toBe('all');
 	});
@@ -48,7 +62,7 @@ describe('which builds a WoWSims update touches', () => {
 		expect(affected(['sim/siml/names.json']).length).toBeGreaterThan(30);
 		for (const path of ['sim/siml/llm_head.txt', 'sim/siml/gen/repinned.txt']) expect(touches(path)).toBe('none');
 		// The code next to them is shared by every class.
-		for (const path of ['sim/siml/names.go', 'sim/siml/forms.json', 'sim/siml/gen/generate.go']) expect(touches(path)).toBe('all');
+		for (const path of ['sim/siml/names.go', 'sim/siml/forms.json']) expect(touches(path)).toBe('all');
 		const table = (change: (t: any) => void = () => {}) => {
 			const t = {
 				classes: {
