@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-05T06:03:36.034Z",
-	"inputs": "8dbec71d895c9bf2",
+	"generatedAt": "2026-12-05T08:19:12.403Z",
+	"inputs": "5787f26354f79cc0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -11.07,
-			"mainHand": -68.2
+			"mainHand": -68.2,
+			"offHand": -11.07
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -87,8 +87,8 @@
 			"offHand": -15.03,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -11.54,
-					"mainHand": -76.26
+					"mainHand": -76.26,
+					"offHand": -11.54
 				}
 			}
 		},
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -24.58,
-			"mainHand": -79.01
+			"mainHand": -79.01,
+			"offHand": -24.58
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -41.84,
-			"offHand": -40.24
+			"offHand": -40.24,
+			"mainHand": -41.84
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -80.03,
-			"offHand": -13.17
+			"offHand": -13.17,
+			"mainHand": -80.03
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -28.57,
-			"mainHand": -44.89
+			"mainHand": -44.89,
+			"offHand": -28.57
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -41.28,
-			"mainHand": -14.38
+			"mainHand": -14.38,
+			"offHand": -41.28
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -746,8 +746,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -43.77,
 			"offHand": -16.64,
+			"mainHand": -43.77,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -14.55,
@@ -839,8 +839,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -50.9,
-			"mainHand": -30.04
+			"mainHand": -30.04,
+			"offHand": -50.9
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -927,8 +927,8 @@
 		},
 		"260213": {
 			"name": "Great Bear Claw",
-			"mainHand": -38.55,
-			"offHand": -42.47
+			"offHand": -42.47,
+			"mainHand": -38.55
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
@@ -1001,8 +1001,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.29,
-			"offHand": -35.31
+			"offHand": -35.31,
+			"mainHand": 15.29
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1014,8 +1014,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -33.91,
-			"offHand": -15.08
+			"offHand": -15.08,
+			"mainHand": -33.91
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1040,8 +1040,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -28.72,
 			"offHand": -53.75,
+			"mainHand": -28.72,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -49.83,
@@ -1051,19 +1051,19 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -25.17,
 			"mainHand": -73.01,
+			"offHand": -25.17,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -64.11,
-					"offHand": -21.38
+					"offHand": -21.38,
+					"mainHand": -64.11
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -72.96,
-			"offHand": -19.86
+			"offHand": -19.86,
+			"mainHand": -72.96
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1136,8 +1136,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -22.92,
-			"mainHand": -73.89
+			"mainHand": -73.89,
+			"offHand": -22.92
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
