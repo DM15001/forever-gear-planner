@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { GEAR_SLOTS, SHEET_LAYOUT } from '../lib/constants';
 import type { GameData } from '../lib/gameData';
 import { formatDps, unit } from '../lib/format';
@@ -20,6 +21,7 @@ interface Props {
 function Rail({ kind, gear, other, spec, character, data, onSlot, onHide }: Props & { kind: 'equipped' | 'planned'; gear: Gear; /** The other set, to mark what differs. */ other: Gear; /** A slot was clicked: open the window to change it. */ onSlot: (index: number) => void; onHide: () => void }) {
 	const sim = useSim();
 	const totals = useMemo(() => scoreSet(gear, character, data, spec), [gear, character, data, spec]);
+	const sheet = useSheetHit(character, gear, spec.hitCapPercent > 0);
 	const base = useMemo(() => scoreSet(character.gear, character, data, spec), [character, data, spec]);
 	const result = sim.result(gear, SET_ITERATIONS);
 	const slot = (index: number) => {
@@ -73,7 +75,12 @@ function Rail({ kind, gear, other, spec, character, data, onSlot, onHide }: Prop
 				) : kind === 'planned' ? (
 					<span>{formatDps(totals.score - base.score)}</span>
 				) : null}
-				{spec.hitCapPercent > 0 && <span>{totals.hit.total.toFixed(1)}% hit</span>}
+				{spec.hitCapPercent > 0 &&
+					(sheet ? (
+						<span title={sheetHitText(sheet, spec).detail}>{sheetHitText(sheet, spec).short} hit</span>
+					) : (
+						<span title="From gear and race. The part from talents is added once the simulator has loaded.">{totals.hit.total.toFixed(1)}% hit</span>
+					))}
 			</p>
 			<div className="gear-rail-doll">
 				<ul className="plain-list">{SHEET_LAYOUT.left.map(slot)}</ul>

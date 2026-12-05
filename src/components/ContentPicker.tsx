@@ -314,13 +314,14 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 				if (!enchant.itemId || seen.has(enchant.itemId) || /fishing line/i.test(enchant.name)) continue;
 				seen.add(enchant.itemId);
 				const value = worth(enchant);
-				if (value <= 0) continue;
+				// One hidden with "Hide" on Build plan is listed whatever it is worth, or it could not be brought back.
+				if (value <= 0 && !filter.hiddenEnchants.includes(enchant.itemId)) continue;
 				const key = groupOf(enchant);
 				groups.set(key, [...(groups.get(key) ?? []), { enchant, worth: value }]);
 			}
 		}
 		return ENCHANT_ORDER.filter(name => groups.has(name)).map(name => ({ name, entries: groups.get(name)!.sort((a, b) => b.worth - a.worth || a.enchant.name.localeCompare(b.enchant.name)) }));
-	}, [data, spec]);
+	}, [data, spec, filter.hiddenEnchants]);
 	const allEnchantIds = enchantGroups.flatMap(g => g.entries.map(entry => entry.enchant.itemId!));
 	const hiddenEnchants = new Set(filter.hiddenEnchants);
 	const setEnchantsHidden = (ids: number[], hide: boolean) => set({ hiddenEnchants: hide ? [...new Set([...filter.hiddenEnchants, ...ids])] : filter.hiddenEnchants.filter(id => !ids.includes(id)) });
@@ -562,7 +563,8 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 							const ids = entries.map(entry => entry.enchant.itemId!);
 							const on = ids.filter(id => !hiddenEnchants.has(id)).length;
 							const all = moreEnchants.has(name);
-							const shown = all ? entries : entries.slice(0, ENCHANTS_SHOWN);
+							// What is switched off stays in sight, however weak: it is what the visitor came to change.
+							const shown = all ? entries : entries.filter((entry, position) => position < ENCHANTS_SHOWN || hiddenEnchants.has(entry.enchant.itemId!));
 							return (
 								<div key={name} className="enchant-choice">
 									<div className="enchant-choice-head">
@@ -583,9 +585,9 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 									<div className="content-tiles">
 										{shown.map(({ enchant }) => tile(enchant.name.replace(/^Enchant (2H Weapon|Weapon|Shield|Off-Hand|Chest|Bracer|Gloves|Boots|Cloak|Necklace|Ring) - /, ''), [enchant.icon ?? 'inv_misc_note_01'], !hiddenEnchants.has(enchant.itemId!), isOn => setEnchantsHidden([enchant.itemId!], !isOn), false, Object.keys(enchant.stats ?? {}).length ? enchantLine(enchant) : 'Effect, no plain stats'))}
 									</div>
-									{entries.length > ENCHANTS_SHOWN && (
+									{(all || entries.length > shown.length) && entries.length > ENCHANTS_SHOWN && (
 										<button type="button" className="link enchant-choice-more" onClick={() => setMoreEnchants(toggledSet(moreEnchants, name))}>
-											{all ? 'Show fewer' : entries.length - ENCHANTS_SHOWN === 1 ? 'Show the 1 weaker one' : `Show the ${entries.length - ENCHANTS_SHOWN} weaker ones`}
+											{all ? 'Show fewer' : entries.length - shown.length === 1 ? 'Show the 1 weaker one' : `Show the ${entries.length - shown.length} weaker ones`}
 										</button>
 									)}
 								</div>

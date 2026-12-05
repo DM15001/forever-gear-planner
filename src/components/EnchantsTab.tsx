@@ -55,6 +55,26 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 		onChange({ ...character, planEnchants: Object.keys(planEnchants).length ? planEnchants : undefined });
 	};
 
+	/** Leaves an enchant out of the plan from now on, like "Hide" on an item: it joins the list under Content Selection, where it can be switched on again. */
+	const hideEnchant = (enchant: Enchant) => {
+		if (!enchant.itemId) return;
+		// Every slot that had it planned moves on to its next best one, so hiding does not leave a hole.
+		const planEnchants: Record<number, number> = { ...character.planEnchants };
+		for (const slot of overview) {
+			if (slot.current?.itemId !== enchant.itemId || character.gear[slot.slotIndex]?.enchant === enchant.effectId) continue;
+			const next = slot.options.find(option => option.enchant.itemId !== enchant.itemId && !filter.hiddenEnchants.includes(option.enchant.itemId ?? -1));
+			if (next) planEnchants[slot.slotIndex] = next.enchant.effectId;
+			else delete planEnchants[slot.slotIndex];
+		}
+		onChange({ ...character, planEnchants: Object.keys(planEnchants).length ? planEnchants : undefined, content: { ...filter, hiddenEnchants: [...new Set([...filter.hiddenEnchants, enchant.itemId])] } });
+	};
+	const hideButton = (enchant: Enchant) =>
+		enchant.itemId ? (
+			<button className="button button-small enchant-hide" title="Leave this enchant out of the plan, here and on every other item. Bring it back under Content Selection, Enchants." onClick={() => hideEnchant(enchant)}>
+				Hide
+			</button>
+		) : null;
+
 	/** `gear` with the slot's enchant replaced (or removed). */
 	const withEnchant = (slotIndex: number, effectId?: number): Gear =>
 		gear.map((piece, i) => {
@@ -116,6 +136,15 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 											<button className="link" onClick={() => setEnchants({ [slot.slotIndex]: undefined })}>
 												Remove
 											</button>
+											{/* Hiding what is already on the worn piece would change nothing: it still counts there. */}
+											{character.gear[slot.slotIndex]?.enchant !== slot.current.effectId && slot.current.itemId && (
+												<>
+													{' '}
+													<button className="link" title="Leave this enchant out of the plan, here and on every other item. Bring it back under Content Selection, Enchants." onClick={() => hideEnchant(slot.current!)}>
+														Hide
+													</button>
+												</>
+											)}
 										</>
 									) : (
 										<span className="enchant-none">No enchant yet</span>
@@ -136,6 +165,7 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 															<button className="button button-small" onClick={() => setEnchants({ [slot.slotIndex]: top.enchant.effectId })}>
 																Use
 															</button>
+															{hideButton(top.enchant)}
 														</>
 													) : slot.current ? (
 														<span className="enchant-best-ok">Best stat enchant</span>
@@ -199,6 +229,7 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 																Use
 															</button>
 														)}
+														{!active && hideButton(enchant)}
 													</div>
 												);
 											})}

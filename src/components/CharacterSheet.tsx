@@ -1,4 +1,5 @@
 import talentPresets from '../config/talentPresets.json';
+import { hitKind, sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { type ReactNode, useContext, useState } from 'react';
 import { PresetContext, PresetField } from './Presets';
 
@@ -300,6 +301,7 @@ const LONG_LABEL = new Map(STAT_LABELS.map(([key, , long]) => [key, long]));
 const NEW_LAYOUT = true;
 function StatsPanel({ stats, character, spec }: { stats: Stats; character: Character; spec: SpecConfig }) {
 	const hit = hitSummary(stats, character, spec);
+	const sheet = useSheetHit(character, character.gear, spec.hitCapPercent > 0);
 	const percent = (value: number) => `${value.toFixed(1)}%`;
 	let hitNote: string;
 	if (hit.ratingOver > 0) hitNote = `${hit.ratingOver} hit rating over the cap`;
@@ -311,7 +313,7 @@ function StatsPanel({ stats, character, spec }: { stats: Stats; character: Chara
 			{/* A healer's spells cannot miss: no hit cap to show. */}
 			<div className={`hit${hit.ratingOver > 0 ? ' hit-over' : ''}`} hidden={spec.hitCapPercent <= 0}>
 				<div className="hit-head" title={`${hitNote}. ${percent(hit.fromGear)} from gear${hit.fromRace ? `, ${percent(hit.fromRace)} racial` : ''}${hit.fromTalents ? `, ${percent(hit.fromTalents)} from the build's talents` : ''}.`}>
-					<span>Hit</span>
+					<span>Hit from gear</span>
 					<span className="num">
 						{percent(hit.total)} of {hit.cap}%
 					</span>
@@ -323,6 +325,12 @@ function StatsPanel({ stats, character, spec }: { stats: Stats; character: Chara
 					{hitNote}. {percent(hit.fromGear)} from gear{hit.fromRace ? `, ${percent(hit.fromRace)} racial` : ''}
 					{hit.fromTalents ? `, ${percent(hit.fromTalents)} from the build's talents` : ''}.
 				</p>
+				{sheet && (
+					<p className="hit-sheet" title={sheetHitText(sheet, spec).detail}>
+						With your talents, as in game: <strong className="num">{sheetHitText(sheet, spec).text}</strong>
+						{sheet[hitKind(spec)].talents > 0 ? ` (${percent(sheet[hitKind(spec)].talents)} from talents and set bonuses)` : ''}.
+					</p>
+				)}
 			</div>
 
 			{statGroups(spec).map(group => (

@@ -2,6 +2,41 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-06",
+			"summary": "Gear Planner: hit as the game shows it, with talents; \"Hide\" on enchants; enchant links lead to the right page.",
+			"sections": [
+				{
+					"title": "Gear Planner",
+					"items": [
+						{
+							"title": "Hit chance as the game shows it",
+							"text": "The planner showed hit from gear and race only, so it read lower than the character sheet in game. Check gear, Build plan and the side panels now also show hit with your own talents and set bonuses, worked out by the simulator: for example \"6.3% from gear\" and \"11.3%, spells 12.3%\" with talents. The hit target is still counted from gear.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						},
+						{
+							"title": "\"Hide\" on enchants",
+							"text": "On Build plan, every enchant in the Enchants list has a \"Hide\" button, like items have. A hidden enchant is left out of the plan everywhere, and a slot that had it planned moves on to its next best one. Bring it back under Content Selection, Enchants.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						},
+						{
+							"title": "Fixed: enchant links led to the wrong Wowhead page",
+							"text": "Some enchant names linked to the effect the enchant leaves on the item (\"Strength\") in place of the enchant itself. Links and hover tooltips now go to the enchant's own item: the formula, kit or arcanum.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-05",
 			"summary": "Gear Planner: enchants can be switched off in Content Selection; \"Use\" under Enchants works again.",
 			"sections": [

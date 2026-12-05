@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { reportSource } from './ReportSource';
 import { estimateCaveats } from '../lib/caveats';
 import { MeasuredNote } from './MeasuredNote';
@@ -170,6 +171,8 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	};
 	const equipped = useMemo(() => scoreSet(character.gear, character, data, spec), [character, data, spec]);
 	const planned = useMemo(() => scoreSet(gear, character, data, spec), [gear, character, data, spec]);
+	const sheetNow = useSheetHit(character, character.gear, spec.hitCapPercent > 0);
+	const sheetPlanned = useSheetHit(character, gear, spec.hitCapPercent > 0);
 	const steps = useMemo(() => planSteps(options), [options]);
 	const openCount = steps.reduce((sum, step) => sum + step.items.length, 0);
 	const hasPlan = openCount > 0;
@@ -240,7 +243,12 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 					<span className="score num delta-up">{hasPlan ? formatGain(planned.score - equipped.score) : 'Nothing to change'}</span>
 					{spec.hitCapPercent > 0 && (
 						<span className="summary-hit">
-							{equipped.hit.total.toFixed(1)}% hit now, {planned.hit.total.toFixed(1)}% of {planned.hit.cap}% planned
+							From gear: {equipped.hit.total.toFixed(1)}% hit now, {planned.hit.total.toFixed(1)}% of {planned.hit.cap}% planned
+							{sheetNow && sheetPlanned && (
+								<span className="summary-hit-sheet" title={sheetHitText(sheetPlanned, spec).detail}>
+									With your talents, as in game: {sheetHitText(sheetNow, spec).text} now, {sheetHitText(sheetPlanned, spec).text} planned
+								</span>
+							)}
 						</span>
 					)}
 					{hitChoices.length > 0 && (

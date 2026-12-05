@@ -3,6 +3,7 @@ import type { Character } from '../types';
 import { specOf } from '../specs';
 import { type BonusStats, buildSimRequest, indexSimDb, isHealer, readRotationChecks, readSimResult, readTimeline, type RotationChecks, type SimDb, type SimIndex, simKey, type SimOutcome, type SimTemplate, type SimTimeline } from './request';
 import { castingShare, countsMending, readMending, withMending } from './mending';
+import { readSheetHit, type SheetHit } from './sheetHit';
 import type { SimSetupData } from './setup';
 
 const SIM_URL = `${import.meta.env.BASE_URL}sim/`;
@@ -117,6 +118,30 @@ export class SimClient {
 			});
 			this.checks.set(key, outcome);
 			outcome.catch(() => this.checks.delete(key));
+		}
+		return outcome;
+	}
+
+	private sheets = new Map<string, Promise<SheetHit | undefined>>();
+
+	/**
+	 * Hit chance the way the game's character sheet shows it: gear and race, plus what the character's own
+	 * talents and set bonuses add, as the simulator works them out. Buffs and consumables are left out.
+	 */
+	sheetHit(character: Character, gear: Gear): Promise<SheetHit | undefined> {
+		const key = simKey(character, gear, -2);
+		let outcome = this.sheets.get(key);
+		if (!outcome) {
+			outcome = this.load(specOf(character).id).then(index => {
+				const { request } = buildSimRequest(character, gear, index, 1);
+				return new Promise<string>((resolve, reject) => {
+					const id = this.nextId++;
+					this.waiting.set(id, { resolve, reject });
+					this.worker!.postMessage({ id, stats: true, request: JSON.stringify({ raid: request.raid, encounter: request.encounter }) });
+				}).then(readSheetHit);
+			});
+			this.sheets.set(key, outcome);
+			outcome.catch(() => this.sheets.delete(key));
 		}
 		return outcome;
 	}

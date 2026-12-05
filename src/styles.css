@@ -10154,3 +10154,18 @@ button .slot-icon {
 	flex-wrap: wrap;
 	gap: 0.4rem;
 }
+
+/* 6 Dec: hit as the character sheet in game shows it (gear, race, talents), beside the planner's gear number. */
+.summary-hit-sheet {
+	display: block;
+	margin-top: 0.15rem;
+	color: var(--parchment);
+}
+.hit-sheet {
+	margin-top: 0.25rem;
+}
+.hit-sheet {
+	margin: 0.3rem 0 0;
+	font-size: 0.82rem;
+	color: var(--parchment);
+}
