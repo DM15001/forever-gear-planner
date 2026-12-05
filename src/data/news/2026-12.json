@@ -3,11 +3,19 @@
 	"entries": [
 		{
 			"date": "2026-12-05",
-			"summary": "Gear Planner: jumping to a slot on Customize now lands on the slot, not below its heading.",
+			"summary": "Gear Planner: \"Use\" under Enchants works again, and jumping to a slot on Customize lands on the slot.",
 			"sections": [
 				{
 					"title": "Gear Planner",
 					"items": [
+						{
+							"title": "Fixed: \"Use\" and \"Remove\" under Enchants did nothing",
+							"text": "On Build plan, \"Use\" on a better enchant and \"Remove\" had no visible effect when the slot already had a planned enchant or a planned item. The choice was saved on the worn piece, where the plan covered it. It now goes into the plan, so the list, the numbers and the simulator see it right away.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						},
 						{
 							"title": "Customize: the slot strip jumps to the right place",
 							"text": "Clicking a slot in the strip at the top of Customize scrolled a little too far: the slot's heading and planned item ended up hidden behind the strip. It now stops with the heading just under it, at every window width.",

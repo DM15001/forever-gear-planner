@@ -38,15 +38,22 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 	// Slots whose enchants are all shown and simulated against each other.
 	const [comparing, setComparing] = useState<Set<number>>(new Set());
 
-	const setEnchants = (changes: Record<number, number | undefined>) =>
-		onChange({
-			...character,
-			gear: character.gear.map((piece, i) => {
-				if (!piece || !(i in changes)) return piece;
-				const { enchant: _old, ...rest } = piece;
-				return changes[i] ? { ...rest, enchant: changes[i] } : rest;
-			}),
-		});
+	/**
+	 * Enchants go into the plan, where the lists and the simulator read them. They used to be written onto the
+	 * worn piece, which a planned enchant or a planned item in that slot hides: the click then showed nothing.
+	 * 0 stands for "no enchant"; a choice that is exactly what the worn piece has needs no entry.
+	 */
+	const setEnchants = (changes: Record<number, number | undefined>) => {
+		const planEnchants: Record<number, number> = { ...character.planEnchants };
+		for (const [slot, effectId] of Object.entries(changes)) {
+			const index = Number(slot);
+			const worn = character.gear[index];
+			const sameItem = worn?.id !== undefined && worn.id === gear[index]?.id;
+			if (sameItem && (worn.enchant ?? 0) === (effectId ?? 0)) delete planEnchants[index];
+			else planEnchants[index] = effectId ?? 0;
+		}
+		onChange({ ...character, planEnchants: Object.keys(planEnchants).length ? planEnchants : undefined });
+	};
 
 	/** `gear` with the slot's enchant replaced (or removed). */
 	const withEnchant = (slotIndex: number, effectId?: number): Gear =>
@@ -126,11 +133,9 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 													{better ? (
 														<>
 															<span className="slot-source">Better:</span> <EnchantName enchant={top.enchant} inline /> <span className="num delta-up">{formatDelta(top.delta - slot.currentDelta)}</span>
-															{character.gear[slot.slotIndex] && (
-																<button className="button button-small" onClick={() => setEnchants({ [slot.slotIndex]: top.enchant.effectId })}>
-																	Use
-																</button>
-															)}
+															<button className="button button-small" onClick={() => setEnchants({ [slot.slotIndex]: top.enchant.effectId })}>
+																Use
+															</button>
 														</>
 													) : slot.current ? (
 														<span className="enchant-best-ok">Best stat enchant</span>
@@ -190,11 +195,9 @@ export function EnchantsTab({ spec, character, data, filter, onChange, compact =
 														{active ? (
 															<span className="badge badge-plan">in use</span>
 														) : (
-															character.gear[slot.slotIndex] && (
-																<button className="button button-small" onClick={() => setEnchants({ [slot.slotIndex]: enchant.effectId })}>
-																	Use
-																</button>
-															)
+															<button className="button button-small" onClick={() => setEnchants({ [slot.slotIndex]: enchant.effectId })}>
+																Use
+															</button>
 														)}
 													</div>
 												);
