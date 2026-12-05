@@ -62,17 +62,19 @@ export function clash(a: Item | undefined, b: Item | undefined): boolean {
 /** In a plan: the slot is to be left empty (a two-hander takes the place of main hand and off hand). */
 export const EMPTY_SLOT = 0;
 
-export function plannedGear(character: Character, data?: Pick<GameData, 'itemById'> & Partial<Pick<GameData, 'enchantsBySlot' | 'closedEnchants'>>): Gear {
+export function plannedGear(character: Character, data?: Pick<GameData, 'itemById'> & Partial<Pick<GameData, 'enchantsBySlot' | 'closedEnchants' | 'hiddenEnchants'>>): Gear {
 	const gear = character.gear.map((piece, index) => {
 		const plannedId = character.plan?.[index];
 		if (plannedId === EMPTY_SLOT) return null;
 		const id = plannedId ?? piece?.id;
 		if (!id) return null;
 		// The worn enchant moves to a planned item only if it can sit on it.
-		const worn = id === piece?.id || !data?.enchantsBySlot ? piece?.enchant : carriedEnchant(piece?.enchant, index, data.itemById.get(id), data as Pick<GameData, 'enchantsBySlot'>);
+		const worn = id === piece?.id || !data?.enchantsBySlot ? piece?.enchant : carriedEnchant(piece?.enchant, index, data.itemById.get(id), data as Pick<GameData, 'enchantsBySlot' | 'hiddenEnchants'>);
 		// A planned enchant that has since been marked as not obtainable yet is dropped: the slot keeps what is worn.
 		const asked = character.planEnchants?.[index];
-		const enchant = (asked !== undefined && data?.closedEnchants?.get(GEAR_SLOTS[index].kind)?.has(asked) ? undefined : asked) ?? worn;
+		// The same goes for one the character has since left out in Content Selection, unless it is what the worn piece has.
+		const dropped = asked !== undefined && (data?.closedEnchants?.get(GEAR_SLOTS[index].kind)?.has(asked) || (asked !== worn && !!data?.enchantsBySlot && enchantLeftOut(asked, index, data as Pick<GameData, 'enchantsBySlot' | 'hiddenEnchants'>)));
+		const enchant = (dropped ? undefined : asked) ?? worn;
 		// The equipped item keeps the suffix it has; a planned one counts with the suffix that suits the spec best.
 		const randomSuffix = id === piece?.id ? piece?.randomSuffix : data?.itemById.get(id)?.bestSuffix;
 		return { id, ...(enchant ? { enchant } : {}), ...(randomSuffix ? { randomSuffix } : {}) };
@@ -346,6 +348,8 @@ export interface SourceFilter {
 	unknownProcs: boolean;
 	/** Items the user has hidden by hand, by id. */
 	hiddenItems: number[];
+	/** Enchants to leave out of the plan, by the id of the enchant's formula item: too dear, or simply not wanted. What is worn still counts. */
+	hiddenEnchants: number[];
 	ownCraftsOnly: boolean; // crafted items only from the character's own professions
 	/** Dungeons and wings to skip, by `dungeonKey`. Dungeon drops are on unless listed here. */
 	excludedDungeons: string[];
@@ -372,6 +376,7 @@ export const DEFAULT_FILTER: SourceFilter = {
 	notYetAvailable: false,
 	unknownProcs: false,
 	hiddenItems: [],
+	hiddenEnchants: [],
 	ownCraftsOnly: false,
 	excludedDungeons: [],
 	// Off unless asked for: the grind is long and few play it.
@@ -530,13 +535,28 @@ export function applicableEnchants(slotIndex: number, item: Item | undefined, da
 	});
 }
 
+/** The enchants the plan may put on this item: those that fit, without the ones the character left out in Content Selection. */
+export function plannableEnchants(slotIndex: number, item: Item | undefined, data: Pick<GameData, 'enchantsBySlot'> & Partial<Pick<GameData, 'hiddenEnchants'>>): Enchant[] {
+	const fitting = applicableEnchants(slotIndex, item, data);
+	return data.hiddenEnchants?.size ? fitting.filter(enchant => !data.hiddenEnchants!.has(enchant.itemId ?? -1)) : fitting;
+}
+
+/** True when the plan may not use this enchant in this slot: every enchant of that effect there was left out in Content Selection. */
+export function enchantLeftOut(effectId: number, slotIndex: number, data: Pick<GameData, 'enchantsBySlot'> & Partial<Pick<GameData, 'hiddenEnchants'>>): boolean {
+	if (!data.hiddenEnchants?.size) return false;
+	const same = (data.enchantsBySlot.get(GEAR_SLOTS[slotIndex].kind) ?? []).filter(enchant => enchant.effectId === effectId);
+	return same.length > 0 && same.every(enchant => data.hiddenEnchants!.has(enchant.itemId ?? -1));
+}
+
 /**
  * The enchant a slot keeps when another item goes into it: the same one if it can sit on the new
  * item, none if it cannot (a two-hand enchant on a sword, a weapon enchant on a held off-hand).
  * An enchant the data does not know for this slot at all is kept: nothing says it does not fit.
  */
-export function carriedEnchant(enchant: number | undefined, slotIndex: number, item: Item | undefined, data: Pick<GameData, 'enchantsBySlot'>): number | undefined {
+export function carriedEnchant(enchant: number | undefined, slotIndex: number, item: Item | undefined, data: Pick<GameData, 'enchantsBySlot'> & Partial<Pick<GameData, 'hiddenEnchants'>>): number | undefined {
 	if (!enchant) return undefined;
+	// Another item would need the enchant bought again: one that was left out is not assumed on it.
+	if (enchantLeftOut(enchant, slotIndex, data)) return undefined;
 	const known = data.enchantsBySlot.get(GEAR_SLOTS[slotIndex].kind)?.some(e => e.effectId === enchant);
 	return !known || applicableEnchants(slotIndex, item, data).some(e => e.effectId === enchant) ? enchant : undefined;
 }
@@ -577,7 +597,7 @@ export function bestEnchantFor(gear: Gear, slotIndex: number, data: GameData, ch
 	// The enchant already on it stays unless another is really better.
 	let best: number | undefined = piece.enchant;
 	let most = scoreSet(gear, character, data, spec).score + 0.01;
-	for (const enchant of applicableEnchants(slotIndex, data.itemById.get(piece.id), data)) {
+	for (const enchant of plannableEnchants(slotIndex, data.itemById.get(piece.id), data)) {
 		if (!Object.keys(enchant.stats ?? {}).length && !data.simValues.enchants.has(enchant.effectId)) continue;
 		const score = scoreSet(bare.map((p, index) => (index === slotIndex && p ? { ...p, enchant: enchant.effectId } : p)), character, data, spec).score;
 		if (score > most) [most, best] = [score, enchant.effectId];

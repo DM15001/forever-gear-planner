@@ -191,7 +191,7 @@ export function GroupFarm({ roster, onRosterChange }: { roster: Roster; onRoster
 				const base = loaded[spec.id];
 				if (!base) return [];
 				const filter = (character.content ? normalFilter(character.content) : null) ?? DEFAULT_FILTER;
-				return [{ index, label: characterLabel(character, index, spec), options: { character, spec, filter, data: dataFor(base, character.fight, filter.ignoredSets) } }];
+				return [{ index, label: characterLabel(character, index, spec), options: { character, spec, filter, data: dataFor(base, character.fight, filter.ignoredSets, filter.hiddenEnchants) } }];
 			}),
 		// eslint-disable-next-line react-hooks/exhaustive-deps
 		[roster, out.join(','), loaded],

@@ -10,6 +10,8 @@ export interface GameData {
 	fight?: Fight;
 	/** Sets whose bonuses the character chose to leave out of the scores (their values are taken out of simValues.sets). */
 	ignoredSets?: Set<number>;
+	/** Enchants the character leaves out of the plan (Content Selection), by the id of the enchant's formula item. Worn ones still count as worn. */
+	hiddenEnchants?: Set<number>;
 	itemById: Map<number, Item>;
 	enchantsBySlot: Map<SlotKind, Enchant[]>;
 	/** Per slot, the effect ids of enchants that cannot be had yet (src/config/not-available.json): a saved plan that still names one drops it. */
@@ -255,8 +257,8 @@ function inFight(data: GameData, fight: Fight | undefined): GameData {
 }
 
 /** The data as one character scores with it: its fight, and without the bonuses of the sets it switched off. */
-export function dataFor(base: GameData, fight: Fight | undefined, ignoredSets: number[] | undefined): GameData {
-	const data = inFight(base, fight);
+export function dataFor(base: GameData, fight: Fight | undefined, ignoredSets: number[] | undefined, hiddenEnchants?: number[]): GameData {
+	const data = hiddenEnchants?.length ? { ...inFight(base, fight), hiddenEnchants: new Set(hiddenEnchants) } : inFight(base, fight);
 	if (!ignoredSets?.length) return { ...data, fight };
 	const ignored = new Set(ignoredSets);
 	return { ...data, fight, ignoredSets: ignored, simValues: { ...data.simValues, sets: new Map([...data.simValues.sets].filter(([setId]) => !ignored.has(setId))) } };

@@ -44,7 +44,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 						<li>Pick your build under "Check gear". Talents, consumables and buffs follow the build; change them with the "Sim setup" button in the simulator card on "Build plan".</li>
 						{NEW_LAYOUT ? (
 							<>
-								<li>Open "Content Selection" and go through the list: switch on the dungeons, reputations, sets, PvP and other sources you play. The plan is built from that and rebuilt on every change.</li>
+								<li>Open "Content Selection" and go through the list: switch on the dungeons, reputations, sets, PvP and other sources you play. The plan is built from that and rebuilt on every change. Under "Enchants" you can switch off enchants that are too dear for you; the plan is then made without them.</li>
 								<li>"Customize" is optional: it lists the better items for each slot with the gain in front, to pick single ones yourself. What you pick is locked: a note says so, with "Undo" and "Unlock" right in it.</li>
 								<li>Open "Build plan": your planned gear, with enchants and professions in the same panel. "Check the plan with the simulator" tests it with real simulations and keeps your locked picks.</li>
 								<li>"Farm it" shows how to get the plan, sorted by dungeon. Press "Got it" when an item drops.</li>
@@ -66,7 +66,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 						{NEW_LAYOUT ? (
 							<>
 								<li><strong>Check gear</strong>: what you wear, your build, talents and the link to copy your character.</li>
-								<li><strong>Content Selection</strong>: what counts for the plan: dungeons, reputations, sets, PvP, quests, crafting, drops, vendors.</li>
+								<li><strong>Content Selection</strong>: what counts for the plan: dungeons, reputations, sets, PvP, quests, crafting, drops, vendors, and which enchants the plan may use.</li>
 								<li><strong>Customize</strong>: every better item per slot with its gain, to pick single ones yourself. Optional.</li>
 								<li><strong>Build plan</strong>: your planned gear slot by slot, the simulation and the check with the simulator, enchants and professions.</li>
 								<li><strong>Farm it</strong>: how to get your plan and where the upgrades drop, best dungeon first.</li>

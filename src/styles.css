@@ -10127,3 +10127,30 @@ button .slot-icon {
 :root:root .upgrade-slot h3[id^='slot-'] {
 	scroll-margin-top: calc(var(--slot-bar-height, 11.5rem) + 1.5rem);
 }
+
+/* 5 Dec: Content Selection, the enchant choice: a group per kind of slot, its own count and switch, the enchants as tiles. */
+.enchant-choices {
+	display: grid;
+	gap: 0.9rem;
+}
+.enchant-choice-head {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 0.4rem;
+}
+.enchant-choice-head > strong {
+	font-size: 0.95rem;
+}
+.enchant-choice-head .content-switch {
+	margin-left: auto;
+}
+.enchant-choice-more {
+	margin-top: 0.35rem;
+	font-size: 0.85rem;
+}
+:root:root .enchant-choice .content-tiles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}

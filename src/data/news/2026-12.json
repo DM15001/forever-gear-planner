@@ -3,7 +3,7 @@
 	"entries": [
 		{
 			"date": "2026-12-05",
-			"summary": "Blizzard's hotfix dated 4 December lowers Hunter damage across all specs and fixes a boss in Blackmaw Hold. WoWSims gave its presets a slower reaction time, built Dark Rune into Druid and Shaman rotations and added two items. Gear Planner: \"Use\" under Enchants works again, and jumping to a slot on Customize lands on the slot.",
+			"summary": "Gear Planner: enchants can be switched off in Content Selection; \"Use\" under Enchants works again.",
 			"sections": [
 				{
 					"title": "Game",
@@ -106,6 +106,14 @@
 				{
 					"title": "Gear Planner",
 					"items": [
+						{
+							"title": "New: switch off enchants in Content Selection",
+							"text": "Content Selection has a new \"Enchants\" section. It lists the enchants that are worth something to your build, by slot, strongest first. Switch off the ones that are too dear or that you will not buy, and the plan, the lists and the simulator check leave them out. Useful for the two-handed weapon enchants: without them a one-hander with an off hand often comes out ahead. An enchant you already wear still counts, it is just not assumed on a new item.",
+							"source": "Gear Planner",
+							"tags": [
+								"Planner"
+							]
+						},
 						{
 							"title": "Fixed: \"Use\" and \"Remove\" under Enchants did nothing",
 							"text": "On Build plan, \"Use\" on a better enchant and \"Remove\" had no visible effect when the slot already had a planned enchant or a planned item. The choice was saved on the worn piece, where the plan covered it. It now goes into the plan, so the list, the numbers and the simulator see it right away.",

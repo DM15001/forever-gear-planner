@@ -1,7 +1,7 @@
 import { GEAR_SLOTS } from '../constants';
 import { bestEnchants, enchantOverview } from '../enchants';
 import { guidePlan } from '../guides';
-import { applicableEnchants, type CandidateOptions, EMPTY_SLOT, type Gear, isObtainable, lockedSlots, plannedGear, slotCandidates, slotInUse, withItem } from '../scoring';
+import { plannableEnchants, type CandidateOptions, EMPTY_SLOT, type Gear, isObtainable, lockedSlots, plannedGear, slotCandidates, slotInUse, withItem } from '../scoring';
 import type { Character, SpecConfig } from '../types';
 import type { BonusStats, SimOutcome } from './request';
 
@@ -291,7 +291,7 @@ export async function refinePlan(
 		step(`${GEAR_SLOTS[slot].label} enchant`);
 		const piece = gear[slot];
 		if (!piece) continue;
-		const fitting = applicableEnchants(slot, itemOf(gear, slot), data);
+		const fitting = plannableEnchants(slot, itemOf(gear, slot), data);
 		const overview = enchantOverview(gear, character, data, spec).find(entry => entry.slotIndex === slot);
 		const worn = character.gear[slot]?.enchant;
 		const procs = fitting

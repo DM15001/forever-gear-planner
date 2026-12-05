@@ -72,7 +72,9 @@ export function enchantOverview(gear: Gear, character: Character, data: GameData
 		const deltaOf = (effectId: number) => scoreSet(withEnchant(gear, slotIndex, effectId), character, data, spec).score - bare;
 		const { simValues } = data;
 		const hasStats = (e: Enchant) => Object.keys(e.stats ?? {}).length > 0;
-		const options = enchants
+		// What the plan may suggest: without the enchants left out in Content Selection. The one on the piece is still shown as it is.
+		const offered = data.hiddenEnchants?.size ? enchants.filter(e => !data.hiddenEnchants!.has(e.itemId ?? -1) || e.effectId === piece.enchant) : enchants;
+		const options = offered
 			.filter(e => hasStats(e) || simValues.enchants.has(e.effectId))
 			.map(enchant => ({ enchant, delta: deltaOf(enchant.effectId) }))
 			.filter(o => o.delta > 0)
@@ -84,7 +86,7 @@ export function enchantOverview(gear: Gear, character: Character, data: GameData
 			current,
 			currentDelta: current ? deltaOf(current.effectId) : 0,
 			options,
-			unscored: enchants.filter(e => e.hasEffect && !hasStats(e) && !simValues.measuredEnchants.has(e.effectId)),
+			unscored: offered.filter(e => e.hasEffect && !hasStats(e) && !simValues.measuredEnchants.has(e.effectId)),
 		});
 	});
 	return result;

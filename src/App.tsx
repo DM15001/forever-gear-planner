@@ -1016,7 +1016,8 @@ export function App() {
 	// The scores follow the enemy kind and terrain the character is set to fight.
 	const fight = character?.fight;
 	const ignoredSets = filter.ignoredSets;
-	const data = useMemo(() => (loadedData ? dataFor(loadedData, fight, ignoredSets) : null), [loadedData, fight, ignoredSets]);
+	const hiddenEnchants = filter.hiddenEnchants;
+	const data = useMemo(() => (loadedData ? dataFor(loadedData, fight, ignoredSets, hiddenEnchants) : null), [loadedData, fight, ignoredSets, hiddenEnchants]);
 
 	useEffect(() => {
 		let current = true;

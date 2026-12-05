@@ -5,7 +5,7 @@ import simExport from './__fixtures__/sim-export.json';
 import { GEAR_SLOTS } from './constants';
 import { dataFor, type GameData, loadGameData } from './gameData';
 import { importCharacter } from './importCharacter';
-import { clash, DEFAULT_FILTER, notYetAvailable, type Gear, oneRandomRoll, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, usableSources } from './scoring';
+import { clash, DEFAULT_FILTER, notYetAvailable, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, usableSources } from './scoring';
 import { vendorReputation } from './stats';
 import type { Character, Item, SpecConfig } from './types';
 
@@ -496,5 +496,29 @@ describe('a plan with a two-hander', () => {
 		const planned = plannedGear({ gear: wearing(1, 2), plan: { [off]: 4 } } as unknown as Character, data);
 		expect(planned[main]).toEqual({ id: 1 });
 		expect(planned[off]).toEqual({ id: 4 });
+	});
+});
+
+describe('an enchant left out in Content Selection', () => {
+	const main = GEAR_SLOTS.findIndex(slot => slot.key === 'mainHand');
+	const staff = { id: 3, weapon: { hand: 'twoHand', type: 'staff' } };
+	const otherStaff = { id: 5, weapon: { hand: 'twoHand', type: 'staff' } };
+	const blast = { effectId: 900, itemId: 9000, name: 'Enchant 2H Weapon - Big', slots: ['weapon'], only: 'twoHand', stats: { spellDamage: 40 } };
+	const plain = { effectId: 901, itemId: 9001, name: 'Enchant Weapon - Small', slots: ['weapon'], stats: { spellDamage: 10 } };
+	const base = { itemById: new Map<number, unknown>([[3, staff], [5, otherStaff]]), enchantsBySlot: new Map([['weapon', [blast, plain]]]) } as unknown as GameData;
+	const hidden = { ...base, hiddenEnchants: new Set([9000]) } as GameData;
+	const wearing = (enchant?: number) => GEAR_SLOTS.map((_, index) => (index === main ? { id: 3, ...(enchant ? { enchant } : {}) } : null));
+	it('is not offered for the plan, the others are', () => {
+		expect(plannableEnchants(main, staff as never, base).map(e => e.effectId)).toEqual([900, 901]);
+		expect(plannableEnchants(main, staff as never, hidden).map(e => e.effectId)).toEqual([901]);
+	});
+	it('still counts on the piece that wears it, but does not move to another item', () => {
+		expect(plannedGear({ gear: wearing(900), plan: {} } as unknown as Character, hidden)[main]).toEqual({ id: 3, enchant: 900 });
+		expect(plannedGear({ gear: wearing(900), plan: { [main]: 5 } } as unknown as Character, hidden)[main]).toEqual({ id: 5 });
+		expect(plannedGear({ gear: wearing(900), plan: { [main]: 5 } } as unknown as Character, base)[main]).toEqual({ id: 5, enchant: 900 });
+	});
+	it('is dropped from a plan that named it', () => {
+		expect(plannedGear({ gear: wearing(), plan: {}, planEnchants: { [main]: 900 } } as unknown as Character, hidden)[main]).toEqual({ id: 3 });
+		expect(plannedGear({ gear: wearing(), plan: {}, planEnchants: { [main]: 901 } } as unknown as Character, hidden)[main]).toEqual({ id: 3, enchant: 901 });
 	});
 });

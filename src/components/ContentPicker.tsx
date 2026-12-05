@@ -4,8 +4,9 @@ import { contentCatalog, presets, sameFilter, toggled } from '../lib/content';
 import type { GameData } from '../lib/gameData';
 import { type SourceFilter, TIER_SLOTS, tierSets, PVP_RANKS, usableSources, CLOSED_REPUTATIONS } from '../lib/scoring';
 import { unit } from '../lib/format';
+import { enchantLine } from '../lib/enchants';
 import { pieceStats, statLine } from '../lib/stats';
-import type { Character, Item, SpecConfig } from '../lib/types';
+import type { Character, Enchant, Item, SpecConfig } from '../lib/types';
 import DUNGEON_ICONS from '../config/dungeonIcons.json';
 import { DungeonIcon, ItemIcon } from './ItemIcon';
 
@@ -64,6 +65,7 @@ interface Props {
 
 /** The pictures on the panels: the game's own icons for each kind of content. */
 const PANEL_ICONS: Record<string, string[]> = {
+	enchants: ['inv_enchant_shardbrilliantlarge', 'inv_misc_note_01'],
 	dungeons: ['achievement_boss_generaldrakkisath', 'inv_misc_key_14', 'spell_shadow_summonfelguard'],
 	raids: ['achievement_boss_ragnaros', 'achievement_boss_onyxia', 'achievement_boss_nefarion'],
 	reputations: ['inv_misc_tournaments_banner_human', 'inv_misc_tournaments_banner_orc', 'inv_scroll_03'],
@@ -77,7 +79,7 @@ const PANEL_ICONS: Record<string, string[]> = {
 	special: ['inv_misc_questionmark', 'inv_misc_pocketwatch_01', 'spell_nature_lightning'],
 };
 /** Short names for the panels, where the row's own title is a sentence. */
-const PANEL_NAMES: Record<string, string> = { raids: 'Raids', tier: 'Dungeon sets', sets: 'Set bonuses' };
+const PANEL_NAMES: Record<string, string> = { raids: 'Raids', tier: 'Dungeon sets', sets: 'Set bonuses', enchants: 'Enchants' };
 /** The picture of each slot that can hold a dungeon set piece. */
 const TIER_ICONS: Record<string, string> = { head: 'inv_helmet_03', shoulder: 'inv_shoulder_02', chest: 'inv_chest_chain', wrist: 'inv_bracer_02', hands: 'inv_gauntlets_04', waist: 'inv_belt_03', legs: 'inv_pants_02', feet: 'inv_boots_05' };
 interface PanelDef {
@@ -89,6 +91,17 @@ interface PanelDef {
 	allOff: (() => void) | null;
 	hasDetail: boolean;
 }
+
+/** The groups of the enchant choice, in the order they are shown, and the names of the armour ones. */
+const ENCHANT_ORDER = ['Two-handed weapon', 'Weapon', 'Shield and off hand', 'Head', 'Neck', 'Shoulders', 'Back', 'Chest', 'Wrists', 'Hands', 'Legs', 'Feet', 'Ranged', 'Head and legs, armor kits'];
+const ENCHANT_GROUPS: Record<string, string> = { head: 'Head', neck: 'Neck', shoulder: 'Shoulders', back: 'Back', chest: 'Chest', wrist: 'Wrists', hands: 'Hands', legs: 'Legs', feet: 'Feet', ranged: 'Ranged' };
+/** How many enchants of a group are shown before "show the weaker ones". */
+const ENCHANTS_SHOWN = 6;
+const toggledSet = (set: Set<string>, key: string) => {
+	const next = new Set(set);
+	if (!next.delete(key)) next.add(key);
+	return next;
+};
 
 /** "What content do you do?" Every source of gear as a switch, with presets on top. */
 export function ContentPicker({ spec, character, data, filter, onChange, panels = false }: Props) {
@@ -284,11 +297,40 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 				</>,
 			);
 
+	// The enchants worth something to this build, strongest first, in the groups a player thinks in. Switching
+	// one off keeps it out of the plan; what is on the worn gear still counts.
+	const enchantGroups = useMemo(() => {
+		const worth = (enchant: Enchant) =>
+			Object.entries(enchant.stats ?? {}).reduce((sum, [key, value]) => sum + value * (spec.weights.stats[key] ?? 0), 0) + (data.simValues.enchants.get(enchant.effectId) ?? 0);
+		const groupOf = (enchant: Enchant): string => {
+			if (!enchant.slots.includes('weapon')) return enchant.slots.length > 1 ? 'Head and legs, armor kits' : (ENCHANT_GROUPS[enchant.slots[0]] ?? enchant.slots[0]);
+			const only = enchant.only ?? (/^Enchant 2H Weapon/.test(enchant.name) ? 'twoHand' : undefined);
+			return only === 'twoHand' || only === 'staff' ? 'Two-handed weapon' : only === 'shield' || only === 'offHand' ? 'Shield and off hand' : 'Weapon';
+		};
+		const seen = new Set<number>();
+		const groups = new Map<string, { enchant: Enchant; worth: number }[]>();
+		for (const list of data.enchantsBySlot.values()) {
+			for (const enchant of list) {
+				if (!enchant.itemId || seen.has(enchant.itemId) || /fishing line/i.test(enchant.name)) continue;
+				seen.add(enchant.itemId);
+				const value = worth(enchant);
+				if (value <= 0) continue;
+				const key = groupOf(enchant);
+				groups.set(key, [...(groups.get(key) ?? []), { enchant, worth: value }]);
+			}
+		}
+		return ENCHANT_ORDER.filter(name => groups.has(name)).map(name => ({ name, entries: groups.get(name)!.sort((a, b) => b.worth - a.worth || a.enchant.name.localeCompare(b.enchant.name)) }));
+	}, [data, spec]);
+	const allEnchantIds = enchantGroups.flatMap(g => g.entries.map(entry => entry.enchant.itemId!));
+	const hiddenEnchants = new Set(filter.hiddenEnchants);
+	const setEnchantsHidden = (ids: number[], hide: boolean) => set({ hiddenEnchants: hide ? [...new Set([...filter.hiddenEnchants, ...ids])] : filter.hiddenEnchants.filter(id => !ids.includes(id)) });
+	const [moreEnchants, setMoreEnchants] = useState<Set<string>>(new Set());
+
 	const body = (
 		<>
 			{!panels && <div className="presets" role="group" aria-label="Presets">
 				{options.map(preset => (
-					<button key={preset.id} className="button content-preset" aria-pressed={sameFilter({ ...filter, hiddenItems: [], randomSuffix: true, notYetAvailable: false, unknownProcs: false }, preset.filter)} title={preset.hint} onClick={() => onChange({ ...preset.filter, hiddenItems: filter.hiddenItems, randomSuffix: filter.randomSuffix, notYetAvailable: filter.notYetAvailable, unknownProcs: filter.unknownProcs })}>
+					<button key={preset.id} className="button content-preset" aria-pressed={sameFilter({ ...filter, hiddenItems: [], hiddenEnchants: [], randomSuffix: true, notYetAvailable: false, unknownProcs: false }, preset.filter)} title={preset.hint} onClick={() => onChange({ ...preset.filter, hiddenItems: filter.hiddenItems, randomSuffix: filter.randomSuffix, notYetAvailable: filter.notYetAvailable, unknownProcs: filter.unknownProcs })}>
 						{preset.label}
 					</button>
 				))}
@@ -503,6 +545,57 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 					</>,
 				)}
 			{panels &&
+				enchantGroups.length > 0 &&
+				group(
+					'enchants',
+					'Enchants',
+					allEnchantIds.filter(id => !hiddenEnchants.has(id)).length,
+					allEnchantIds.length,
+					() => set({ hiddenEnchants: [] }),
+					() => setEnchantsHidden(allEnchantIds, true),
+					<>
+						<p className="hint tier-hint">
+							Switch off what is too dear or what you will not buy, and the plan is made without it. Worth doing for the two-handed weapon enchants: without them a one-hander with an off hand often comes out ahead. An enchant you already
+							wear still counts.
+						</p>
+						{enchantGroups.map(({ name, entries }) => {
+							const ids = entries.map(entry => entry.enchant.itemId!);
+							const on = ids.filter(id => !hiddenEnchants.has(id)).length;
+							const all = moreEnchants.has(name);
+							const shown = all ? entries : entries.slice(0, ENCHANTS_SHOWN);
+							return (
+								<div key={name} className="enchant-choice">
+									<div className="enchant-choice-head">
+										<strong>{name}</strong>
+										<span className="content-meter-text">
+											<strong className="num">{on}</strong>
+											<span className="num">/{ids.length}</span>
+										</span>
+										<span className="content-switch" role="group" aria-label={`All ${name} enchants`}>
+											<button type="button" aria-pressed={on === ids.length} onClick={() => setEnchantsHidden(ids, false)}>
+												All on
+											</button>
+											<button type="button" aria-pressed={on === 0} onClick={() => setEnchantsHidden(ids, true)}>
+												All off
+											</button>
+										</span>
+									</div>
+									<div className="content-tiles">
+										{shown.map(({ enchant }) => tile(enchant.name.replace(/^Enchant (2H Weapon|Weapon|Shield|Off-Hand|Chest|Bracer|Gloves|Boots|Cloak|Necklace|Ring) - /, ''), [enchant.icon ?? 'inv_misc_note_01'], !hiddenEnchants.has(enchant.itemId!), isOn => setEnchantsHidden([enchant.itemId!], !isOn), false, Object.keys(enchant.stats ?? {}).length ? enchantLine(enchant) : 'Effect, no plain stats'))}
+									</div>
+									{entries.length > ENCHANTS_SHOWN && (
+										<button type="button" className="link enchant-choice-more" onClick={() => setMoreEnchants(toggledSet(moreEnchants, name))}>
+											{all ? 'Show fewer' : entries.length - ENCHANTS_SHOWN === 1 ? 'Show the 1 weaker one' : `Show the ${entries.length - ENCHANTS_SHOWN} weaker ones`}
+										</button>
+									)}
+								</div>
+							);
+						})}
+					</>,
+					'',
+					'enchant-choices',
+				)}
+			{panels &&
 				group(
 					'special',
 					'Special cases',
@@ -560,16 +653,16 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 		<div className="content-picker source-picker">
 			<div className="presets" role="group" aria-label="Quick choices">
 				{standard && (
-					<button className="button content-preset" title={standard.hint} aria-pressed={!filter.pvp && defs.filter(def => def.allOn && !['pvp', 'special'].includes(def.key)).every(def => def.counted === def.of)} onClick={() => onChange({ ...standard.filter, hiddenItems: filter.hiddenItems })}>
+					<button className="button content-preset" title={standard.hint} aria-pressed={!filter.pvp && defs.filter(def => def.allOn && !['pvp', 'special', 'enchants'].includes(def.key)).every(def => def.counted === def.of)} onClick={() => onChange({ ...standard.filter, hiddenItems: filter.hiddenItems, hiddenEnchants: filter.hiddenEnchants })}>
 						PvE: everything but PvP
 					</button>
 				)}
 				{everythingOn && (
-					<button className="button content-preset" title={everythingOn.hint} aria-pressed={filter.pvp && defs.filter(def => def.allOn && def.key !== 'special').every(def => def.counted === def.of)} onClick={() => onChange({ ...everythingOn.filter, hiddenItems: filter.hiddenItems })}>
+					<button className="button content-preset" title={everythingOn.hint} aria-pressed={filter.pvp && defs.filter(def => def.allOn && !['special', 'enchants'].includes(def.key)).every(def => def.counted === def.of)} onClick={() => onChange({ ...everythingOn.filter, hiddenItems: filter.hiddenItems, hiddenEnchants: filter.hiddenEnchants })}>
 						PvE and PvP
 					</button>
 				)}
-				<button className="button content-preset" title="Switches every kind of content off, to pick from nothing" onClick={clearAll} disabled={defs.every(def => def.counted === 0)}>
+				<button className="button content-preset" title="Switches every kind of content off, to pick from nothing" onClick={clearAll} disabled={defs.every(def => def.key === 'enchants' || def.counted === 0)}>
 					Clear all
 				</button>
 			</div>
