@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T19:32:01.180Z",
-	"inputs": "458136a054da97d1",
+	"generatedAt": "2026-12-06T22:42:18.219Z",
+	"inputs": "18c482805419a406",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -67.03,
-			"offHand": -22.09
+			"offHand": -22.09,
+			"mainHand": -67.03
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -123,8 +123,8 @@
 			"offHand": -13.97,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -48.65,
-					"offHand": -8.18
+					"offHand": -8.18,
+					"mainHand": -48.65
 				}
 			}
 		},
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -56.64,
-			"offHand": -13.26
+			"offHand": -13.26,
+			"mainHand": -56.64
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -31,
 			"mainHand": -62.32,
+			"offHand": -31,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -57.66,
@@ -433,15 +433,15 @@
 			"mainHand": -41.22,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -6.15,
-					"mainHand": -24.4
+					"mainHand": -24.4,
+					"offHand": -6.15
 				}
 			}
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"mainHand": -44.4,
-			"offHand": -40.96
+			"offHand": -40.96,
+			"mainHand": -44.4
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -453,8 +453,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -35.61,
-			"offHand": -27.31
+			"offHand": -27.31,
+			"mainHand": -35.61
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -571,8 +571,8 @@
 		},
 		"15240": {
 			"name": "Demon's Claw",
-			"mainHand": -61.96,
-			"offHand": -36.23
+			"offHand": -36.23,
+			"mainHand": -61.96
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"offHand": -28.11,
 			"mainHand": -66.12,
+			"offHand": -28.11,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -60.32,
@@ -616,8 +616,8 @@
 			"offHand": -17.78,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -11.99,
-					"mainHand": -44.27
+					"mainHand": -44.27,
+					"offHand": -11.99
 				}
 			}
 		},
@@ -632,8 +632,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -64.13,
-			"offHand": -15.07
+			"offHand": -15.07,
+			"mainHand": -64.13
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -58.6,
-			"offHand": -35.44
+			"offHand": -35.44,
+			"mainHand": -58.6
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -712,8 +712,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -48.02,
 			"offHand": -24.53,
+			"mainHand": -48.02,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -41.07,
@@ -755,8 +755,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"mainHand": -47.3,
 			"offHand": -26.05,
+			"mainHand": -47.3,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -35.71,
@@ -774,8 +774,8 @@
 			"offHand": -22.61,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -58.65,
-					"offHand": -18.74
+					"offHand": -18.74,
+					"mainHand": -58.65
 				}
 			}
 		},
@@ -790,8 +790,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -65.64,
 			"offHand": -12.23,
+			"mainHand": -65.64,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -62.18,
@@ -805,15 +805,15 @@
 			"offHand": -15.5,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -19.23,
-					"offHand": -7.43
+					"offHand": -7.43,
+					"mainHand": -19.23
 				}
 			}
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -22.13,
-			"offHand": -15.22
+			"offHand": -15.22,
+			"mainHand": -22.13
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -929,8 +929,8 @@
 		},
 		"22384": {
 			"name": "Persuader",
-			"mainHand": -8.38,
-			"offHand": -22.08
+			"offHand": -22.08,
+			"mainHand": -8.38
 		},
 		"22404": {
 			"name": "Willey's Back Scratcher",
@@ -952,8 +952,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -47.86,
-			"offHand": -19.66
+			"offHand": -19.66,
+			"mainHand": -47.86
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -962,8 +962,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -60.65,
-			"offHand": -25.5
+			"offHand": -25.5,
+			"mainHand": -60.65
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -1018,8 +1018,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"mainHand": 5.22,
-			"offHand": -16.95
+			"offHand": -16.95,
+			"mainHand": 5.22
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1049,8 +1049,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"offHand": -3.13,
-			"mainHand": -37.19
+			"mainHand": -37.19,
+			"offHand": -3.13
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1064,8 +1064,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -7.65,
-			"mainHand": 8.83
+			"mainHand": 8.83,
+			"offHand": -7.65
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1090,8 +1090,8 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -3.13,
-			"mainHand": -37.19
+			"mainHand": -37.19,
+			"offHand": -3.13
 		},
 		"274265": {
 			"name": "Brush Cutter",
@@ -1099,8 +1099,8 @@
 			"mainHand": -54.54,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -42.12,
-					"offHand": -36.07
+					"offHand": -36.07,
+					"mainHand": -42.12
 				}
 			}
 		},
@@ -1117,8 +1117,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -15.09,
-			"mainHand": -49.41
+			"mainHand": -49.41,
+			"offHand": -15.09
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1165,12 +1165,12 @@
 		},
 		"276398": {
 			"name": "Scarlet Malice",
-			"mainHand": -52.4,
 			"offHand": -29.31,
+			"mainHand": -52.4,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -46.59,
-					"offHand": -23.58
+					"offHand": -23.58,
+					"mainHand": -46.59
 				}
 			}
 		},
@@ -1216,8 +1216,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -43.73,
-			"offHand": -29.11
+			"offHand": -29.11,
+			"mainHand": -43.73
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1231,13 +1231,13 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -51.22,
-			"offHand": -25.72
+			"offHand": -25.72,
+			"mainHand": -51.22
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -41.52,
-			"offHand": -23.6
+			"offHand": -23.6,
+			"mainHand": -41.52
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1246,13 +1246,13 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -101.63,
-			"offHand": -35.78
+			"offHand": -35.78,
+			"mainHand": -101.63
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -44.21,
-			"offHand": -15.48
+			"offHand": -15.48,
+			"mainHand": -44.21
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",
@@ -1279,8 +1279,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -31.73,
-			"mainHand": -55.82
+			"mainHand": -55.82,
+			"offHand": -31.73
 		},
 		"284230": {
 			"name": "Rage Paw",

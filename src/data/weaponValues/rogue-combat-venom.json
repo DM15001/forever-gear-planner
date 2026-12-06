@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T18:54:50.952Z",
-	"inputs": "56d825223403cd7a",
+	"generatedAt": "2026-12-06T22:42:19.853Z",
+	"inputs": "837786f942086017",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -22.4,
-			"mainHand": -97.67
+			"mainHand": -97.67,
+			"offHand": -22.4
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -15.29,
-			"mainHand": -88.84
+			"mainHand": -88.84,
+			"offHand": -15.29
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -268,8 +268,8 @@
 			"mainHand": -50.18,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -16.59,
-					"mainHand": -45.99
+					"mainHand": -45.99,
+					"offHand": -16.59
 				}
 			}
 		},
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -15.12,
-			"mainHand": -82.06
+			"mainHand": -82.06,
+			"offHand": -15.12
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -50.67,
-			"offHand": 4.36
+			"offHand": 4.36,
+			"mainHand": -50.67
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -15.54,
-			"mainHand": -52.47
+			"mainHand": -52.47,
+			"offHand": -15.54
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -332,8 +332,8 @@
 		},
 		"12781": {
 			"name": "Serenity",
-			"offHand": -27.53,
-			"mainHand": -48.27
+			"mainHand": -48.27,
+			"offHand": -27.53
 		},
 		"12783": {
 			"name": "Heartseeker",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -20.53,
-			"mainHand": -64.66
+			"mainHand": -64.66,
+			"offHand": -20.53
 		},
 		"13015": {
 			"name": "Serathil",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -23.44,
-			"mainHand": -63.36
+			"mainHand": -63.36,
+			"offHand": -23.44
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -47.65,
-			"offHand": -8.08
+			"offHand": -8.08,
+			"mainHand": -47.65
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -643,8 +643,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -49.03,
-			"offHand": -19.35
+			"offHand": -19.35,
+			"mainHand": -49.03
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -728,8 +728,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -47.85,
-			"offHand": -10.19
+			"offHand": -10.19,
+			"mainHand": -47.85
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -760,8 +760,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"offHand": -13.77,
 			"mainHand": -36.3,
+			"offHand": -13.77,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -25.82,
@@ -779,8 +779,8 @@
 			"offHand": -12.78,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -43.58,
-					"offHand": -8.61
+					"offHand": -8.61,
+					"mainHand": -43.58
 				}
 			}
 		},
@@ -817,18 +817,18 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -6.38,
-			"mainHand": -71.97
-		},
-		"19100": {
-			"name": "Electrified Dagger",
 			"mainHand": -71.97,
 			"offHand": -6.38
 		},
+		"19100": {
+			"name": "Electrified Dagger",
+			"offHand": -6.38,
+			"mainHand": -71.97
+		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -19.31,
-			"offHand": -14.54
+			"offHand": -14.54,
+			"mainHand": -19.31
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -862,13 +862,13 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -23.49,
-			"offHand": -16.67
+			"offHand": -16.67,
+			"mainHand": -23.49
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -43.84,
-			"offHand": -25.48
+			"offHand": -25.48,
+			"mainHand": -43.84
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -956,8 +956,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -92.43,
-			"offHand": -17.29
+			"offHand": -17.29,
+			"mainHand": -92.43
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1022,8 +1022,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"mainHand": 12.23,
-			"offHand": 2.87
+			"offHand": 2.87,
+			"mainHand": 12.23
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1040,8 +1040,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": 0.37,
-			"mainHand": 12.1
+			"mainHand": 12.1,
+			"offHand": 0.37
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1099,8 +1099,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -27,
 			"mainHand": -44.94,
+			"offHand": -27,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -20.01,
@@ -1220,8 +1220,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"offHand": -13.74,
-			"mainHand": -32.8
+			"mainHand": -32.8,
+			"offHand": -13.74
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1274,8 +1274,8 @@
 		},
 		"282023": {
 			"name": "Clack's Claw",
-			"mainHand": -58.04,
-			"offHand": -28.91
+			"offHand": -28.91,
+			"mainHand": -58.04
 		},
 		"284101": {
 			"name": "Blade of Senseless Slaughter",
@@ -1283,8 +1283,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -44.27,
-			"offHand": -18.64
+			"offHand": -18.64,
+			"mainHand": -44.27
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1297,8 +1297,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -75.2,
 			"offHand": -5.48,
+			"mainHand": -75.2,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -0.21,
@@ -1308,8 +1308,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -24.63,
-			"mainHand": -108.79
+			"mainHand": -108.79,
+			"offHand": -24.63
 		}
 	},
 	"failed": [],

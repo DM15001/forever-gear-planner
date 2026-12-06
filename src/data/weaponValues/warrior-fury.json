@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T19:45:55.612Z",
-	"inputs": "f7bdcdbadefad141",
+	"generatedAt": "2026-12-06T23:20:34.378Z",
+	"inputs": "1af386df087a1e68",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -18.98,
-			"mainHand": -103.54
+			"mainHand": -103.54,
+			"offHand": -18.98
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -31.46,
-			"mainHand": -123.96
+			"mainHand": -123.96,
+			"offHand": -31.46
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -117.43,
-			"offHand": -30.19
+			"offHand": -30.19,
+			"mainHand": -117.43
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -22.79,
-			"mainHand": -120.19
+			"mainHand": -120.19,
+			"offHand": -22.79
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"mainHand": -86.45,
-			"offHand": -22.75
+			"offHand": -22.75,
+			"mainHand": -86.45
 		},
 		"13015": {
 			"name": "Serathil",
@@ -405,13 +405,13 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"offHand": -21.51,
-			"mainHand": -70.06
+			"mainHand": -70.06,
+			"offHand": -21.51
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -72.75,
-			"offHand": -17.73
+			"offHand": -17.73,
+			"mainHand": -72.75
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -11.25,
 			"mainHand": -48.78,
+			"offHand": -11.25,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -34.54,
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -108.53,
-			"offHand": -14.06
+			"offHand": -14.06,
+			"mainHand": -108.53
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -528,8 +528,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -101.99,
-			"offHand": -24.99
+			"offHand": -24.99,
+			"mainHand": -101.99
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -822,8 +822,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -15.94,
-			"mainHand": -83.88
+			"mainHand": -83.88,
+			"offHand": -15.94
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -867,8 +867,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -48.33,
-			"offHand": -21.43
+			"offHand": -21.43,
+			"mainHand": -48.33
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1081,8 +1081,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 10.42,
-			"offHand": 2.84
+			"offHand": 2.84,
+			"mainHand": 10.42
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1195,8 +1195,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -27.12,
 			"mainHand": -111.72,
+			"offHand": -27.12,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -20.78,
