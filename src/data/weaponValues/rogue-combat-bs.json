@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T13:27:18.725Z",
-	"inputs": "e5fa61ac755b40c8",
+	"generatedAt": "2026-12-06T16:22:40.000Z",
+	"inputs": "2569a92f190a2918",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -48,8 +48,8 @@
 			"offHand": -17.26,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -35.74,
-					"offHand": -12.55
+					"offHand": -12.55,
+					"mainHand": -35.74
 				}
 			}
 		},
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -15.29,
-			"mainHand": -40.94
+			"mainHand": -40.94,
+			"offHand": -15.29
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.03,
-			"offHand": -25.17
+			"offHand": -25.17,
+			"mainHand": -40.03
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -20.61,
 			"offHand": -14.85,
+			"mainHand": -20.61,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -14.03,
@@ -596,8 +596,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -29.53,
-			"mainHand": -48.17
+			"mainHand": -48.17,
+			"offHand": -29.53
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -692,8 +692,8 @@
 			"offHand": -23.25,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.85,
-					"offHand": -17.15
+					"offHand": -17.15,
+					"mainHand": -28.85
 				}
 			}
 		},

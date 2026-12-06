@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T15:16:31.488Z",
-	"inputs": "c2a2179ac4303732",
+	"generatedAt": "2026-12-06T17:58:55.515Z",
+	"inputs": "1588fb3fc41d7f8f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -60.51,
 			"offHand": -22.64,
+			"mainHand": -60.51,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -18.99,
@@ -317,13 +317,13 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -87.94,
-			"offHand": -19.83
+			"offHand": -19.83,
+			"mainHand": -87.94
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -15.39,
-			"mainHand": -65.14
+			"mainHand": -65.14,
+			"offHand": -15.39
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"mainHand": -84.73,
-			"offHand": -20.41
+			"offHand": -20.41,
+			"mainHand": -84.73
 		},
 		"13015": {
 			"name": "Serathil",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -17.19,
-			"mainHand": -71.37
+			"mainHand": -71.37,
+			"offHand": -17.19
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -9.66,
 			"mainHand": -46.39,
+			"offHand": -9.66,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -32.16,
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -106.21,
-			"offHand": -12.87
+			"offHand": -12.87,
+			"mainHand": -106.21
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -504,8 +504,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"mainHand": -98.8,
-			"offHand": -10.03
+			"offHand": -10.03,
+			"mainHand": -98.8
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -67.61,
-			"offHand": -31.74
+			"offHand": -31.74,
+			"mainHand": -67.61
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -79.83,
-			"offHand": -23.51
+			"offHand": -23.51,
+			"mainHand": -79.83
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -577,8 +577,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -35.15,
-			"mainHand": -134.12
+			"mainHand": -134.12,
+			"offHand": -35.15
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -66.42,
-			"offHand": -8.54
+			"offHand": -8.54,
+			"mainHand": -66.42
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -670,8 +670,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -26,
-			"offHand": -13.55
+			"offHand": -13.55,
+			"mainHand": -26
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -779,8 +779,8 @@
 			"offHand": -13.84,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -10.45,
-					"mainHand": -62.25
+					"mainHand": -62.25,
+					"offHand": -10.45
 				}
 			}
 		},
@@ -827,8 +827,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -8.35,
-			"mainHand": -18.34
+			"mainHand": -18.34,
+			"offHand": -8.35
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -847,8 +847,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -109.2,
-			"offHand": -23.68
+			"offHand": -23.68,
+			"mainHand": -109.2
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -867,13 +867,13 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -45.25,
-			"offHand": -20.65
+			"offHand": -20.65,
+			"mainHand": -45.25
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"mainHand": -23.16,
-			"offHand": -10.96
+			"offHand": -10.96,
+			"mainHand": -23.16
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -915,8 +915,8 @@
 		},
 		"22322": {
 			"name": "The Jaw Breaker",
-			"offHand": -5.33,
 			"mainHand": -72.69,
+			"offHand": -5.33,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -3.48,
@@ -956,8 +956,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -23.29,
-			"mainHand": -106.4
+			"mainHand": -106.4,
+			"offHand": -23.29
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1040,8 +1040,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 12.08,
-			"offHand": 4.89
+			"offHand": 4.89,
+			"mainHand": 12.08
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1081,8 +1081,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 12.08,
-			"offHand": 4.89
+			"offHand": 4.89,
+			"mainHand": 12.08
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1110,8 +1110,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -25.94,
 			"mainHand": -106.07,
+			"offHand": -25.94,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -96.57,
@@ -1195,8 +1195,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -109.68,
 			"offHand": -25.51,
+			"mainHand": -109.68,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -19.16,
@@ -1240,8 +1240,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -40.5,
-			"offHand": -10.91
+			"offHand": -10.91,
+			"mainHand": -40.5
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1274,8 +1274,8 @@
 		},
 		"282023": {
 			"name": "Clack's Claw",
-			"mainHand": -64.75,
-			"offHand": -25.17
+			"offHand": -25.17,
+			"mainHand": -64.75
 		},
 		"284101": {
 			"name": "Blade of Senseless Slaughter",
@@ -1301,8 +1301,8 @@
 			"mainHand": -95.56,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -9.62,
-					"mainHand": -91.33
+					"mainHand": -91.33,
+					"offHand": -9.62
 				}
 			}
 		},
