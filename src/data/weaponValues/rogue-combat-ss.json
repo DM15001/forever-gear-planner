@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T16:58:23.201Z",
-	"inputs": "7a73ba79410ee5f2",
+	"generatedAt": "2026-12-06T18:32:58.660Z",
+	"inputs": "7bb94a4d4dc01280",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -32.35,
-			"mainHand": -126.56
+			"mainHand": -126.56,
+			"offHand": -32.35
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -30.38,
-			"mainHand": -120.92
+			"mainHand": -120.92,
+			"offHand": -30.38
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -264,12 +264,12 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -31.78,
 			"mainHand": -58.18,
+			"offHand": -31.78,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -53.95,
-					"offHand": -27.57
+					"offHand": -27.57,
+					"mainHand": -53.95
 				}
 			}
 		},
@@ -317,8 +317,8 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -89.47,
-			"offHand": -27.63
+			"offHand": -27.63,
+			"mainHand": -89.47
 		},
 		"12774": {
 			"name": "Dawn's Edge",
@@ -327,8 +327,8 @@
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -53.57,
-			"offHand": -28.96
+			"offHand": -28.96,
+			"mainHand": -53.57
 		},
 		"12781": {
 			"name": "Serenity",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -25.61,
-			"mainHand": -83.78
+			"mainHand": -83.78,
+			"offHand": -25.61
 		},
 		"13015": {
 			"name": "Serathil",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -69.77,
-			"offHand": -35.76
+			"offHand": -35.76,
+			"mainHand": -69.77
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -105.07,
-			"offHand": -10.63
+			"offHand": -10.63,
+			"mainHand": -105.07
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -489,8 +489,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"offHand": -15.85,
-			"mainHand": -101.56
+			"mainHand": -101.56,
+			"offHand": -15.85
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -43.81,
-			"mainHand": -65.45
+			"mainHand": -65.45,
+			"offHand": -43.81
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"mainHand": -44.63,
-			"offHand": -41.43
+			"offHand": -41.43,
+			"mainHand": -44.63
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -799,8 +799,8 @@
 			"mainHand": -70.84,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -67.76,
-					"offHand": -4.13
+					"offHand": -4.13,
+					"mainHand": -67.76
 				}
 			}
 		},
@@ -832,8 +832,8 @@
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"mainHand": -25.41,
-			"offHand": -38.38
+			"offHand": -38.38,
+			"mainHand": -25.41
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -919,8 +919,8 @@
 			"offHand": -23.58,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -72.16,
-					"offHand": -21.49
+					"offHand": -21.49,
+					"mainHand": -72.16
 				}
 			}
 		},
@@ -956,8 +956,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -27.7,
-			"mainHand": -112.11
+			"mainHand": -112.11,
+			"offHand": -27.7
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1058,8 +1058,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 16.96,
-			"offHand": -10.4
+			"offHand": -10.4,
+			"mainHand": 16.96
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1103,8 +1103,8 @@
 			"mainHand": -45.51,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -32.19,
-					"mainHand": -30.44
+					"mainHand": -30.44,
+					"offHand": -32.19
 				}
 			}
 		},
@@ -1126,8 +1126,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -36.54,
-			"mainHand": -46.76
+			"mainHand": -46.76,
+			"offHand": -36.54
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1158,8 +1158,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -56.72,
 			"offHand": -41.03,
+			"mainHand": -56.72,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -32.64,
@@ -1255,8 +1255,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -110.24,
-			"offHand": -20.98
+			"offHand": -20.98,
+			"mainHand": -110.24
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",
@@ -1297,12 +1297,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -12.55,
 			"mainHand": -98.28,
+			"offHand": -12.55,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -93.54,
-					"offHand": -7.28
+					"offHand": -7.28,
+					"mainHand": -93.54
 				}
 			}
 		},

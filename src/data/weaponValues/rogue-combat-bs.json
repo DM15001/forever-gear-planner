@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T16:22:40.000Z",
-	"inputs": "2569a92f190a2918",
+	"generatedAt": "2026-12-06T18:29:35.984Z",
+	"inputs": "21e02b15de9fad42",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -18.19,
-			"offHand": -11.39
+			"offHand": -11.39,
+			"mainHand": -18.19
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -48,8 +48,8 @@
 			"offHand": -17.26,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -12.55,
-					"mainHand": -35.74
+					"mainHand": -35.74,
+					"offHand": -12.55
 				}
 			}
 		},
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -40.94,
-			"offHand": -15.29
+			"offHand": -15.29,
+			"mainHand": -40.94
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -30.93,
-			"mainHand": -60.56
+			"mainHand": -60.56,
+			"offHand": -30.93
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -22.95,
-			"mainHand": -36.26
+			"mainHand": -36.26,
+			"offHand": -22.95
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -14.85,
 			"mainHand": -20.61,
+			"offHand": -14.85,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -14.03,
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -11.01,
-			"mainHand": -14.51
+			"mainHand": -14.51,
+			"offHand": -11.01
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -13.99,
-			"mainHand": -16.63
+			"mainHand": -16.63,
+			"offHand": -13.99
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -38.33,
-			"offHand": -20.71
+			"offHand": -20.71,
+			"mainHand": -38.33
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -692,8 +692,8 @@
 			"offHand": -23.25,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.15,
-					"mainHand": -28.85
+					"mainHand": -28.85,
+					"offHand": -17.15
 				}
 			}
 		},
@@ -752,8 +752,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.91,
 			"offHand": -22.63,
+			"mainHand": -38.91,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.33,
@@ -784,8 +784,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -18.78,
-			"offHand": -9.92
+			"offHand": -9.92,
+			"mainHand": -18.78
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
