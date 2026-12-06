@@ -82,10 +82,10 @@
     "rotation": {
       "type": "TypeAPL",
       "prepullActions": [
-        {"action":{"castSpell":{"spellId":{"itemId":13937}}},"doAtValue":{"const":{"val":"-4s"}}},
-        {"action":{"castSpell":{"spellId":{"spellId":1259705}}},"doAtValue":{"const":{"val":"-4s"}}},
-        {"action":{"castSpell":{"spellId":{"spellId":9912,"rank":8}}},"doAtValue":{"const":{"val":"-2.4s"}}},
-        {"action":{"castSpell":{"spellId":{"spellId":9912,"rank":8}}},"doAtValue":{"const":{"val":"-0.9s"}}}
+        {"action":{"castSpell":{"spellId":{"itemId":13937}}},"doAtValue":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"ley to wrath"}}}}},
+        {"action":{"condition":{"spellIsKnown":{"spellId":{"spellId":1259705}}},"groupReference":{"groupName":"Read Leyline, then Wrath twice"}},"doAtValue":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"ley to wrath"}}}}},
+        {"action":{"groupReference":{"groupName":"Read Leyline, then Wrath twice"}},"doAtValue":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"wrath to pull"}}}},"rhs":{"const":{"val":"0.05s"}}}}},
+        {"action":{"groupReference":{"groupName":"Read Leyline, then Wrath twice"}},"doAtValue":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpSub","lhs":{"const":{"val":"0s"}},"rhs":{"variableRef":{"name":"wrath flight"}}}},"rhs":{"const":{"val":"0.05s"}}}}}
       ],
       "priorityList": [
         {"notes":"Mana potion under 80% mana, otherwise the offensive potion","action":{"condition":{"cmp":{"op":"OpLt","lhs":{"currentManaPercent":{}},"rhs":{"const":{"val":"80%"}}}},"castSpell":{"spellId":{"otherId":"OtherActionResourcePotion"}}}},
@@ -98,8 +98,17 @@
         {"action":{"condition":{"cmp":{"op":"OpLe","lhs":{"remainingTime":{}},"rhs":{"const":{"val":"2.5s"}}}},"castSpell":{"spellId":{"spellId":9835,"rank":10}}}},
         {"action":{"condition":{"cmp":{"op":"OpGt","lhs":{"remainingTime":{}},"rhs":{"const":{"val":"8s"}}}},"multidot":{"spellId":{"spellId":9835,"rank":10},"maxDots":4,"maxOverlap":{}}}},
         {"action":{"condition":{"cmp":{"op":"OpGt","lhs":{"remainingTime":{}},"rhs":{"const":{"val":"8s"}}}},"multidot":{"spellId":{"spellId":24977,"rank":5},"maxDots":4,"maxOverlap":{}}}},
-        {"notes":"Starfire while Eclipse is up. The check waits for a running Starfire to land, since it spends a charge","action":{"condition":{"and":{"vals":[{"auraIsActive":{"auraId":{"spellId":408255},"includeReactionTime":true}},{"not":{"val":{"spellIsCasting":{"spellId":{"spellId":9876,"rank":6}}}}}]}},"castSpell":{"spellId":{"spellId":9876,"rank":6}}}},
+        {"notes":"Starfire while Eclipse is up. The check waits for a running Starfire to land, since it spends a charge","action":{"condition":{"variableRef":{"name":"eclipse_handler"}},"castSpell":{"spellId":{"spellId":9876,"rank":6}}}},
         {"action":{"castSpell":{"spellId":{"spellId":9912,"rank":8}}}}
+      ],
+      "groups": [
+        {"name":"Read Leyline, then Wrath twice","actions":[{"notes":"High Order Skyborne only, on the first row. On the Wrath rows it is on cooldown","action":{"condition":{"spellIsKnown":{"spellId":{"spellId":1259705}}},"castSpell":{"spellId":{"spellId":1259705}}}},{"notes":"The two Wrath rows: the first lands just after the pull, the second starts as the first ends","action":{"castSpell":{"spellId":{"spellId":9912,"rank":8}}}}]}
+      ],
+      "valueVariables": [
+        {"name":"wrath flight","value":{"spellTravelTime":{"spellId":{"spellId":9912,"rank":8}}}},
+        {"name":"wrath to pull","value":{"math":{"op":"OpAdd","lhs":{"spellCastTime":{"spellId":{"spellId":9912,"rank":8}}},"rhs":{"variableRef":{"name":"wrath flight"}}}}},
+        {"name":"ley to wrath","value":{"math":{"op":"OpAdd","lhs":{"math":{"op":"OpAdd","lhs":{"spellGcdHastedDuration":{"spellId":{"spellId":9912,"rank":8}}},"rhs":{"variableRef":{"name":"wrath to pull"}}}},"rhs":{"const":{"val":"50ms"}}}}},
+        {"name":"eclipse_handler","value":{"or":{"vals":[{"and":{"vals":[{"auraIsActive":{"auraId":{"spellId":408255},"includeReactionTime":true}},{"not":{"val":{"spellIsCasting":{"spellId":{"spellId":9876,"rank":6}}}}}]}},{"and":{"vals":[{"cmp":{"op":"OpGe","lhs":{"auraNumStacks":{"auraId":{"spellId":408255},"includeReactionTime":true}},"rhs":{"const":{"val":"2"}}}},{"spellIsCasting":{"spellId":{"spellId":9876,"rank":6}}}]}},{"and":{"vals":[{"spellIsHitCapped":{"spellId":{"spellId":9912,"rank":8}}},{"spellIsCasting":{"spellId":{"spellId":9912,"rank":8}}}]}}]}}}
       ]
     },
     "reactionTimeMs": 150,
