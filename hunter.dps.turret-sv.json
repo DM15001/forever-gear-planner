@@ -106,10 +106,10 @@
       "priorityList": [
         {"action":{"condition":{"cmp":{"op":"OpGe","lhs":{"currentTime":{}},"rhs":{"const":{"val":"5s"}}}},"autocastOtherCooldowns":{}}},
         {"action":{"condition":{"not":{"val":{"auraIsActive":{"sourceUnit":{"type":"CurrentTarget"},"auraId":{"spellId":14325}}}}},"castSpell":{"spellId":{"spellId":14325,"rank":4}}}},
-        {"notes":"Five or more targets: Volley.","action":{"condition":{"cmp":{"op":"OpGe","lhs":{"numberTargets":{}},"rhs":{"const":{"val":"5"}}}},"channelSpell":{"spellId":{"spellId":14295,"rank":3}}}},
+        {"notes":"Four or more targets: Volley.","action":{"condition":{"cmp":{"op":"OpGe","lhs":{"numberTargets":{}},"rhs":{"const":{"val":"4"}}}},"channelSpell":{"spellId":{"spellId":14295,"rank":3}}}},
         {"notes":"Two or more targets: Multi-Shot first.","action":{"condition":{"cmp":{"op":"OpGe","lhs":{"numberTargets":{}},"rhs":{"const":{"val":"2"}}}},"castSpell":{"spellId":{"spellId":2643}}}},
         {"action":{"condition":{"not":{"val":{"dotIsActive":{"spellId":{"spellId":13555,"rank":8}}}}},"castSpell":{"spellId":{"spellId":13555,"rank":8}}}},
-        {"notes":"Serpent Sting on up to three targets while I have mana to spare.","action":{"condition":{"cmp":{"op":"OpGt","lhs":{"currentManaPercent":{}},"rhs":{"const":{"val":"50%"}}}},"multidot":{"spellId":{"spellId":13555,"rank":8},"maxDots":3,"maxOverlap":{"const":{"val":"0ms"}}}}},
+        {"notes":"Serpent Sting on up to three targets.","action":{"multidot":{"spellId":{"spellId":13555,"rank":8},"maxDots":3,"maxOverlap":{"const":{"val":"0ms"}}}}},
         {"action":{"condition":{"and":{"vals":[{"and":{"vals":[{"variableRef":{"name":"Use Summon Hawk"}},{"variableRef":{"name":"Use Arcane Shot"}}]}},{"sequenceIsComplete":{"sequenceName":"HHA"}}]}},"resetSequence":{"sequenceName":"HHA"}}},
         {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Summon Hawk"}},{"variableRef":{"name":"Use Arcane Shot"}}]}},"sequence":{"name":"HHA","actions":[{"castSpell":{"spellId":{"spellId":1293527,"rank":4}}},{"castSpell":{"spellId":{"spellId":1293527,"rank":4}}},{"castSpell":{"spellId":{"spellId":14287,"rank":8}}}]}}},
         {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Summon Hawk"}},{"not":{"val":{"variableRef":{"name":"Use Arcane Shot"}}}}]}},"castSpell":{"spellId":{"spellId":1293527,"rank":4}}}},
