@@ -2,6 +2,37 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-06: WoWSims 010d84c697
+
+25 other changes
+
+**Other changes (25)**
+- Sandstrider's Mark (20646, uncommon 59, ranged): unreleased true → -
+- Black Crystal Dagger (20647, uncommon 59, weapon): unreleased true → -
+- Sunprism Pendant (20649, uncommon 60, neck): unreleased true → -
+- Desert Wind Gauntlets (20650, uncommon 60, hands): unreleased true → -
+- Elemental Focus Band (20682, epic 65, finger): unreleased - → true
+- Wavefront Necklace (20685, epic 65, neck): unreleased - → true
+- Cenarion Reservist's Legplates (20699, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Legplates (20700, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Legguards (20701, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Legguards (20702, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Leggings (20703, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Leggings (20704, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Pants (20705, rare 63, legs): unreleased true → -
+- Cenarion Reservist's Pants (20707, rare 63, legs): unreleased true → -
+- Crystal Encrusted Greaves (20710, rare 63, feet): unreleased true → -
+- Crystal Lined Greaves (20711, rare 63, feet): unreleased true → -
+- Wastewalker's Gauntlets (20712, rare 63, hands): unreleased true → -
+- Desertstalkers's Gauntlets (20713, rare 63, hands): unreleased true → -
+- Sandstorm Boots (20714, rare 63, feet): unreleased true → -
+- Dunestalker's Boots (20715, rare 63, feet): unreleased true → -
+- Sandworm Skin Gloves (20716, rare 63, hands): unreleased true → -
+- Desert Bloom Gloves (20717, rare 63, hands): unreleased true → -
+- Brann's Trusty Pick (20723, uncommon 62, weapon): unreleased true → -
+- Corrupted Blackwood Staff (20724, uncommon 62, weapon): unreleased true → -
+- Noggle's Razorblade (287076, uncommon 58, ranged): unreleased true → -
+
 ## 2026-12-04: WoWSims 13d3ef6925
 
 2 new items

@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (44)
+## In a build's top 10 for a slot (43)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -17,35 +17,34 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Flurry Axe](https://www.wowhead.com/forever/item=871) (871, epic 47, weapon): no source; 6 builds, best #1 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Hemo, …)
 - [Sword of Zeal](https://www.wowhead.com/forever/item=6622) (6622, rare 63, weapon): no source; 6 builds, best #2 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Hemo, …)
 - [Shadowblade](https://www.wowhead.com/forever/item=2163) (2163, epic 53, weapon): no source; 5 builds, best #1 (Rogue: Combat BS, Rogue: Asn Muti, Hunter: Marksmanship, Hunter: Beast Mastery, …)
-- [Axe of the Deep Woods](https://www.wowhead.com/forever/item=811) (811, epic 57, weapon): no source; 5 builds, best #3 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Hemo Seal Fate, …)
+- [Axe of the Deep Woods](https://www.wowhead.com/forever/item=811) (811, epic 57, weapon): no source; 5 builds, best #3 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Hemo, …)
 - [Gut Ripper](https://www.wowhead.com/forever/item=2164) (2164, epic 45, weapon): no source; 5 builds, best #3 (Rogue: Combat BS, Rogue: Asn Muti, Rogue: Subtlety Hemo, Rogue: Hemo Seal Fate, …)
-- [Signet of the Soulless Rider](https://www.wowhead.com/forever/item=284102) (284102, rare 62, finger): no source; 5 builds, best #4 (Enhancement Shaman, Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS), Rogue: Hemo Seal Fate, …)
+- [Signet of the Soulless Rider](https://www.wowhead.com/forever/item=284102) (284102, rare 62, finger): no source; 5 builds, best #4 (Enhancement Shaman, Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS), Rogue: Subtlety Hemo, …)
+- [Krol Blade](https://www.wowhead.com/forever/item=2244) (2244, epic 56, weapon): no source; 5 builds, best #5 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Hemo, …)
 - [Hand of Edward the Odd](https://www.wowhead.com/forever/item=2243) (2243, epic 62, weapon): no source; 4 builds, best #1 (Elemental Shaman, Priest: Shadow Testing, Priest: Smite Testing, Druid: Balance)
 - [Dwarven Hand Cannon](https://www.wowhead.com/forever/item=2099) (2099, epic 58, ranged): no source; 4 builds, best #1 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival, Hunter: Survival (melee weave))
 - [Eye of Flame](https://www.wowhead.com/forever/item=3075) (3075, epic 55, head): no source; 4 builds, best #2 (Warlock: Destro, Warlock: Demo (Fire Brand), Mage: Fire, Mage: FFB)
 - [Time-Forgotten Bindings](https://www.wowhead.com/forever/item=287041) (287041, rare 60, wrist): no source; 4 builds, best #4 (Enhancement Shaman, Warrior: Arms (Pre-BiS), Hunter: Survival (melee), Paladin: Retribution (Unsealed Wrath))
-- [Krol Blade](https://www.wowhead.com/forever/item=2244) (2244, epic 56, weapon): no source; 4 builds, best #5 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Hunter: Survival (melee))
 - [Dark Phantom Cape](https://www.wowhead.com/forever/item=13122) (13122, rare 55, back): no source; 4 builds, best #8 (Rogue: Asn Muti, Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
 - [Warmonger](https://www.wowhead.com/forever/item=13052) (13052, rare 52, weapon): no source; 3 builds, best #3 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
 - [Mageflame Cloak](https://www.wowhead.com/forever/item=13007) (13007, rare 58, back): no source; 3 builds, best #4 (Warlock: Demo (Fire Brand), Mage: Fire, Mage: FFB)
 - [Ankh of Life](https://www.wowhead.com/forever/item=1713) (1713, rare 45, trinket): no source; 3 builds, best #4 (Priest: Smite Testing, Priest: Holy (healing), Priest: Discipline (healing))
 - [Shell Launcher Shotgun](https://www.wowhead.com/forever/item=13146) (13146, rare 58, ranged): no source; 3 builds, best #5 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
 - [Personal Spellbook](https://www.wowhead.com/forever/item=221344) (221344, rare 55, weapon): no source; 3 builds, best #5 (Mage: Fire, Mage: Arcane, Mage: Arcane Fire)
+- [Widowmaker](https://www.wowhead.com/forever/item=4091) (4091, rare 47, weapon): no source; 3 builds, best #5 (Rogue: Combat BS, Rogue: Subtlety Hemo, Hunter: Survival (melee))
 - [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812) (812, epic 54, weapon): no source; 2 builds, best #1 (Priest: Holy (healing), Priest: Discipline (healing))
 - [Cloudkeeper Legplates](https://www.wowhead.com/forever/item=14554) (14554, epic 62, legs): no source; 2 builds, best #2 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS))
 - [Mardenholde Armbands](https://www.wowhead.com/forever/item=278570) (278570, rare 63, wrist): no source; 2 builds, best #3 (Priest: Smite Testing, Paladin: Retribution (Holy Shock))
 - [Barkskin Baubles](https://www.wowhead.com/forever/item=274417) (274417, rare 58, weapon): no source; 2 builds, best #4 (Priest: Holy (healing), Priest: Discipline (healing))
-- [Widowmaker](https://www.wowhead.com/forever/item=4091) (4091, rare 47, weapon): no source; 2 builds, best #5 (Rogue: Subtlety Hemo, Hunter: Survival (melee))
+- [Taran Icebreaker](https://www.wowhead.com/forever/item=2915) (2915, epic 52, weapon): no source; 2 builds, best #7 (Enhancement Shaman, Paladin: Retribution (Unsealed Wrath))
 - [Skull Splitting Crossbow](https://www.wowhead.com/forever/item=13039) (13039, rare 48, ranged): no source; 2 builds, best #7 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS))
-- [Taran Icebreaker](https://www.wowhead.com/forever/item=2915) (2915, epic 52, weapon): no source; 2 builds, best #8 (Enhancement Shaman, Paladin: Retribution (Unsealed Wrath))
+- [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 2 builds, best #8 (Enhancement Shaman, Hunter: Survival (melee weave))
 - [Blade of Senseless Slaughter](https://www.wowhead.com/forever/item=284101) (284101, rare 62, weapon): no source; 2 builds, best #9 (Warrior: Fury (Pre-BiS), Hunter: Survival (melee))
 - [Naturopathy Footpads](https://www.wowhead.com/forever/item=287038) (287038, rare 59, feet): no source; 2 builds, best #10 (Priest: Holy (healing), Priest: Discipline (healing))
 - [Heartseeking Crossbow](https://www.wowhead.com/forever/item=13040) (13040, rare 56, ranged): no source; 1 build, best #4 (Hunter: Survival (melee weave))
 - [Assassination Blade](https://www.wowhead.com/forever/item=13036) (13036, rare 57, weapon): no source; 1 build, best #5 (Hunter: Beast Mastery)
 - [Wolfrunner Shoes](https://www.wowhead.com/forever/item=13101) (13101, rare 59, feet): no source; 1 build, best #6 (Priest: Smite Testing)
 - [Pylon Poker](https://www.wowhead.com/forever/item=287046) (287046, rare 61, weapon): no source; 1 build, best #7 (Druid: Feral Cat)
-- [Hanzo Sword](https://www.wowhead.com/forever/item=8190) (8190, rare 55, weapon): no source; 1 build, best #8 (Rogue: Combat SS)
-- [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #8 (Hunter: Survival (melee weave))
 - [Scarlet Kris](https://www.wowhead.com/forever/item=5267) (5267, rare 63, weapon): no source; 1 build, best #9 (Rogue: Asn Muti)
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
 - [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #9 (Warlock: SM/Ruin)
@@ -54,7 +53,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 1 build, best #10 (Mage: Arcane)
 
-## Other rare and epic items (262)
+## Other rare and epic items (263)
 
 - [Blade of Hanna](https://www.wowhead.com/forever/item=2801) (2801, epic 64, weapon): no source
 - [Ecks'av's Tribal Guardian](https://www.wowhead.com/forever/item=211940) (211940, rare 64, weapon): no source
@@ -101,6 +100,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Lifestone](https://www.wowhead.com/forever/item=833) (833, epic 56, trinket): no source
 - [Lord Alexander's Battle Axe](https://www.wowhead.com/forever/item=13003) (13003, rare 56, weapon): no source
 - [Windrunner Legguards](https://www.wowhead.com/forever/item=13130) (13130, rare 56, legs): no source
+- [Hanzo Sword](https://www.wowhead.com/forever/item=8190) (8190, rare 55, weapon): no source
 - [Julie's Dagger](https://www.wowhead.com/forever/item=6660) (6660, rare 55, weapon): no source
 - [Stockade Pauldrons](https://www.wowhead.com/forever/item=14552) (14552, epic 55, shoulder): no source
 - [Sul'thraze the Lasher](https://www.wowhead.com/forever/item=9372) (9372, epic 55, weapon): no source
