@@ -389,7 +389,8 @@ describe('items that are not in the game yet', () => {
 		const mage = SPECS.find(s => s.id === 'mage-fire')!;
 		const mageData = await loadGameData(mage);
 		const ELEMENTAL_FOCUS_BAND = 20682;
-		expect(notYetAvailable(mageData.itemById.get(ELEMENTAL_FOCUS_BAND)!)).toMatch(/Skaldrenox/);
+		// Closed by its boss (Skaldrenox) and, since WoWSims 010d84c, also marked unreleased by WoWSims itself.
+		expect(notYetAvailable(mageData.itemById.get(ELEMENTAL_FOCUS_BAND)!)).toMatch(/Skaldrenox|not list this item as released/);
 		const char: Character = { specId: mage.id, race: 'RaceHuman', level: 60, talents: '', professions: [], gear: GEAR_SLOTS.map(() => null) };
 		const ring = GEAR_SLOTS.findIndex(s => s.kind === 'finger');
 		const ids = (filter: SourceFilter) => slotCandidates(ring, char.gear, { character: char, data: mageData, spec: mage, filter }).map(c => c.item.id);
