@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (44)
+## In a build's top 10 for a slot (45)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -39,7 +39,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Barkskin Baubles](https://www.wowhead.com/forever/item=274417) (274417, rare 58, weapon): no source; 2 builds, best #4 (Priest: Holy (healing), Priest: Discipline (healing))
 - [Assassination Blade](https://www.wowhead.com/forever/item=13036) (13036, rare 57, weapon): no source; 2 builds, best #5 (Hunter: Marksmanship, Hunter: Beast Mastery)
 - [Taran Icebreaker](https://www.wowhead.com/forever/item=2915) (2915, epic 52, weapon): no source; 2 builds, best #7 (Enhancement Shaman, Paladin: Retribution (Unsealed Wrath))
-- [Blade of Senseless Slaughter](https://www.wowhead.com/forever/item=284101) (284101, rare 62, weapon): no source; 2 builds, best #9 (Warrior: Fury (Pre-BiS), Hunter: Survival (melee))
 - [Naturopathy Footpads](https://www.wowhead.com/forever/item=287038) (287038, rare 59, feet): no source; 2 builds, best #10 (Priest: Holy (healing), Priest: Discipline (healing))
 - [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 2 builds, best #10 (Enhancement Shaman, Hunter: Survival (melee weave))
 - [Heartseeking Crossbow](https://www.wowhead.com/forever/item=13040) (13040, rare 56, ranged): no source; 1 build, best #2 (Hunter: Survival (melee weave))
@@ -47,14 +46,16 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Pylon Poker](https://www.wowhead.com/forever/item=287046) (287046, rare 61, weapon): no source; 1 build, best #7 (Druid: Feral Cat)
 - [Bow of Searing Arrows](https://www.wowhead.com/forever/item=2825) (2825, epic 42, ranged): no source; 1 build, best #7 (Hunter: Survival (melee weave))
 - [Scarlet Kris](https://www.wowhead.com/forever/item=5267) (5267, rare 63, weapon): no source; 1 build, best #9 (Rogue: Asn Muti)
+- [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #9 (Warrior: Fury (Pre-BiS))
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
 - [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #9 (Warlock: SM/Ruin)
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #9 (Hunter: Survival (melee))
+- [Blade of Senseless Slaughter](https://www.wowhead.com/forever/item=284101) (284101, rare 62, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 1 build, best #10 (Mage: Arcane)
 
-## Other rare and epic items (262)
+## Other rare and epic items (261)
 
 - [Blade of Hanna](https://www.wowhead.com/forever/item=2801) (2801, epic 64, weapon): no source
 - [Ecks'av's Tribal Guardian](https://www.wowhead.com/forever/item=211940) (211940, rare 64, weapon): no source
@@ -68,7 +69,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Garrett Family Crest](https://www.wowhead.com/forever/item=13083) (13083, rare 62, weapon): no source
 - [Horseman's Unyielding Shroud](https://www.wowhead.com/forever/item=284100) (284100, rare 62, back): no source
 - [Magiskull Cuffs](https://www.wowhead.com/forever/item=13107) (13107, rare 62, wrist): no source
-- [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source
 - [Scales of the Devourer](https://www.wowhead.com/forever/item=282027) (282027, rare 62, chest): no source
 - [Bludstone Hammer](https://www.wowhead.com/forever/item=13028) (13028, rare 61, weapon): no source
 - [Dinosaur Hide Belt](https://www.wowhead.com/forever/item=287040) (287040, rare 61, waist): no source
