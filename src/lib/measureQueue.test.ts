@@ -149,6 +149,47 @@ describe('which builds a WoWSims update touches', () => {
 		expect(spellTouches(file('1', '1'), file('1', '1', 'package other'))).toBe('all');
 	});
 
+	it('reads the talent curves and the hand triggers entry by entry, by the class of their spells', () => {
+		const file = (curves: string[], triggers: string[]) =>
+			[
+				'package spelldata',
+				'var generatedSpells = []Spell{',
+				'\t{ID: 1, Name: "Execute", ClassFlags: core.ClassFlags{Family: 4, Mask: 1}},',
+				'\t{ID: 2, Name: "Some proc"},',
+				'\t{ID: 3, Name: "Ignite", ClassFlags: core.ClassFlags{Family: 3, Mask: 1}},',
+				'\t{ID: 4, Name: "Ignite tick", ClassFlags: core.ClassFlags{Family: 3, Mask: 2}},',
+				'}',
+				'var generatedCurves = map[int32][][]float64{',
+				...curves,
+				'}',
+				'var generatedHandTriggers = map[int32][]int32{',
+				...triggers,
+				'}',
+				'func init() { install(generatedSpells, generatedCurves, generatedHandTriggers) }',
+			].join('\n');
+		const curves = ['\t1:  {{5, 10}},', '\t2:  {{1, 2}},'];
+		const triggers = ['\t3: {4}, // Ignite casts its tick', '\t2: {2}, // a proc of no class'];
+		const before = file(curves, triggers);
+		expect(spellTouches(before, before)).toEqual([]);
+		// A talent's values per rank: its class alone.
+		expect(spellTouches(before, file(['\t1:  {{10, 20}},', curves[1]], triggers))).toEqual(['warrior']);
+		// A new talent curve, for a spell of a class.
+		expect(spellTouches(before, file([...curves, '\t3:  {{1, 2, 3}},'], triggers))).toEqual(['mage']);
+		// The curve of a spell of no class, or of a spell the file does not have: everybody.
+		expect(spellTouches(before, file([curves[0], '\t2:  {{1, 3}},'], triggers))).toBe('all');
+		expect(spellTouches(before, file([...curves, '\t9:  {{1, 3}},'], triggers))).toBe('all');
+		// A hand trigger: the classes of the spell and of what it casts; a comment alone, nobody.
+		expect(spellTouches(before, file(curves, ['\t3: {4, 1}, // Ignite casts its tick', triggers[1]]))).toEqual(['mage', 'warrior']);
+		expect(spellTouches(before, file(curves, ['\t3: {4},  // Ignite casts its tick, as the logs show', triggers[1]]))).toEqual([]);
+		expect(spellTouches(before, file(curves, [triggers[0], '\t2: {4}, // a proc of no class']))).toBe('all');
+		// A line of these tables in another shape, and a change outside them, stay everybody.
+		expect(spellTouches(before, file(['\t1: {', '\t\t{10, 20}},', curves[1]], triggers))).toBe('all');
+		expect(spellTouches(before, before.replace('func init()', '// generated\nfunc init()'))).toBe('all');
+		// A spell that gains or loses its class: everybody, as its old users may be anyone's.
+		const gains = before.replace('{ID: 2, Name: "Some proc"}', '{ID: 2, Name: "Some proc", ClassFlags: core.ClassFlags{Family: 8, Mask: 1}}');
+		expect(spellTouches(before, gains.replace('\t2:  {{1, 2}},', '\t2:  {{1, 3}},'))).toBe('all');
+	});
+
 	it('gives the focus bar to the classes that switch one on', () => {
 		expect(touches('sim/core/focus.go')).toBe('focus');
 		// On its own, without a look at who uses it, the file still counts as everybody.

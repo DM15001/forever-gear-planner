@@ -116,28 +116,55 @@ const SPELL_FAMILY = { 3: 'mage', 4: 'warrior', 5: 'warlock', 6: 'priest', 7: 'd
 /**
  * Which classes a change of the generated spell data touches: the classes of the spells that differ, or 'all' when
  * one of them belongs to no class (item effects, enchants, racials) or the file changed outside the list of spells.
+ * Two tables after the list are read entry by entry too, each entry keyed by a spell id. generatedCurves holds a
+ * talent's values per rank and is read only for that spell (spelldata.Talent), so a changed entry counts for the class
+ * of its spell. generatedHandTriggers names the spells a spell casts; a changed entry counts for the classes of the
+ * spell and of every spell it names, and a change in an entry's comment alone counts for nobody. An entry whose spell
+ * belongs to no class, a line of these tables in another shape, or any other change outside the list stays 'all'.
  */
 export function spellTouches(beforeText, afterText) {
 	const read = text => {
 		const spells = new Map();
 		let rest = '';
 		let id = null;
+		const tables = { generatedCurves: new Map(), generatedHandTriggers: new Map() };
+		let table = null; // the keyed table being read, if any
 		for (const line of text.split('\n')) {
 			const head = /^\t\{ID: (\d+),/.exec(line);
+			const opens = /^var (\w+) = map\[int32\]/.exec(line);
+			const entry = table && /^\t(\d+):\s*(\{.*?\}),?\s*(\/\/.*)?$/.exec(line);
 			if (head) {
 				id = head[1];
 				spells.set(id, { family: /ClassFlags: core\.ClassFlags\{Family: (\d+)/.exec(line)?.[1], text: line });
 			} else if (id !== null && line.startsWith('\t\t')) spells.get(id).text += '\n' + line;
-			else {
+			else if (entry && !tables[table].has(entry[1])) {
 				id = null;
+				tables[table].set(entry[1], entry[2].replace(/\s+/g, '')); // the comment is left out
+			} else {
+				id = null;
+				if (opens && opens[1] in tables) table = opens[1];
+				else if (line === '}') table = null;
 				rest += line + '\n';
 			}
 		}
-		return { spells, rest };
+		return { spells, rest, tables };
 	};
 	const [before, after] = [read(beforeText), read(afterText)];
 	if (before.rest !== after.rest) return 'all';
 	const classes = new Set();
+	const family = key => SPELL_FAMILY[(after.spells.get(key) ?? before.spells.get(key))?.family];
+	const sameFamily = key => before.spells.get(key)?.family === after.spells.get(key)?.family;
+	for (const name of Object.keys(before.tables)) {
+		const [was, is] = [before.tables[name], after.tables[name]];
+		for (const key of new Set([...was.keys(), ...is.keys()])) {
+			if (was.get(key) === is.get(key)) continue;
+			const named = name === 'generatedHandTriggers' ? [was.get(key), is.get(key)].flatMap(v => (v ?? '').match(/\d+/g) ?? []) : [];
+			for (const spell of [key, ...named]) {
+				if (!family(spell) || !sameFamily(spell)) return 'all';
+				classes.add(family(spell));
+			}
+		}
+	}
 	for (const id of new Set([...before.spells.keys(), ...after.spells.keys()])) {
 		const [a, b] = [before.spells.get(id), after.spells.get(id)];
 		if (a?.text === b?.text) continue;
