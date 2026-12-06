@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T10:39:10.509Z",
-	"inputs": "d29c82ad2b75804f",
+	"generatedAt": "2026-12-06T13:29:41.229Z",
+	"inputs": "23676c909595b667",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.14,
-			"mainHand": -35.46
+			"mainHand": -35.46,
+			"offHand": -14.14
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -12.98,
 			"mainHand": -39.62,
+			"offHand": -12.98,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.18,
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -4.05,
-			"mainHand": -26.26
+			"mainHand": -26.26,
+			"offHand": -4.05
 		},
 		"12791": {
 			"name": "Barman Shanker",

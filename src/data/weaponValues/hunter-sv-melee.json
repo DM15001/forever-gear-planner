@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T11:29:32.626Z",
-	"inputs": "9bfc53621dd795b3",
+	"generatedAt": "2026-12-06T14:05:34.608Z",
+	"inputs": "5cd5a3d46b49ca2e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -18.31,
-			"mainHand": -55.29
+			"mainHand": -55.29,
+			"offHand": -18.31
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -238,8 +238,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -13.04,
-			"mainHand": -34.08
+			"mainHand": -34.08,
+			"offHand": -13.04
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -310,13 +310,13 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"mainHand": -51.54,
-			"offHand": -30.49
+			"offHand": -30.49,
+			"mainHand": -51.54
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -42.25,
-			"offHand": -28.53
+			"offHand": -28.53,
+			"mainHand": -42.25
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -13.28,
-			"offHand": -41.41
+			"offHand": -41.41,
+			"mainHand": -13.28
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -53.24,
-			"mainHand": -44.88
+			"mainHand": -44.88,
+			"offHand": -53.24
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -501,8 +501,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -25.28,
-			"mainHand": -69.6
+			"mainHand": -69.6,
+			"offHand": -25.28
 		},
 		"15288": {
 			"name": "Blasthorn Bow",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -49.42,
-			"offHand": -40.69
+			"offHand": -40.69,
+			"mainHand": -49.42
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -28.45,
 			"mainHand": -41.6,
+			"offHand": -28.45,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.44,
@@ -769,8 +769,8 @@
 			"mainHand": -56.89,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -52.43,
-					"offHand": -17.02
+					"offHand": -17.02,
+					"mainHand": -52.43
 				}
 			}
 		},
@@ -786,8 +786,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -45.84,
-			"mainHand": -11.24
+			"mainHand": -11.24,
+			"offHand": -45.84
 		},
 		"19107": {
 			"name": "Bloodseeker",
@@ -829,8 +829,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -50.93,
-			"mainHand": -29.06
+			"mainHand": -29.06,
+			"offHand": -50.93
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -839,8 +839,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"mainHand": -29.06,
-			"offHand": -50.93
+			"offHand": -50.93,
+			"mainHand": -29.06
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -884,8 +884,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.93,
-			"mainHand": -46.26
+			"mainHand": -46.26,
+			"offHand": -8.93
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -982,8 +982,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -31.51,
-			"offHand": -14.99
+			"offHand": -14.99,
+			"mainHand": -31.51
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1003,8 +1003,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -18.77,
-			"offHand": -9.46
+			"offHand": -9.46,
+			"mainHand": -18.77
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1067,8 +1067,8 @@
 			"mainHand": -69.43,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -60.53,
-					"offHand": -21.26
+					"offHand": -21.26,
+					"mainHand": -60.53
 				}
 			}
 		},
@@ -1148,8 +1148,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -22.99,
-			"mainHand": -70.19
+			"mainHand": -70.19,
+			"offHand": -22.99
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1246,8 +1246,8 @@
 			"offHand": -11.04,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -7.61,
-					"mainHand": -55.75
+					"mainHand": -55.75,
+					"offHand": -7.61
 				}
 			}
 		},

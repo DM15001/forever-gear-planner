@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T12:30:57.340Z",
-	"inputs": "df405e900d2b0373",
+	"generatedAt": "2026-12-06T15:16:31.488Z",
+	"inputs": "c2a2179ac4303732",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -30.15,
-			"mainHand": -122.32
+			"mainHand": -122.32,
+			"offHand": -30.15
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -27.64,
-			"mainHand": -115.8
+			"mainHand": -115.8,
+			"offHand": -27.64
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -22.64,
 			"mainHand": -60.51,
+			"offHand": -22.64,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -18.99,
@@ -294,8 +294,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -94.85,
-			"offHand": -22.11
+			"offHand": -22.11,
+			"mainHand": -94.85
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -317,8 +317,8 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"offHand": -19.83,
-			"mainHand": -87.94
+			"mainHand": -87.94,
+			"offHand": -19.83
 		},
 		"12774": {
 			"name": "Dawn's Edge",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -20.41,
-			"mainHand": -84.73
+			"mainHand": -84.73,
+			"offHand": -20.41
 		},
 		"13015": {
 			"name": "Serathil",
@@ -405,8 +405,8 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"mainHand": -67.96,
-			"offHand": -18.83
+			"offHand": -18.83,
+			"mainHand": -67.96
 		},
 		"13183": {
 			"name": "Venomspitter",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -23.51,
-			"mainHand": -79.83
+			"mainHand": -79.83,
+			"offHand": -23.51
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -779,8 +779,8 @@
 			"offHand": -13.84,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -62.25,
-					"offHand": -10.45
+					"offHand": -10.45,
+					"mainHand": -62.25
 				}
 			}
 		},
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -16.13,
-			"mainHand": -41.9
+			"mainHand": -41.9,
+			"offHand": -16.13
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -872,8 +872,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -10.96,
-			"mainHand": -23.16
+			"mainHand": -23.16,
+			"offHand": -10.96
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -956,8 +956,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -106.4,
-			"offHand": -23.29
+			"offHand": -23.29,
+			"mainHand": -106.4
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1063,8 +1063,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 12.08,
-			"offHand": 4.89
+			"offHand": 4.89,
+			"mainHand": 12.08
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1114,8 +1114,8 @@
 			"mainHand": -106.07,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -20.99,
-					"mainHand": -96.57
+					"mainHand": -96.57,
+					"offHand": -20.99
 				}
 			}
 		},
@@ -1162,8 +1162,8 @@
 			"offHand": -26.17,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -56.21,
-					"offHand": -18.88
+					"offHand": -18.88,
+					"mainHand": -56.21
 				}
 			}
 		},
@@ -1173,8 +1173,8 @@
 			"offHand": -16.22,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -50.82,
-					"offHand": -11.65
+					"offHand": -11.65,
+					"mainHand": -50.82
 				}
 			}
 		},
@@ -1240,8 +1240,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -10.91,
-			"mainHand": -40.5
+			"mainHand": -40.5,
+			"offHand": -10.91
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1283,8 +1283,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -20.61,
-			"mainHand": -52.51
+			"mainHand": -52.51,
+			"offHand": -20.61
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1297,8 +1297,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -95.56,
 			"offHand": -14.16,
+			"mainHand": -95.56,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -9.62,
