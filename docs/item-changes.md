@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-06: WoWSims 22ba5eca06
+
+1 other changes
+
+**Other changes (1)**
+- Treant's Bane (18538, epic 63, weapon): effects
+
 ## 2026-12-06: WoWSims 010d84c697
 
 25 other changes
