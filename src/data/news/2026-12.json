@@ -3,8 +3,71 @@
 	"entries": [
 		{
 			"date": "2026-12-06",
-			"summary": "Gear Planner: hit as the game shows it, with talents; \"Hide\" on enchants; enchant links lead to the right page.",
+			"summary": "Blizzard has posted no new hotfix notes since 4 December. WoWSims reworked its Hunter presets after the hotfix, marked the Silithus quest gear as available and gave Treant's Bane a proc rate. Gear Planner: hit as the game shows it, with talents; \"Hide\" on enchants; enchant links lead to the right page.",
 			"sections": [
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Hunter presets: new consumables, pets and talents",
+							"text": "All five Hunter presets now add an Elixir of Greater Strength and drop the Scroll of Strength IV. The ranged presets use Minor Mana Oil instead of Brilliant Mana Oil, the melee and weave presets Dense Sharpening Stone instead of Elemental Sharpening Stone. Beast Mastery now runs a Cat, Marksmanship a Raptor, and the Marksmanship and weave presets moved a few talent points. This follows the Hunter changes of the 4 December hotfix.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Hunter"
+							]
+						},
+						{
+							"title": "Silithus quest and reputation gear marked as available",
+							"text": "23 items lost their \"not yet released\" mark, among them the Cenarion Reservist's leg pieces, the rare gloves and boots from the Silithus quests (Wastewalker's Gauntlets, Sandstorm Boots, Desert Bloom Gloves and others), Brann's Trusty Pick and Noggle's Razorblade. Two epics went the other way and now count as not yet released: Elemental Focus Band and Wavefront Necklace.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Treant's Bane proc rate set",
+							"text": "The proc of Treant's Bane, the two-handed axe from Dire Maul, is now modelled with 1.8 procs per minute; before, the simulator had no rate for it.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Warrior"
+							]
+						},
+						{
+							"title": "Hemorrhage Rogue preset swaps its weapons",
+							"text": "The Hemorrhage sword and fist preset now wields Persuader and Flurry Axe instead of Felstriker and Distracting Dagger, with a Dense Weightstone on the main hand.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Rogue"
+							]
+						},
+						{
+							"title": "Elemental Shaman preset: buffs changed",
+							"text": "The Elemental preset no longer assumes Judgement of Wisdom on the target and now counts a Dark Inspiration party buff instead. The Balance Druid and all Rogue presets also had their rotations adjusted.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman",
+								"Druid",
+								"Rogue"
+							]
+						},
+						{
+							"title": "Nine engine updates",
+							"text": "The simulator's engine was updated nine times since yesterday's news; apart from the changes above none of them touched item data.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				},
 				{
 					"title": "Gear Planner",
 					"items": [
