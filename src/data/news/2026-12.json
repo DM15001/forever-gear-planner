@@ -2,6 +2,99 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-07",
+			"summary": "Blizzard has posted no new hotfix notes since 4 December, but the second half of its pre-raid class tuning is due today: buffs for Rogues, Shadow Priests, Shamans and Holy Paladins and a rework of Bear Druid and Protection Paladin threat. WoWSims adjusted its ranged Hunter rotations.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Pre-raid class tuning: second batch due 7 December",
+							"text": "Blizzard announced a tuning pass before the first raids open on 9 December, in two batches: one on 4 December (the Hunter changes already reported here) and one on 7 December. The official hotfix thread still shows 4 December as its newest date, so the changes below are announced, not yet confirmed as live. More tuning is expected once more players are level 60.",
+							"url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+							"source": "Icy Veins",
+							"tags": [
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Rogue: more damage for every spec",
+							"text": "Eviscerate is to deal 11% more damage, Rupture 18%, Instant Poison 20% and Deadly Poison 35% more. Mutilate rises to full weapon damage (from 90%) and gains 50% instead of 20% against poisoned targets. Aggression doubles to 10/20/30% for Sinister Strike and Eviscerate. Hemorrhage goes to 145% weapon damage (210% with a dagger) and boosts the Rogue's own Rupture and Garrote by 40% instead of 15%. Boot Knife also makes the next finisher 10 Energy cheaper and Death Mark can store 50% more damage.",
+							"url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+							"source": "Icy Veins",
+							"tags": [
+								"Rogue",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Shadow Priest: Shadow Weaving and Mind Flay buffed",
+							"text": "Shadow Weaving is to add 3% Shadow damage per stack instead of 2%, and Improved Mind Flay makes each later tick grow by 18/25% instead of 10/20%. Both raise Shadow damage without changing which stats the spec wants.",
+							"url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+							"source": "Icy Veins",
+							"tags": [
+								"Priest",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Shaman: cheaper lightning, spell hit for Enhancement",
+							"text": "Elemental: Call of Thunder also halves the mana cost of Lightning Bolt and Chain Lightning, and Lightning Mastery comes back every 2 minutes instead of 3. Enhancement: Maelstrom Weapon also gives 1/3/5/7/9% spell hit and makes Lightning Bolt hit 3/6/9/12/15% harder per stack, so Enhancement needs less spell hit from gear.",
+							"url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+							"source": "Icy Veins",
+							"tags": [
+								"Shaman",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Paladin: Protection threat up, Holy heals more",
+							"text": "Righteous Fury is to add 80% threat instead of 33%, while Seal of Fury, Judgement of Fury and Holy Shield deal about 18% less damage. Seal of Fury turns all of its damage into an absorb shield (was half) and Improved Righteous Fury cuts damage taken by 4/8/12% instead of 3/6/9%. For Holy, Holy Shock's base healing goes up by 20% and Oath of Light gives about half as much again.",
+							"url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+							"source": "Icy Veins",
+							"tags": [
+								"Paladin",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Bear Druid: sturdier, more damage, less threat per hit",
+							"text": "Natural Reaction doubles to 2/4/6/8/10% dodge and Thick Hide gives more armor per level. Lacerate deals 20% weapon damage per stack instead of 10%. In return the threat multipliers of Maul, Lacerate and Primal Bite drop clearly, so bear threat comes more from damage dealt.",
+							"url": "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+							"source": "Icy Veins",
+							"tags": [
+								"Druid",
+								"Upcoming"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Marksmanship and Survival Hunter: Volley from four targets",
+							"text": "The two ranged presets now use Volley from four targets on (before: five) and keep Serpent Sting up on up to three targets regardless of mana; before, they only did so above half mana.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Hunter"
+							]
+						},
+						{
+							"title": "Eight engine updates",
+							"text": "The simulator's engine was updated eight times since yesterday's news. Apart from the Hunter rotations nothing changed in presets or item data, and the announced class tuning does not show in its numbers yet.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-06",
 			"summary": "Blizzard has posted no new hotfix notes since 4 December. WoWSims reworked its Hunter presets after the hotfix, marked the Silithus quest gear as available and gave Treant's Bane a proc rate. Gear Planner: hit as the game shows it, with talents; \"Hide\" on enchants; enchant links lead to the right page.",
 			"sections": [
