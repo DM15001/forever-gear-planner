@@ -237,6 +237,85 @@ export function focusTouches(callerPaths) {
 }
 
 /**
+ * Whether WoWSims' makefile builds lib.wasm the plain way: `GOOS=js GOARCH=wasm go build ... ./sim/wasm/` with no
+ * build tags and no GOFLAGS anywhere in the file. Only then do the build tags inWasm below assumes hold.
+ */
+export function plainWasmBuild(makefileText) {
+	if (/GOFLAGS/.test(makefileText)) return false;
+	const lines = makefileText.split('\n').filter(line => /GOARCH=wasm\s+go\s+build/.test(line));
+	return lines.length > 0 && lines.every(line => !/-tags/.test(line) && /\.\/sim\/wasm\/?/.test(line));
+}
+
+// Build tags as lib.wasm is built (see plainWasmBuild): js and wasm are on; with_db and benchapl are tags WoWSims
+// passes only to its command-line tools and tests (--tags=with_db), never to the wasm build. Any other tag is unknown.
+const WASM_TAGS = { js: true, wasm: true, gc: true, with_db: false, benchapl: false };
+
+/**
+ * Whether a Go file can be part of lib.wasm, read from its `//go:build` line: false only when that line is surely
+ * false for a plain js/wasm build (`//go:build !(js && wasm)`, `//go:build with_db`). A file without the line, a tag
+ * this script does not know or a line it cannot read counts as built in.
+ */
+export function inWasm(text) {
+	const head = text.split(/^package\s/m)[0];
+	const line = /^\/\/go:build\s+(.+)$/m.exec(head)?.[1]?.trim();
+	if (!line) return true;
+	const tokens = line.match(/&&|\|\||[!()]|[\w.]+/g) ?? [];
+	if (tokens.join('').replace(/\s/g, '') !== line.replace(/\s/g, '')) return true;
+	let at = 0;
+	// Three values: true, false and null (unknown).
+	const not = v => (v === null ? null : !v);
+	const and = (a, b) => (a === false || b === false ? false : a === null || b === null ? null : true);
+	const or = (a, b) => (a === true || b === true ? true : a === null || b === null ? null : false);
+	const atom = () => {
+		const t = tokens[at++];
+		if (t === '!') return not(atom());
+		if (t === '(') {
+			const v = expr();
+			if (tokens[at++] !== ')') throw new Error('unbalanced');
+			return v;
+		}
+		if (t === undefined || !/^[\w.]+$/.test(t)) throw new Error('unexpected ' + t);
+		if (/^go1\.\d+$/.test(t)) return true;
+		return t in WASM_TAGS ? WASM_TAGS[t] : null;
+	};
+	const conj = () => {
+		let v = atom();
+		while (tokens[at] === '&&') (at++, (v = and(v, atom())));
+		return v;
+	};
+	const expr = () => {
+		let v = conj();
+		while (tokens[at] === '||') (at++, (v = or(v, conj())));
+		return v;
+	};
+	try {
+		const v = expr();
+		if (at !== tokens.length) return true;
+		return v !== false;
+	} catch {
+		return true;
+	}
+}
+
+/**
+ * Whether lib.wasm carries the name table of the preset text format (sim/siml/names.json) built in. Takes the Go
+ * files directly in sim/siml (only those can embed a file of that folder) with their text. WoWSims embeds the table in
+ * names_embed.go behind the with_db tag, which the wasm build does not set: lib.wasm then holds no table and reads
+ * one only when its caller hands it over (the simlNames function), which this planner never does; it sends the
+ * simulator finished requests. A change of the table then moves no measured number. True when a file that can be in
+ * lib.wasm embeds names.json, the whole folder or a pattern.
+ */
+export function namesEmbedded(files) {
+	return files.some(({ path, text }) => {
+		if (path.endsWith('_test.go') || !inWasm(text)) return false;
+		return text.split('\n').some(line => {
+			const embed = /^\/\/go:embed\s+(.+)$/.exec(line.trim());
+			return embed && embed[1].split(/\s+/).some(p => p === 'names.json' || p === '.' || /[*?[\]"`]/.test(p) || p.startsWith('all:'));
+		});
+	});
+}
+
+/**
  * A Go file without its comments, and with every stretch of blank space outside of texts drawn together (to one
  * line break when it holds one, else to one space). Two versions of a file that come out the same here differ in
  * comments and layout only, so the simulator built from them is the same. Texts in quotes are kept letter by
@@ -426,7 +505,29 @@ if (command === 'add') {
 				}
 			};
 			const quiet = every.filter(sameCode);
-			const paths = every.filter(path => !quiet.includes(path));
+			// Go files whose build line keeps them out of lib.wasm, before and after the update (inWasm): left out, as
+			// long as WoWSims builds lib.wasm without build tags at both commits.
+			const plain = [from, to].every(commit => {
+				try {
+					return plainWasmBuild(show(commit, 'makefile'));
+				} catch {
+					return false;
+				}
+			});
+			const absent = (commit, path) => execFileSync('git', ['-C', repo, 'ls-tree', '--name-only', commit, '--', path], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() === '';
+			const outside = path => {
+				if (!plain || !path.endsWith('.go') || quiet.includes(path)) return false;
+				const kind = touches(path);
+				if (kind !== 'all' && !CLASSES.includes(kind)) return false;
+				try {
+					const texts = [from, to].filter(commit => !absent(commit, path)).map(commit => show(commit, path));
+					return texts.length > 0 && texts.every(text => !inWasm(text));
+				} catch {
+					return false;
+				}
+			};
+			const unbuilt = every.filter(outside);
+			const paths = every.filter(path => !quiet.includes(path) && !unbuilt.includes(path));
 			const kinds = [...new Set(paths.map(touches))].filter(kind => kind !== 'none');
 			const rest = paths.filter(path => !['db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool'].includes(touches(path)));
 			ids = affected(rest);
@@ -469,7 +570,22 @@ if (command === 'add') {
 				ids = [...new Set([...ids, ...more.map(spec => spec.id)])];
 				spellNote += `${spellNote ? '; ' : ''}${classes === 'all' ? 'a spell of no class changed' : `spells changed for ${classes.join(', ') || 'nobody'}`}`;
 			}
-			if (kinds.includes('names') && ids.length < specs.length) {
+			// The name table counts for nobody when lib.wasm holds none, before and after the update (namesEmbedded).
+			const namesBuiltIn = () =>
+				!plain ||
+				[from, to].some(commit => {
+					try {
+						const files = execFileSync('git', ['-C', repo, 'ls-tree', '--name-only', commit, 'sim/siml/'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })
+							.split('\n')
+							.filter(path => path.endsWith('.go'));
+						return namesEmbedded(files.map(path => ({ path, text: show(commit, path) })));
+					} catch {
+						return true;
+					}
+				});
+			if (kinds.includes('names') && ids.length < specs.length && !namesBuiltIn()) {
+				spellNote += `${spellNote ? '; ' : ''}the name table is not built into the simulator`;
+			} else if (kinds.includes('names') && ids.length < specs.length) {
 				const classes = namesTouches(show(from, NAMES_FILE), show(to, NAMES_FILE));
 				const more = classes === 'all' ? specs : specs.filter(spec => classes.includes(String(spec.className).toLowerCase()));
 				ids = [...new Set([...ids, ...more.map(spec => spec.id)])];
@@ -477,6 +593,7 @@ if (command === 'add') {
 			}
 			why = `${every.length} files changed; touching: ${kinds.length ? kinds.join(', ') : 'nothing that is measured'}`;
 			if (quiet.length) why += `; ${quiet.length} Go ${quiet.length === 1 ? 'file' : 'files'} changed in comments only`;
+			if (unbuilt.length) why += `; ${unbuilt.length} Go ${unbuilt.length === 1 ? 'file' : 'files'} not built into lib.wasm`;
 			if (spellNote) why += `; ${spellNote}`;
 			if (kinds.includes('db-twin') && !kinds.includes('db')) {
 				// The binary database changed without the readable one: no way to tell what, so everything.

@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error a plain script without types
-import { affected, dbTouches, focusTouches, goCode, namesTouches, simlToolImported, spellTouches, touches } from '../../scripts/measure-queue.mjs';
+import { affected, dbTouches, focusTouches, goCode, inWasm, namesEmbedded, namesTouches, plainWasmBuild, simlToolImported, spellTouches, touches } from '../../scripts/measure-queue.mjs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 
 describe('which builds a WoWSims update touches', () => {
 	it('reads a class from its folder, in the simulator and in the presets', () => {
@@ -223,5 +225,54 @@ describe('which builds a WoWSims update touches', () => {
 		expect(same('//go:build js\npackage x', '//go:build !js\npackage x')).toBe(false);
 		expect(same('//go:generate a\npackage x', 'package x')).toBe(false);
 		expect(same('package x\n// int one();\nimport "C"', 'package x\n// int two();\nimport "C"')).toBe(false);
+	});
+
+	it('leaves out Go files whose build line keeps them out of lib.wasm', () => {
+		const makefile = '$(OUT_DIR)/lib.wasm.gz: sim/wasm/*\n\t@if GOOS=js GOARCH=wasm go build -ldflags "-w -s" -o ./$(OUT_DIR)/lib.wasm ./sim/wasm/; then \\\n\tgo build --tags=with_db -o $@ ./cmd/wowsimcli\n';
+		expect(plainWasmBuild(makefile)).toBe(true);
+		// Build tags or GOFLAGS on the wasm build: the rule is off.
+		expect(plainWasmBuild(makefile.replace('go build -ldflags', 'go build -tags=with_db -ldflags'))).toBe(false);
+		expect(plainWasmBuild('export GOFLAGS=-tags=x\n' + makefile)).toBe(false);
+		expect(plainWasmBuild('all:\n\tgo build ./sim/web\n')).toBe(false);
+		// Surely not in a js/wasm build without tags.
+		for (const line of ['!(js && wasm)', 'with_db', '!js', '!wasm', 'benchapl', 'with_db && !js', '!(js&&wasm)'])
+			expect(inWasm(`// Copyright\n\n//go:build ${line}\n\npackage x\n`), line).toBe(false);
+		// Built in, or not surely left out.
+		for (const line of ['js && wasm', 'wasm', '!with_db', 'go1.21', 'linux', '!linux', 'with_db || linux', '!(js && linux)', 'js &&', '(js'])
+			expect(inWasm(`//go:build ${line}\npackage x\n`), line).toBe(true);
+		expect(inWasm('package x\n\nfunc A() {}\n')).toBe(true);
+		// A build line after the package clause is no build line.
+		expect(inWasm('package x\n//go:build with_db\n')).toBe(true);
+		// The reforge optimizer's HiGHS runtime, changed on 2026-12-06 (wowsims/forever 9c28cd2e22..25a8b8fed9).
+		expect(inWasm('//go:build !(js && wasm)\n\npackage reforgeoptimizer\n\nimport (\n')).toBe(false);
+	});
+
+	it('counts the name table for nobody while lib.wasm does not carry it built in', () => {
+		const embed = { path: 'sim/siml/names_embed.go', text: '//go:build with_db\n\npackage siml\n\nimport _ "embed"\n\n//go:embed names.json\nvar namesJSON []byte\n' };
+		const noEmbed = { path: 'sim/siml/names_noembed.go', text: '//go:build !with_db\n\npackage siml\n\nfunc defaultNames() {}\n' };
+		const forms = { path: 'sim/siml/forms.go', text: 'package siml\n\n//go:embed forms.json\nvar formsJSON []byte\n' };
+		expect(namesEmbedded([embed, noEmbed, forms])).toBe(false);
+		// Embedded in a file that is built in, or through a pattern that could take it: built in.
+		expect(namesEmbedded([{ ...embed, text: embed.text.replace('//go:build with_db\n', '') }, forms])).toBe(true);
+		expect(namesEmbedded([{ ...embed, text: embed.text.replace('with_db', '!with_db') }])).toBe(true);
+		for (const pattern of ['*.json', '.', 'all:data', '"names.json"', 'forms.json names.json'])
+			expect(namesEmbedded([{ path: 'sim/siml/x.go', text: `package siml\n//go:embed ${pattern}\nvar b []byte\n` }]), pattern).toBe(true);
+		// A test is not in lib.wasm.
+		expect(namesEmbedded([{ path: 'sim/siml/names_test.go', text: 'package siml\n//go:embed names.json\nvar b []byte\n' }])).toBe(false);
+	});
+
+	it('never hands the simulator a name table (the rule above relies on it)', () => {
+		const root = join(__dirname, '..', '..');
+		const found: string[] = [];
+		const walk = (dir: string) => {
+			for (const name of readdirSync(dir)) {
+				if (['node_modules', '.git', 'dist', 'data'].includes(name)) continue;
+				const path = join(dir, name);
+				if (statSync(path).isDirectory()) walk(path);
+				else if (/\.(m?[jt]sx?|html|ya?ml)$/.test(name) && !name.endsWith('.test.ts') && name !== 'wasm_exec.js' && name !== 'measure-queue.mjs' && /\bsimlNames\b|siml_names|simlParse/.test(readFileSync(path, 'utf8'))) found.push(path);
+			}
+		};
+		for (const dir of ['src', 'scripts', 'public', '.github']) walk(join(root, dir));
+		expect(found).toEqual([]);
 	});
 });
