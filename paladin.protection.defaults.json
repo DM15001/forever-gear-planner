@@ -38,22 +38,22 @@
     "class": "ClassPaladin",
     "equipment": {
       "items": [
-        {"id":250599},
-        {"id":275736},
-        {"id":272745},
-        {"id":18413},
-        {"id":250595},
-        {"id":16722},
-        {"id":279264},
-        {"id":250572},
-        {"id":12619},
-        {"id":279263},
-        {"id":15855},
+        {"id":250599,"enchant":1503},
+        {"id":19426,"enchant":8218},
+        {"id":226969,"enchant":2488},
+        {"id":272411,"enchant":7667},
+        {"id":226992,"enchant":1892},
+        {"id":226985,"enchant":8214},
+        {"id":226990,"enchant":2564},
+        {"id":226986},
+        {"id":226988,"enchant":1503},
+        {"id":287033,"enchant":929},
         {"id":272409},
-        {"id":19024},
-        {"id":272440},
-        {"id":17016},
-        {"id":18168},
+        {"id":22339},
+        {"id":14557},
+        {"id":272437},
+        {"id":22383,"enchant":2564},
+        {"id":19321,"enchant":863},
         {"id":23203}
       ]
     },
@@ -96,7 +96,7 @@
         }
       }
     },
-    "talentsString": "050050002-05302102213301531-502",
+    "talentsString": "-05302102313501531-50233000201",
     "profession1": "Engineering",
     "profession2": "Enchanting",
     "cooldowns": {
@@ -126,10 +126,10 @@
     "inFrontOfTarget": true,
     "distanceFromTarget": 5,
     "healingModel": {
-      "hps": 2200,
-      "cadenceSeconds": 0.4,
-      "cadenceVariation": 1.2,
-      "absorbFrac": 0.02,
+      "hps": 985,
+      "cadenceSeconds": 0.3,
+      "cadenceVariation": 0.64,
+      "absorbFrac": 0.015,
       "burstWindow": 6,
       "inspirationUptime": 0.25
     }
@@ -146,7 +146,7 @@
         "name": "Raid Target",
         "level": 63,
         "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,0,0,0,0,0,0,0,0,0,54,0,0,3731,0,1428900,0,0,0,0,0,0,0,0,0,0],
-        "minBaseDamage": 2601,
+        "minBaseDamage": 6260,
         "damageSpread": 0.5,
         "swingSpeed": 2,
         "parryHaste": true,

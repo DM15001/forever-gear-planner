@@ -155,10 +155,10 @@
     "inFrontOfTarget": true,
     "distanceFromTarget": 25,
     "healingModel": {
-      "hps": 1300,
-      "cadenceSeconds": 0.4,
-      "cadenceVariation": 1.2,
-      "absorbFrac": 0.02,
+      "hps": 985,
+      "cadenceSeconds": 0.3,
+      "cadenceVariation": 0.64,
+      "absorbFrac": 0.015,
       "burstWindow": 6,
       "inspirationUptime": 0.25
     }
@@ -175,7 +175,7 @@
         "name": "Raid Target",
         "level": 63,
         "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,0,0,0,0,0,0,0,0,0,54,0,0,3731,0,1428900,0,0,0,0,0,0,0,0,0,0],
-        "minBaseDamage": 6500,
+        "minBaseDamage": 6260,
         "damageSpread": 0.5,
         "swingSpeed": 2,
         "parryHaste": true,
