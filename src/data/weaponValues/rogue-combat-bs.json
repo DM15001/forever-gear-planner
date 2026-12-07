@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T06:39:25.170Z",
-	"inputs": "d7a0da8c03150a7c",
+	"generatedAt": "2026-12-07T10:21:39.058Z",
+	"inputs": "8050c5a2e4fd6146",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -51.46,
-			"offHand": -27.65
+			"offHand": -27.65,
+			"mainHand": -51.46
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -40.41,
 			"offHand": -17.26,
+			"mainHand": -40.41,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -35.74,
-					"offHand": -12.55
+					"offHand": -12.55,
+					"mainHand": -35.74
 				}
 			}
 		},
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -40.94,
-			"offHand": -15.29
+			"offHand": -15.29,
+			"mainHand": -40.94
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -116,8 +116,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -20.5,
-			"mainHand": -26.56
+			"mainHand": -26.56,
+			"offHand": -20.5
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -8.8,
-			"mainHand": -30.53
+			"mainHand": -30.53,
+			"offHand": -8.8
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -60.56,
-			"offHand": -30.93
+			"offHand": -30.93,
+			"mainHand": -60.56
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -36.26,
-			"offHand": -22.95
+			"offHand": -22.95,
+			"mainHand": -36.26
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -474,8 +474,8 @@
 			"offHand": -14.85,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -14.03,
-					"offHand": -8.27
+					"offHand": -8.27,
+					"mainHand": -14.03
 				}
 			}
 		},
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -14.51,
-			"offHand": -11.01
+			"offHand": -11.01,
+			"mainHand": -14.51
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -38.33,
-			"offHand": -20.71
+			"offHand": -20.71,
+			"mainHand": -38.33
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -692,8 +692,8 @@
 			"offHand": -23.25,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -28.85,
-					"offHand": -17.15
+					"offHand": -17.15,
+					"mainHand": -28.85
 				}
 			}
 		},
@@ -771,8 +771,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -37.15,
-			"offHand": -22.03
+			"offHand": -22.03,
+			"mainHand": -37.15
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",

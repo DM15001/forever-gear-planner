@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T06:33:36.281Z",
-	"inputs": "9ba7cf025a303954",
+	"generatedAt": "2026-12-07T10:10:58.907Z",
+	"inputs": "667a46006faa0a91",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -28.3,
-			"offHand": -3.23
+			"offHand": -3.23,
+			"mainHand": -28.3
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -36.14,
-			"offHand": -15.43
+			"offHand": -15.43,
+			"mainHand": -36.14
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -41.03,
 			"offHand": -10.77,
+			"mainHand": -41.03,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -36.59,
@@ -290,8 +290,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": 7.27,
-			"mainHand": -6.35
+			"mainHand": -6.35,
+			"offHand": 7.27
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -323,8 +323,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -44.17,
 			"offHand": -14.36,
+			"mainHand": -44.17,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -37.92,

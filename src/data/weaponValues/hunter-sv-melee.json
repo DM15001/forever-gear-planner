@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T06:27:22.689Z",
-	"inputs": "a8b856f763cbf9c5",
+	"generatedAt": "2026-12-07T10:45:13.480Z",
+	"inputs": "7107650fa929516e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -10.74,
-			"mainHand": -79.99
+			"mainHand": -79.99,
+			"offHand": -10.74
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -87,8 +87,8 @@
 			"offHand": -15.1,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -11.66,
-					"mainHand": -71.55
+					"mainHand": -71.55,
+					"offHand": -11.66
 				}
 			}
 		},
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -40.23,
-			"mainHand": -39.81
+			"mainHand": -39.81,
+			"offHand": -40.23
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -269,18 +269,18 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -30.98,
-			"mainHand": -36.95
+			"mainHand": -36.95,
+			"offHand": -30.98
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"offHand": -44.52,
-			"mainHand": -34.42
+			"mainHand": -34.42,
+			"offHand": -44.52
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -18.71,
-			"mainHand": -48.74
+			"mainHand": -48.74,
+			"offHand": -18.71
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -42.19,
-			"offHand": -28.48
+			"offHand": -28.48,
+			"mainHand": -42.19
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -418,8 +418,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"offHand": -14.47,
-			"mainHand": -62.15
+			"mainHand": -62.15,
+			"offHand": -14.47
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -44.73,
-			"offHand": -53.12
+			"offHand": -53.12,
+			"mainHand": -44.73
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -746,8 +746,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -16.65,
 			"mainHand": -40.54,
+			"offHand": -16.65,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -38.53,
@@ -769,8 +769,8 @@
 			"mainHand": -56.85,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -17,
-					"mainHand": -52.39
+					"mainHand": -52.39,
+					"offHand": -17
 				}
 			}
 		},
@@ -781,8 +781,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -52.81,
-			"offHand": -19.81
+			"offHand": -19.81,
+			"mainHand": -52.81
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -804,8 +804,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -16.13,
-			"mainHand": -56.86
+			"mainHand": -56.86,
+			"offHand": -16.13
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -819,8 +819,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -20.89,
-			"mainHand": -70.13
+			"mainHand": -70.13,
+			"offHand": -20.89
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -834,8 +834,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -46.75,
-			"mainHand": -14.12
+			"mainHand": -14.12,
+			"offHand": -46.75
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -915,8 +915,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -69.47,
-			"offHand": -24.53
+			"offHand": -24.53,
+			"mainHand": -69.47
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -964,8 +964,8 @@
 		},
 		"272452": {
 			"name": "Premier High Warlord's Blade",
-			"mainHand": 15.21,
-			"offHand": -35.42
+			"offHand": -35.42,
+			"mainHand": 15.21
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
@@ -982,8 +982,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": -14.98,
-			"mainHand": -31.56
+			"mainHand": -31.56,
+			"offHand": -14.98
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1026,8 +1026,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -14.98,
-			"mainHand": -31.56
+			"mainHand": -31.56,
+			"offHand": -14.98
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1143,8 +1143,8 @@
 		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"offHand": -33.01,
-			"mainHand": -9.42
+			"mainHand": -9.42,
+			"offHand": -33.01
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
@@ -1211,8 +1211,8 @@
 		},
 		"282023": {
 			"name": "Clack's Claw",
-			"offHand": -49.47,
-			"mainHand": -44.1
+			"mainHand": -44.1,
+			"offHand": -49.47
 		},
 		"282029": {
 			"name": "Reaver's Repeater",
@@ -1246,8 +1246,8 @@
 			"offHand": -11.05,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -55.73,
-					"offHand": -7.62
+					"offHand": -7.62,
+					"mainHand": -55.73
 				}
 			}
 		},
