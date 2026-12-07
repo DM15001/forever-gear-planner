@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T00:09:06.722Z",
-	"inputs": "76d18eb660ebf2a0",
+	"generatedAt": "2026-12-07T06:33:36.281Z",
+	"inputs": "9ba7cf025a303954",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.23,
-			"mainHand": -28.3
+			"mainHand": -28.3,
+			"offHand": -3.23
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -15.43,
-			"mainHand": -36.14
+			"mainHand": -36.14,
+			"offHand": -15.43
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -10.77,
 			"mainHand": -41.03,
+			"offHand": -10.77,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -36.59,
@@ -255,8 +255,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -17.23,
-			"mainHand": -54.38
+			"mainHand": -54.38,
+			"offHand": -17.23
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -281,8 +281,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": 7.27,
-			"mainHand": -6.35
+			"mainHand": -6.35,
+			"offHand": 7.27
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -290,8 +290,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -6.35,
-			"offHand": 7.27
+			"offHand": 7.27,
+			"mainHand": -6.35
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -358,8 +358,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -35.55,
-			"mainHand": -80.99
+			"mainHand": -80.99,
+			"offHand": -35.55
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
