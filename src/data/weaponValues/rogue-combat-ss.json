@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T10:51:11.998Z",
-	"inputs": "6fd881b4902019c6",
+	"generatedAt": "2026-12-07T18:50:19.961Z",
+	"inputs": "fdf517d918b873c1",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -123,8 +123,8 @@
 			"offHand": -23.34,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -18.09,
-					"mainHand": -112.85
+					"mainHand": -112.85,
+					"offHand": -18.09
 				}
 			}
 		},
@@ -317,13 +317,13 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -89.47,
-			"offHand": -27.63
+			"offHand": -27.63,
+			"mainHand": -89.47
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -68.03,
-			"offHand": -22.85
+			"offHand": -22.85,
+			"mainHand": -68.03
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -405,8 +405,8 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"offHand": -26.02,
-			"mainHand": -68.87
+			"mainHand": -68.87,
+			"offHand": -26.02
 		},
 		"13183": {
 			"name": "Venomspitter",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"offHand": -37,
-			"mainHand": -39.73
+			"mainHand": -39.73,
+			"offHand": -37
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -112.06,
 			"offHand": -25.01,
+			"mainHand": -112.06,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -107.31,
@@ -795,12 +795,12 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -70.84,
 			"offHand": -7.33,
+			"mainHand": -70.84,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -67.76,
-					"offHand": -4.13
+					"offHand": -4.13,
+					"mainHand": -67.76
 				}
 			}
 		},
@@ -827,8 +827,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -24.64,
-			"mainHand": -22.86
+			"mainHand": -22.86,
+			"offHand": -24.64
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -847,8 +847,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -25.06,
-			"mainHand": -113.01
+			"mainHand": -113.01,
+			"offHand": -25.06
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -867,8 +867,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -49.41,
-			"offHand": -35.77
+			"offHand": -35.77,
+			"mainHand": -49.41
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -956,8 +956,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -27.7,
-			"mainHand": -112.11
+			"mainHand": -112.11,
+			"offHand": -27.7
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1040,8 +1040,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 13.24,
-			"offHand": -20.96
+			"offHand": -20.96,
+			"mainHand": 13.24
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1121,8 +1121,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -111.63,
-			"offHand": -23.05
+			"offHand": -23.05,
+			"mainHand": -111.63
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1158,8 +1158,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -56.72,
 			"offHand": -41.03,
+			"mainHand": -56.72,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -32.64,
@@ -1169,8 +1169,8 @@
 		},
 		"276398": {
 			"name": "Scarlet Malice",
-			"mainHand": -53.38,
 			"offHand": -38.75,
+			"mainHand": -53.38,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -33.58,
@@ -1199,8 +1199,8 @@
 			"offHand": -27.21,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -107.37,
-					"offHand": -19.84
+					"offHand": -19.84,
+					"mainHand": -107.37
 				}
 			}
 		},
@@ -1220,13 +1220,13 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -37.78,
-			"offHand": -23.61
+			"offHand": -23.61,
+			"mainHand": -37.78
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
-			"mainHand": -59.99,
-			"offHand": -5.89
+			"offHand": -5.89,
+			"mainHand": -59.99
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
@@ -1240,8 +1240,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -37.65,
-			"offHand": -21.3
+			"offHand": -21.3,
+			"mainHand": -37.65
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1301,15 +1301,15 @@
 			"offHand": -12.55,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -7.28,
-					"mainHand": -93.54
+					"mainHand": -93.54,
+					"offHand": -7.28
 				}
 			}
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -130.35,
-			"offHand": -35.82
+			"offHand": -35.82,
+			"mainHand": -130.35
 		}
 	},
 	"failed": [],

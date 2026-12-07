@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T10:21:39.058Z",
-	"inputs": "8050c5a2e4fd6146",
+	"generatedAt": "2026-12-07T18:36:16.745Z",
+	"inputs": "8d25d977c39cb92d",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -26.57,
-			"offHand": -10.18
+			"offHand": -10.18,
+			"mainHand": -26.57
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -27.65,
-			"mainHand": -51.46
+			"mainHand": -51.46,
+			"offHand": -27.65
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -48,8 +48,8 @@
 			"mainHand": -40.41,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -12.55,
-					"mainHand": -35.74
+					"mainHand": -35.74,
+					"offHand": -12.55
 				}
 			}
 		},
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -40.03,
-			"offHand": -25.17
+			"offHand": -25.17,
+			"mainHand": -40.03
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -30.93,
-			"mainHand": -60.56
+			"mainHand": -60.56,
+			"offHand": -30.93
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -22.95,
-			"mainHand": -36.26
+			"mainHand": -36.26,
+			"offHand": -22.95
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -470,12 +470,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -20.61,
 			"offHand": -14.85,
+			"mainHand": -20.61,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -8.27,
-					"mainHand": -14.03
+					"mainHand": -14.03,
+					"offHand": -8.27
 				}
 			}
 		},
@@ -509,8 +509,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -20.71,
-			"mainHand": -38.33
+			"mainHand": -38.33,
+			"offHand": -20.71
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -20.71,
-			"mainHand": -38.33
+			"mainHand": -38.33,
+			"offHand": -20.71
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -692,8 +692,8 @@
 			"offHand": -23.25,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.15,
-					"mainHand": -28.85
+					"mainHand": -28.85,
+					"offHand": -17.15
 				}
 			}
 		},
@@ -771,8 +771,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -22.03,
-			"mainHand": -37.15
+			"mainHand": -37.15,
+			"offHand": -22.03
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",

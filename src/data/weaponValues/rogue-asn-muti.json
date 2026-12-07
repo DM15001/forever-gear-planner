@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T10:10:58.907Z",
-	"inputs": "667a46006faa0a91",
+	"generatedAt": "2026-12-07T18:16:56.381Z",
+	"inputs": "83a913767dfb085d",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -36,8 +36,8 @@
 			"mainHand": -41.03,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -36.59,
-					"offHand": -6.27
+					"offHand": -6.27,
+					"mainHand": -36.59
 				}
 			}
 		},
@@ -71,8 +71,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -36.63,
-			"offHand": -10.18
+			"offHand": -10.18,
+			"mainHand": -36.63
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -26.91,
-			"offHand": -4
+			"offHand": -4,
+			"mainHand": -26.91
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -323,8 +323,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -14.36,
 			"mainHand": -44.17,
+			"offHand": -14.36,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -37.92,
