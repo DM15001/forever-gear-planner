@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-06T22:19:07.299Z",
-	"inputs": "364e7fafe10e9a2d",
+	"generatedAt": "2026-12-07T01:31:44.437Z",
+	"inputs": "2686ad1ad78c2595",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -119,12 +119,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -8.81,
 			"mainHand": -54.57,
+			"offHand": -8.81,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -3.36,
-					"mainHand": -49.27
+					"mainHand": -49.27,
+					"offHand": -3.36
 				}
 			}
 		},
@@ -148,8 +148,8 @@
 		},
 		"10804": {
 			"name": "Fist of the Damned",
-			"offHand": -14.91,
-			"mainHand": -64.96
+			"mainHand": -64.96,
+			"offHand": -14.91
 		},
 		"10805": {
 			"name": "Eater of the Dead",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -10.37,
-			"mainHand": -54.36
+			"mainHand": -54.36,
+			"offHand": -10.37
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -268,8 +268,8 @@
 			"offHand": -18.62,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -50.55,
-					"offHand": -14.27
+					"offHand": -14.27,
+					"mainHand": -50.55
 				}
 			}
 		},
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -37.69,
-			"offHand": -13.89
+			"offHand": -13.89,
+			"mainHand": -37.69
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": 4.01,
-			"mainHand": 5
+			"mainHand": 5,
+			"offHand": 4.01
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -317,8 +317,8 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"offHand": -18.47,
-			"mainHand": -78.75
+			"mainHand": -78.75,
+			"offHand": -18.47
 		},
 		"12774": {
 			"name": "Dawn's Edge",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"offHand": -17.66,
-			"mainHand": -35.66
+			"mainHand": -35.66,
+			"offHand": -17.66
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -552,8 +552,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"offHand": -25.75,
-			"mainHand": -80.25
+			"mainHand": -80.25,
+			"offHand": -25.75
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"offHand": -7.64,
-			"mainHand": -54.41
+			"mainHand": -54.41,
+			"offHand": -7.64
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -713,8 +713,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -41.98,
 			"offHand": -12.49,
+			"mainHand": -41.98,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -35.54,
@@ -852,8 +852,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -5.69,
-			"mainHand": -30.65
+			"mainHand": -30.65,
+			"offHand": -5.69
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -872,8 +872,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -20.26,
-			"mainHand": -26.88
+			"mainHand": -26.88,
+			"offHand": -20.26
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -956,8 +956,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -49.25,
-			"offHand": -11.48
+			"offHand": -11.48,
+			"mainHand": -49.25
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1220,8 +1220,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -33.95,
-			"offHand": -15.97
+			"offHand": -15.97,
+			"mainHand": -33.95
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
