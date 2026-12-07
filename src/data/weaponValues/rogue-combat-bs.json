@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T18:36:16.745Z",
-	"inputs": "8d25d977c39cb92d",
+	"generatedAt": "2026-12-07T21:01:28.225Z",
+	"inputs": "ca50edc02eeab46d",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -10.18,
-			"mainHand": -26.57
+			"mainHand": -26.57,
+			"offHand": -10.18
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -17.26,
 			"mainHand": -40.41,
+			"offHand": -17.26,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -35.74,
-					"offHand": -12.55
+					"offHand": -12.55,
+					"mainHand": -35.74
 				}
 			}
 		},
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -14.85,
 			"mainHand": -20.61,
+			"offHand": -14.85,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -14.03,
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -11.01,
-			"mainHand": -14.51
+			"mainHand": -14.51,
+			"offHand": -11.01
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -16.63,
-			"offHand": -13.99
+			"offHand": -13.99,
+			"mainHand": -16.63
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -836,8 +836,8 @@
 			"offHand": -6.94,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -18.24,
-					"offHand": -2.22
+					"offHand": -2.22,
+					"mainHand": -18.24
 				}
 			}
 		},
