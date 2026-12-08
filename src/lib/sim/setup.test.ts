@@ -46,7 +46,7 @@ describe('rotation in words', () => {
 	it('describes the enhancement rotation', () => {
 		const text = describeRotation(player('enhancement-shaman').rotation, setup);
 		expect(text.prepull[0]).toMatchObject({ text: 'Cast Water Shield', when: 'the pull timer is at -5.5s' });
-		expect(text.priority[0]).toMatchObject({ text: 'Cast resource potion', when: 'current mana percent < 60%' });
+		expect(text.priority[0]).toMatchObject({ text: 'Cast resource potion', when: 'current mana percent < 75%' });
 		// Its place moves when WoWSims adds a consumable before it (Dark Rune, 2026-12).
 		expect(text.priority.slice(1, 5).find(step => step.text === 'Cast Water Shield')).toMatchObject({ text: 'Cast Water Shield', when: 'not aura is active: Water Shield' });
 	});
@@ -109,7 +109,7 @@ describe('consumables in the request', () => {
 		const consumables = (buildSimRequest(changed, changed.gear, index, 10).request as any).raid.parties[0].players[0].consumables;
 		expect(consumables.flaskId).toBe(0);
 		expect(consumables.elixirIds).toEqual([13452]);
-		expect(consumables.foodId).toBe(20452);
+		expect(consumables.foodId).toBe(250067);
 		expect(simKey(changed, changed.gear, 10)).not.toBe(simKey(character, character.gear, 10));
 	});
 });

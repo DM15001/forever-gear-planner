@@ -50,9 +50,9 @@ describe('guidePlan', () => {
 
 	it('takes the sim set slot by slot', () => {
 		const { plan, skipped } = guidePlan(guide('wowsims'), dwarf, data, spec);
-		expect(data.itemById.get(plan[0])?.name).toBe('Face of The Five Thunders');
-		expect(data.itemById.get(plan[9])?.name).toBe("Premier Centurion's Mail Boots");
-		expect(data.itemById.get(plan[14])?.name).toBe('The Blackrock Slicer');
+		expect(data.itemById.get(plan[0])?.name).toBe('Black Dragonscale Helm');
+		expect(data.itemById.get(plan[9])?.name).toBe('Treads of The Five Thunders');
+		expect(data.itemById.get(plan[14])?.name).toBe('Manual Crowd Pummeler');
 		expect(skipped).toEqual([]);
 	});
 
