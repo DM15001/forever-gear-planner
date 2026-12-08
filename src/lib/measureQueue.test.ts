@@ -19,6 +19,11 @@ describe('which builds a WoWSims update touches', () => {
 		for (const path of ['workers/armory/src/index.ts', 'workers/armory/package.json', 'workers/armory/wrangler.jsonc', 'workers/armory/src/test-fixtures/equipment.json']) expect(touches(path)).toBe('none');
 		expect(affected(['workers/armory/src/character.ts'])).toEqual([]);
 	});
+	it('ignores the Storybook setup, the showcase of interface components', () => {
+		for (const path of ['.storybook/main.ts', '.storybook/preview.tsx', '.storybook/vite.config.ts', '.storybook/storybook.css', '.storybook/preview-head.html']) expect(touches(path)).toBe('none');
+		expect(affected(['.storybook/main.ts', '.storybook/preview.tsx'])).toEqual([]);
+		expect(affected(['.storybook/main.ts', 'sim/mage/fire.go'])).toEqual(affected(['sim/mage/fire.go']));
+	});
 	it('gives a class proto file to its class alone, and keeps the shared proto files as everybody', () => {
 		expect(touches('proto/priest.proto')).toBe('priest');
 		expect(touches('proto/warrior.proto')).toBe('warrior');

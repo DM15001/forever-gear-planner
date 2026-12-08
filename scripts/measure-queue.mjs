@@ -79,7 +79,8 @@ export function touches(path) {
 	if (classProto && third === undefined && CLASSES.includes(classProto[1])) return classProto[1];
 	if (top === 'proto' || path === 'go.mod' || path === 'go.sum') return 'all';
 	// workers/: the Cloudflare Worker behind the site's Armory import, deployed on its own and not part of lib.wasm.
-	const harmless = ['docs', '.github', 'cmd', 'tools', 'schemas', '.vscode', '.devcontainer', 'workers'];
+	// .storybook/: the setup of Storybook, the showcase of interface components (TypeScript, CSS, HTML; no Go).
+	const harmless = ['docs', '.github', 'cmd', 'tools', 'schemas', '.vscode', '.devcontainer', 'workers', '.storybook'];
 	const harmlessFiles = /^(skills-lock\.json|package(-lock)?\.json|makefile|Dockerfile|docker-compose\.yml|tsconfig\.json|buf\.yaml|LICENSE|gitconfig|pre-commit|upgrade\.sh|\.gitignore|\.gitattributes|\.editorconfig|\.prettierrc.*|[\w.-]+\.config\.m?[jt]s|vitest\.[\w.]+|test-locales\.mjs)$/;
 	if (harmless.includes(top) || (second === undefined && harmlessFiles.test(top))) return 'none';
 	// The API version number, copied by WoWSims' deploy workflow from sim/core/TestProtoVersioning.results for the
