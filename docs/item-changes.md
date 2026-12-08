@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-08: WoWSims 26e8999fda
+
+1 other changes
+
+**Other changes (1)**
+- The Needler (13060, rare 60, weapon): effects
+
 ## 2026-12-06: WoWSims 22ba5eca06
 
 1 other changes
