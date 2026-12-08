@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-08T07:51:15.274Z",
-	"inputs": "39f005df71eeddfb",
+	"generatedAt": "2026-12-08T18:41:51.846Z",
+	"inputs": "3b0c397456d36943",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -117.43,
-			"offHand": -30.19
+			"offHand": -30.19,
+			"mainHand": -117.43
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -120.19,
-			"offHand": -22.79
+			"offHand": -22.79,
+			"mainHand": -120.19
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -2.74,
-			"mainHand": -59.05
+			"mainHand": -59.05,
+			"offHand": -2.74
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -17.73,
-			"mainHand": -72.75
+			"mainHand": -72.75,
+			"offHand": -17.73
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -617,8 +617,8 @@
 			"mainHand": -110.29,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -106.07,
-					"offHand": -21.79
+					"offHand": -21.79,
+					"mainHand": -106.07
 				}
 			}
 		},
@@ -779,8 +779,8 @@
 			"offHand": -15.84,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -63.98,
-					"offHand": -12.46
+					"offHand": -12.46,
+					"mainHand": -63.98
 				}
 			}
 		},
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -83.88,
-			"offHand": -15.94
+			"offHand": -15.94,
+			"mainHand": -83.88
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -867,8 +867,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -48.33,
-			"offHand": -21.43
+			"offHand": -21.43,
+			"mainHand": -48.33
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1058,8 +1058,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 10.42,
-			"offHand": 2.84
+			"offHand": 2.84,
+			"mainHand": 10.42
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1081,8 +1081,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1103,8 +1103,8 @@
 			"mainHand": -49.75,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -36.82,
-					"offHand": -21.65
+					"offHand": -21.65,
+					"mainHand": -36.82
 				}
 			}
 		},
@@ -1173,8 +1173,8 @@
 			"offHand": -17.95,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -52.54,
-					"offHand": -13.38
+					"offHand": -13.38,
+					"mainHand": -52.54
 				}
 			}
 		},
@@ -1220,8 +1220,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"mainHand": -37.98,
-			"offHand": -14.07
+			"offHand": -14.07,
+			"mainHand": -37.98
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1235,8 +1235,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -54.04,
-			"offHand": -15.84
+			"offHand": -15.84,
+			"mainHand": -54.04
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1297,12 +1297,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -14.07,
 			"mainHand": -97.59,
+			"offHand": -14.07,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -93.36,
-					"offHand": -9.52
+					"offHand": -9.52,
+					"mainHand": -93.36
 				}
 			}
 		},

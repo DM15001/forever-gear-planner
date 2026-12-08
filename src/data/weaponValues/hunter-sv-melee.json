@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-08T07:10:14.236Z",
-	"inputs": "828fb0151ea95bab",
+	"generatedAt": "2026-12-08T17:40:54.636Z",
+	"inputs": "388062364b67eef7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -55.23,
-			"offHand": -18.28
+			"offHand": -18.28,
+			"mainHand": -55.23
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -20.25,
-			"mainHand": -57.5
+			"mainHand": -57.5,
+			"offHand": -20.25
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -269,8 +269,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -30.98,
-			"mainHand": -36.95
+			"mainHand": -36.95,
+			"offHand": -30.98
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"mainHand": -41.53,
 			"offHand": -28.39,
+			"mainHand": -41.53,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.38,
@@ -750,8 +750,8 @@
 			"mainHand": -40.54,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -38.53,
-					"offHand": -14.59
+					"offHand": -14.59,
+					"mainHand": -38.53
 				}
 			}
 		},
@@ -769,8 +769,8 @@
 			"mainHand": -56.85,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -17,
-					"mainHand": -52.39
+					"mainHand": -52.39,
+					"offHand": -17
 				}
 			}
 		},
@@ -809,8 +809,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -70.13,
-			"offHand": -20.89
+			"offHand": -20.89,
+			"mainHand": -70.13
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -884,8 +884,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"mainHand": -46.22,
-			"offHand": -8.93
+			"offHand": -8.93,
+			"mainHand": -46.22
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -915,8 +915,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -24.53,
-			"mainHand": -69.47
+			"mainHand": -69.47,
+			"offHand": -24.53
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1113,8 +1113,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.35,
 			"offHand": -47.67,
+			"mainHand": -40.35,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.84,
@@ -1143,13 +1143,13 @@
 		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"offHand": -33.01,
-			"mainHand": -9.42
+			"mainHand": -9.42,
+			"offHand": -33.01
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -70.11,
-			"offHand": -22.98
+			"offHand": -22.98,
+			"mainHand": -70.11
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1187,8 +1187,8 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -63.61,
-			"offHand": -44.44
+			"offHand": -44.44,
+			"mainHand": -63.61
 		},
 		"280083": {
 			"name": "Truesight Rifle",
