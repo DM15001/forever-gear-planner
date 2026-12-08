@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-07T21:05:30.612Z",
-	"inputs": "a675785dd2d9322d",
+	"generatedAt": "2026-12-08T07:10:14.236Z",
+	"inputs": "828fb0151ea95bab",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -18.28,
-			"mainHand": -55.23
+			"mainHand": -55.23,
+			"offHand": -18.28
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -39.81,
-			"offHand": -40.23
+			"offHand": -40.23,
+			"mainHand": -39.81
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -42.19,
-			"offHand": -28.48
+			"offHand": -28.48,
+			"mainHand": -42.19
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -13.22,
-			"offHand": -41.3
+			"offHand": -41.3,
+			"mainHand": -13.22
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -698,8 +698,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"mainHand": -53.85,
-			"offHand": -29.36
+			"offHand": -29.36,
+			"mainHand": -53.85
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -28.39,
 			"mainHand": -41.53,
+			"offHand": -28.39,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.38,
@@ -769,8 +769,8 @@
 			"mainHand": -56.85,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -52.39,
-					"offHand": -17
+					"offHand": -17,
+					"mainHand": -52.39
 				}
 			}
 		},
@@ -804,13 +804,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -16.13,
-			"mainHand": -56.86
+			"mainHand": -56.86,
+			"offHand": -16.13
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -20.89,
-			"mainHand": -70.13
+			"mainHand": -70.13,
+			"offHand": -20.89
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -884,8 +884,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.93,
-			"mainHand": -46.22
+			"mainHand": -46.22,
+			"offHand": -8.93
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -915,8 +915,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -69.47,
-			"offHand": -24.53
+			"offHand": -24.53,
+			"mainHand": -69.47
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -1067,8 +1067,8 @@
 			"mainHand": -69.31,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -60.41,
-					"offHand": -21.23
+					"offHand": -21.23,
+					"mainHand": -60.41
 				}
 			}
 		},
@@ -1113,8 +1113,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -47.67,
 			"mainHand": -40.35,
+			"offHand": -47.67,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.84,
@@ -1148,8 +1148,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -22.98,
-			"mainHand": -70.11
+			"mainHand": -70.11,
+			"offHand": -22.98
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1237,8 +1237,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -55.3,
-			"mainHand": -85.4
+			"mainHand": -85.4,
+			"offHand": -55.3
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
