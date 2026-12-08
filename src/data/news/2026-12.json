@@ -2,6 +2,157 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-08",
+			"summary": "Blizzard's hotfix notes for 7 December confirm that the second batch of pre-raid class tuning is live, together with a loot rule for dungeon bosses and several item, quest and profession fixes. WoWSims rebuilt its Enhancement Shaman preset and reworked the Rogue rotations.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Class tuning is live: Rogue, Shaman, Shadow Priest",
+							"text": "The hotfix notes dated 7 December confirm the damage buffs reported here yesterday as announced: all three Rogue specs, Elemental and Enhancement Shaman and Shadow Priest. One addition to yesterday's list: Garrote also deals 18% more damage. Blizzard expects further tuning once more players are level 60 and better geared.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Rogue",
+								"Shaman",
+								"Priest"
+							]
+						},
+						{
+							"title": "Class tuning is live: Bear Druid and Paladin",
+							"text": "Also confirmed as live: bears get twice the dodge from Natural Reaction, more armor from Thick Hide and a stronger Lacerate, but clearly less threat per hit from Maul, Lacerate and Primal Bite. Protection Paladins get 80% bonus threat from Righteous Fury with about 18% less damage on their Fury abilities and Holy Shield, and Holy Paladins heal more with Holy Shock and Oath of Light.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Druid",
+								"Paladin"
+							]
+						},
+						{
+							"title": "Hunter and Priest: leftover talents removed, points refunded",
+							"text": "Some Hunter and Priest talents from early development could still be picked by mistake. They are no longer reachable and the points spent on them were given back, so check your talents if you had any of them.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Hunter",
+								"Priest"
+							]
+						},
+						{
+							"title": "Boss loot only for players who were at the kill",
+							"text": "Bind-on-pickup rewards from dungeon encounters now go only to players who were present when the boss died. This also applies to the Dire Maul Tribute chest, so joining a group just for the chest no longer works.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons",
+								"Items"
+							]
+						},
+						{
+							"title": "Slaying potions now work for ranged attacks",
+							"text": "Potion of Demon Slaying and Potion of Beast Slaying now also raise ranged attack power against demons and beasts, as intended. That makes them useful for Hunters against those enemy types.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Hunter",
+								"Items"
+							]
+						},
+						{
+							"title": "Item fixes: Draconic Infused Emblem, Whitemane's Chapeau, expertise display",
+							"text": "Draconic Infused Emblem no longer triggers when Soul Link passes on zero damage. Whitemane's Chapeau now shortens the Druid's Revive as it should. Some items, such as the five-piece bonus of the Deathbone set, now show the expertise they give; this was only a display error.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Warlock",
+								"Druid"
+							]
+						},
+						{
+							"title": "Tailoring: Cenarion Herb Bag pattern on sale",
+							"text": "The pattern for the Cenarion Herb Bag now shows up in the vendor Mishta's list; before, it was missing there.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions"
+							]
+						},
+						{
+							"title": "Quest fixes",
+							"text": "In the Burning Steppes, the Black Dragonflight Molt from the Frenzied Black Drake now drops for everyone in the party for \"A Taste of Flame\". In the Badlands there are more buzzards, and \"Badlands Reagent Run\" shows more places to find them.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests"
+							]
+						},
+						{
+							"title": "North American maintenance ran an hour longer",
+							"text": "The maintenance of the North American realms on 8 December was extended by one hour, to 9:00 AM PST. No reason and no patch notes were given.",
+							"url": "https://www.wowhead.com/forever/news/wow-forever-maintenance-extended-december-8th-384139",
+							"source": "Wowhead",
+							"tags": [
+								"World"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Enhancement Shaman preset rebuilt",
+							"text": "The Enhancement preset was replaced almost completely: new gear in eleven slots, changed talents and consumables, a new rotation and a second weapon imbue (Windfury) to swap in. Rankings for Enhancement can shift noticeably with it.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman"
+							]
+						},
+						{
+							"title": "Rogue rotations reworked",
+							"text": "The rotations of five Rogue presets (Mutilate, the three Combat builds and Hemorrhage) were rewritten, among other things with new rules for keeping Rupture up.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Rogue"
+							]
+						},
+						{
+							"title": "Small preset changes for Warlock and Mage",
+							"text": "The Warlock presets now take their damage potion from the regular potion slot, and the two Arcane Mage presets add the Superior Intellect enchant to their off-hand.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Warlock",
+								"Mage"
+							]
+						},
+						{
+							"title": "Proc rates: The Needler and Demonslaying",
+							"text": "The Needler's Wound effect is now modelled at 2.6 procs per minute instead of 3, and the weapon enchant Demonslaying got a proc rate of 1.2 per minute.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items"
+							]
+						},
+						{
+							"title": "Eight engine updates",
+							"text": "The simulator's engine was updated eight times since yesterday's news. One of them changed the target settings used by the Druid cat, Mage, Rogue, Warlock and Warrior presets.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-07",
 			"summary": "Blizzard has posted no new hotfix notes since 4 December, but the second half of its pre-raid class tuning is due today: buffs for Rogues, Shadow Priests, Shamans and Holy Paladins and a rework of Bear Druid and Protection Paladin threat. WoWSims adjusted its ranged Hunter rotations.",
 			"sections": [
