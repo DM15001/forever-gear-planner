@@ -44,7 +44,7 @@
         {"id":19325},
         {"id":22321},
         {"id":13965},
-        {"id":9449,"enchant":1900},
+        {"id":19323,"enchant":7662},
         {},
         {"id":272432}
       ]
@@ -54,7 +54,7 @@
       "foodId": 250067,
       "conjuredId": 12662,
       "explosiveId": 260814,
-      "mhImbueId": 3829,
+      "mhImbueId": 3824,
       "potions": [
         1072,
         2455,
@@ -127,7 +127,7 @@
         250329,
         6373
       ],
-      "swapMhImbueId": 3824,
+      "swapMhImbueId": 3829,
       "resourcePotId": 13444
     },
     "bonusStats": {
@@ -135,7 +135,8 @@
       "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
       "pseudoStats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
     },
-    "itemSwap": {"items":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"id":19323,"enchant":7662},{},{}],"prepullBonusStats":{"apiVersion":4,"stats":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"pseudoStats":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}},
+    "enableItemSwap": true,
+    "itemSwap": {"items":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{"id":9449,"enchant":1900},{},{}],"prepullBonusStats":{"apiVersion":4,"stats":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"pseudoStats":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}},
     "buffs": {
       "greaterBlessingOfKings": true,
       "greaterBlessingOfMight": 1,
@@ -157,6 +158,7 @@
     "rotation": {
       "type": "TypeAPL",
       "prepullActions": [
+        {"action":{"condition":{"variableRef":{"name":"Using MCP"}},"itemSwap":{"swapSet":"Swap1"}},"doAtValue":{"const":{"val":"-30s"}}},
         {"action":{"castSpell":{"spellId":{"spellId":408510}}},"doAtValue":{"const":{"val":"-5.5s"}}},
         {"action":{"castSpell":{"spellId":{"spellId":10614,"rank":3}}},"doAtValue":{"const":{"val":"-4s"}}},
         {"action":{"castSpell":{"spellId":{"spellId":10497,"rank":4}}},"doAtValue":{"const":{"val":"-3s"}}},
@@ -173,7 +175,7 @@
         {"action":{"condition":{"cmp":{"op":"OpLe","lhs":{"totemRemainingTime":{"totemType":"Water"}},"rhs":{"const":{"val":"2s"}}}},"castSpell":{"spellId":{"spellId":10497,"rank":4}}}},
         {"action":{"condition":{"cmp":{"op":"OpLe","lhs":{"totemRemainingTime":{"totemType":"Fire"}},"rhs":{"const":{"val":"2s"}}}},"castSpell":{"spellId":{"spellId":10587,"rank":4}}}},
         {"action":{"autocastOtherCooldowns":{}}},
-        {"action":{"condition":{"and":{"vals":[{"spellIsKnown":{"spellId":{"itemId":9449}}},{"not":{"val":{"spellIsReady":{"spellId":{"itemId":9449}}}}},{"not":{"val":{"auraIsActive":{"auraId":{"spellId":13494}}}}}]}},"itemSwap":{"swapSet":"Swap1"}}},
+        {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Using MCP"}},{"not":{"val":{"spellIsReady":{"spellId":{"itemId":9449}}}}},{"not":{"val":{"auraIsActive":{"auraId":{"spellId":13494}}}}}]}},"itemSwap":{"swapSet":"Main"}}},
         {"action":{"condition":{"cmp":{"op":"OpEq","lhs":{"numberTargets":{}},"rhs":{"const":{"val":"1"}}}},"groupReference":{"groupName":"Single Target Rotation"}}},
         {"action":{"condition":{"cmp":{"op":"OpGt","lhs":{"numberTargets":{}},"rhs":{"const":{"val":"1"}}}},"groupReference":{"groupName":"AOE Rotation"}}}
       ],
