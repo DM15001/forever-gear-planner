@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T13:59:28.199Z",
-	"inputs": "34f24ca49ff8128e",
+	"generatedAt": "2026-12-09T20:10:39.169Z",
+	"inputs": "1c55e63f22de115d",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -15.61,
-			"mainHand": -66.78
+			"mainHand": -66.78,
+			"offHand": -15.61
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -17.03,
-			"mainHand": -57.14
+			"mainHand": -57.14,
+			"offHand": -17.03
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -268,8 +268,8 @@
 			"mainHand": -55.22,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -13.92,
-					"mainHand": -50.89
+					"mainHand": -50.89,
+					"offHand": -13.92
 				}
 			}
 		},
@@ -322,13 +322,13 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -59.63,
-			"offHand": -13.29
+			"offHand": -13.29,
+			"mainHand": -59.63
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"offHand": -20.84,
-			"mainHand": -51.05
+			"mainHand": -51.05,
+			"offHand": -20.84
 		},
 		"12781": {
 			"name": "Serenity",
@@ -420,8 +420,8 @@
 		},
 		"13204": {
 			"name": "Bashguuder",
-			"offHand": -13.51,
-			"mainHand": -60.45
+			"mainHand": -60.45,
+			"offHand": -13.51
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -1.7,
-			"mainHand": -38.13
+			"mainHand": -38.13,
+			"offHand": -1.7
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"offHand": -17.68,
-			"mainHand": -37.5
+			"mainHand": -37.5,
+			"offHand": -17.68
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -552,8 +552,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"mainHand": -80.93,
-			"offHand": -26.02
+			"offHand": -26.02,
+			"mainHand": -80.93
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -779,8 +779,8 @@
 			"offHand": -13.15,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -9.5,
-					"mainHand": -50.83
+					"mainHand": -50.83,
+					"offHand": -9.5
 				}
 			}
 		},
@@ -810,8 +810,8 @@
 			"mainHand": -29.55,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": 0.04,
-					"mainHand": -22.04
+					"mainHand": -22.04,
+					"offHand": 0.04
 				}
 			}
 		},
@@ -832,8 +832,8 @@
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"offHand": -18.53,
-			"mainHand": -23.05
+			"mainHand": -23.05,
+			"offHand": -18.53
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -847,8 +847,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -51.42,
-			"offHand": -11.49
+			"offHand": -11.49,
+			"mainHand": -51.42
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -872,8 +872,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -19.91,
-			"mainHand": -27.41
+			"mainHand": -27.41,
+			"offHand": -19.91
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -919,8 +919,8 @@
 			"offHand": -3.88,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -1.67,
-					"mainHand": -56.88
+					"mainHand": -56.88,
+					"offHand": -1.67
 				}
 			}
 		},
@@ -971,8 +971,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -61.95,
-			"offHand": -15.89
+			"offHand": -15.89,
+			"mainHand": -61.95
 		},
 		"260209": {
 			"name": "Truesong's Hammer",
@@ -1022,8 +1022,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"offHand": -5.89,
-			"mainHand": 10.47
+			"mainHand": 10.47,
+			"offHand": -5.89
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1040,8 +1040,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 10.47,
-			"offHand": -5.89
+			"offHand": -5.89,
+			"mainHand": 10.47
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1058,8 +1058,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 10.47,
-			"offHand": -5.89
+			"offHand": -5.89,
+			"mainHand": 10.47
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1114,8 +1114,8 @@
 			"mainHand": -51.53,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -41.27,
-					"offHand": -9.17
+					"offHand": -9.17,
+					"mainHand": -41.27
 				}
 			}
 		},
@@ -1188,8 +1188,8 @@
 			"offHand": -14.36,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -11.84,
-					"offHand": -5.49
+					"offHand": -5.49,
+					"mainHand": -11.84
 				}
 			}
 		},
@@ -1215,8 +1215,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -51.18,
-			"offHand": -14.45
+			"offHand": -14.45,
+			"mainHand": -51.18
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",

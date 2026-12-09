@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T14:24:09.906Z",
-	"inputs": "c2ec565b918d9651",
+	"generatedAt": "2026-12-09T20:36:58.805Z",
+	"inputs": "5bc5c718d51976de",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -120.19,
-			"offHand": -22.79
+			"offHand": -22.79,
+			"mainHand": -120.19
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -63.31,
 			"offHand": -25.43,
+			"mainHand": -63.31,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -21.78,
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"mainHand": -48.78,
 			"offHand": -11.25,
+			"mainHand": -48.78,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -34.54,
@@ -528,8 +528,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -101.99,
-			"offHand": -24.99
+			"offHand": -24.99,
+			"mainHand": -101.99
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -617,8 +617,8 @@
 			"mainHand": -110.29,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -106.07,
-					"offHand": -21.79
+					"offHand": -21.79,
+					"mainHand": -106.07
 				}
 			}
 		},
@@ -670,8 +670,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -15.42,
-			"mainHand": -27.01
+			"mainHand": -27.01,
+			"offHand": -15.42
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -790,8 +790,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"mainHand": -43.98,
-			"offHand": -18.56
+			"offHand": -18.56,
+			"mainHand": -43.98
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"offHand": -15.94,
-			"mainHand": -83.88
+			"mainHand": -83.88,
+			"offHand": -15.94
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -1081,8 +1081,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1103,15 +1103,15 @@
 			"mainHand": -49.75,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -36.82,
-					"offHand": -21.65
+					"offHand": -21.65,
+					"mainHand": -36.82
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -108.34,
 			"offHand": -27.56,
+			"mainHand": -108.34,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -22.66,
@@ -1240,8 +1240,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -14.51,
-			"mainHand": -42.5
+			"mainHand": -42.5,
+			"offHand": -14.51
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1301,15 +1301,15 @@
 			"offHand": -14.07,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -93.36,
-					"offHand": -9.52
+					"offHand": -9.52,
+					"mainHand": -93.36
 				}
 			}
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -27.54,
-			"mainHand": -122.9
+			"mainHand": -122.9,
+			"offHand": -27.54
 		}
 	},
 	"failed": [],

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T12:59:02.377Z",
-	"inputs": "a1ac5e05c0428d12",
+	"generatedAt": "2026-12-09T18:50:35.539Z",
+	"inputs": "941a8e7399bcb482",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -35.7,
-			"offHand": -14.08
+			"offHand": -14.08,
+			"mainHand": -35.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -38.99,
 			"offHand": -11.9,
+			"mainHand": -38.99,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.55,
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -16.66,
-			"mainHand": -46.99
+			"mainHand": -46.99,
+			"offHand": -16.66
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -27.99,
-			"offHand": -5.58
+			"offHand": -5.58,
+			"mainHand": -27.99
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -27.99,
-			"offHand": -5.58
+			"offHand": -5.58,
+			"mainHand": -27.99
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -255,8 +255,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -53.94,
-			"offHand": -17.79
+			"offHand": -17.79,
+			"mainHand": -53.94
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -281,8 +281,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -7.17,
-			"offHand": 8.81
+			"offHand": 8.81,
+			"mainHand": -7.17
 		},
 		"272683": {
 			"name": "Premier High Warlord's Spellblade",
@@ -327,8 +327,8 @@
 			"offHand": -14.47,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -8.18,
-					"mainHand": -38.56
+					"mainHand": -38.56,
+					"offHand": -8.18
 				}
 			}
 		},
@@ -338,8 +338,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -14.24,
-			"mainHand": -43.2
+			"mainHand": -43.2,
+			"offHand": -14.24
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
@@ -348,8 +348,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -8.57,
-			"mainHand": -35.33
+			"mainHand": -35.33,
+			"offHand": -8.57
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
@@ -374,8 +374,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -15.68,
-			"mainHand": -56.82
+			"mainHand": -56.82,
+			"offHand": -15.68
 		}
 	},
 	"failed": [],
