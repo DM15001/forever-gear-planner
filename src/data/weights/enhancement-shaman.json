@@ -1,31 +1,32 @@
 {
 	"note": "Stat weights of this build, measured with the WoWSims simulator on its preset by scripts/build-weights.mjs. The planner uses them instead of the weights in src/specs, unless \"held\" is true: then a weight moved so far that a person should look first.",
-	"inputs": "c51679ea684aaa37",
-	"measuredOn": "2026-12-08",
+	"inputs": "36e071fc552d3f6a",
+	"measuredOn": "2026-12-09",
 	"iterations": 8000,
 	"unit": "attackPower",
-	"referenceDps": 953.1,
-	"dpsPerPoint": 0.1949,
+	"referenceDps": 1054.6,
+	"dpsPerPoint": 0.2051,
 	"stats": {
 		"strength": 2.2,
-		"agility": 1.48,
-		"intellect": 2.29,
+		"agility": 1.5,
+		"intellect": 2.27,
 		"attackPower": 1,
-		"critRating": 3.11,
-		"hasteRating": 1.62,
-		"expertiseRating": 4.65,
-		"armorPenetration": 0.33,
-		"spellDamage": 2.02,
-		"natureDamage": 0.98,
-		"spellPiercing": 4.08,
-		"hitRating": 7.09
+		"critRating": 3.1,
+		"hasteRating": 2.83,
+		"expertiseRating": 5.02,
+		"armorPenetration": 0.36,
+		"spellDamage": 1.94,
+		"natureDamage": 1,
+		"spellPiercing": 4.22,
+		"hitRating": 7.62
 	},
-	"hitCapPercent": 7.1,
+	"hitCapPercent": 7,
 	"hitRatingOverCap": 0,
 	"held": true,
 	"reasons": [
-		"hasteRating: 2.81 in use, 1.62 measured",
-		"spellDamage: 1.27 in use, 2.02 measured",
-		"spellPiercing: 2.52 in use, 4.08 measured"
+		"expertiseRating: 3.5 in use, 5.02 measured",
+		"spellDamage: 1.27 in use, 1.94 measured",
+		"spellPiercing: 2.52 in use, 4.22 measured",
+		"hitRating: 5.2 in use, 7.62 measured"
 	]
 }
