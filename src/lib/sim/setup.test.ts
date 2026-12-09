@@ -45,7 +45,9 @@ describe('rotation in words', () => {
 
 	it('describes the enhancement rotation', () => {
 		const text = describeRotation(player('enhancement-shaman').rotation, setup);
-		expect(text.prepull[0]).toMatchObject({ text: 'Cast Water Shield', when: 'the pull timer is at -5.5s' });
+		// The preset swaps to its second weapon before the pull since 2026-12-08 (The Unstoppable Force, MCP as the swap).
+		expect(text.prepull[0]).toMatchObject({ text: 'Swap to the swap1 weapon set', when: 'the pull timer is at -30s' });
+		expect(text.prepull[1]).toMatchObject({ text: 'Cast Water Shield', when: 'the pull timer is at -5.5s' });
 		expect(text.priority[0]).toMatchObject({ text: 'Cast resource potion', when: 'current mana percent < 75%' });
 		// Its place moves when WoWSims adds a consumable before it (Dark Rune, 2026-12).
 		expect(text.priority.slice(1, 5).find(step => step.text === 'Cast Water Shield')).toMatchObject({ text: 'Cast Water Shield', when: 'not aura is active: Water Shield' });
@@ -150,7 +152,7 @@ describe('rotation checks', () => {
 
 	it('keeps each step position, so remarks land on the right line', () => {
 		const text = describeRotation(player('enhancement-shaman').rotation, setup);
-		expect(text.prepull.map(line => line.index)).toEqual([0, 1, 2, 3, 4]);
+		expect(text.prepull.map(line => line.index)).toEqual([0, 1, 2, 3, 4, 5]);
 		expect(text.priority[2].index).toBe(2);
 	});
 });
