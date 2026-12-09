@@ -35,19 +35,19 @@
     "equipment": {
       "items": [
         {"id":226801,"enchant":1507},
-        {"id":275736,"enchant":856},
+        {"id":275736,"enchant":925},
         {"id":226798,"enchant":2488},
-        {"id":272415,"enchant":1889},
+        {"id":18413,"enchant":1889},
         {"id":226804,"enchant":8490},
-        {"id":226796,"enchant":1886},
-        {"id":13258,"randomSuffix":13015,"enchant":8490},
-        {"id":287040},
+        {"id":226796,"enchant":8214},
+        {"id":226802,"enchant":8490},
+        {"id":226797},
         {"id":226799,"enchant":8490},
         {"id":226803,"enchant":911},
-        {"id":15855},
         {"id":260216},
+        {"id":15855},
         {"id":10418},
-        {"id":14557},
+        {"id":272437},
         {"id":18531,"enchant":8721},
         {},
         {"id":23198}
@@ -57,23 +57,18 @@
       "flaskId": 13510,
       "foodId": 250068,
       "conjuredId": 9421,
-      "explosiveId": 260817,
-      "mhImbueId": 12643,
       "extraIds": [
         10646,
         12460,
         8411,
-        21151,
         12451,
-        12217
+        21151
       ],
       "elixirIds": [
         9088,
-        13452,
         250329,
-        247755,
-        13454,
-        6373
+        13452,
+        3826
       ],
       "defensivePotId": 13455,
       "offensivePotId": 13442
@@ -96,9 +91,9 @@
         "assumeBleedActive": true
       }
     },
-    "talentsString": "050012-50230302123110125011-055",
+    "talentsString": "-50230332123110125511-055",
     "profession1": "Engineering",
-    "profession2": "Enchanting",
+    "profession2": "Blacksmithing",
     "cooldowns": {
       "hpPercentForDefensives": 0.4
     },
@@ -113,6 +108,7 @@
       "prepullActions": [
         {"action":{"castSpell":{"spellId":{"spellId":5229}}},"doAtValue":{"const":{"val":"-10s"}}},
         {"action":{"condition":{"spellIsKnown":{"spellId":{"itemId":9449}}},"itemSwap":{"swapSet":"Swap1"}},"doAtValue":{"const":{"val":"-33s"}}},
+        {"action":{"castSpell":{"spellId":{"spellId":9881}}},"doAtValue":{"const":{"val":"-0.15s"}}},
         {"action":{"condition":{"not":{"val":{"activeItemSwapSet":{"swapSet":"Swap1"}}}},"itemSwap":{"swapSet":"Main"}},"doAtValue":{"const":{"val":"-0.01s"}}}
       ],
       "priorityList": [
@@ -175,7 +171,7 @@
         "name": "Raid Target",
         "level": 63,
         "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,0,0,0,0,0,0,0,0,0,54,0,0,3731,0,1428900,0,0,0,0,0,0,0,0,0,0],
-        "minBaseDamage": 6260,
+        "minBaseDamage": 7640,
         "damageSpread": 0.5,
         "swingSpeed": 2,
         "parryHaste": true,
