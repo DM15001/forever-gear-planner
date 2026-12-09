@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T19:07:48.089Z",
-	"inputs": "5ed583bc7ee07cad",
+	"generatedAt": "2026-12-09T21:43:08.135Z",
+	"inputs": "aa7d926ec2b90d3c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -18.11,
-			"mainHand": -55.41
+			"mainHand": -55.41,
+			"offHand": -18.11
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -39.87,
-			"offHand": -39.92
+			"offHand": -39.92,
+			"mainHand": -39.87
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -269,8 +269,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -30.77,
-			"mainHand": -37.12
+			"mainHand": -37.12,
+			"offHand": -30.77
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -28.23,
-			"mainHand": -42.29
+			"mainHand": -42.29,
+			"offHand": -28.23
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -350,8 +350,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -48.5,
-			"offHand": -28.51
+			"offHand": -28.51,
+			"mainHand": -48.5
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -45.97,
-			"mainHand": -47.44
+			"mainHand": -47.44,
+			"offHand": -45.97
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -52.74,
-			"mainHand": -44.76
+			"mainHand": -44.76,
+			"offHand": -52.74
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -491,8 +491,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -26.93,
-			"mainHand": -88.11
+			"mainHand": -88.11,
+			"offHand": -26.93
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -672,8 +672,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -38.41,
-			"offHand": -24.02
+			"offHand": -24.02,
+			"mainHand": -38.41
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -28.14,
 			"mainHand": -41.65,
+			"offHand": -28.14,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.5,
@@ -750,8 +750,8 @@
 			"mainHand": -40.77,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -14.49,
-					"mainHand": -38.76
+					"mainHand": -38.76,
+					"offHand": -14.49
 				}
 			}
 		},
@@ -765,8 +765,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -57.05,
 			"offHand": -21.58,
+			"mainHand": -57.05,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -52.59,
@@ -839,8 +839,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"mainHand": -28.97,
-			"offHand": -50.43
+			"offHand": -50.43,
+			"mainHand": -28.97
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -884,8 +884,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.88,
-			"mainHand": -46.52
+			"mainHand": -46.52,
+			"offHand": -8.88
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1008,8 +1008,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 15.06,
-			"offHand": -35.14
+			"offHand": -35.14,
+			"mainHand": 15.06
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1067,8 +1067,8 @@
 			"mainHand": -69.49,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -60.59,
-					"offHand": -21.05
+					"offHand": -21.05,
+					"mainHand": -60.59
 				}
 			}
 		},
@@ -1113,8 +1113,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.41,
 			"offHand": -47.32,
+			"mainHand": -40.41,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.9,
@@ -1148,8 +1148,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -70.29,
-			"offHand": -22.82
+			"offHand": -22.82,
+			"mainHand": -70.29
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1237,8 +1237,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -54.94,
-			"mainHand": -85.43
+			"mainHand": -85.43,
+			"offHand": -54.94
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
