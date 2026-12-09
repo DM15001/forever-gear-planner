@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-08T16:49:38.462Z",
-	"inputs": "e2559d31d8d86f92",
+	"generatedAt": "2026-12-09T07:06:34.879Z",
+	"inputs": "7aec1fd06471e540",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -36,8 +36,8 @@
 			"offHand": -11.9,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -7.41,
-					"mainHand": -34.55
+					"mainHand": -34.55,
+					"offHand": -7.41
 				}
 			}
 		},
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -59.34,
-			"offHand": -23.79
+			"offHand": -23.79,
+			"mainHand": -59.34
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -183,8 +183,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -29.8,
 			"offHand": -6.73,
+			"mainHand": -29.8,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -23.57,
@@ -245,8 +245,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -39.01,
-			"offHand": -11.71
+			"offHand": -11.71,
+			"mainHand": -39.01
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -255,8 +255,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -53.94,
-			"offHand": -17.79
+			"offHand": -17.79,
+			"mainHand": -53.94
 		},
 		"260180": {
 			"name": "Scout's Dagger",

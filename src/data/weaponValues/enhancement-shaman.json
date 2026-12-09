@@ -1,598 +1,594 @@
 {
-	"generatedAt": "2026-12-08T20:14:46.057Z",
-	"inputs": "023825df9fe8072b",
+	"generatedAt": "2026-12-09T06:26:23.108Z",
+	"inputs": "b527816942c14b12",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
-		"dps": 904.43,
-		"mainHand": 9449,
+		"dps": 1001.51,
+		"mainHand": 19323,
 		"ranged": 272432
 	},
 	"weapons": {
 		"812": {
 			"name": "Glowing Brightwood Staff",
-			"mainHand": 25.43
+			"mainHand": -40.69
 		},
 		"944": {
 			"name": "Elemental Mage Staff",
-			"mainHand": 43.7
+			"mainHand": -29.15
 		},
 		"1263": {
 			"name": "Brain Hacker",
-			"mainHand": 77.27
+			"mainHand": -2.62
 		},
 		"1607": {
 			"name": "Soulkeeper",
-			"mainHand": 36.63
+			"mainHand": -32.94
 		},
 		"2915": {
 			"name": "Taran Icebreaker",
-			"mainHand": 63.92
+			"mainHand": -10.43
 		},
 		"9477": {
 			"name": "The Chief's Enforcer",
-			"mainHand": 32.62,
+			"mainHand": -33.58,
 			"inFight": {
 				"family:Troll": {
-					"mainHand": 45.79
+					"mainHand": -23.36
 				}
 			}
 		},
 		"9683": {
 			"name": "Strength of the Treant",
-			"mainHand": 5.2
+			"mainHand": -55.96
 		},
 		"10626": {
 			"name": "Ragehammer",
-			"mainHand": 52.87
+			"mainHand": -21.5
 		},
 		"10652": {
 			"name": "Will of the Mountain Giant",
-			"mainHand": -1.99
+			"mainHand": -62.54
 		},
 		"10698": {
 			"name": "Enchanted Azsharite Felbane Staff",
-			"mainHand": 17.3,
+			"mainHand": -47.34,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": 24.42
+					"mainHand": -41.73
 				}
 			}
 		},
 		"10844": {
 			"name": "Spire of Hakkar",
-			"mainHand": 15.14
+			"mainHand": -48.69
 		},
 		"11608": {
 			"name": "Dark Iron Pulverizer",
-			"mainHand": 30.48
+			"mainHand": -35.36
 		},
 		"11750": {
 			"name": "Kindling Stave",
-			"mainHand": 18.71,
+			"mainHand": -45.87,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": 20.61
+					"mainHand": -44.28
 				}
 			}
 		},
 		"11803": {
 			"name": "Force of Magma",
-			"mainHand": 47.91
+			"mainHand": -23.64
 		},
 		"11816": {
 			"name": "Angerforge's Battle Axe",
-			"mainHand": 40.16,
+			"mainHand": -31.03,
 			"inFight": {
 				"family:Troll": {
-					"mainHand": 49.45
+					"mainHand": -23.71
 				},
 				"family:Orc": {
-					"mainHand": 47.84
+					"mainHand": -25.42
 				}
 			}
 		},
 		"11907": {
 			"name": "Beastslayer",
-			"mainHand": 16.31,
+			"mainHand": -46.13,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": 24.34
+					"mainHand": -42.87
 				}
 			}
 		},
 		"11921": {
 			"name": "Impervious Giant",
-			"mainHand": 28.1
+			"mainHand": -40.69
 		},
 		"11931": {
 			"name": "Dreadforge Retaliator",
-			"mainHand": 54.49
+			"mainHand": -16.05
 		},
 		"11932": {
 			"name": "Guiding Stave of Wisdom",
-			"mainHand": 12.29
+			"mainHand": -49.09
 		},
 		"12000": {
 			"name": "Limb Cleaver",
-			"mainHand": -1.23,
+			"mainHand": -59.62,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": 0.38
+					"mainHand": -58.34
 				}
 			}
 		},
 		"12528": {
 			"name": "The Judge's Gavel",
-			"mainHand": 18.74
+			"mainHand": -46.35
 		},
 		"12532": {
 			"name": "Spire of the Stoneshaper",
-			"mainHand": 25.93
+			"mainHand": -40.1
 		},
 		"12772": {
 			"name": "Inlaid Thorium Hammer",
-			"mainHand": 11.4
+			"mainHand": -52.99
 		},
 		"12775": {
 			"name": "Huge Thorium Battleaxe",
-			"mainHand": 24.04
+			"mainHand": -44.4
 		},
 		"12776": {
 			"name": "Enchanted Battlehammer",
-			"mainHand": 30
+			"mainHand": -39.38
 		},
 		"12784": {
 			"name": "Arcanite Reaper",
-			"mainHand": 63.36
+			"mainHand": -12.83
 		},
 		"12796": {
 			"name": "Hammer of the Titans",
-			"mainHand": 57.68
+			"mainHand": -17.28
 		},
 		"12969": {
 			"name": "Seeping Willow",
-			"mainHand": 65.8
+			"mainHand": -10.33
 		},
 		"13000": {
 			"name": "Staff of Hale Magefire",
-			"mainHand": 47.27
+			"mainHand": -22.86
 		},
 		"13003": {
 			"name": "Lord Alexander's Battle Axe",
-			"mainHand": 32.94
+			"mainHand": -34.01
 		},
 		"13046": {
 			"name": "Blanchard's Stout",
-			"mainHand": 16.53
+			"mainHand": -47.63
 		},
 		"13047": {
 			"name": "Twig of the World Tree",
-			"mainHand": 42.7
+			"mainHand": -26
 		},
 		"13161": {
 			"name": "Trindlehaven Staff",
-			"mainHand": 13.7
+			"mainHand": -47.65
 		},
 		"13167": {
 			"name": "Fist of Omokk",
-			"mainHand": 43.99
+			"mainHand": -24.26
 		},
 		"13249": {
 			"name": "Argent Crusader",
-			"mainHand": 26.32,
+			"mainHand": -40.33,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": 30.38
+					"mainHand": -36.9
 				}
 			}
 		},
 		"13285": {
 			"name": "The Blackrock Slicer",
-			"mainHand": 78.03
+			"mainHand": -1.11
 		},
 		"13372": {
 			"name": "Slavedriver's Cane",
-			"mainHand": 58.44
+			"mainHand": -14.25
 		},
 		"13393": {
 			"name": "Malown's Slam",
-			"mainHand": 63.84
+			"mainHand": -11.89
 		},
 		"13937": {
 			"name": "Headmaster's Charge",
-			"mainHand": 45.24
+			"mainHand": -23.64
 		},
 		"13983": {
 			"name": "Gravestone War Axe",
-			"mainHand": 50.29
+			"mainHand": -22.75
 		},
 		"14531": {
 			"name": "Frightskull Shaft",
-			"mainHand": 39.2
+			"mainHand": -29.88
 		},
 		"15263": {
 			"name": "Royal Mallet",
-			"mainHand": -9.65
+			"mainHand": -69.39
 		},
 		"15264": {
 			"name": "Backbreaker",
-			"mainHand": 8.4
+			"mainHand": -54.03
 		},
 		"15265": {
 			"name": "Painbringer",
-			"mainHand": 5.54
+			"mainHand": -56.61
 		},
 		"15266": {
 			"name": "Fierce Mauler",
-			"mainHand": 22.23
+			"mainHand": -41.45
 		},
 		"15267": {
 			"name": "Brutehammer",
-			"mainHand": 29.16
+			"mainHand": -38.16
 		},
 		"15271": {
 			"name": "Colossal Great Axe",
-			"mainHand": 23.42
+			"mainHand": -44.11
 		},
 		"15272": {
 			"name": "Razor Axe",
-			"mainHand": -1.35
+			"mainHand": -59.48
 		},
 		"15273": {
 			"name": "Death Striker",
-			"mainHand": 15.79
+			"mainHand": -48.54
 		},
 		"15274": {
 			"name": "Diviner Long Staff",
-			"mainHand": -6.69
+			"mainHand": -66.87
 		},
 		"15275": {
 			"name": "Thaumaturgist Staff",
-			"mainHand": 13.45
+			"mainHand": -50.11
 		},
 		"15276": {
 			"name": "Magus Long Staff",
-			"mainHand": 18.74
+			"mainHand": -46.35
 		},
 		"15278": {
 			"name": "Solstice Staff",
-			"mainHand": 8.93
+			"mainHand": -54.57
 		},
 		"15418": {
 			"name": "Shimmering Platinum Warhammer",
-			"mainHand": 61.66
+			"mainHand": -13.33
 		},
 		"15854": {
 			"name": "Dancing Sliver",
-			"mainHand": 10.04
+			"mainHand": -49.36
 		},
 		"17004": {
 			"name": "Sarah's Guide",
-			"mainHand": -0.36
+			"mainHand": -56.91
 		},
 		"17730": {
 			"name": "Gatorbite Axe",
-			"mainHand": 34.53
+			"mainHand": -34.86
 		},
 		"17743": {
 			"name": "Resurgence Rod",
-			"mainHand": 12.07
+			"mainHand": -51.5
 		},
 		"17766": {
 			"name": "Princess Theradras' Scepter",
-			"mainHand": 52.78
+			"mainHand": -19.03
 		},
 		"18311": {
 			"name": "Quel'dorai Channeling Rod",
-			"mainHand": 10.02
+			"mainHand": -53.47
 		},
 		"18324": {
 			"name": "Waveslicer",
-			"mainHand": 48.34,
+			"mainHand": -22.58,
 			"inFight": {
 				"family:Aquatic": {
-					"mainHand": 62.47
+					"mainHand": -11.52
 				}
 			}
 		},
 		"18353": {
 			"name": "Stoneflower Staff",
-			"mainHand": 37.73
+			"mainHand": -28.57
 		},
 		"18420": {
 			"name": "Bonecrusher",
-			"mainHand": 50.96,
+			"mainHand": -21.69,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": 56.55
+					"mainHand": -17.29
 				}
 			}
 		},
 		"18481": {
 			"name": "Skullcracking Mace",
-			"mainHand": 28.77,
+			"mainHand": -37.43,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": 32.12
+					"mainHand": -34.79
 				}
 			}
 		},
 		"18531": {
 			"name": "Unyielding Maul",
-			"mainHand": 35.22
+			"mainHand": -33.19
 		},
 		"18534": {
 			"name": "Rod of the Ogre Magi",
-			"mainHand": 34.71
+			"mainHand": -31.73
 		},
 		"18538": {
 			"name": "Treant's Bane",
-			"mainHand": 76.08,
+			"mainHand": 0.26,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": 107.66
+					"mainHand": 25.21
 				}
 			}
 		},
 		"18717": {
 			"name": "Hammer of the Grand Crusader",
-			"mainHand": 19.94
+			"mainHand": -45.59
 		},
 		"18759": {
 			"name": "Malicious Axe",
-			"mainHand": 37.95
+			"mainHand": -30.75
 		},
 		"19101": {
 			"name": "Whiteout Staff",
-			"mainHand": 39.92
+			"mainHand": -27.26
 		},
 		"19102": {
 			"name": "Crackling Staff",
-			"mainHand": 39.92
-		},
-		"19323": {
-			"name": "The Unstoppable Force",
-			"mainHand": 77.43
+			"mainHand": -27.26
 		},
 		"19566": {
 			"name": "Advisor's Gnarled Staff",
-			"mainHand": 36.92
+			"mainHand": -32.46
 		},
 		"19567": {
 			"name": "Advisor's Gnarled Staff",
-			"mainHand": 16.57
+			"mainHand": -49.37
 		},
 		"19570": {
 			"name": "Lorekeeper's Staff",
-			"mainHand": 36.92
+			"mainHand": -32.46
 		},
 		"19571": {
 			"name": "Lorekeeper's Staff",
-			"mainHand": 16.57
+			"mainHand": -49.37
 		},
 		"20069": {
 			"name": "Ironbark Staff",
-			"mainHand": 66.03
+			"mainHand": -6.58
 		},
 		"20220": {
 			"name": "Ironbark Staff",
-			"mainHand": 66.03
+			"mainHand": -6.58
 		},
 		"20522": {
 			"name": "Feral Staff",
-			"mainHand": 21.76
+			"mainHand": -45.49
 		},
 		"20556": {
 			"name": "Wildstaff",
-			"mainHand": 7.7
+			"mainHand": -49.8
 		},
 		"20724": {
 			"name": "Corrupted Blackwood Staff",
-			"mainHand": 24.09
+			"mainHand": -40.08
 		},
 		"22208": {
 			"name": "Lavastone Hammer",
-			"mainHand": 48.83
+			"mainHand": -23
 		},
 		"22333": {
 			"name": "Hammer of Divine Might",
-			"mainHand": 6.84
+			"mainHand": -54.16
 		},
 		"22335": {
 			"name": "Lord Valthalak's Staff of Command",
-			"mainHand": 16.35
+			"mainHand": -46.25
 		},
 		"22394": {
 			"name": "Staff of Metanoia",
-			"mainHand": 1.34
+			"mainHand": -57.84
 		},
 		"22406": {
 			"name": "Redemption",
-			"mainHand": -6.87
+			"mainHand": -64.58
 		},
 		"221518": {
 			"name": "Whisper",
-			"mainHand": 40.09
+			"mainHand": -30.06
 		},
 		"249453": {
 			"name": "Radiant Staff",
-			"mainHand": -5.76
+			"mainHand": -61.54
 		},
 		"249454": {
 			"name": "Dreamstaff",
-			"mainHand": -21.77
+			"mainHand": -75.1
 		},
 		"250613": {
 			"name": "Thorium Greatmace",
-			"mainHand": 45.3
+			"mainHand": -24.53
 		},
 		"250617": {
 			"name": "Stormcarver",
-			"mainHand": 63.36
+			"mainHand": -10.11
 		},
 		"260166": {
 			"name": "Rageroar's Best Club",
-			"mainHand": 9.97
+			"mainHand": -51.86
 		},
 		"260207": {
 			"name": "Staff of Archmage Selwyn",
-			"mainHand": -10.93
+			"mainHand": -65.32
 		},
 		"260214": {
 			"name": "Staff of Wild Beasts",
-			"mainHand": -0.41
+			"mainHand": -58.06
 		},
 		"260215": {
 			"name": "Wild Malleus",
-			"mainHand": 31.67
+			"mainHand": -37.25
 		},
 		"270108": {
 			"name": "Bloodied Longmace",
-			"mainHand": -9.65
+			"mainHand": -69.39
 		},
 		"271924": {
 			"name": "Rebels' Rugged Reaper",
-			"mainHand": 48.56
+			"mainHand": -22.39
 		},
 		"271925": {
 			"name": "Rebels' Rugged Reaper",
-			"mainHand": 25.31
+			"mainHand": -40.71
 		},
 		"272079": {
 			"name": "Darkspear Raider's Reaper",
-			"mainHand": 48.56
+			"mainHand": -22.39
 		},
 		"272080": {
 			"name": "Darkspear Raider's Reaper",
-			"mainHand": 25.31
+			"mainHand": -40.71
 		},
 		"272593": {
 			"name": "Premier High Warlord's Battle Axe",
-			"mainHand": 91.08
+			"mainHand": 8.45
 		},
 		"272601": {
 			"name": "Premier High Warlord's Pulverizer",
-			"mainHand": 91.08
+			"mainHand": 8.45
 		},
 		"272603": {
 			"name": "Premier High Warlord's War Staff",
-			"mainHand": 54.65
+			"mainHand": -16.72
 		},
 		"272682": {
 			"name": "Premier High Warlord's Destroyer",
-			"mainHand": 97.36
+			"mainHand": 16.09
 		},
 		"272840": {
 			"name": "Premier Grand Marshal's Sunderer",
-			"mainHand": 91.08
+			"mainHand": 8.45
 		},
 		"272848": {
 			"name": "Premier Grand Marshal's Battle Hammer",
-			"mainHand": 91.08
+			"mainHand": 8.45
 		},
 		"272850": {
 			"name": "Premier Grand Marshal's Stave",
-			"mainHand": 54.65
+			"mainHand": -16.72
 		},
 		"272858": {
 			"name": "Premier Grand Marshal's Demolisher",
-			"mainHand": 97.36
+			"mainHand": 16.09
 		},
 		"274270": {
 			"name": "Weed Whacker",
-			"mainHand": 24.16,
+			"mainHand": -44.38,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": 38.53
+					"mainHand": -33.15
 				}
 			}
 		},
 		"274420": {
 			"name": "Wisepaw Totem",
-			"mainHand": 27.89
+			"mainHand": -38.36
 		},
 		"275291": {
 			"name": "Staff of the Deeproar",
-			"mainHand": 3.1
+			"mainHand": -56.97
 		},
 		"275648": {
 			"name": "Purified Gnarlybark Staff",
-			"mainHand": 11
+			"mainHand": -50.32
 		},
 		"275701": {
 			"name": "Copper Plated Pipe",
-			"mainHand": 24.63
+			"mainHand": -40.32
 		},
 		"276069": {
 			"name": "Gravetoll Gavel",
-			"mainHand": 21.78
+			"mainHand": -41.56
 		},
 		"276397": {
 			"name": "Hand of the Zealous",
-			"mainHand": 47.19
+			"mainHand": -21.01
 		},
 		"276403": {
 			"name": "Scarlet Bonebreaker",
-			"mainHand": 42.47,
+			"mainHand": -26.46,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": 46.41
+					"mainHand": -23.35
 				}
 			}
 		},
 		"276732": {
 			"name": "Alcaz Willcrusher",
-			"mainHand": 29.6
+			"mainHand": -35.89
 		},
 		"280018": {
 			"name": "Hammer of Thundering Hooves",
-			"mainHand": 57.64
+			"mainHand": -14.03
 		},
 		"280023": {
 			"name": "Nanaya's Control Spire",
-			"mainHand": 41.21
+			"mainHand": -27.64
 		},
 		"280056": {
 			"name": "Flameslash Crescent",
-			"mainHand": 56.98
+			"mainHand": -16.15
 		},
 		"280082": {
 			"name": "Staff of Sorrow",
-			"mainHand": 29.45
+			"mainHand": -36.51
 		},
 		"282014": {
 			"name": "Twisted Shadow Staff",
-			"mainHand": -46.09
+			"mainHand": -94.98
 		},
 		"282070": {
 			"name": "Gruklash's Basher",
-			"mainHand": 34.93
+			"mainHand": -32.37
 		},
 		"282632": {
 			"name": "Scalding Staff",
-			"mainHand": 13.16
+			"mainHand": -50.34
 		},
 		"284257": {
 			"name": "Icesworn Decapitator",
-			"mainHand": 48.28
+			"mainHand": -22.41
 		},
 		"286641": {
 			"name": "Cannibal's Cleaver",
-			"mainHand": 21.08,
+			"mainHand": -44.11,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": 25.77
+					"mainHand": -40.42
 				}
 			}
 		},
 		"287025": {
 			"name": "Enchantresses' Spire",
-			"mainHand": 3.12
+			"mainHand": -53.95
 		},
 		"287046": {
 			"name": "Pylon Poker",
-			"mainHand": 48.38
+			"mainHand": -24.04
 		}
 	},
 	"failed": []

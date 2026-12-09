@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-08T18:41:51.846Z",
-	"inputs": "3b0c397456d36943",
+	"generatedAt": "2026-12-09T08:37:35.749Z",
+	"inputs": "668960702b703761",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -103.54,
-			"offHand": -18.98
+			"offHand": -18.98,
+			"mainHand": -103.54
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -123.96,
-			"offHand": -31.46
+			"offHand": -31.46,
+			"mainHand": -123.96
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -30.19,
-			"mainHand": -117.43
+			"mainHand": -117.43,
+			"offHand": -30.19
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -174,8 +174,8 @@
 		},
 		"10847": {
 			"name": "Dragon's Call",
-			"mainHand": -31.76,
-			"offHand": -10.23
+			"mainHand": -29.11,
+			"offHand": -7.87
 		},
 		"11086": {
 			"name": "Jang'thraze the Protector",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -22.79,
-			"mainHand": -120.19
+			"mainHand": -120.19,
+			"offHand": -22.79
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -59.05,
-			"offHand": -2.74
+			"offHand": -2.74,
+			"mainHand": -59.05
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -68.01,
-			"offHand": -16.78
+			"offHand": -16.78,
+			"mainHand": -68.01
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -72.75,
-			"offHand": -17.73
+			"offHand": -17.73,
+			"mainHand": -72.75
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -14.06,
-			"mainHand": -108.53
+			"mainHand": -108.53,
+			"offHand": -14.06
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -68.95,
-			"offHand": -33.1
+			"offHand": -33.1,
+			"mainHand": -68.95
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -617,8 +617,8 @@
 			"mainHand": -110.29,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -21.79,
-					"mainHand": -106.07
+					"mainHand": -106.07,
+					"offHand": -21.79
 				}
 			}
 		},
@@ -862,13 +862,13 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -11.74,
-			"mainHand": -26.27
+			"mainHand": -26.27,
+			"offHand": -11.74
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -21.43,
-			"mainHand": -48.33
+			"mainHand": -48.33,
+			"offHand": -21.43
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1103,15 +1103,15 @@
 			"mainHand": -49.75,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -21.65,
-					"mainHand": -36.82
+					"mainHand": -36.82,
+					"offHand": -21.65
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -27.56,
 			"mainHand": -108.34,
+			"offHand": -27.56,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -22.66,
@@ -1173,8 +1173,8 @@
 			"offHand": -17.95,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -13.38,
-					"mainHand": -52.54
+					"mainHand": -52.54,
+					"offHand": -13.38
 				}
 			}
 		},
@@ -1220,8 +1220,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"offHand": -14.07,
-			"mainHand": -37.98
+			"mainHand": -37.98,
+			"offHand": -14.07
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",
@@ -1240,8 +1240,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -42.5,
-			"offHand": -14.51
+			"offHand": -14.51,
+			"mainHand": -42.5
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
