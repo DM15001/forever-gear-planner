@@ -2,6 +2,185 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-09",
+			"summary": "Blizzard's hotfix notes for 8 December retune Hunter and Warlock pets, strengthen many healing and absorb items, make Craftsman's Writs one-time quests with far more reputation and weaken the Undead racial. WoWSims added three quest epics, removed 23 enchants from its data and changed a few caster presets.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Hunter: pets sturdier, but they hit less hard",
+							"text": "Hunter pets have 25% more base health and gain 25% more health from scaling, and Mend Pet heals 25% more; this makes up for the earlier stamina increase for players. Pet auto attacks deal 20% less damage, which corrects a bug that had made them too strong, and pets now take their hit chance from the Hunter's ranged hit instead of getting too much. Summon Hawk gets back some of the damage it lost last week.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Hunter"
+							]
+						},
+						{
+							"title": "Warlock: demons get the same treatment",
+							"text": "Warlock pets also have 25% more base health and health scaling and deal 20% less damage with auto attacks. Health Funnel heals 25% more.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Warlock"
+							]
+						},
+						{
+							"title": "Paladin and Warlock: riding skill with the class mount",
+							"text": "Some Paladins and Warlocks did not learn Apprentice riding with their level 40 class mount. If that happened to you and the quests are done, using the class mount now teaches it.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Paladin",
+								"Warlock"
+							]
+						},
+						{
+							"title": "Weapon and set procs no longer trigger too often",
+							"text": "The effects of Iceblade Hacker, Warblade of Caer Darrow, Dreadfrost Saber and the Defias Enforcer's Garb set bonus could be triggered by attacks that deal no damage, or twice by a single Execute. Both are fixed, so these items give a little less than before, mostly for Warriors.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Warrior"
+							]
+						},
+						{
+							"title": "Revelation enchant: better with Holy Shock and Light's Vigil",
+							"text": "The first cast of Holy Shock and Light's Vigil no longer uses up the Revelation enchant's effect. Light's Vigil, and Holy Shock cast on a target that has Light's Vigil, can now crit.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Paladin",
+								"Items"
+							]
+						},
+						{
+							"title": "Healing and absorb items 25% stronger",
+							"text": "To keep up with the higher player health, many items now heal or absorb 25% more: all Healthstones, Whipper Root Tuber, the Manna Biscuits, Night Dragon's Breath, Tea with Sugar, both Recombobulators, Ankh of Life, the Arathi Basin talismans, Arena Grand Master, Mark of the Red Flight, Blazing Emblem, Gnomish Harm Prevention Belt, the Jang'thraze shield proc and a few more. The head and leg enchant Lesser Arcanum of Constitution gives 50% more health; some tooltips will only be corrected later.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"PvP"
+							]
+						},
+						{
+							"title": "Craftsman's Writs: one-time quests, much more reputation",
+							"text": "Writs are no longer daily quests; each can be done once, but they give clearly more reputation and gold (Journeyman 175, Expert 225, Artisan 300 reputation) and drop a little more often. Expert writs now need level 20 and Artisan writs level 35. Recipes bought with reputation cost much less to craft, and their level requirements were raised to fit each skill tier. The writ's destination now shows on the map even without the item.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions"
+							]
+						},
+						{
+							"title": "Two new supply quests from Dokimi and Marcy Baker",
+							"text": "\"You're Hired!\" (after \"Shipping Label\") asks for three more stocked Waylaid Crates and gives 3000 reputation and 25 Merchant's Favor. \"Special Deliveries\" follows it, asks for three fulfilled writs and gives 4000 reputation, 30 Merchant's Favor and a sealed writ of your choice; writs fulfilled from now on count even before you have the quest.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions",
+								"Quests"
+							]
+						},
+						{
+							"title": "Recipes back on sale and crate fixes",
+							"text": "The schematic for the Gyrofreeze Ice Reflector (Xizzer Fizzbolt) and the pattern for Stormshroud Pants (Leonard Porter, Werg Thickblade) can be bought again. Tailors learn Mooncloth Boots when they finish \"Sacred Cloth\"; if it is missing, Meilosh teaches it again from 240 Tailoring. Stocking crates with Wool, Silk, Mageweave, Runecloth or Golden Power Cores now gives the right tier of crate.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions",
+								"Items"
+							]
+						},
+						{
+							"title": "Quest fixes",
+							"text": "The document box for \"More Valuable Than Gold\" now binds when picked up. Danitha Morr hands out a replacement Symbol of Life more reliably during \"A Lesson in Divinity\". The Moonsilver Blade for \"Old Fire-Eye\" can no longer be sold by accident, and Ott in Tarren Mill sells a replacement.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests"
+							]
+						},
+						{
+							"title": "Undead: Touch of the Grave deals less damage, heals more",
+							"text": "The Undead racial now deals 4% of the character's maximum health as damage instead of 5%, and its healing went up by 25%.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+							"source": "Blizzard forums",
+							"tags": [
+								"Races"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Three quest epics added",
+							"text": "Cap of the Scarlet Savant (cloth head with crit), Leggings of Arcana (leather legs with spell power and spirit) and Breastplate of Bloodthirst (leather chest with agility and hit) are now in the item data, each with its quest of the same name as source.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Quests"
+							]
+						},
+						{
+							"title": "23 enchants removed, three corrected",
+							"text": "The simulator dropped 23 enchants from its data, among them the Fire, Frost, Shadow and Healing Power glove enchants, Superior Agility on gloves, Stealth, Dodge and Subtlety on cloaks, Spell Power and Agility on bracers and the Grand Crusader, Grand Sorcerer, Grand Arcanist and Grand Inquisitor weapon enchants. The two Deflection enchants (neck and bracer) now give 5 defense rating instead of 2, and the Libram of Constitution head and leg enchant gives 150 health instead of 100, matching today's hotfix.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Professions"
+							]
+						},
+						{
+							"title": "Enhancement Shaman preset: The Unstoppable Force as main weapon",
+							"text": "The preset now fights with The Unstoppable Force and keeps the Manual Crowd Pummeler as a swap weapon that is put on 30 seconds before the pull.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman"
+							]
+						},
+						{
+							"title": "Mage presets: other enchants, tighter Frost opener",
+							"text": "The two Frost Mage presets wear Minor Haste on the gloves instead of Frost Power, and the Arcane presets use Wisdom instead of Superior Intellect on the off-hand, since the old enchants were removed. The Frost opener now also accounts for the travel time of the first Frostbolt.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Mage"
+							]
+						},
+						{
+							"title": "Caster presets without a cloak enchant",
+							"text": "With the Subtlety cloak enchant gone, the presets for Balance Druid, Elemental Shaman and all five Warlock builds now wear their cloak unenchanted.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Druid",
+								"Shaman",
+								"Warlock"
+							]
+						},
+						{
+							"title": "Eight engine updates",
+							"text": "The simulator was updated eight times since the last entry. Besides the changes above, Hunter and Warlock builds with strong pets measure slightly lower, which fits the pet changes in today's hotfix; the planner's item values and stat weights were measured again.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-08",
 			"summary": "Blizzard's hotfix notes for 7 December confirm that the second batch of pre-raid class tuning is live, together with a loot rule for dungeon bosses and several item, quest and profession fixes. WoWSims rebuilt its Enhancement Shaman preset and reworked the Rogue rotations.",
 			"sections": [
