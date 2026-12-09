@@ -2,6 +2,15 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-09: WoWSims 31349827de
+
+3 new items
+
+**New items (3)**
+- Cap of the Scarlet Savant (12752, epic 62, head): quest "Cap of the Scarlet Savant"
+- Leggings of Arcana (12756, epic 62, legs): quest "Leggings of Arcana"
+- Breastplate of Bloodthirst (12757, epic 62, chest): quest "Breastplate of Bloodthirst"
+
 ## 2026-12-08: WoWSims 26e8999fda
 
 1 other changes
