@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T08:37:35.749Z",
-	"inputs": "668960702b703761",
+	"generatedAt": "2026-12-09T14:24:09.906Z",
+	"inputs": "c2ec565b918d9651",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -18.98,
-			"mainHand": -103.54
+			"mainHand": -103.54,
+			"offHand": -18.98
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -16.78,
-			"mainHand": -68.01
+			"mainHand": -68.01,
+			"offHand": -16.78
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -11.25,
 			"mainHand": -48.78,
+			"offHand": -11.25,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -34.54,
@@ -477,7 +477,7 @@
 		},
 		"13952": {
 			"name": "Iceblade Hacker",
-			"mainHand": -46.45
+			"mainHand": -53.92
 		},
 		"13953": {
 			"name": "Silent Fang",
@@ -670,8 +670,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -27.01,
-			"offHand": -15.42
+			"offHand": -15.42,
+			"mainHand": -27.01
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -779,8 +779,8 @@
 			"offHand": -15.84,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -12.46,
-					"mainHand": -63.98
+					"mainHand": -63.98,
+					"offHand": -12.46
 				}
 			}
 		},
@@ -862,13 +862,13 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -26.27,
-			"offHand": -11.74
+			"offHand": -11.74,
+			"mainHand": -26.27
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -48.33,
-			"offHand": -21.43
+			"offHand": -21.43,
+			"mainHand": -48.33
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -915,8 +915,8 @@
 		},
 		"22322": {
 			"name": "The Jaw Breaker",
-			"mainHand": -75.11,
 			"offHand": -6.27,
+			"mainHand": -75.11,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -4.42,
@@ -1040,8 +1040,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1058,13 +1058,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 10.42,
-			"offHand": 2.84
+			"offHand": 2.84,
+			"mainHand": 10.42
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1081,8 +1081,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 10.42,
-			"offHand": 2.84
+			"offHand": 2.84,
+			"mainHand": 10.42
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1301,15 +1301,15 @@
 			"offHand": -14.07,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -9.52,
-					"mainHand": -93.36
+					"mainHand": -93.36,
+					"offHand": -9.52
 				}
 			}
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -122.9,
-			"offHand": -27.54
+			"offHand": -27.54,
+			"mainHand": -122.9
 		}
 	},
 	"failed": [],

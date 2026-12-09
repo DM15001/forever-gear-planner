@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T08:06:55.758Z",
-	"inputs": "bbeb0578906affef",
+	"generatedAt": "2026-12-09T13:59:28.199Z",
+	"inputs": "34f24ca49ff8128e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -123,8 +123,8 @@
 			"offHand": -8.41,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -49.19,
-					"offHand": -2.94
+					"offHand": -2.94,
+					"mainHand": -49.19
 				}
 			}
 		},
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -57.14,
-			"offHand": -17.03
+			"offHand": -17.03,
+			"mainHand": -57.14
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -10.79,
-			"mainHand": -54.8
+			"mainHand": -54.8,
+			"offHand": -10.79
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -294,8 +294,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -36.7,
-			"offHand": -12.99
+			"offHand": -12.99,
+			"mainHand": -36.7
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -322,13 +322,13 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -13.29,
-			"mainHand": -59.63
+			"mainHand": -59.63,
+			"offHand": -13.29
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -51.05,
-			"offHand": -20.84
+			"offHand": -20.84,
+			"mainHand": -51.05
 		},
 		"12781": {
 			"name": "Serenity",
@@ -420,8 +420,8 @@
 		},
 		"13204": {
 			"name": "Bashguuder",
-			"mainHand": -60.45,
-			"offHand": -13.51
+			"offHand": -13.51,
+			"mainHand": -60.45
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -454,13 +454,13 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -27.3,
-			"offHand": -13.83
+			"offHand": -13.83,
+			"mainHand": -27.3
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -38.13,
-			"offHand": -1.7
+			"offHand": -1.7,
+			"mainHand": -38.13
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -477,7 +477,7 @@
 		},
 		"13952": {
 			"name": "Iceblade Hacker",
-			"mainHand": -33.47
+			"mainHand": -38.53
 		},
 		"13953": {
 			"name": "Silent Fang",
@@ -552,8 +552,8 @@
 		},
 		"15236": {
 			"name": "Moon Cleaver",
-			"offHand": -26.02,
-			"mainHand": -80.93
+			"mainHand": -80.93,
+			"offHand": -26.02
 		},
 		"15237": {
 			"name": "Corpse Harvester",
@@ -643,8 +643,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"offHand": -22.27,
-			"mainHand": -53.77
+			"mainHand": -53.77,
+			"offHand": -22.27
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -779,8 +779,8 @@
 			"offHand": -13.15,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -50.83,
-					"offHand": -9.5
+					"offHand": -9.5,
+					"mainHand": -50.83
 				}
 			}
 		},
@@ -847,8 +847,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -11.49,
-			"mainHand": -51.42
+			"mainHand": -51.42,
+			"offHand": -11.49
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1022,8 +1022,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"mainHand": 10.47,
-			"offHand": -5.89
+			"offHand": -5.89,
+			"mainHand": 10.47
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1053,13 +1053,13 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -29.26,
-			"offHand": 4.88
+			"offHand": 4.88,
+			"mainHand": -29.26
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": -5.89,
-			"mainHand": 10.47
+			"mainHand": 10.47,
+			"offHand": -5.89
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1114,8 +1114,8 @@
 			"mainHand": -51.53,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -9.17,
-					"mainHand": -41.27
+					"mainHand": -41.27,
+					"offHand": -9.17
 				}
 			}
 		},
@@ -1147,8 +1147,8 @@
 			"offHand": -17.78,
 			"inFight": {
 				"mobType:Mechanical": {
-					"mainHand": -71.98,
-					"offHand": -12.32
+					"offHand": -12.32,
+					"mainHand": -71.98
 				}
 			}
 		},
@@ -1188,8 +1188,8 @@
 			"offHand": -14.36,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -5.49,
-					"mainHand": -11.84
+					"mainHand": -11.84,
+					"offHand": -5.49
 				}
 			}
 		},
@@ -1220,8 +1220,8 @@
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
-			"offHand": -15.85,
-			"mainHand": -34.38
+			"mainHand": -34.38,
+			"offHand": -15.85
 		},
 		"280012": {
 			"name": "Talon of Tor'Rel",

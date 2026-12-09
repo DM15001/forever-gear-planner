@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T07:06:34.879Z",
-	"inputs": "7aec1fd06471e540",
+	"generatedAt": "2026-12-09T12:59:02.377Z",
+	"inputs": "a1ac5e05c0428d12",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -28.23,
-			"offHand": -3.33
+			"offHand": -3.33,
+			"mainHand": -28.23
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -66,8 +66,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -46.99,
-			"offHand": -16.66
+			"offHand": -16.66,
+			"mainHand": -46.99
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -23.79,
-			"mainHand": -59.34
+			"mainHand": -59.34,
+			"offHand": -23.79
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -183,8 +183,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -6.73,
 			"mainHand": -29.8,
+			"offHand": -6.73,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -23.57,
@@ -245,8 +245,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -11.71,
-			"mainHand": -39.01
+			"mainHand": -39.01,
+			"offHand": -11.71
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -255,8 +255,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -17.79,
-			"mainHand": -53.94
+			"mainHand": -53.94,
+			"offHand": -17.79
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -327,8 +327,8 @@
 			"offHand": -14.47,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -38.56,
-					"offHand": -8.18
+					"offHand": -8.18,
+					"mainHand": -38.56
 				}
 			}
 		},
@@ -338,8 +338,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -43.2,
-			"offHand": -14.24
+			"offHand": -14.24,
+			"mainHand": -43.2
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
@@ -348,8 +348,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -35.33,
-			"offHand": -8.57
+			"offHand": -8.57,
+			"mainHand": -35.33
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
@@ -374,8 +374,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -56.82,
-			"offHand": -15.68
+			"offHand": -15.68,
+			"mainHand": -56.82
 		}
 	},
 	"failed": [],

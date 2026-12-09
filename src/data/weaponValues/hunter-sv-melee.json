@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T07:40:01.265Z",
-	"inputs": "4723b73ea56f0f0a",
+	"generatedAt": "2026-12-09T13:15:25.239Z",
+	"inputs": "4e3070cfd0dbaaf0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,13 +46,13 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -10.66,
-			"mainHand": -80.22
+			"mainHand": -80.22,
+			"offHand": -10.66
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -80.23,
-			"offHand": -24.99
+			"offHand": -24.99,
+			"mainHand": -80.23
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -87,8 +87,8 @@
 			"offHand": -15.01,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -11.57,
-					"mainHand": -71.79
+					"mainHand": -71.79,
+					"offHand": -11.57
 				}
 			}
 		},
@@ -350,8 +350,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -48.5,
-			"offHand": -28.51
+			"offHand": -28.51,
+			"mainHand": -48.5
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -40.94,
-			"mainHand": -13.26
+			"mainHand": -13.26,
+			"offHand": -40.94
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -447,13 +447,13 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -45.97,
-			"mainHand": -47.44
+			"mainHand": -47.44,
+			"offHand": -45.97
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -23.82,
-			"mainHand": -60.55
+			"mainHand": -60.55,
+			"offHand": -23.82
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -750,8 +750,8 @@
 			"mainHand": -40.77,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -38.76,
-					"offHand": -14.49
+					"offHand": -14.49,
+					"mainHand": -38.76
 				}
 			}
 		},
@@ -765,8 +765,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -57.05,
 			"offHand": -21.58,
+			"mainHand": -57.05,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -52.59,
@@ -804,8 +804,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -57.1,
-			"offHand": -16.03
+			"offHand": -16.03,
+			"mainHand": -57.1
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -824,8 +824,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -14.16,
-			"offHand": -46.36
+			"offHand": -46.36,
+			"mainHand": -14.16
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -884,8 +884,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"mainHand": -46.52,
-			"offHand": -8.88
+			"offHand": -8.88,
+			"mainHand": -46.52
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -910,13 +910,13 @@
 		},
 		"250614": {
 			"name": "Thorium Cestus",
-			"mainHand": -35.26,
-			"offHand": -41.65
+			"offHand": -41.65,
+			"mainHand": -35.26
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -69.69,
-			"offHand": -24.39
+			"offHand": -24.39,
+			"mainHand": -69.69
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -982,8 +982,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -31.8,
-			"offHand": -14.84
+			"offHand": -14.84,
+			"mainHand": -31.8
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1008,13 +1008,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 15.06,
-			"offHand": -35.14
+			"offHand": -35.14,
+			"mainHand": 15.06
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.06,
-			"offHand": -35.14
+			"offHand": -35.14,
+			"mainHand": 15.06
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1067,8 +1067,8 @@
 			"mainHand": -69.49,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -21.05,
-					"mainHand": -60.59
+					"mainHand": -60.59,
+					"offHand": -21.05
 				}
 			}
 		},
@@ -1124,8 +1124,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -71.51,
 			"offHand": -22.84,
+			"mainHand": -71.51,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -67.06,
@@ -1246,8 +1246,8 @@
 			"offHand": -10.99,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -7.56,
-					"mainHand": -56
+					"mainHand": -56,
+					"offHand": -7.56
 				}
 			}
 		},

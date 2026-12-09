@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T07:26:55.398Z",
-	"inputs": "7a389221fa1958ab",
+	"generatedAt": "2026-12-09T13:19:59.099Z",
+	"inputs": "f331def19d8f5655",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.11,
-			"mainHand": -39.82
+			"mainHand": -39.82,
+			"offHand": -13.11
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -59.95,
-			"offHand": -31.44
+			"offHand": -31.44,
+			"mainHand": -59.95
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -36.16,
-			"offHand": -21.28
+			"offHand": -21.28,
+			"mainHand": -36.16
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -13.98,
-			"offHand": -10.46
+			"offHand": -10.46,
+			"mainHand": -13.98
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -836,8 +836,8 @@
 			"offHand": -7.52,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -2.79,
-					"mainHand": -17.49
+					"mainHand": -17.49,
+					"offHand": -2.79
 				}
 			}
 		},
