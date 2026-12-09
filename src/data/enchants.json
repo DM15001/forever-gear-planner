@@ -1672,17 +1672,6 @@
 		]
 	},
 	{
-		"effectId": 910,
-		"itemId": 20734,
-		"spellId": 13840,
-		"name": "Enchant Cloak - Stealth",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"back"
-		],
-		"quality": "rare"
-	},
-	{
 		"effectId": 911,
 		"itemId": 273530,
 		"spellId": 13889,
@@ -2786,20 +2775,6 @@
 		]
 	},
 	{
-		"effectId": 2443,
-		"itemId": 17725,
-		"spellId": 21930,
-		"name": "Enchant Weapon - Winter's Might",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"weapon"
-		],
-		"quality": "uncommon",
-		"stats": {
-			"frostDamage": 15
-		}
-	},
-	{
 		"effectId": 2463,
 		"itemId": 273508,
 		"spellId": 13657,
@@ -3183,20 +3158,6 @@
 	},
 	{
 		"effectId": 2564,
-		"itemId": 20731,
-		"spellId": 23794,
-		"name": "Enchant Gloves - Superior Agility",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"hands"
-		],
-		"quality": "rare",
-		"stats": {
-			"agility": 15
-		}
-	},
-	{
-		"effectId": 2564,
 		"itemId": 19445,
 		"spellId": 23794,
 		"name": "Enchant Weapon - Agility",
@@ -3374,63 +3335,6 @@
 		]
 	},
 	{
-		"effectId": 2614,
-		"itemId": 20727,
-		"spellId": 25064,
-		"name": "Enchant Gloves - Shadow Power",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"hands"
-		],
-		"quality": "rare",
-		"stats": {
-			"shadowDamage": 20
-		}
-	},
-	{
-		"effectId": 2615,
-		"itemId": 20728,
-		"spellId": 25066,
-		"name": "Enchant Gloves - Frost Power",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"hands"
-		],
-		"quality": "rare",
-		"stats": {
-			"frostDamage": 20
-		}
-	},
-	{
-		"effectId": 2616,
-		"itemId": 20729,
-		"spellId": 25065,
-		"name": "Enchant Gloves - Fire Power",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"hands"
-		],
-		"quality": "rare",
-		"stats": {
-			"fireDamage": 20
-		}
-	},
-	{
-		"effectId": 2617,
-		"itemId": 20730,
-		"spellId": 25067,
-		"name": "Enchant Gloves - Healing Power",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"hands"
-		],
-		"quality": "rare",
-		"stats": {
-			"healingPower": 35,
-			"spellDamage": 12
-		}
-	},
-	{
 		"effectId": 2618,
 		"itemId": 249511,
 		"spellId": 19989,
@@ -3508,18 +3412,6 @@
 		]
 	},
 	{
-		"effectId": 2622,
-		"itemId": 20736,
-		"spellId": 25071,
-		"name": "Enchant Cloak - Dodge",
-		"icon": "inv_misc_note_01",
-		"slots": [
-			"back"
-		],
-		"quality": "rare",
-		"hasEffect": true
-	},
-	{
 		"effectId": 2646,
 		"itemId": 22392,
 		"spellId": 27836,
@@ -3546,65 +3438,6 @@
 				"zoneId": 361
 			}
 		]
-	},
-	{
-		"effectId": 7210,
-		"itemId": 273590,
-		"spellId": 435467,
-		"name": "Enchant Weapon - Dismantle",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"hasEffect": true
-	},
-	{
-		"effectId": 7223,
-		"itemId": 273591,
-		"spellId": 435901,
-		"name": "Enchant Chest - Retricutioner",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"chest"
-		],
-		"quality": "common",
-		"hasEffect": true
-	},
-	{
-		"effectId": 7603,
-		"itemId": 273592,
-		"spellId": 463873,
-		"name": "Enchant Shield - Law of Nature",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"only": "shield",
-		"stats": {
-			"healingPower": 55,
-			"spellDamage": 30
-		}
-	},
-	{
-		"effectId": 7645,
-		"itemId": 273593,
-		"spellId": 1213613,
-		"name": "Enchant Chest - Living Stats",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"chest"
-		],
-		"quality": "common",
-		"stats": {
-			"strength": 4,
-			"agility": 4,
-			"stamina": 4,
-			"intellect": 4,
-			"spirit": 4,
-			"natureResistance": 15
-		}
 	},
 	{
 		"effectId": 7646,
@@ -3667,35 +3500,6 @@
 		]
 	},
 	{
-		"effectId": 7655,
-		"itemId": 273596,
-		"spellId": 1217189,
-		"name": "Enchant Bracer - Spell Power",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"wrist"
-		],
-		"quality": "common",
-		"stats": {
-			"healingPower": 12,
-			"spellDamage": 12
-		}
-	},
-	{
-		"effectId": 7656,
-		"itemId": 273597,
-		"spellId": 1217203,
-		"name": "Enchant Bracer - Agility",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"wrist"
-		],
-		"quality": "common",
-		"stats": {
-			"agility": 9
-		}
-	},
-	{
 		"effectId": 7656,
 		"itemId": 249524,
 		"spellId": 1248599,
@@ -3716,36 +3520,6 @@
 				"zoneKind": "dungeon"
 			}
 		]
-	},
-	{
-		"effectId": 7659,
-		"itemId": 273598,
-		"spellId": 1219577,
-		"name": "Enchant Off-Hand - Superior Intellect",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"only": "offHand",
-		"stats": {
-			"intellect": 9
-		}
-	},
-	{
-		"effectId": 7660,
-		"itemId": 273599,
-		"spellId": 1219578,
-		"name": "Enchant Off-Hand - Excellent Spirit",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"only": "offHand",
-		"stats": {
-			"spirit": 12
-		}
 	},
 	{
 		"effectId": 7661,
@@ -3812,34 +3586,6 @@
 		]
 	},
 	{
-		"effectId": 7663,
-		"itemId": 273602,
-		"spellId": 1219581,
-		"name": "Enchant Shield - Excellent Stamina",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"only": "shield",
-		"stats": {
-			"stamina": 12
-		}
-	},
-	{
-		"effectId": 7664,
-		"itemId": 273605,
-		"spellId": 1220596,
-		"name": "Enchant Shield - Critical Strike",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"only": "shield",
-		"hasEffect": true
-	},
-	{
 		"effectId": 7665,
 		"itemId": 273606,
 		"spellId": 1220624,
@@ -3897,93 +3643,6 @@
 				"npcName": "Alynsia",
 				"zoneId": 44,
 				"faction": "alliance"
-			}
-		]
-	},
-	{
-		"effectId": 7940,
-		"itemId": 273607,
-		"spellId": 1231124,
-		"name": "Enchant Weapon - Grand Crusader",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"hasEffect": true,
-		"effects": [
-			{
-				"name": "Righteous Strength (1231124)",
-				"durationMs": 20000,
-				"stats": {
-					"strength": 120
-				}
-			}
-		]
-	},
-	{
-		"effectId": 7941,
-		"itemId": 273608,
-		"spellId": 1231152,
-		"name": "Enchant 2H Weapon - Grand Arcanist",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"only": "twoHand",
-		"hasEffect": true,
-		"effects": [
-			{
-				"name": "Righteous Fire (1231152)",
-				"durationMs": 20000,
-				"stats": {
-					"healingPower": 140,
-					"spellDamage": 140
-				}
-			}
-		]
-	},
-	{
-		"effectId": 7942,
-		"itemId": 273609,
-		"spellId": 1231163,
-		"name": "Enchant Weapon - Grand Sorcerer",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"hasEffect": true,
-		"effects": [
-			{
-				"name": "Righteous Blasting (1231163)",
-				"durationMs": 20000,
-				"stats": {
-					"healingPower": 70,
-					"spellDamage": 70
-				}
-			}
-		]
-	},
-	{
-		"effectId": 7943,
-		"itemId": 273610,
-		"spellId": 1232169,
-		"name": "Enchant 2H Weapon - Grand Inquisitor",
-		"icon": "inv_misc_enchantedscroll",
-		"slots": [
-			"weapon"
-		],
-		"quality": "common",
-		"hasEffect": true,
-		"effects": [
-			{
-				"name": "Righteous Inquisition (1232169)",
-				"durationMs": 20000,
-				"stats": {
-					"strength": 200
-				}
 			}
 		]
 	},
@@ -4942,18 +4601,6 @@
 				"faction": "alliance"
 			}
 		]
-	},
-	{
-		"effectId": 8726,
-		"itemId": 282707,
-		"spellId": 1314330,
-		"name": "Arcanum of Binding",
-		"icon": "inv_misc_gem_02",
-		"slots": [
-			"weapon"
-		],
-		"quality": "uncommon",
-		"hasEffect": true
 	},
 	{
 		"effectId": 8734,
