@@ -10,4 +10,4 @@ truly special or valued wrongly by the simulator: look at how its effect works b
 - Gloves of Holy Might (867, epic 42, hands): top 3 for 2 builds (Rogue: Combat BS #2, Rogue: Combat Venom #3); its effect is measured at up to 7.8
 - Gut Ripper (2164, epic 45, weapon): top 3 for 2 builds (Rogue: Subtlety Hemo #3, Hunter: Survival (melee) #3); its effect is measured at up to 10.3
 - Precisely Calibrated Boomstick (2100, epic 48, ranged): top 3 for 2 builds (Warrior: Fury (Pre-BiS) #1, Hunter: Survival (melee weave) #3)
-- Phantom Blade (7961, rare 49, weapon): top 3 for 1 build (Hunter: Survival (melee) #2); its effect is measured at up to 7.9
+- Phantom Blade (7961, rare 49, weapon): top 3 for 1 build (Hunter: Survival (melee) #2); its effect is measured at up to 8.0
