@@ -2,6 +2,73 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-10: WoWSims d7b38c2486
+
+316 new items
+
+**New items (316)**
+- Shard of the Scale (17064, epic 65, trinket): drop npc 10184 zone 2159
+- Ancient Cornerstone Grimoire (17067, epic 65, weapon): drop npc 10184 zone 2159
+- Deathbringer (17068, epic 65, weapon): drop npc 10184 zone 2159
+- Vis'kag the Bloodletter (17075, epic 65, weapon): drop npc 10184 zone 2159
+- Sapphiron Drape (17078, epic 65, back): drop npc 10184 zone 2159
+- Eskhandar's Left Claw (18202, epic 65, weapon): no source
+- Eskhandar's Right Claw (18203, epic 65, weapon): drop npc 11982 zone 2717
+- Eskhandar's Pelt (18204, epic 65, back): no source
+- Eskhandar's Collar (18205, epic 65, neck): drop npc 10184 zone 2159
+- Ring of Binding (18813, epic 65, finger): drop npc 10184 zone 2159
+- Deceit (228162, epic 65, weapon): no source
+- Dragonslayer's Javelin (228165, epic 65, ranged): no source
+- Key to the Kingdom (228166, epic 65, weapon): no source
+- Dreampiercer (278202, epic 65, weapon): no source
+- Moonwoven Leggings (278203, epic 65, legs): no source
+- Wildkeeper's Cord (278204, epic 65, waist): no source
+- Longwatch Handguards (278205, epic 65, hands): no source
+- Dreamcaller's Visage (278206, epic 65, head): no source
+- Ironoak Breastplate (278207, epic 65, chest): no source
+- Seed of Eternity (278208, epic 65, trinket): no source
+- Bandalar's Grasp (278209, epic 65, weapon): no source
+- Moonwake Bands (278210, epic 65, wrist): no source
+- Grovewalker Treads (278211, epic 65, feet): no source
+- Mantle of the Greatstag (278212, epic 65, shoulder): no source
+- Stormroot Bindings (278213, epic 65, wrist): no source
+- Rootbreaker Boots (278214, epic 65, feet): no source
+- Drape of the Black Thorn (278215, epic 65, back): no source
+- Bulwark of Lost Seasons (278216, epic 65, weapon): no source
+- Wyr'raendor, the Rotcleaver (278217, epic 65, weapon): no source
+- Rumination (278218, epic 65, weapon): no source
+- Featherstorm Longbow (278219, epic 65, ranged): no source
+- Stormwraith's Talon (278220, epic 65, weapon): no source
+- Eventide Blade (278221, epic 65, weapon): no source
+- Beastbreaker (278222, epic 65, weapon): no source
+- Fang of the Forlorn (278223, epic 65, weapon): no source
+- Yjn'raathma, Sword of the Still Wind (278224, epic 65, weapon): no source
+- Wand of Forgotten Wails (278226, epic 65, ranged): no source
+- Dreadmire Hatchet (278227, epic 65, weapon): no source
+- Halberd of Regret (278228, epic 65, weapon): no source
+- Soulrip Staff (278229, epic 65, weapon): no source
+- Robe of Withered Boughs (278236, epic 65, chest): no source
+- Mask of Festering Madness (278237, epic 65, head): no source
+- Thornrot Treads (278238, epic 65, feet): no source
+- Grips of Fading Life (278239, epic 65, hands): no source
+- Rootbound Girdle (278240, epic 65, waist): no source
+- Hood of Twisted Renewal (278247, epic 65, head): no source
+- Leggings of Forgotten Duty (278248, epic 65, legs): no source
+- Sporebloom Bracers (278250, epic 65, wrist): no source
+- Blightbark Hauberk (278251, epic 65, chest): no source
+- Fallen Grove Sabatons (278253, epic 65, feet): no source
+- Footwraps of the Fallen Watch (278254, epic 65, feet): no source
+- Echoesworn Brigandine (278255, epic 65, chest): no source
+- Belt of Endless Marches (278256, epic 65, waist): no source
+- Spiritbound Wristguards (278257, epic 65, wrist): no source
+- Greathelm of the Colossus (278258, epic 65, head): no source
+- Phantom Commander Cloak (278259, epic 65, back): no source
+- Wraithfang Knives (278260, epic 65, ranged): no source
+- Spritewing Mantle (278263, epic 65, shoulder): no source
+- Vaelorian's Clutches (278264, epic 65, hands): no source
+- Legionstriders (278266, epic 65, feet): no source
+- … and 256 more
+
 ## 2026-12-09: WoWSims 31349827de
 
 3 new items

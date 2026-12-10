@@ -106365,6 +106365,112 @@
 		]
 	},
 	{
+		"id": 17064,
+		"name": "Shard of the Scale",
+		"icon": "inv_misc_monsterscales_15",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"mp5": 10
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Dragonkin"
+			]
+		},
+		"unique": true,
+		"setId": 241,
+		"setName": "Scale of the Gods",
+		"effects": [
+			{
+				"name": "Shard of the Scale (1305424)",
+				"kind": "proc",
+				"icdMs": 10000
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
+		"id": 17067,
+		"name": "Ancient Cornerstone Grimoire",
+		"icon": "inv_misc_book_07",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 8,
+			"intellect": 14,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"spirit": 7
+		},
+		"weapon": {
+			"type": "offHand",
+			"hand": "offHand"
+		},
+		"effects": [
+			{
+				"name": "Summon Skeleton (17490)",
+				"kind": "onUse",
+				"durationMs": 60000
+			},
+			{
+				"name": "Ancient Cornerstone Grimoire (1305405)",
+				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
+		"id": 17068,
+		"name": "Deathbringer",
+		"icon": "inv_axe_09",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"weapon": {
+			"type": "axe",
+			"hand": "oneHand",
+			"speed": 2.9,
+			"dps": 47.34,
+			"damageMin": 96,
+			"damageMax": 178
+		},
+		"effects": [
+			{
+				"name": "Shadow Bolt (1305398)",
+				"kind": "proc",
+				"ppm": 1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
 		"id": 17073,
 		"name": "Earthshaker",
 		"icon": "inv_hammer_04",
@@ -106398,6 +106504,67 @@
 				"kind": "drop",
 				"zoneId": 2717,
 				"npcId": 11982,
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
+		"id": 17075,
+		"name": "Vis'kag the Bloodletter",
+		"icon": "inv_sword_18",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"weapon": {
+			"type": "sword",
+			"hand": "oneHand",
+			"speed": 2.6,
+			"dps": 47.34,
+			"damageMin": 86,
+			"damageMax": 160
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Fatal Wound (1305394)",
+				"kind": "proc",
+				"ppm": 0.6
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
+		"id": 17078,
+		"name": "Sapphiron Drape",
+		"icon": "inv_misc_cape_16",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 9,
+			"intellect": 11,
+			"healingPower": 16,
+			"spellDamage": 16,
+			"critRating": 7,
+			"armor": 50,
+			"arcaneResistance": 6,
+			"frostResistance": 6
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
 				"zoneKind": "raid"
 			}
 		]
@@ -110389,6 +110556,115 @@
 				"kind": "crafted",
 				"profession": "Engineering",
 				"spellId": 22797
+			}
+		]
+	},
+	{
+		"id": 18202,
+		"name": "Eskhandar's Left Claw",
+		"icon": "inv_misc_monsterclaw_04",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 7,
+			"agility": 8
+		},
+		"weapon": {
+			"type": "fist",
+			"hand": "offHand",
+			"speed": 1.5,
+			"dps": 47.34,
+			"damageMin": 49,
+			"damageMax": 92
+		},
+		"setId": 261,
+		"setName": "Spirit of Eskhandar",
+		"effects": [
+			{
+				"name": "Eskhandar's Rake (22639)",
+				"kind": "proc",
+				"durationMs": 5000,
+				"ppm": 1
+			}
+		]
+	},
+	{
+		"id": 18203,
+		"name": "Eskhandar's Right Claw",
+		"icon": "inv_misc_monsterclaw_04",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"weapon": {
+			"type": "fist",
+			"hand": "mainHand",
+			"speed": 1.5,
+			"dps": 47.34,
+			"damageMin": 49,
+			"damageMax": 92
+		},
+		"unreleased": true,
+		"setId": 261,
+		"setName": "Spirit of Eskhandar",
+		"effects": [
+			{
+				"name": "Eskhandar's Rage (22640)",
+				"kind": "proc",
+				"durationMs": 6000,
+				"ppm": 1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2717,
+				"npcId": 11982,
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
+		"id": 18204,
+		"name": "Eskhandar's Pelt",
+		"icon": "inv_misc_cape_07",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"hitRating": 10,
+			"critRating": 14,
+			"armor": 50
+		},
+		"setId": 261,
+		"setName": "Spirit of Eskhandar"
+	},
+	{
+		"id": 18205,
+		"name": "Eskhandar's Collar",
+		"icon": "inv_belt_12",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 14,
+			"critRating": 14,
+			"dodgeRating": 12
+		},
+		"setId": 261,
+		"setName": "Spirit of Eskhandar",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -118349,6 +118625,33 @@
 			"critRating": 14,
 			"armor": 297
 		}
+	},
+	{
+		"id": 18813,
+		"name": "Ring of Binding",
+		"icon": "inv_jewelry_ring_13",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"defenseRating": 4,
+			"bonusArmor": 50,
+			"arcaneResistance": 8,
+			"fireResistance": 8,
+			"frostResistance": 8,
+			"natureResistance": 8,
+			"shadowResistance": 8
+		},
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 18814,
@@ -162232,6 +162535,96 @@
 			"dps": 25.95,
 			"damageMin": 39,
 			"damageMax": 74
+		}
+	},
+	{
+		"id": 228162,
+		"name": "Deceit",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 7,
+			"dodgeRating": 12
+		},
+		"weapon": {
+			"type": "dagger",
+			"hand": "mainHand",
+			"speed": 1.6,
+			"dps": 47.34,
+			"damageMin": 53,
+			"damageMax": 98
+		},
+		"effects": [
+			{
+				"name": "Deceit (1305416)",
+				"kind": "onUse",
+				"durationMs": 15000
+			}
+		]
+	},
+	{
+		"id": 228165,
+		"name": "Dragonslayer's Javelin",
+		"icon": "inv_spear_07",
+		"slot": "ranged",
+		"rangedType": "thrown",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 8,
+			"attackPower": 12,
+			"rangedAttackPower": 12,
+			"critRating": 7
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Dragonkin"
+				],
+				"stats": {
+					"attackPower": 12,
+					"rangedAttackPower": 12
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Dragonkin"
+			]
+		},
+		"weapon": {
+			"speed": 2.6,
+			"dps": 42.61,
+			"damageMin": 77,
+			"damageMax": 144
+		}
+	},
+	{
+		"id": 228166,
+		"name": "Key to the Kingdom",
+		"icon": "inv_misc_key_15",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 27,
+			"intellect": 20,
+			"healingPower": 94,
+			"spellDamage": 94,
+			"spellPiercing": 5,
+			"spirit": 17
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3.3,
+			"dps": 45.76,
+			"damageMin": 120,
+			"damageMax": 181
 		}
 	},
 	{
@@ -209106,6 +209499,3096 @@
 		]
 	},
 	{
+		"id": 278202,
+		"name": "Dreampiercer",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 18,
+			"spirit": 14
+		},
+		"weapon": {
+			"type": "polearm",
+			"hand": "twoHand",
+			"speed": 3,
+			"dps": 61.54,
+			"damageMin": 147,
+			"damageMax": 222
+		},
+		"effects": [
+			{
+				"name": "Dispel Magic (16908)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
+		"id": 278203,
+		"name": "Moonwoven Leggings",
+		"icon": "inv_pants_cloth_02",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 22,
+			"intellect": 15,
+			"healingPower": 22,
+			"spellDamage": 7,
+			"armor": 88,
+			"mp5": 12
+		}
+	},
+	{
+		"id": 278204,
+		"name": "Wildkeeper's Cord",
+		"icon": "inv_belt_22",
+		"slot": "waist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 14,
+			"hitRating": 15,
+			"armor": 111,
+			"mp5": 5
+		}
+	},
+	{
+		"id": 278205,
+		"name": "Longwatch Handguards",
+		"icon": "inv_gauntlets_26",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 27,
+			"intellect": 13,
+			"critRating": 14,
+			"armor": 260
+		}
+	},
+	{
+		"id": 278206,
+		"name": "Dreamcaller's Visage",
+		"icon": "ability_creature_disease_04",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 27,
+			"intellect": 13,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"armor": 338,
+			"mp5": 8
+		}
+	},
+	{
+		"id": 278207,
+		"name": "Ironoak Breastplate",
+		"icon": "inv_chest_plate11",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 10,
+			"stamina": 32,
+			"defenseRating": 11,
+			"armor": 738,
+			"bonusArmor": 200
+		}
+	},
+	{
+		"id": 278208,
+		"name": "Seed of Eternity",
+		"icon": "spell_lifegivingseed",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"defenseRating": 10
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Seed of Eternity (1308118)",
+				"kind": "onUse",
+				"durationMs": 20000
+			}
+		]
+	},
+	{
+		"id": 278209,
+		"name": "Bandalar's Grasp",
+		"icon": "inv_hand_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"healingPower": 94,
+			"spellDamage": 94,
+			"spirit": 10
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"spellDamage": 18
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"weapon": {
+			"type": "fist",
+			"hand": "oneHand",
+			"speed": 2.6,
+			"dps": 31.56,
+			"damageMin": 57,
+			"damageMax": 107
+		}
+	},
+	{
+		"id": 278210,
+		"name": "Moonwake Bands",
+		"icon": "inv_bracer_07",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 10,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"spirit": 12,
+			"armor": 44
+		}
+	},
+	{
+		"id": 278211,
+		"name": "Grovewalker Treads",
+		"icon": "inv_boots_05",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"agility": 20,
+			"armor": 136
+		},
+		"fightTags": {
+			"areas": [
+				"ForestGrassland"
+			]
+		},
+		"effects": [
+			{
+				"name": "Grovewalker (1306076)",
+				"kind": "passive",
+				"durationMs": -1
+			}
+		]
+	},
+	{
+		"id": 278212,
+		"name": "Mantle of the Greatstag",
+		"icon": "inv_shoulder_19",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 11,
+			"stamina": 24,
+			"spirit": 16,
+			"defenseRating": 7,
+			"armor": 148
+		}
+	},
+	{
+		"id": 278213,
+		"name": "Stormroot Bindings",
+		"icon": "inv_bracer_02",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"spirit": 10,
+			"armor": 182,
+			"natureResistance": 7
+		}
+	},
+	{
+		"id": 278214,
+		"name": "Rootbreaker Boots",
+		"icon": "inv_boots_plate_02",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"agility": 13,
+			"stamina": 14,
+			"armor": 507,
+			"natureResistance": 11
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 30,
+					"rangedAttackPower": 30
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		}
+	},
+	{
+		"id": 278215,
+		"name": "Drape of the Black Thorn",
+		"icon": "inv_misc_cape_01",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"attackPower": 14,
+			"rangedAttackPower": 14,
+			"critRating": 14,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278216,
+		"name": "Bulwark of Lost Seasons",
+		"icon": "inv_shield_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"defenseRating": 12,
+			"blockValue": 44,
+			"armor": 2468
+		},
+		"weapon": {
+			"type": "shield",
+			"hand": "offHand"
+		},
+		"effects": [
+			{
+				"name": "Bulwark of Lost Seasons (1306676)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278217,
+		"name": "Wyr'raendor, the Rotcleaver",
+		"icon": "inv_axe_2h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 27,
+			"stamina": 23
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 30,
+					"rangedAttackPower": 30
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental",
+				"Undead"
+			],
+			"families": [
+				"Plant"
+			]
+		},
+		"weapon": {
+			"type": "axe",
+			"hand": "twoHand",
+			"speed": 3.4,
+			"dps": 61.54,
+			"damageMin": 167,
+			"damageMax": 251
+		},
+		"effects": [
+			{
+				"name": "Rotcleaver (1306622)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
+		"id": 278218,
+		"name": "Rumination",
+		"icon": "inv_sword_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"attackPower": 20,
+			"rangedAttackPower": 20
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "oneHand",
+			"speed": 2.5,
+			"dps": 47.34,
+			"damageMin": 82,
+			"damageMax": 154
+		},
+		"effects": [
+			{
+				"name": "Rumination (1306682)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278219,
+		"name": "Featherstorm Longbow",
+		"icon": "inv_bow_1h_raidhyjalc60_d_01",
+		"slot": "ranged",
+		"rangedType": "bow",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"weapon": {
+			"speed": 2.9,
+			"dps": 36.93,
+			"damageMin": 74,
+			"damageMax": 139
+		},
+		"effects": [
+			{
+				"name": "Storm Shot (1306765)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
+		"id": 278220,
+		"name": "Stormwraith's Talon",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 6,
+			"stamina": 15,
+			"critRating": 7
+		},
+		"weapon": {
+			"type": "fist",
+			"hand": "oneHand",
+			"speed": 2.1,
+			"dps": 47.34,
+			"damageMin": 69,
+			"damageMax": 129
+		}
+	},
+	{
+		"id": 278221,
+		"name": "Eventide Blade",
+		"icon": "inv_sword_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 94,
+			"spellDamage": 94,
+			"critRating": 14
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"spellDamage": 12
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "mainHand",
+			"speed": 2.2,
+			"dps": 31.56,
+			"damageMin": 48,
+			"damageMax": 90
+		}
+	},
+	{
+		"id": 278222,
+		"name": "Beastbreaker",
+		"icon": "inv_mace_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 7,
+			"attackPower": 18,
+			"rangedAttackPower": 18
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 15,
+					"rangedAttackPower": 15
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		},
+		"weapon": {
+			"type": "mace",
+			"hand": "oneHand",
+			"speed": 1.9,
+			"dps": 47.34,
+			"damageMin": 62,
+			"damageMax": 117
+		}
+	},
+	{
+		"id": 278223,
+		"name": "Fang of the Forlorn",
+		"icon": "inv_weapon_shortblade_54",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"healingPower": 176,
+			"spellDamage": 58,
+			"spirit": 12
+		},
+		"inArea": [
+			{
+				"area": "Snowy",
+				"stats": {
+					"healingPower": 18,
+					"spellDamage": 6
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Snowy"
+			]
+		},
+		"weapon": {
+			"type": "dagger",
+			"hand": "mainHand",
+			"speed": 1.7,
+			"dps": 31.56,
+			"damageMin": 37,
+			"damageMax": 70
+		}
+	},
+	{
+		"id": 278224,
+		"name": "Yjn'raathma, Sword of the Still Wind",
+		"icon": "inv_sword_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 10,
+			"stamina": 8
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "oneHand",
+			"speed": 2.6,
+			"dps": 47.34,
+			"damageMin": 86,
+			"damageMax": 160
+		},
+		"effects": [
+			{
+				"name": "Yjn'raathma, Sword of the Still Wind (1306933)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
+		"id": 278226,
+		"name": "Wand of Forgotten Wails",
+		"icon": "inv_wand_1h_raidhyjalc60_d_01",
+		"slot": "ranged",
+		"rangedType": "wand",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 5,
+			"intellect": 7,
+			"healingPower": 13,
+			"spellDamage": 13
+		},
+		"weapon": {
+			"speed": 2,
+			"dps": 76.72,
+			"damageMin": 107,
+			"damageMax": 199
+		}
+	},
+	{
+		"id": 278227,
+		"name": "Dreadmire Hatchet",
+		"icon": "inv_axe_1h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 11,
+			"stamina": 13
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 21,
+					"rangedAttackPower": 21
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		},
+		"weapon": {
+			"type": "axe",
+			"hand": "oneHand",
+			"speed": 2.7,
+			"dps": 47.34,
+			"damageMin": 89,
+			"damageMax": 166
+		}
+	},
+	{
+		"id": 278228,
+		"name": "Halberd of Regret",
+		"icon": "inv_polearm_2h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"agility": 10,
+			"stamina": 30,
+			"defenseRating": 10,
+			"shadowResistance": 12
+		},
+		"weapon": {
+			"type": "polearm",
+			"hand": "twoHand",
+			"speed": 2.4,
+			"dps": 61.54,
+			"damageMin": 118,
+			"damageMax": 177
+		}
+	},
+	{
+		"id": 278229,
+		"name": "Soulrip Staff",
+		"icon": "inv_staff_2h_raidhyjalc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 94,
+			"spellDamage": 94,
+			"spirit": 31
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3.1,
+			"dps": 45.76,
+			"damageMin": 113,
+			"damageMax": 170
+		},
+		"effects": [
+			{
+				"name": "Soulrip (1307315)",
+				"kind": "proc",
+				"icdMs": 1000
+			}
+		]
+	},
+	{
+		"id": 278236,
+		"name": "Robe of Withered Boughs",
+		"icon": "inv_chest_cloth_42",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 30,
+			"spellDamage": 30,
+			"armor": 100
+		},
+		"effects": [
+			{
+				"name": "Resist Snare/Root 15 (1306362)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278237,
+		"name": "Mask of Festering Madness",
+		"icon": "inv_misc_bandana_01",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 27,
+			"stamina": 22,
+			"hitRating": 12,
+			"armor": 160,
+			"shadowResistance": 5
+		},
+		"effects": [
+			{
+				"name": "Reduce Dispel Type Duration - Disease 15 (1306607)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278238,
+		"name": "Thornrot Treads",
+		"icon": "inv_boots_04",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"healingPower": 18,
+			"spellDamage": 6,
+			"armor": 286,
+			"bonusArmor": 80
+		},
+		"effects": [
+			{
+				"name": "Efficiency - Mana 01 (1306650)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278239,
+		"name": "Grips of Fading Life",
+		"icon": "inv_gauntlets_28",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 26,
+			"critRating": 21,
+			"armor": 461,
+			"stat39": 9
+		}
+	},
+	{
+		"id": 278240,
+		"name": "Rootbound Girdle",
+		"icon": "inv_belt_35",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"hitRating": 10,
+			"defenseRating": 6,
+			"armor": 415
+		}
+	},
+	{
+		"id": 278247,
+		"name": "Hood of Twisted Renewal",
+		"icon": "inv_helmet_06",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 21,
+			"spirit": 21,
+			"critRating": 28,
+			"armor": 81
+		}
+	},
+	{
+		"id": 278248,
+		"name": "Leggings of Forgotten Duty",
+		"icon": "inv_pants_09",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 37,
+			"expertiseRating": 5,
+			"defenseRating": 14,
+			"armor": 173
+		}
+	},
+	{
+		"id": 278250,
+		"name": "Sporebloom Bracers",
+		"icon": "inv_bracer_12",
+		"slot": "wrist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"armor": 86,
+			"natureResistance": 10
+		},
+		"fightTags": {
+			"areas": [
+				"Swamp"
+			]
+		},
+		"effects": [
+			{
+				"name": "Sporebloom (1306672)",
+				"kind": "passive",
+				"durationMs": -1
+			}
+		]
+	},
+	{
+		"id": 278251,
+		"name": "Blightbark Hauberk",
+		"icon": "inv_chest_chain_04",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 24,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"spirit": 21,
+			"armor": 416
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"spellDamage": 16
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		}
+	},
+	{
+		"id": 278253,
+		"name": "Fallen Grove Sabatons",
+		"icon": "inv_boots_plate_05",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 13,
+			"armor": 507
+		},
+		"inArea": [
+			{
+				"area": "Wasteland",
+				"stats": {
+					"mp5": 10
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Wasteland"
+			]
+		}
+	},
+	{
+		"id": 278254,
+		"name": "Footwraps of the Fallen Watch",
+		"icon": "inv_boots_cloth_19",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"spirit": 14,
+			"armor": 69
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"spellDamage": 19
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		}
+	},
+	{
+		"id": 278255,
+		"name": "Echoesworn Brigandine",
+		"icon": "inv_chest_plate06",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 26,
+			"intellect": 20,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"spirit": 18,
+			"armor": 197
+		}
+	},
+	{
+		"id": 278256,
+		"name": "Belt of Endless Marches",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 26,
+			"stamina": 15,
+			"intellect": 8,
+			"spirit": 8,
+			"armor": 234
+		}
+	},
+	{
+		"id": 278257,
+		"name": "Spiritbound Wristguards",
+		"icon": "inv_bracer_06",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 18,
+			"armor": 182
+		}
+	},
+	{
+		"id": 278258,
+		"name": "Greathelm of the Colossus",
+		"icon": "inv_helmet_01",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 32,
+			"hitRating": 10,
+			"armor": 599,
+			"bonusArmor": 230
+		},
+		"effects": [
+			{
+				"name": "Greathelm of the Colossus (1306686)",
+				"kind": "passive"
+			},
+			{
+				"name": "Greathelm of the Colossus (1306687)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278259,
+		"name": "Phantom Commander Cloak",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 22,
+			"attackPower": 10,
+			"rangedAttackPower": 10,
+			"armor": 50
+		},
+		"effects": [
+			{
+				"name": "Resist Fear 05 (1306680)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278260,
+		"name": "Wraithfang Knives",
+		"icon": "inv_throwingknife_04",
+		"slot": "ranged",
+		"rangedType": "thrown",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 7,
+			"attackPower": 10,
+			"rangedAttackPower": 10,
+			"hitRating": 10
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"attackPower": 9,
+					"rangedAttackPower": 9
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		},
+		"weapon": {
+			"speed": 1.8,
+			"dps": 42.61,
+			"damageMin": 53,
+			"damageMax": 100
+		}
+	},
+	{
+		"id": 278263,
+		"name": "Spritewing Mantle",
+		"icon": "inv_shoulder_05",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 25,
+			"intellect": 14,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"critRating": 14,
+			"armor": 75
+		}
+	},
+	{
+		"id": 278264,
+		"name": "Vaelorian's Clutches",
+		"icon": "inv_gauntlets_22",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 17,
+			"stamina": 16,
+			"armor": 123,
+			"fireResistance": 10
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"effects": [
+			{
+				"name": "Increased Off Hand Hit 02 (1306681)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278266,
+		"name": "Legionstriders",
+		"icon": "inv_boots_chain_06",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 24,
+			"intellect": 10,
+			"attackPower": 32,
+			"rangedAttackPower": 32,
+			"armor": 286
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 18,
+					"rangedAttackPower": 18
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		}
+	},
+	{
+		"id": 278267,
+		"name": "Legguards of the Last Stand",
+		"icon": "inv_pants_plate_15",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 31,
+			"intellect": 21,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"defenseRating": 10,
+			"blockRating": 5,
+			"armor": 646
+		}
+	},
+	{
+		"id": 278268,
+		"name": "Girdle of Living Granite",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 15,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"hasteRating": 20,
+			"armor": 415
+		},
+		"inArea": [
+			{
+				"area": "Mountainous",
+				"stats": {
+					"healingPower": 18,
+					"spellDamage": 6
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Mountainous"
+			]
+		}
+	},
+	{
+		"id": 278269,
+		"name": "Basaltus' Seal",
+		"icon": "inv_jewelry_ring_37",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"defenseRating": 6,
+			"blockValue": 21
+		},
+		"unique": true
+	},
+	{
+		"id": 278270,
+		"name": "Decayer's Drape",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 8,
+			"spellPiercing": 7,
+			"hitRating": 10,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278271,
+		"name": "Seed of Unreason",
+		"icon": "inv_jewelry_necklace_01",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"spirit": 9,
+			"attackPower": 36,
+			"rangedAttackPower": 36,
+			"critRating": 14
+		}
+	},
+	{
+		"id": 278272,
+		"name": "Belt of Restorative Gales",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 14,
+			"healingPower": 57,
+			"spellDamage": 19,
+			"spirit": 14,
+			"armor": 56
+		}
+	},
+	{
+		"id": 278273,
+		"name": "Roostkeeper's Visage",
+		"icon": "inv_helmet_17",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 31,
+			"expertiseRating": 9,
+			"defenseRating": 10,
+			"armor": 160,
+			"natureResistance": 10
+		}
+	},
+	{
+		"id": 278274,
+		"name": "Summitrider Footpads",
+		"icon": "inv_boots_cloth_07",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 22,
+			"intellect": 14,
+			"spirit": 10,
+			"hitRating": 18,
+			"armor": 136
+		}
+	},
+	{
+		"id": 278275,
+		"name": "Cuirass of the Broken Oath",
+		"icon": "inv_chest_chain_05",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 26,
+			"stamina": 24,
+			"intellect": 16,
+			"critRating": 14,
+			"armor": 416
+		}
+	},
+	{
+		"id": 278277,
+		"name": "Huntmaster's Gauntlets",
+		"icon": "inv_gauntlets_28",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 22,
+			"agility": 10,
+			"stamina": 15,
+			"intellect": 11,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"armor": 461
+		}
+	},
+	{
+		"id": 278278,
+		"name": "Libram of the Wild Sky",
+		"icon": "inv_misc_book_02",
+		"slot": "ranged",
+		"rangedType": "libram",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		},
+		"effects": [
+			{
+				"name": "Libram of the Wild Sky (1306786)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278280,
+		"name": "Tempestwing Circlet",
+		"icon": "inv_helmet_32",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 27,
+			"healingPower": 9,
+			"spellDamage": 9,
+			"critRating": 21,
+			"armor": 81
+		}
+	},
+	{
+		"id": 278294,
+		"name": "Dusksong Dungarees",
+		"icon": "inv_pants_08",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 26,
+			"stamina": 20,
+			"critRating": 14,
+			"armor": 173,
+			"shadowResistance": 17
+		}
+	},
+	{
+		"id": 278295,
+		"name": "Girdle of Soothing Winds",
+		"icon": "inv_belt_17",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 24,
+			"healingPower": 15,
+			"spellDamage": 5,
+			"critRating": 14,
+			"armor": 234
+		}
+	},
+	{
+		"id": 278296,
+		"name": "Aerieguard Breastplate",
+		"icon": "inv_chest_plate14",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 22,
+			"intellect": 31,
+			"healingPower": 22,
+			"spellDamage": 7,
+			"spirit": 17,
+			"armor": 738
+		}
+	},
+	{
+		"id": 278297,
+		"name": "Thundercrest Pauldrons",
+		"icon": "inv_shoulder_26",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 24,
+			"agility": 10,
+			"stamina": 16,
+			"hitRating": 10,
+			"defenseRating": 7,
+			"armor": 553
+		}
+	},
+	{
+		"id": 278298,
+		"name": "Skywarden Pendant",
+		"icon": "inv_jewelry_necklace_22",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 13,
+			"stamina": 10,
+			"hitRating": 10
+		},
+		"effects": [
+			{
+				"name": "Skywarden Pedant (1306759)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278299,
+		"name": "Robe of Veiled Stars",
+		"icon": "inv_shirt_17",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 13,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"armor": 100
+		},
+		"effects": [
+			{
+				"name": "Decrease Threat All 04 (1298505)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278300,
+		"name": "Astral Bindings",
+		"icon": "inv_bracer_08",
+		"slot": "wrist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"attackPower": 20,
+			"rangedAttackPower": 20,
+			"expertiseRating": 9,
+			"defenseRating": 6,
+			"armor": 86
+		}
+	},
+	{
+		"id": 278301,
+		"name": "Phasewalkers",
+		"icon": "inv_boots_cloth_14",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 17,
+			"healingPower": 28,
+			"spellDamage": 28,
+			"spellPiercing": 5,
+			"armor": 286
+		}
+	},
+	{
+		"id": 278302,
+		"name": "Crown of the Crescent Hunt",
+		"icon": "inv_helmet_04",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 32,
+			"stamina": 20,
+			"intellect": 14,
+			"spirit": 13,
+			"armor": 338
+		}
+	},
+	{
+		"id": 278303,
+		"name": "Shattering Star Girdle",
+		"icon": "inv_belt_plate_raidwarriorhyjalc60_d_01",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 24,
+			"hitRating": 5,
+			"critRating": 14,
+			"armor": 415
+		}
+	},
+	{
+		"id": 278304,
+		"name": "Prism of Duality",
+		"icon": "ability_druid_eclipse",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"hitRating": 12
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Prism of Duality (1308128)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278305,
+		"name": "Wand of Pale Light",
+		"icon": "inv_wand_1h_raidhyjalc60_d_01",
+		"slot": "ranged",
+		"rangedType": "wand",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 22,
+			"spellDamage": 7
+		},
+		"weapon": {
+			"speed": 1.7,
+			"dps": 76.72,
+			"damageMin": 91,
+			"damageMax": 170
+		}
+	},
+	{
+		"id": 278306,
+		"name": "Moonstep Slippers",
+		"icon": "inv_boots_cloth_03",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 24,
+			"healingPower": 31,
+			"spellDamage": 10,
+			"armor": 69,
+			"mp5": 7
+		}
+	},
+	{
+		"id": 278307,
+		"name": "Starshaper Vestments",
+		"icon": "inv_chest_cloth_14",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 31,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"critRating": 14,
+			"armor": 197
+		}
+	},
+	{
+		"id": 278308,
+		"name": "Moonsplitter Cord",
+		"slot": "waist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 24,
+			"spellPiercing": 6,
+			"critRating": 14,
+			"armor": 111
+		}
+	},
+	{
+		"id": 278309,
+		"name": "Starfall Leggings",
+		"icon": "inv_pants_leather_01",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"spirit": 22,
+			"armor": 364,
+			"arcaneResistance": 18
+		}
+	},
+	{
+		"id": 278310,
+		"name": "Gauntlets of Lunar Resolve",
+		"icon": "inv_gauntlets_30",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 11,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 15,
+			"armor": 461
+		}
+	},
+	{
+		"id": 278311,
+		"name": "Ring of Last Light",
+		"icon": "inv_jewelry_ring_34",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"stamina": 10,
+			"critRating": 14
+		},
+		"unique": true
+	},
+	{
+		"id": 278312,
+		"name": "Frozen Shoulderpads",
+		"icon": "inv_shoulder_25",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 12,
+			"frostDamage": 26,
+			"armor": 75,
+			"frostResistance": 15
+		}
+	},
+	{
+		"id": 278313,
+		"name": "Cowl of Winter's Grace",
+		"icon": "inv_helmet_21",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 21,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"critRating": 14,
+			"armor": 160,
+			"frostResistance": 15
+		}
+	},
+	{
+		"id": 278314,
+		"name": "Chain of the Dark Elder",
+		"icon": "inv_chest_chain_07",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 27,
+			"agility": 19,
+			"intellect": 17,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"armor": 416
+		}
+	},
+	{
+		"id": 278315,
+		"name": "Helm of the Unbreakable",
+		"icon": "inv_helmet_25",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"stamina": 28,
+			"expertiseRating": 15,
+			"defenseRating": 8,
+			"armor": 599,
+			"frostResistance": 10
+		}
+	},
+	{
+		"id": 278316,
+		"name": "Froststride Sabatons",
+		"icon": "inv_boots_plate_07",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"armor": 507
+		},
+		"fightTags": {
+			"areas": [
+				"Snowy"
+			]
+		},
+		"effects": [
+			{
+				"name": "Froststrider (1306908)",
+				"kind": "passive",
+				"durationMs": -1
+			}
+		]
+	},
+	{
+		"id": 278317,
+		"name": "Shroud of Vitality",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 8,
+			"intellect": 7,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 14,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278318,
+		"name": "Headdress of Enduring Faith",
+		"icon": "inv_helmet_23",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 22,
+			"intellect": 15,
+			"healingPower": 31,
+			"spellDamage": 10,
+			"spirit": 29,
+			"armor": 81
+		}
+	},
+	{
+		"id": 278319,
+		"name": "Leggings of the White Summit",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 22,
+			"stamina": 27,
+			"critRating": 14,
+			"armor": 173,
+			"frostResistance": 17
+		}
+	},
+	{
+		"id": 278320,
+		"name": "Waistband of Ala'ro",
+		"icon": "inv_belt_31",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 14,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"hitRating": 10,
+			"armor": 234
+		}
+	},
+	{
+		"id": 278321,
+		"name": "Snowdrift Bindings",
+		"icon": "inv_bracer_18",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 12,
+			"healingPower": 18,
+			"spellDamage": 6,
+			"critRating": 7,
+			"armor": 182
+		}
+	},
+	{
+		"id": 278322,
+		"name": "Bearclaw Bracers",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 13,
+			"stamina": 14,
+			"critRating": 14,
+			"armor": 323
+		}
+	},
+	{
+		"id": 278323,
+		"name": "Great Bear's Mark",
+		"icon": "inv_jewelry_necklace_04",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 12,
+			"stamina": 15,
+			"expertiseRating": 10,
+			"defenseRating": 5
+		}
+	},
+	{
+		"id": 278389,
+		"name": "Wildweave Pants",
+		"icon": "inv_pants_07",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 23,
+			"healingPower": 26,
+			"spellDamage": 26,
+			"hitRating": 10,
+			"armor": 88,
+			"fireResistance": 10
+		}
+	},
+	{
+		"id": 278390,
+		"name": "Godhunter Grips",
+		"icon": "inv_gauntlets_19",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 17,
+			"agility": 14,
+			"stamina": 18,
+			"intellect": 8,
+			"armor": 123
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 15,
+					"rangedAttackPower": 15
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		}
+	},
+	{
+		"id": 278392,
+		"name": "Grovemender's Cinch",
+		"icon": "inv_belt_23",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 18,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"critRating": 14,
+			"armor": 234
+		}
+	},
+	{
+		"id": 278393,
+		"name": "Primeval Beast Girdle",
+		"icon": "inv_belt_12",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 10,
+			"holyDamage": 34,
+			"defenseRating": 7,
+			"armor": 415
+		}
+	},
+	{
+		"id": 278394,
+		"name": "Drake Root Pauldrons",
+		"icon": "inv_shoulder_15",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"agility": 15,
+			"stamina": 15,
+			"parryRating": 12,
+			"armor": 553
+		}
+	},
+	{
+		"id": 278395,
+		"name": "Band of the Bound Wyrm",
+		"icon": "inv_jewelry_ring_41",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hitRating": 12
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"spellDamage": 12
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"unique": true
+	},
+	{
+		"id": 278405,
+		"name": "Despair's End",
+		"icon": "spell_nature_crystalball",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 14,
+			"intellect": 13,
+			"healingPower": 33,
+			"spellDamage": 11
+		},
+		"weapon": {
+			"type": "offHand",
+			"hand": "offHand"
+		}
+	},
+	{
+		"id": 278407,
+		"name": "Gloves of Flourishing Grace",
+		"icon": "inv_gauntlets_06",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 13,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"critRating": 14,
+			"armor": 63
+		}
+	},
+	{
+		"id": 278408,
+		"name": "Chaps of Faded Reverie",
+		"icon": "inv_pants_cloth_06",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 19,
+			"healingPower": 62,
+			"spellDamage": 21,
+			"armor": 173,
+			"mp5": 10
+		}
+	},
+	{
+		"id": 278409,
+		"name": "Ashleaf Treads",
+		"icon": "inv_boots_07",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"stamina": 25,
+			"hitRating": 11,
+			"defenseRating": 7,
+			"armor": 136
+		}
+	},
+	{
+		"id": 278410,
+		"name": "Spaulders of the King's Hunt",
+		"icon": "inv_shoulder_10",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 14,
+			"stamina": 18,
+			"intellect": 14,
+			"spirit": 9,
+			"hitRating": 10,
+			"armor": 312
+		}
+	},
+	{
+		"id": 278412,
+		"name": "Cloak of the Unerring",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"agility": 7,
+			"stamina": 12,
+			"hitRating": 10,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278413,
+		"name": "Mirewoven Mitts",
+		"icon": "inv_gauntlets_16",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 12,
+			"shadowDamage": 26,
+			"spirit": 12,
+			"armor": 63
+		}
+	},
+	{
+		"id": 278414,
+		"name": "Miststalker Leggings",
+		"icon": "inv_pants_05",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 26,
+			"healingPower": 36,
+			"spellDamage": 36,
+			"critRating": 14,
+			"armor": 173
+		}
+	},
+	{
+		"id": 278416,
+		"name": "Belt of Faded Steps",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 14,
+			"stamina": 18,
+			"intellect": 14,
+			"critRating": 14,
+			"armor": 234
+		}
+	},
+	{
+		"id": 278417,
+		"name": "Helm of the Murkwatch",
+		"icon": "ability_mount_whitedirewolf",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 17,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"spirit": 12,
+			"hitRating": 10,
+			"armor": 338
+		}
+	},
+	{
+		"id": 278418,
+		"name": "Suffocating Gauntlets",
+		"icon": "inv_gauntlets_29",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 24,
+			"defenseRating": 7,
+			"blockRating": 10,
+			"armor": 461
+		}
+	},
+	{
+		"id": 278419,
+		"name": "Old Gloomlurker Eye",
+		"icon": "inv_elemental_primal_life",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"natureResistance": 15
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"spellDamage": 35
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Old Gloomlurker Eye (1307014)",
+				"kind": "onUse",
+				"durationMs": 10000
+			}
+		]
+	},
+	{
+		"id": 278420,
+		"name": "Robe of Unseen Whispers",
+		"icon": "inv_chest_cloth_39",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 55,
+		"stats": {
+			"stamina": 23,
+			"intellect": 18,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"spirit": 19,
+			"armor": 100
+		}
+	},
+	{
+		"id": 278421,
+		"name": "Spaulders of Lost Paths",
+		"icon": "inv_shoulder_12",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 18,
+			"stamina": 16,
+			"hitRating": 10,
+			"dodgeRating": 12,
+			"armor": 148,
+			"natureResistance": 8
+		}
+	},
+	{
+		"id": 278422,
+		"name": "Gloomhide Chestguard",
+		"icon": "inv_chest_plate07",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 15,
+			"healingPower": 46,
+			"spellDamage": 15,
+			"spirit": 31,
+			"critRating": 14,
+			"armor": 416
+		}
+	},
+	{
+		"id": 278424,
+		"name": "Girdle of the Drowned",
+		"icon": "inv_belt_27",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 14,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hitRating": 10,
+			"armor": 415
+		}
+	},
+	{
+		"id": 278425,
+		"name": "Patient Terror Pauldrons",
+		"icon": "inv_shoulder_22",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 19,
+			"intellect": 14,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"spirit": 16,
+			"armor": 553
+		}
+	},
+	{
+		"id": 278426,
+		"name": "Gloomrunner's Ring",
+		"icon": "inv_jewelry_ring_08",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 13,
+			"stamina": 13,
+			"hitRating": 15
+		},
+		"unique": true
+	},
+	{
+		"id": 278428,
+		"name": "Cincture of Possession",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 7,
+			"spellDamage": 7,
+			"spellPiercing": 5,
+			"armor": 56
+		}
+	},
+	{
+		"id": 278429,
+		"name": "Dreambound Husk",
+		"icon": "inv_chest_leather_06",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 31,
+			"stamina": 25,
+			"defenseRating": 11,
+			"armor": 197
+		}
+	},
+	{
+		"id": 278430,
+		"name": "Rothide Handguards",
+		"icon": "inv_gauntlets_15",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 14,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"armor": 123,
+			"shadowResistance": 10
+		}
+	},
+	{
+		"id": 278431,
+		"name": "Pauldrons of the Hollow God",
+		"icon": "inv_shoulder_14",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 21,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"hitRating": 15,
+			"armor": 312
+		}
+	},
+	{
+		"id": 278432,
+		"name": "Helm of the Empty Vessel",
+		"icon": "inv_helmet_13",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"agility": 12,
+			"stamina": 22,
+			"intellect": 18,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"armor": 599
+		}
+	},
+	{
+		"id": 278433,
+		"name": "Loop of Lingering Echoes",
+		"icon": "inv_jewelry_ring_39",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 8,
+			"attackPower": 36,
+			"rangedAttackPower": 36,
+			"critRating": 14
+		},
+		"inArea": [
+			{
+				"area": "Haunted",
+				"stats": {
+					"attackPower": 12,
+					"rangedAttackPower": 12
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Haunted"
+			]
+		},
+		"unique": true
+	},
+	{
+		"id": 278434,
+		"name": "Specterskin Bracers",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"spirit": 13,
+			"armor": 44,
+			"shadowResistance": 10
+		}
+	},
+	{
+		"id": 278435,
+		"name": "Bands of the Abyss",
+		"slot": "wrist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 16,
+			"stamina": 13,
+			"attackPower": 16,
+			"rangedAttackPower": 16,
+			"armor": 86
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"attackPower": 24,
+					"rangedAttackPower": 24
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		}
+	},
+	{
+		"id": 278436,
+		"name": "Leggings of Borrowed Flesh",
+		"icon": "inv_pants_03",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 31,
+			"intellect": 21,
+			"spirit": 10,
+			"critRating": 14,
+			"armor": 364
+		},
+		"effects": [
+			{
+				"name": "Resist Charm 05 (1294786)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278438,
+		"name": "Soulwake Gauntlets",
+		"icon": "inv_misc_desecrated_mailglove",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"spirit": 18,
+			"critRating": 14,
+			"armor": 260
+		}
+	},
+	{
+		"id": 278439,
+		"name": "Monolith Sabatons",
+		"icon": "inv_boots_plate_09",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 15,
+			"defenseRating": 10,
+			"armor": 507,
+			"shadowResistance": 10
+		}
+	},
+	{
+		"id": 278440,
+		"name": "Totem of The Undergrove",
+		"icon": "spell_nature_diseasecleansingtotem",
+		"slot": "ranged",
+		"rangedType": "totem",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		},
+		"effects": [
+			{
+				"name": "Totem of The Undergrove (1307208)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278441,
+		"name": "Dreamless Sky Epaulets",
+		"icon": "inv_shoulder_18",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"intellect": 18,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"hitRating": 10,
+			"armor": 75
+		}
+	},
+	{
+		"id": 278442,
+		"name": "Sunken Spaulders",
+		"icon": "inv_shoulder_01",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"spirit": 21,
+			"critRating": 14,
+			"armor": 148
+		}
+	},
+	{
+		"id": 278443,
+		"name": "Leggings of Ancient Council",
+		"icon": "inv_pants_mail_06",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 24,
+			"intellect": 14,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"critRating": 21,
+			"armor": 364
+		}
+	},
+	{
+		"id": 278444,
+		"name": "Boots of Emerald Lightning",
+		"icon": "inv_boots_chain_03",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 21,
+			"stamina": 15,
+			"intellect": 15,
+			"hitRating": 10,
+			"armor": 286
+		}
+	},
+	{
+		"id": 278445,
+		"name": "Vambraces of Bound Spirit",
+		"icon": "inv_bracer_19",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 9,
+			"stamina": 18,
+			"defenseRating": 4,
+			"parryRating": 12,
+			"armor": 323
+		}
+	},
+	{
+		"id": 278446,
+		"name": "Cloak of the Verdant Conclave",
+		"icon": "inv_misc_cape_09",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 10,
+			"stamina": 15,
+			"expertiseRating": 10,
+			"defenseRating": 7,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278447,
+		"name": "Sacred Glade Talwar",
+		"icon": "inv_sword_37",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 8,
+			"agility": 9,
+			"stamina": 5
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "oneHand",
+			"speed": 2.2,
+			"dps": 47.34,
+			"damageMin": 72,
+			"damageMax": 135
+		}
+	},
+	{
+		"id": 278448,
+		"name": "Lucid Slumber Leggings",
+		"icon": "inv_pants_cloth_02",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 19,
+			"intellect": 17,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 27,
+			"armor": 88
+		}
+	},
+	{
+		"id": 278449,
+		"name": "Tunic of the Restless",
+		"icon": "inv_chest_leather_03",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 30,
+			"stamina": 22,
+			"hitRating": 10,
+			"armor": 197,
+			"shadowResistance": 12
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"attackPower": 21,
+					"rangedAttackPower": 21
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		}
+	},
+	{
+		"id": 278450,
+		"name": "Phantomspeaker Mask",
+		"icon": "inv_helmet_56",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 23,
+			"healingPower": 31,
+			"spellDamage": 10,
+			"spirit": 21,
+			"armor": 338
+		},
+		"inArea": [
+			{
+				"area": "Haunted",
+				"stats": {
+					"healingPower": 18,
+					"spellDamage": 6
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Haunted"
+			]
+		}
+	},
+	{
+		"id": 278451,
+		"name": "Crown of Vigilance",
+		"icon": "inv_helmet_19",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 19,
+			"intellect": 27,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 17,
+			"armor": 599
+		}
+	},
+	{
+		"id": 278452,
+		"name": "Warplate of Burden",
+		"icon": "inv_chest_plate12",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 30,
+			"agility": 20,
+			"spirit": 15,
+			"critRating": 14,
+			"armor": 738
+		},
+		"effects": [
+			{
+				"name": "Warplate of Burden (1307760)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278453,
+		"name": "Whisperchain Amulet",
+		"icon": "inv_jewelry_necklace_04",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 20,
+			"spellDamage": 7,
+			"critRating": 14,
+			"shadowResistance": 13
+		}
+	},
+	{
+		"id": 278455,
+		"name": "Footwraps of Serenity",
+		"icon": "inv_boots_cloth_05",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"healingPower": 20,
+			"spellDamage": 7,
+			"spirit": 17,
+			"critRating": 14,
+			"armor": 69
+		}
+	},
+	{
+		"id": 278456,
+		"name": "Rootbinder's Boots",
+		"icon": "inv_boots_cloth_04",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 10,
+			"spirit": 10,
+			"armor": 136
+		},
+		"effects": [
+			{
+				"name": "Rootbinder's Will (1307519)",
+				"kind": "onUse",
+				"durationMs": 10000
+			}
+		]
+	},
+	{
+		"id": 278457,
+		"name": "Starsong Circlet",
+		"icon": "inv_helmet_55",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 25,
+			"intellect": 16,
+			"healingPower": 28,
+			"spellDamage": 28,
+			"spellPiercing": 5,
+			"armor": 160
+		}
+	},
+	{
+		"id": 278458,
+		"name": "Bracers of Natural Order",
+		"icon": "inv_bracer_16",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"agility": 8,
+			"stamina": 12,
+			"intellect": 11,
+			"armor": 182
+		}
+	},
+	{
+		"id": 278460,
+		"name": "Idol of the Wild Court",
+		"icon": "inv_relics_idolofrejuvenation",
+		"slot": "ranged",
+		"rangedType": "idol",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		},
+		"effects": [
+			{
+				"name": "Idol of the Wild Court (1307400)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278461,
+		"name": "Secare'alas, Edge of Shattering Skies",
+		"icon": "inv_weapon_shortblade_39",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 8,
+			"hitRating": 10
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Dragonkin"
+			]
+		},
+		"weapon": {
+			"type": "dagger",
+			"hand": "oneHand",
+			"speed": 1.6,
+			"dps": 47.34,
+			"damageMin": 53,
+			"damageMax": 98
+		},
+		"effects": [
+			{
+				"name": "Skyshatter (1307696)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
+		"id": 278463,
+		"name": "Shriekstep Slippers",
+		"icon": "inv_boots_cloth_10",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"shadowDamage": 34,
+			"spirit": 18,
+			"hitRating": 12,
+			"armor": 69
+		}
+	},
+	{
+		"id": 278464,
+		"name": "Gloves of Bitter Service",
+		"icon": "inv_gauntlets_21",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"stamina": 14,
+			"spirit": 8,
+			"hitRating": 10,
+			"defenseRating": 9,
+			"armor": 123
+		}
+	},
+	{
 		"id": 278468,
 		"name": "Premier Grand Marshal's Barricade",
 		"icon": "inv_shield_05",
@@ -209158,6 +212641,1059 @@
 		]
 	},
 	{
+		"id": 278473,
+		"name": "Sky-Shorn Bracers",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 14,
+			"stamina": 13,
+			"intellect": 12,
+			"armor": 182
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Dragonkin"
+				],
+				"stats": {
+					"attackPower": 15,
+					"rangedAttackPower": 15
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Dragonkin"
+			]
+		}
+	},
+	{
+		"id": 278474,
+		"name": "Legplates of Mourning",
+		"icon": "inv_pants_plate_03",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 19,
+			"intellect": 25,
+			"healingPower": 31,
+			"spellDamage": 10,
+			"armor": 646,
+			"mp5": 8
+		}
+	},
+	{
+		"id": 278475,
+		"name": "Gorget of Remorse",
+		"icon": "inv_jewelry_necklace_12",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 13,
+			"spirit": 5,
+			"hitRating": 5,
+			"expertiseRating": 5
+		}
+	},
+	{
+		"id": 278476,
+		"name": "Bark of the Scale",
+		"icon": "inv_misc_herb_nightmareseed",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"natureResistance": 20,
+			"stat39": 15
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Dragonkin"
+			]
+		},
+		"unique": true,
+		"setId": 241,
+		"setName": "Scale of the Gods",
+		"effects": [
+			{
+				"name": "Bark of the Scale (1307792)",
+				"kind": "proc",
+				"icdMs": 10000
+			}
+		]
+	},
+	{
+		"id": 278477,
+		"name": "Sorlandris, Branch of a Thousand Shapes",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"agility": 24,
+			"stamina": 18,
+			"intellect": 15
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 2.7,
+			"dps": 61.54,
+			"damageMin": 132,
+			"damageMax": 199
+		}
+	},
+	{
+		"id": 278480,
+		"name": "Foreststalker Treads",
+		"icon": "inv_boots_cloth_02",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 18,
+			"stamina": 20,
+			"critRating": 14,
+			"armor": 136
+		},
+		"fightTags": {
+			"areas": [
+				"ForestGrassland"
+			]
+		},
+		"effects": [
+			{
+				"name": "Foreststalker (1308022)",
+				"kind": "passive",
+				"durationMs": -1
+			}
+		]
+	},
+	{
+		"id": 278481,
+		"name": "Final Bloom Spaulders",
+		"icon": "inv_misc_desecrated_mailshoulder",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 19,
+			"healingPower": 53,
+			"spellDamage": 18,
+			"armor": 312,
+			"mp5": 4
+		}
+	},
+	{
+		"id": 278486,
+		"name": "Mortal King Legguards",
+		"icon": "inv_pants_plate_05",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 25,
+			"agility": 14,
+			"stamina": 24,
+			"critRating": 14,
+			"armor": 646
+		}
+	},
+	{
+		"id": 278487,
+		"name": "Wild God's Favor",
+		"icon": "icon_upgradestone_beast_legendary",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"natureResistance": 20
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 81,
+					"rangedAttackPower": 81
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		},
+		"limitCategory": 721
+	},
+	{
+		"id": 278496,
+		"name": "Starbreaker Gauntlets",
+		"icon": "inv_gauntlets_30",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"stamina": 19,
+			"natureDamage": 19,
+			"critRating": 14,
+			"armor": 298
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278497,
+		"name": "Cord of Ancient Burden",
+		"slot": "waist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 7,
+			"agility": 15,
+			"stamina": 26,
+			"defenseRating": 12,
+			"armor": 125
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278498,
+		"name": "Astraea's Promise",
+		"icon": "inv_jewelry_ring_31",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"spirit": 19
+		},
+		"unique": true,
+		"unreleased": true
+	},
+	{
+		"id": 278499,
+		"name": "Kindred Bands",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 19,
+			"stamina": 12,
+			"intellect": 16,
+			"armor": 208
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278500,
+		"name": "Convergence Plate",
+		"icon": "inv_chest_plate10",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 26,
+			"agility": 12,
+			"stamina": 23,
+			"intellect": 16,
+			"holyDamage": 24,
+			"armor": 846
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278501,
+		"name": "Blackthorne Boots",
+		"icon": "inv_boots_cloth_11",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 12,
+			"intellect": 12,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"spirit": 11,
+			"armor": 79
+		},
+		"unreleased": true,
+		"effects": [
+			{
+				"name": "Mod Crit Chance At Target Health 06% (1306900)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278503,
+		"name": "Boots of Hidden Tracks",
+		"icon": "inv_boots_cloth_15",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 20,
+			"stamina": 26,
+			"armor": 153
+		},
+		"unreleased": true,
+		"effects": [
+			{
+				"name": "Stealth 10 (1293069)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278504,
+		"name": "Gharalis' Nightmare",
+		"icon": "spell_shadow_evileye",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"spellDamage": 23,
+					"attackPower": 42,
+					"rangedAttackPower": 42
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Undead"
+			]
+		},
+		"unreleased": true,
+		"effects": [
+			{
+				"name": "Resist Charm 10 (1300925)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278505,
+		"name": "Shackles of Lost Sisters",
+		"icon": "inv_bracer_11",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"healingPower": 42,
+			"spellDamage": 14,
+			"spirit": 13,
+			"armor": 50
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278506,
+		"name": "Ring of Root and Star",
+		"icon": "inv_misc_root_02",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 11,
+			"agility": 7,
+			"stamina": 15,
+			"defenseRating": 4
+		},
+		"unique": true,
+		"unreleased": true,
+		"effects": [
+			{
+				"name": "Bramble Root (1307508)",
+				"kind": "passive"
+			},
+			{
+				"name": "Blazing Star (1307509)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278507,
+		"name": "Dream Prison Shackles",
+		"icon": "inv_bracer_15",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"hitRating": 9,
+			"defenseRating": 5,
+			"armor": 370
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278508,
+		"name": "Last Seer's Handwraps",
+		"icon": "inv_gauntlets_23",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 21,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 10,
+			"armor": 63
+		}
+	},
+	{
+		"id": 278509,
+		"name": "Vest of the Lightless Sky",
+		"icon": "inv_chest_leather_02",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"agility": 18,
+			"stamina": 23,
+			"critRating": 14,
+			"armor": 197
+		}
+	},
+	{
+		"id": 278510,
+		"name": "Thunderwake Handguards",
+		"icon": "inv_gauntlets_09",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 14,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"hitRating": 10,
+			"armor": 260
+		}
+	},
+	{
+		"id": 278511,
+		"name": "Kaldorei Resistance Leggings",
+		"icon": "inv_pants_06",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"agility": 12,
+			"stamina": 24,
+			"intellect": 16,
+			"armor": 364
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 30,
+					"rangedAttackPower": 30
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		}
+	},
+	{
+		"id": 278513,
+		"name": "Belt of Fallen Kingdoms",
+		"icon": "inv_belt_33",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 14,
+			"stamina": 21,
+			"defenseRating": 7,
+			"parryRating": 15,
+			"armor": 415
+		}
+	},
+	{
+		"id": 278514,
+		"name": "Shroud of Bygone Thrones",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 11,
+			"agility": 11,
+			"stamina": 12,
+			"intellect": 11,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278519,
+		"name": "Votive Ring",
+		"icon": "inv_jewelry_ring_56",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 10,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 11
+		},
+		"unique": true
+	},
+	{
+		"id": 278520,
+		"name": "Moonscribe Trousers",
+		"icon": "inv_pants_cloth_12",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 31,
+			"healingPower": 26,
+			"spellDamage": 26,
+			"spirit": 10,
+			"armor": 88
+		}
+	},
+	{
+		"id": 278522,
+		"name": "Footpads of the Sisterhood",
+		"icon": "inv_boots_08",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 11,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 21,
+			"armor": 136
+		}
+	},
+	{
+		"id": 278524,
+		"name": "Moon Guard Warhelm",
+		"icon": "inv_helmet_43",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"attackPower": 58,
+			"rangedAttackPower": 58,
+			"critRating": 21,
+			"armor": 338
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 21,
+					"rangedAttackPower": 21
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		}
+	},
+	{
+		"id": 278526,
+		"name": "Pauldrons of Zin-Azshari",
+		"icon": "inv_shoulder_21",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 13,
+			"intellect": 13,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"armor": 553
+		}
+	},
+	{
+		"id": 278537,
+		"name": "Great-Horn Gauntlets",
+		"icon": "inv_gauntlets_31",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 21,
+			"hitRating": 10,
+			"armor": 461
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 21,
+					"rangedAttackPower": 21
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		}
+	},
+	{
+		"id": 278538,
+		"name": "Oath of Elune",
+		"icon": "inv_jewelry_necklace_11",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 8,
+			"stamina": 18,
+			"defenseRating": 5,
+			"dodgeRating": 12
+		}
+	},
+	{
+		"id": 278539,
+		"name": "Astral Veil",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 10,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"hitRating": 11,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278540,
+		"name": "Starlight Throwing Knives",
+		"icon": "inv_throwingknife_05",
+		"slot": "ranged",
+		"rangedType": "thrown",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 9,
+			"defenseRating": 4
+		},
+		"weapon": {
+			"speed": 1.6,
+			"dps": 42.61,
+			"damageMin": 47,
+			"damageMax": 89
+		},
+		"effects": [
+			{
+				"name": "Increase Threat All 01 (1292683)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278541,
+		"name": "Vest of Unshackled Beasts",
+		"icon": "inv_chest_cloth_01",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 25,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"spellPiercing": 5,
+			"armor": 100
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"spellDamage": 11
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		}
+	},
+	{
+		"id": 278542,
+		"name": "Dreamsap Wristguards",
+		"icon": "inv_bracer_09",
+		"slot": "wrist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 7,
+			"intellect": 10,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"spirit": 11,
+			"hitRating": 10,
+			"armor": 86
+		}
+	},
+	{
+		"id": 278544,
+		"name": "Wildfang Chainmail",
+		"icon": "inv_chest_chain_05",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 23,
+			"stamina": 20,
+			"intellect": 22,
+			"hitRating": 10,
+			"armor": 416
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 21,
+					"rangedAttackPower": 21
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		}
+	},
+	{
+		"id": 278545,
+		"name": "Dawnbloom Bracers",
+		"icon": "inv_bracer_03",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 12,
+			"intellect": 16,
+			"healingPower": 18,
+			"spellDamage": 6,
+			"armor": 323
+		}
+	},
+	{
+		"id": 278546,
+		"name": "Shockseed Amulet",
+		"icon": "inv_jewelry_necklace_16",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"intellect": 10,
+			"spellPiercing": 3,
+			"critRating": 14
+		}
+	},
+	{
+		"id": 278547,
+		"name": "Nighthunt Signet",
+		"icon": "inv_jewelry_ring_28",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 9,
+			"agility": 9,
+			"stamina": 10,
+			"intellect": 12,
+			"healingPower": 6,
+			"spellDamage": 6,
+			"spellPiercing": 2
+		},
+		"unique": true
+	},
+	{
+		"id": 278548,
+		"name": "Sash of the Broodmother",
+		"icon": "inv_belt_30",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"healingPower": 42,
+			"spellDamage": 14,
+			"spirit": 15,
+			"armor": 56,
+			"fireResistance": 10
+		}
+	},
+	{
+		"id": 278549,
+		"name": "Bracers of Royal Authority",
+		"icon": "inv_bracer_14",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 22,
+			"stamina": 10,
+			"spirit": 5,
+			"armor": 323
+		}
+	},
+	{
+		"id": 278550,
+		"name": "Regent's Veil",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 7,
+			"stamina": 20,
+			"defenseRating": 4,
+			"armor": 50,
+			"stat39": 15
+		}
+	},
+	{
+		"id": 278551,
+		"name": "Matron's Call",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"healingPower": 176,
+			"spellDamage": 58,
+			"spirit": 10
+		},
+		"weapon": {
+			"type": "mace",
+			"hand": "mainHand",
+			"speed": 2.3,
+			"dps": 31.56,
+			"damageMin": 50,
+			"damageMax": 94
+		},
+		"effects": [
+			{
+				"name": "Matron's Call (1305732)",
+				"kind": "proc",
+				"durationMs": 15000,
+				"icdMs": 45000
+			}
+		]
+	},
+	{
+		"id": 278552,
+		"name": "Grips of Influence",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 14,
+			"spellPiercing": 8,
+			"armor": 123,
+			"shadowResistance": 5
+		}
+	},
+	{
+		"id": 278553,
+		"name": "Prestor's Stride",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 25,
+			"stamina": 20,
+			"intellect": 15,
+			"armor": 364,
+			"fireResistance": 15
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 30,
+					"rangedAttackPower": 30
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		}
+	},
+	{
+		"id": 278555,
+		"name": "Deepscar Knucklebreaker",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"attackPower": 18,
+			"rangedAttackPower": 18,
+			"critRating": 7
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 15,
+					"rangedAttackPower": 15
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		},
+		"weapon": {
+			"type": "mace",
+			"hand": "oneHand",
+			"speed": 2.7,
+			"dps": 47.34,
+			"damageMin": 89,
+			"damageMax": 166
+		},
+		"unique": true
+	},
+	{
 		"id": 278570,
 		"name": "Mardenholde Armbands",
 		"icon": "inv_bracer_09",
@@ -209172,6 +213708,964 @@
 			"holyDamage": 15,
 			"armor": 39
 		}
+	},
+	{
+		"id": 278607,
+		"name": "Auroral Epaulets",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 21,
+			"healingPower": 26,
+			"spellDamage": 26,
+			"hitRating": 10,
+			"armor": 148
+		}
+	},
+	{
+		"id": 278611,
+		"name": "Legguards of Bitter Cold",
+		"icon": "inv_pants_mail_15",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 26,
+			"stamina": 18,
+			"intellect": 17,
+			"armor": 364
+		},
+		"inArea": [
+			{
+				"area": "Snowy",
+				"stats": {}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Snowy"
+			]
+		}
+	},
+	{
+		"id": 278614,
+		"name": "Strataspike",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 24,
+			"stamina": 16,
+			"intellect": 23,
+			"critRating": 14
+		},
+		"weapon": {
+			"type": "polearm",
+			"hand": "twoHand",
+			"speed": 3.6,
+			"dps": 61.54,
+			"damageMin": 177,
+			"damageMax": 266
+		}
+	},
+	{
+		"id": 278615,
+		"name": "Crown of the Hollow Queen",
+		"icon": "inv_helmet_27",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 18,
+			"healingPower": 29,
+			"spellDamage": 29,
+			"spellPiercing": 3,
+			"armor": 81
+		}
+	},
+	{
+		"id": 278616,
+		"name": "Winterhide Cinch",
+		"icon": "inv_belt_03",
+		"slot": "waist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 14,
+			"agility": 13,
+			"stamina": 14,
+			"intellect": 13,
+			"expertiseRating": 9,
+			"armor": 111
+		}
+	},
+	{
+		"id": 278656,
+		"name": "Snowrunners",
+		"icon": "inv_boots_cloth_16",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"armor": 286
+		},
+		"inArea": [
+			{
+				"area": "Snowy",
+				"stats": {
+					"healingPower": 21,
+					"spellDamage": 21
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Snowy"
+			]
+		}
+	},
+	{
+		"id": 278657,
+		"name": "Deepwell Armguards",
+		"icon": "inv_misc_desecrated_platebracer",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"intellect": 10,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"armor": 323,
+			"mp5": 4
+		}
+	},
+	{
+		"id": 278658,
+		"name": "Crystalline Rampart",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 14,
+			"intellect": 11,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"hitRating": 5,
+			"blockValue": 44,
+			"armor": 2468
+		},
+		"weapon": {
+			"type": "shield",
+			"hand": "offHand"
+		}
+	},
+	{
+		"id": 278659,
+		"name": "Webwoven Sash",
+		"icon": "inv_belt_07",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"spirit": 24,
+			"hitRating": 10,
+			"armor": 56
+		}
+	},
+	{
+		"id": 278660,
+		"name": "Twin Fang Mantle",
+		"icon": "inv_shoulder_07",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"agility": 14,
+			"stamina": 18,
+			"intellect": 11,
+			"hitRating": 5,
+			"armor": 148
+		}
+	},
+	{
+		"id": 278661,
+		"name": "Hexcalibur",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 27,
+			"stamina": 19,
+			"intellect": 19
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "twoHand",
+			"speed": 3.2,
+			"dps": 61.54,
+			"damageMin": 157,
+			"damageMax": 236
+		},
+		"effects": [
+			{
+				"name": "Hexcalibur (1308843)",
+				"kind": "proc",
+				"durationMs": 10000,
+				"stats": {
+					"healingPower": 50,
+					"spellDamage": 50
+				}
+			}
+		]
+	},
+	{
+		"id": 278662,
+		"name": "Garb of Endless Gleam",
+		"icon": "inv_chest_cloth_12",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 26,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 18,
+			"critRating": 14,
+			"armor": 100,
+			"arcaneResistance": 12
+		}
+	},
+	{
+		"id": 278663,
+		"name": "Cabochon-Stitched Leggings",
+		"icon": "inv_pants_leather_21",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 24,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"critRating": 14,
+			"armor": 173,
+			"arcaneResistance": 10
+		}
+	},
+	{
+		"id": 278664,
+		"name": "Gallowsbough",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 22,
+			"intellect": 31,
+			"healingPower": 176,
+			"spellDamage": 58,
+			"spirit": 21
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3.3,
+			"dps": 45.76,
+			"damageMin": 120,
+			"damageMax": 181
+		}
+	},
+	{
+		"id": 278666,
+		"name": "Crystalstring Hornbow",
+		"slot": "ranged",
+		"rangedType": "bow",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 6,
+			"attackPower": 14,
+			"rangedAttackPower": 14,
+			"hitRating": 10
+		},
+		"weapon": {
+			"speed": 2.7,
+			"dps": 36.93,
+			"damageMin": 69,
+			"damageMax": 130
+		}
+	},
+	{
+		"id": 278667,
+		"name": "Sorrow's Reflection",
+		"slot": "ranged",
+		"rangedType": "wand",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 4,
+			"healingPower": 22,
+			"spellDamage": 7,
+			"critRating": 7
+		},
+		"weapon": {
+			"speed": 1.8,
+			"dps": 76.72,
+			"damageMin": 96,
+			"damageMax": 180
+		}
+	},
+	{
+		"id": 278668,
+		"name": "The Tangleclaw",
+		"icon": "inv_misc_monsterclaw_03",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 8,
+			"healingPower": 94,
+			"spellDamage": 94,
+			"spellPiercing": 3
+		},
+		"weapon": {
+			"type": "fist",
+			"hand": "mainHand",
+			"speed": 2.4,
+			"dps": 31.56,
+			"damageMin": 53,
+			"damageMax": 98
+		}
+	},
+	{
+		"id": 278669,
+		"name": "Blackmaw Chopper",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 31,
+			"stamina": 22,
+			"intellect": 14,
+			"hitRating": 14
+		},
+		"weapon": {
+			"type": "axe",
+			"hand": "twoHand",
+			"speed": 3.2,
+			"dps": 61.54,
+			"damageMin": 157,
+			"damageMax": 236
+		}
+	},
+	{
+		"id": 278914,
+		"name": "Crystalheart Skullcap",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 24,
+			"healingPower": 55,
+			"spellDamage": 18,
+			"spirit": 23,
+			"armor": 338
+		}
+	},
+	{
+		"id": 278918,
+		"name": "Gemcutter's Grips",
+		"icon": "inv_gauntlets_17",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 14,
+			"critRating": 14,
+			"armor": 260,
+			"arcaneResistance": 10
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 18,
+					"rangedAttackPower": 18
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		}
+	},
+	{
+		"id": 278919,
+		"name": "Pulsewalker Boots",
+		"icon": "inv_boots_chain_05",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 24,
+			"stamina": 16,
+			"critRating": 14,
+			"armor": 286
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 18,
+					"rangedAttackPower": 18
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		}
+	},
+	{
+		"id": 278920,
+		"name": "Talusguard Legplates",
+		"icon": "inv_pants_04",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 25,
+			"stamina": 27,
+			"defenseRating": 9,
+			"blockRating": 5,
+			"armor": 646,
+			"bonusArmor": 80
+		},
+		"inArea": [
+			{
+				"area": "Mountainous",
+				"stats": {
+					"blockRating": 5
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Mountainous"
+			]
+		}
+	},
+	{
+		"id": 278921,
+		"name": "Ring of Violet Diamonds",
+		"icon": "inv_jewelry_ring_09",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"expertiseRating": 10
+		},
+		"unique": true
+	},
+	{
+		"id": 278927,
+		"name": "Purified Loop",
+		"icon": "inv_jewelry_ring_29",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"intellect": 8,
+			"holyDamage": 21,
+			"defenseRating": 6
+		},
+		"unique": true
+	},
+	{
+		"id": 278928,
+		"name": "Manaflow Bracers",
+		"icon": "inv_bracer_12",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"intellect": 9,
+			"frostDamage": 17,
+			"armor": 44,
+			"mp5": 5
+		}
+	},
+	{
+		"id": 278929,
+		"name": "Moonmist Mask",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 14,
+			"intellect": 19,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 27,
+			"armor": 160
+		},
+		"effects": [
+			{
+				"name": "Decrease Threat All 02 (1298502)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278930,
+		"name": "Stillwater Striders",
+		"icon": "inv_boots_cloth_12",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 24,
+			"stamina": 16,
+			"critRating": 14,
+			"armor": 136
+		}
+	},
+	{
+		"id": 278931,
+		"name": "Breastplate of the Drowned Moon",
+		"icon": "inv_chest_chain_11",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 23,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"critRating": 7,
+			"armor": 416
+		}
+	},
+	{
+		"id": 278932,
+		"name": "Undertow Legplates",
+		"icon": "inv_pants_plate_10",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 27,
+			"intellect": 12,
+			"holyDamage": 26,
+			"critRating": 21,
+			"armor": 646
+		}
+	},
+	{
+		"id": 278933,
+		"name": "Riptide Pendant",
+		"icon": "inv_jewelry_necklace_29",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 13,
+			"stamina": 10,
+			"critRating": 14,
+			"frostResistance": 10
+		}
+	},
+	{
+		"id": 278934,
+		"name": "Dreadspun Legwraps",
+		"icon": "inv_pants_13",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"spirit": 20,
+			"critRating": 14,
+			"armor": 88,
+			"shadowResistance": 12
+		}
+	},
+	{
+		"id": 278935,
+		"name": "Scarletfang Vest",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 33,
+			"spellPiercing": 6,
+			"hitRating": 20,
+			"armor": 197
+		}
+	},
+	{
+		"id": 278936,
+		"name": "Mask of the Dreadmother",
+		"icon": "inv_misc_bandana_03",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"agility": 14,
+			"stamina": 27,
+			"defenseRating": 10,
+			"armor": 160
+		},
+		"effects": [
+			{
+				"name": "Reduce Dispel Type Duration - Poison 10 (1294777)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278938,
+		"name": "Venomclasp Gauntlets",
+		"icon": "inv_gauntlets_10",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"healingPower": 31,
+			"spellDamage": 10,
+			"critRating": 14,
+			"armor": 461
+		},
+		"effects": [
+			{
+				"name": "Venomclasp Cleansing (1308911)",
+				"kind": "proc",
+				"procChance": 0.07,
+				"icdMs": 100
+			}
+		]
+	},
+	{
+		"id": 278939,
+		"name": "The Hanging Thread",
+		"icon": "spell_nature_web",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"attackPower": 30,
+			"rangedAttackPower": 30,
+			"shadowResistance": 20
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Hanging Thread (17330)",
+				"kind": "onUse",
+				"durationMs": 10000
+			}
+		]
+	},
+	{
+		"id": 278942,
+		"name": "Gravesilk Mantle",
+		"icon": "inv_misc_bone_taurenskull_01",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 15,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"armor": 312,
+			"mp5": 4
+		}
+	},
+	{
+		"id": 278947,
+		"name": "Hands of the Ancestors",
+		"icon": "inv_gauntlets_07",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 16,
+			"healingPower": 53,
+			"spellDamage": 18,
+			"spirit": 16,
+			"armor": 123
+		}
+	},
+	{
+		"id": 278958,
+		"name": "Greatbear Legguards",
+		"icon": "inv_pants_14",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"agility": 14,
+			"stamina": 27,
+			"expertiseRating": 10,
+			"defenseRating": 10,
+			"armor": 173
+		}
+	},
+	{
+		"id": 278959,
+		"name": "Skyhowl Spaulder",
+		"icon": "inv_shoulder_11",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 16,
+			"healingPower": 28,
+			"spellDamage": 28,
+			"spellPiercing": 5,
+			"armor": 312
+		}
+	},
+	{
+		"id": 278960,
+		"name": "Crown of the Blackmaw",
+		"icon": "inv_helmet_20",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 23,
+			"critRating": 14,
+			"parryRating": 15,
+			"armor": 599
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 30,
+					"rangedAttackPower": 30
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		}
+	},
+	{
+		"id": 278961,
+		"name": "Earthshaker Sabatons",
+		"icon": "inv_boots_plate_04",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"stamina": 19,
+			"expertiseRating": 10,
+			"armor": 507,
+			"fireResistance": 8,
+			"natureResistance": 9
+		}
+	},
+	{
+		"id": 278962,
+		"name": "Omenfur Pelt",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 18,
+			"stamina": 16,
+			"hitRating": 5,
+			"armor": 50
+		}
+	},
+	{
+		"id": 278963,
+		"name": "Totem of Elders",
+		"icon": "inv_relics_totemofrebirth",
+		"slot": "ranged",
+		"rangedType": "totem",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
+		},
+		"effects": [
+			{
+				"name": "Totem of Elders (1308939)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278991,
+		"name": "Ancient Verdict",
+		"icon": "inv_hammer_10",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 62,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"stamina": 30,
+			"defenseRating": 7,
+			"natureResistance": 15
+		},
+		"weapon": {
+			"type": "mace",
+			"hand": "twoHand",
+			"speed": 3.4,
+			"dps": 58.52,
+			"damageMin": 159,
+			"damageMax": 239
+		}
+	},
+	{
+		"id": 278992,
+		"name": "Barrow Bastion",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"defenseRating": 6,
+			"blockValue": 44,
+			"dodgeRating": 12,
+			"armor": 2468,
+			"natureResistance": 10
+		},
+		"weapon": {
+			"type": "shield",
+			"hand": "offHand"
+		}
+	},
+	{
+		"id": 279047,
+		"name": "Black Court Bindings",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"fireDamage": 33,
+			"hitRating": 10,
+			"armor": 50
+		},
+		"unreleased": true
 	},
 	{
 		"id": 279246,
@@ -209949,6 +215443,408 @@
 				"faction": "alliance"
 			}
 		]
+	},
+	{
+		"id": 279484,
+		"name": "Shawl of the Seventh Vision",
+		"icon": "inv_helmet_38",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 26,
+			"shadowDamage": 37,
+			"spirit": 15,
+			"hitRating": 10,
+			"armor": 81
+		}
+	},
+	{
+		"id": 279485,
+		"name": "Gloves of Unbound Thought",
+		"icon": "inv_gauntlets_70",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 14,
+			"intellect": 26,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"critRating": 7,
+			"armor": 123
+		}
+	},
+	{
+		"id": 279486,
+		"name": "Dynastic Breastplate",
+		"icon": "inv_chest_plate13",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 24,
+			"stamina": 27,
+			"critRating": 21,
+			"armor": 738
+		}
+	},
+	{
+		"id": 279487,
+		"name": "Shoulders of the First Priestess",
+		"icon": "inv_shoulder_02",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 24,
+			"armor": 75
+		}
+	},
+	{
+		"id": 279488,
+		"name": "Nightsaber Leggings",
+		"icon": "inv_pants_cloth_08",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 27,
+			"stamina": 28,
+			"hitRating": 10,
+			"armor": 173
+		},
+		"effects": [
+			{
+				"name": "Nightsaber Leggings (1308020)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 279489,
+		"name": "Starcaller Cord",
+		"icon": "inv_belt_15",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 20,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"spellPiercing": 3,
+			"armor": 234
+		}
+	},
+	{
+		"id": 279490,
+		"name": "Vanguard Greathelm",
+		"icon": "inv_helmet_03",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 32,
+			"intellect": 10,
+			"healingPower": 28,
+			"spellDamage": 28,
+			"defenseRating": 7,
+			"armor": 599
+		}
+	},
+	{
+		"id": 279491,
+		"name": "Stagspeaker Sash",
+		"icon": "inv_belt_10",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 12,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 21,
+			"armor": 56
+		}
+	},
+	{
+		"id": 279492,
+		"name": "Boots of Gentle Rain",
+		"icon": "inv_boots_01",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 16,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"armor": 286,
+			"mp5": 6
+		}
+	},
+	{
+		"id": 279493,
+		"name": "Chillhowl's Dominion",
+		"icon": "inv_gauntlets_32",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 24,
+			"stamina": 12,
+			"defenseRating": 6,
+			"armor": 529
+		},
+		"unreleased": true,
+		"effects": [
+			{
+				"name": "Increase Threat All 02 (1292684)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 279494,
+		"name": "Vambraces of Echoing Stone",
+		"icon": "inv_bracer_04",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"intellect": 12,
+			"healingPower": 16,
+			"spellDamage": 16,
+			"critRating": 14,
+			"armor": 208
+		},
+		"unreleased": true
+	},
+	{
+		"id": 279495,
+		"name": "Leggings of Overwhelming Power",
+		"icon": "inv_pants_cloth_18",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 18,
+			"shadowDamage": 54,
+			"armor": 100
+		},
+		"unreleased": true
+	},
+	{
+		"id": 279496,
+		"name": "Broodweaver's Sabatons",
+		"icon": "inv_boots_plate_02",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 14,
+			"healingPower": 66,
+			"spellDamage": 22,
+			"armor": 581
+		},
+		"unreleased": true
+	},
+	{
+		"id": 279497,
+		"name": "Warbelt of the Wildlord",
+		"icon": "inv_belt_24",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 26,
+			"agility": 12,
+			"stamina": 18,
+			"intellect": 8,
+			"healingPower": 9,
+			"spellDamage": 9,
+			"armor": 268
+		},
+		"unreleased": true
+	},
+	{
+		"id": 279511,
+		"name": "Rootsilk Cuffs",
+		"icon": "inv_bracer_13",
+		"slot": "wrist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"intellect": 12,
+			"healingPower": 22,
+			"spellDamage": 7,
+			"armor": 44,
+			"bonusArmor": 110
+		}
+	},
+	{
+		"id": 279512,
+		"name": "Ring of Feral Hunger",
+		"icon": "inv_jewelry_ring_24",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 13,
+			"stamina": 12,
+			"intellect": 10,
+			"healingPower": 13,
+			"spellDamage": 13
+		},
+		"unique": true
+	},
+	{
+		"id": 279513,
+		"name": "Dream's Divide",
+		"icon": "inv_throwingknife_06",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 62,
+		"reqLvl": 57,
+		"stats": {
+			"stamina": 11,
+			"intellect": 7,
+			"healingPower": 90,
+			"spellDamage": 90,
+			"hitRating": 10
+		},
+		"weapon": {
+			"type": "dagger",
+			"hand": "mainHand",
+			"speed": 1.8,
+			"dps": 30.01,
+			"damageMin": 37,
+			"damageMax": 70
+		}
+	},
+	{
+		"id": 279514,
+		"name": "Springtide Sash",
+		"icon": "inv_belt_21",
+		"slot": "waist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 24,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"armor": 111,
+			"mp5": 4
+		}
+	},
+	{
+		"id": 279515,
+		"name": "Howling Peak Helm",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 27,
+			"stamina": 19,
+			"intellect": 21,
+			"armor": 338,
+			"frostResistance": 10
+		}
+	},
+	{
+		"id": 279516,
+		"name": "Overgrowth Leggings",
+		"icon": "inv_pants_leather_12",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 24,
+			"intellect": 21,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"hitRating": 10,
+			"armor": 364
+		}
+	},
+	{
+		"id": 279517,
+		"name": "Frost Giant Belt",
+		"icon": "inv_belt_14",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 24,
+			"stamina": 10,
+			"armor": 415,
+			"frostResistance": 20
+		}
+	},
+	{
+		"id": 279518,
+		"name": "Nordrassil's Ward",
+		"icon": "inv_jewelry_ring_64",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 8,
+			"stamina": 18,
+			"defenseRating": 8,
+			"bonusArmor": 80
+		},
+		"unique": true
 	},
 	{
 		"id": 279824,
@@ -212835,6 +218731,89 @@
 		}
 	},
 	{
+		"id": 280206,
+		"name": "Abysswalker Greathammer",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 26,
+			"stamina": 24
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Undead"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon",
+				"Undead"
+			]
+		},
+		"weapon": {
+			"type": "mace",
+			"hand": "twoHand",
+			"speed": 3.6,
+			"dps": 61.54,
+			"damageMin": 177,
+			"damageMax": 266
+		},
+		"effects": [
+			{
+				"name": "Light in the Dark (1307940)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
+		"id": 280210,
+		"name": "Ritualforged Breastplate",
+		"icon": "inv_chest_leather_08",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"agility": 19,
+			"stamina": 20,
+			"healingPower": 22,
+			"spellDamage": 22,
+			"armor": 416
+		}
+	},
+	{
+		"id": 280213,
+		"name": "Darkened Apotheosis Signet",
+		"icon": "inv_jewelry_ring_45",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 9,
+			"intellect": 8,
+			"healingPower": 37,
+			"spellDamage": 12
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Resist Fear 05 (1306680)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
 		"id": 280310,
 		"name": "Floppy Goggles",
 		"icon": "inv_helmet_47",
@@ -213050,6 +219029,53 @@
 		]
 	},
 	{
+		"id": 280450,
+		"name": "Manaflare Robes",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"hitRating": 11,
+			"critRating": 14,
+			"armor": 100,
+			"natureResistance": 10
+		},
+		"classes": [
+			8
+		],
+		"setId": 2098,
+		"setName": "Manaflare Regalia"
+	},
+	{
+		"id": 280455,
+		"name": "Manaflare Crown",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 18,
+			"intellect": 21,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"critRating": 14,
+			"armor": 81,
+			"natureResistance": 10
+		},
+		"classes": [
+			8
+		],
+		"setId": 2098,
+		"setName": "Manaflare Regalia"
+	},
+	{
 		"id": 280604,
 		"name": "Rage of the Storm",
 		"icon": "inv_mace_42",
@@ -213219,6 +219245,788 @@
 				"faction": "alliance"
 			}
 		]
+	},
+	{
+		"id": 280877,
+		"name": "Grimstitch Mask",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 17,
+			"agility": 20,
+			"stamina": 21,
+			"hitRating": 16,
+			"armor": 160,
+			"natureResistance": 10
+		},
+		"classes": [
+			4
+		],
+		"setId": 2099,
+		"setName": "Grimstitch Armor"
+	},
+	{
+		"id": 280879,
+		"name": "Grimstitch Chestpiece",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 27,
+			"stamina": 20,
+			"hitRating": 15,
+			"critRating": 14,
+			"armor": 197,
+			"natureResistance": 10
+		},
+		"classes": [
+			4
+		],
+		"setId": 2099,
+		"setName": "Grimstitch Armor"
+	},
+	{
+		"id": 280883,
+		"name": "Demonheart Robes",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 16,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"hitRating": 20,
+			"armor": 100,
+			"natureResistance": 10
+		},
+		"classes": [
+			9
+		],
+		"setId": 2100,
+		"setName": "Demonheart Raiment"
+	},
+	{
+		"id": 280887,
+		"name": "Demonheart Skullcap",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"spellPiercing": 4,
+			"hitRating": 11,
+			"armor": 81,
+			"natureResistance": 10
+		},
+		"classes": [
+			9
+		],
+		"setId": 2100,
+		"setName": "Demonheart Raiment"
+	},
+	{
+		"id": 280896,
+		"name": "Wildstalker's Breastplate",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 27,
+			"stamina": 20,
+			"intellect": 15,
+			"critRating": 14,
+			"armor": 416,
+			"natureResistance": 10
+		},
+		"classes": [
+			3
+		],
+		"setId": 2101,
+		"setName": "Wildstalker Armor"
+	},
+	{
+		"id": 280898,
+		"name": "Wildstalker's Helm",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 21,
+			"stamina": 20,
+			"intellect": 19,
+			"critRating": 14,
+			"armor": 338,
+			"natureResistance": 10
+		},
+		"classes": [
+			3
+		],
+		"setId": 2101,
+		"setName": "Wildstalker Armor"
+	},
+	{
+		"id": 280902,
+		"name": "Breastplate of Glory",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"stamina": 21,
+			"hitRating": 17,
+			"expertiseRating": 16,
+			"armor": 738,
+			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2102,
+		"setName": "Battlegear of Glory"
+	},
+	{
+		"id": 280904,
+		"name": "Helm of Glory",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 29,
+			"stamina": 20,
+			"critRating": 14,
+			"hasteRating": 10,
+			"armor": 599,
+			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2102,
+		"setName": "Battlegear of Glory"
+	},
+	{
+		"id": 280908,
+		"name": "Chestguard of Glory",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"agility": 7,
+			"stamina": 29,
+			"hitRating": 10,
+			"defenseRating": 9,
+			"armor": 738,
+			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2103,
+		"setName": "Battleplate of Glory"
+	},
+	{
+		"id": 280910,
+		"name": "Greathelm of Glory",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 31,
+			"expertiseRating": 12,
+			"defenseRating": 11,
+			"armor": 599,
+			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2103,
+		"setName": "Battleplate of Glory"
+	},
+	{
+		"id": 280912,
+		"name": "Robes of Conviction",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 15,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"spirit": 15,
+			"critRating": 14,
+			"armor": 100,
+			"natureResistance": 10
+		},
+		"classes": [
+			5
+		],
+		"setId": 2104,
+		"setName": "Vestments of Conviction"
+	},
+	{
+		"id": 280918,
+		"name": "Halo of Conviction",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"spirit": 14,
+			"armor": 81,
+			"natureResistance": 10
+		},
+		"classes": [
+			5
+		],
+		"setId": 2104,
+		"setName": "Vestments of Conviction"
+	},
+	{
+		"id": 280919,
+		"name": "Garb of Conviction",
+		"slot": "chest",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 16,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"hitRating": 17,
+			"armor": 100,
+			"natureResistance": 10
+		},
+		"classes": [
+			5
+		],
+		"setId": 2105,
+		"setName": "Raiments of Conviction"
+	},
+	{
+		"id": 280924,
+		"name": "Crown of Conviction",
+		"slot": "head",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"hitRating": 12,
+			"armor": 81,
+			"natureResistance": 10
+		},
+		"classes": [
+			5
+		],
+		"setId": 2105,
+		"setName": "Raiments of Conviction"
+	},
+	{
+		"id": 280928,
+		"name": "Justice Breastplate",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 17,
+			"stamina": 20,
+			"intellect": 16,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"expertiseRating": 15,
+			"armor": 738,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2106,
+		"setName": "Justice Battlegear"
+	},
+	{
+		"id": 280930,
+		"name": "Justice Crown",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 17,
+			"intellect": 20,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"armor": 599,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2106,
+		"setName": "Justice Battlegear"
+	},
+	{
+		"id": 280934,
+		"name": "Justice Tunic",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 21,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"critRating": 14,
+			"armor": 738,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2107,
+		"setName": "Justice Armor"
+	},
+	{
+		"id": 280936,
+		"name": "Justice Headpiece",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"spirit": 14,
+			"armor": 599,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2107,
+		"setName": "Justice Armor"
+	},
+	{
+		"id": 280937,
+		"name": "Justice Greathelm",
+		"slot": "head",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 27,
+			"intellect": 20,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"defenseRating": 7,
+			"blockRating": 10,
+			"armor": 599,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2108,
+		"setName": "Justice Battleplate"
+	},
+	{
+		"id": 280941,
+		"name": "Justice Chestguard",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 27,
+			"intellect": 19,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"defenseRating": 7,
+			"blockRating": 10,
+			"armor": 738,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2108,
+		"setName": "Justice Battleplate"
+	},
+	{
+		"id": 280950,
+		"name": "Spiritcaller Breastplate",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 17,
+			"armor": 416,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2109,
+		"setName": "The Spiritcaller"
+	},
+	{
+		"id": 280951,
+		"name": "Spiritcaller Helmet",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 33,
+			"spellDamage": 44,
+			"spirit": 16,
+			"armor": 338,
+			"mp5": 5,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2109,
+		"setName": "The Spiritcaller"
+	},
+	{
+		"id": 280955,
+		"name": "Spiritcaller Armor",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"stamina": 25,
+			"intellect": 19,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"armor": 416,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2110,
+		"setName": "The Spiritcaller's Rage"
+	},
+	{
+		"id": 280957,
+		"name": "Spiritcaller Crown",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"agility": 8,
+			"stamina": 21,
+			"intellect": 12,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"armor": 338,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2110,
+		"setName": "The Spiritcaller's Rage"
+	},
+	{
+		"id": 280961,
+		"name": "Spiritcaller Embrace",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"natureDamage": 23,
+			"spirit": 12,
+			"critRating": 14,
+			"armor": 416,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2111,
+		"setName": "The Spiritcaller's Storm"
+	},
+	{
+		"id": 280963,
+		"name": "Spiritcaller Headdress",
+		"slot": "head",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 12,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"spellPiercing": 5,
+			"hitRating": 10,
+			"armor": 338,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2111,
+		"setName": "The Spiritcaller's Storm"
+	},
+	{
+		"id": 280974,
+		"name": "Grovekeeper Chestguard",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 17,
+			"armor": 197,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2112,
+		"setName": "Grovekeeper Raiment"
+	},
+	{
+		"id": 280977,
+		"name": "Grovekeeper Cover",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 16,
+			"armor": 160,
+			"mp5": 5,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2112,
+		"setName": "Grovekeeper Raiment"
+	},
+	{
+		"id": 280986,
+		"name": "Grovekeeper Headdress",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"stamina": 24,
+			"defenseRating": 11,
+			"dodgeRating": 12,
+			"armor": 160,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2113,
+		"setName": "Grovekeeper Rage"
+	},
+	{
+		"id": 280988,
+		"name": "Grovekeeper Armor",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 17,
+			"agility": 11,
+			"stamina": 27,
+			"defenseRating": 8,
+			"armor": 197,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2113,
+		"setName": "Grovekeeper Rage"
+	},
+	{
+		"id": 280992,
+		"name": "Grovekeeper Antlers",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"agility": 14,
+			"stamina": 20,
+			"intellect": 19,
+			"armor": 160,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2115,
+		"setName": "Grovekeeper Ferocity"
+	},
+	{
+		"id": 280994,
+		"name": "Grovekeeper Leathers",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"agility": 20,
+			"stamina": 21,
+			"intellect": 14,
+			"armor": 197,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2115,
+		"setName": "Grovekeeper Ferocity"
+	},
+	{
+		"id": 280998,
+		"name": "Grovekeeper Cowl",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 20,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"spirit": 13,
+			"hitRating": 10,
+			"armor": 160,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2114,
+		"setName": "Grovekeeper Eclipse"
+	},
+	{
+		"id": 281000,
+		"name": "Grovekeeper Vest",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"spirit": 16,
+			"hitRating": 12,
+			"armor": 197,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2114,
+		"setName": "Grovekeeper Eclipse"
 	},
 	{
 		"id": 281259,
@@ -215691,6 +222499,37 @@
 				"zoneId": 47,
 				"npcId": 8213,
 				"zoneKind": "world"
+			}
+		]
+	},
+	{
+		"id": 284042,
+		"name": "Eluvi'tor",
+		"icon": "trade_archaeology_engravedscimitarpommel",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 52,
+		"reqLvl": 55,
+		"stats": {
+			"spirit": 8
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "mainHand",
+			"speed": 1.5,
+			"dps": 38.32,
+			"damageMin": 32,
+			"damageMax": 67
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "Shen'dorei Spirit (1321504)",
+				"kind": "onUse",
+				"durationMs": 20000,
+				"stats": {
+					"spirit": 25
+				}
 			}
 		]
 	},
@@ -221247,5 +228086,18 @@
 				"faction": "horde"
 			}
 		]
+	},
+	{
+		"id": 291869,
+		"name": "Wild God's Blessing",
+		"icon": "icon_upgradestone_beast_epic",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"natureResistance": 20
+		},
+		"limitCategory": 721
 	}
 ]
