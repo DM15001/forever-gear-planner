@@ -43573,7 +43573,8 @@
 		"effects": [
 			{
 				"name": "Fatal Wound (1300185)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 1.95
 			}
 		],
 		"sources": [
@@ -174340,6 +174341,88 @@
 		]
 	},
 	{
+		"id": 263411,
+		"name": "Idol of Shifting Tides",
+		"icon": "inv_relics_idolofrejuvenation",
+		"slot": "ranged",
+		"rangedType": "idol",
+		"quality": "uncommon",
+		"ilvl": 16,
+		"classes": [
+			11
+		],
+		"effects": [
+			{
+				"name": "Clever Shapeshifter (1270470)",
+				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 31,
+				"name": "Aquatic Form",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 5061,
+				"name": "Aquatic Form",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 94411,
+				"name": "Meddlesome Mages",
+				"faction": "horde"
+			}
+		]
+	},
+	{
+		"id": 263412,
+		"name": "Totem of Charged Flames",
+		"icon": "inv_relics_totemofrage",
+		"slot": "ranged",
+		"rangedType": "totem",
+		"quality": "uncommon",
+		"ilvl": 10,
+		"classes": [
+			7
+		],
+		"effects": [
+			{
+				"name": "Flame Charged (1270478)",
+				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 1527,
+				"name": "Call of Fire",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 94411,
+				"name": "Meddlesome Mages",
+				"faction": "horde"
+			},
+			{
+				"kind": "quest",
+				"questId": 94468,
+				"name": "Call of Fire",
+				"faction": "alliance"
+			},
+			{
+				"kind": "quest",
+				"questId": 97257,
+				"name": "Call of Fire",
+				"faction": "horde"
+			}
+		]
+	},
+	{
 		"id": 267090,
 		"name": "Semblance of Twilight",
 		"icon": "inv_misc_ear_human_01",
@@ -218769,7 +218852,8 @@
 		"effects": [
 			{
 				"name": "Light in the Dark (1307940)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 1.7
 			}
 		]
 	},

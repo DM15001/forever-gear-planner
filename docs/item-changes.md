@@ -2,6 +2,18 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-10: WoWSims 362ce26ac4
+
+2 new items, 2 other changes
+
+**New items (2)**
+- Idol of Shifting Tides (263411, uncommon 16, ranged): quest "Aquatic Form"; quest "Aquatic Form"; quest "Meddlesome Mages"
+- Totem of Charged Flames (263412, uncommon 10, ranged): quest "Call of Fire"; quest "Call of Fire"; quest "Call of Fire"; quest "Meddlesome Mages"
+
+**Other changes (2)**
+- Deathblow (10628, rare 48, weapon): effects
+- Abysswalker Greathammer (280206, epic 65, weapon): effects
+
 ## 2026-12-10: WoWSims d7b38c2486
 
 316 new items
