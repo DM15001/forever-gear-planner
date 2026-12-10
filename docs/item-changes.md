@@ -2,6 +2,76 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-10: WoWSims 51aafc4e69
+
+72 new items, 1 other changes
+
+**New items (72)**
+- Manaflare Gloves (280451, epic 65, hands): no source
+- Manaflare Boots (280452, epic 65, feet): no source
+- Manaflare Pants (280453, epic 65, legs): no source
+- Manaflare Mantle (280454, epic 65, shoulder): no source
+- Grimstitch Pants (280872, epic 65, legs): no source
+- Grimstitch Gloves (280875, epic 65, hands): no source
+- Grimstitch Spaulders (280876, epic 65, shoulder): no source
+- Grimstitch Boots (280878, epic 65, feet): no source
+- Demonheart Spaulders (280882, epic 65, shoulder): no source
+- Demonheart Leggings (280886, epic 65, legs): no source
+- Demonheart Gloves (280888, epic 65, hands): no source
+- Demonheart Boots (280889, epic 65, feet): no source
+- Wildstalker's Gauntlets (280893, epic 65, hands): no source
+- Wildstalker's Greaves (280894, epic 65, feet): no source
+- Wildstalker's Legguards (280895, epic 65, legs): no source
+- Wildstalker's Spaulders (280897, epic 65, shoulder): no source
+- Gauntlets of Glory (280899, epic 65, hands): no source
+- Greaves of Glory (280900, epic 65, feet): no source
+- Legplates of Glory (280901, epic 65, legs): no source
+- Shoulders of Glory (280903, epic 65, shoulder): no source
+- Handguards of Glory (280905, epic 65, hands): no source
+- Sabatons of Glory (280906, epic 65, feet): no source
+- Legguards of Glory (280907, epic 65, legs): no source
+- Pauldrons of Glory (280909, epic 65, shoulder): no source
+- Handguards of Conviction (280913, epic 65, hands): no source
+- Boots of Conviction (280914, epic 65, feet): no source
+- Leggings of Conviction (280915, epic 65, legs): no source
+- Pauldrons of Conviction (280917, epic 65, shoulder): no source
+- Gloves of Conviction (280920, epic 65, hands): no source
+- Treads of Conviction (280921, epic 65, feet): no source
+- Pants of Conviction (280922, epic 65, legs): no source
+- Mantle of Conviction (280923, epic 65, shoulder): no source
+- Justice Gauntlets (280925, epic 65, hands): no source
+- Justice Greaves (280926, epic 65, feet): no source
+- Justice Leggings (280927, epic 65, legs): no source
+- Justice Spaulders (280929, epic 65, shoulder): no source
+- Justice Gloves (280931, epic 65, hands): no source
+- Justice Treads (280932, epic 65, feet): no source
+- Justice Legplates (280933, epic 65, legs): no source
+- Justice Epaulets (280935, epic 65, shoulder): no source
+- Justice Handguards (280938, epic 65, hands): no source
+- Justice Sabatons (280939, epic 65, feet): no source
+- Justice Legguards (280940, epic 65, legs): no source
+- Justice Pauldrons (280942, epic 65, shoulder): no source
+- Spiritcaller Epaulets (280944, epic 65, shoulder): no source
+- Spiritcaller Greaves (280945, epic 65, feet): no source
+- Spiritcaller Pants (280947, epic 65, legs): no source
+- Spiritcaller Gauntlets (280949, epic 65, hands): no source
+- Spiritcaller Grips (280952, epic 65, hands): no source
+- Spiritcaller Treads (280953, epic 65, feet): no source
+- Spiritcaller Leggings (280954, epic 65, legs): no source
+- Spiritcaller Spaulders (280956, epic 65, shoulder): no source
+- Spiritcaller Gloves (280958, epic 65, hands): no source
+- Spiritcaller Boots (280959, epic 65, feet): no source
+- Spiritcaller Kilt (280960, epic 65, legs): no source
+- Spiritcaller Mantle (280962, epic 65, shoulder): no source
+- Grovekeeper Handguards (280965, epic 65, hands): no source
+- Grovekeeper Boots (280967, epic 65, feet): no source
+- Grovekeeper Legguards (280971, epic 65, legs): no source
+- Grovekeeper Pauldrons (280976, epic 65, shoulder): no source
+- … and 12 more
+
+**Other changes (1)**
+- Featherstorm Longbow (278219, epic 65, ranged): effects
+
 ## 2026-12-10: WoWSims 362ce26ac4
 
 2 new items, 2 other changes

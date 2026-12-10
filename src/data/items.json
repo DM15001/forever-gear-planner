@@ -209999,7 +209999,8 @@
 		"effects": [
 			{
 				"name": "Storm Shot (1306765)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 2
 			}
 		]
 	},
@@ -219137,6 +219138,100 @@
 		"setName": "Manaflare Regalia"
 	},
 	{
+		"id": 280451,
+		"name": "Manaflare Gloves",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"intellect": 16,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spirit": 11,
+			"hitRating": 10,
+			"armor": 63,
+			"natureResistance": 7
+		},
+		"classes": [
+			8
+		],
+		"setId": 2098,
+		"setName": "Manaflare Regalia"
+	},
+	{
+		"id": 280452,
+		"name": "Manaflare Boots",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"armor": 69,
+			"natureResistance": 7
+		},
+		"classes": [
+			8
+		],
+		"setId": 2098,
+		"setName": "Manaflare Regalia"
+	},
+	{
+		"id": 280453,
+		"name": "Manaflare Pants",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 20,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"spellPiercing": 5,
+			"spirit": 10,
+			"armor": 88,
+			"natureResistance": 10
+		},
+		"classes": [
+			8
+		],
+		"setId": 2098,
+		"setName": "Manaflare Regalia"
+	},
+	{
+		"id": 280454,
+		"name": "Manaflare Mantle",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spellPiercing": 4,
+			"hitRating": 10,
+			"armor": 75,
+			"natureResistance": 7
+		},
+		"classes": [
+			8
+		],
+		"setId": 2098,
+		"setName": "Manaflare Regalia"
+	},
+	{
 		"id": 280455,
 		"name": "Manaflare Crown",
 		"slot": "head",
@@ -219331,6 +219426,72 @@
 		]
 	},
 	{
+		"id": 280872,
+		"name": "Grimstitch Pants",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 17,
+			"agility": 20,
+			"stamina": 21,
+			"hitRating": 16,
+			"armor": 173,
+			"natureResistance": 10
+		},
+		"classes": [
+			4
+		],
+		"setId": 2099,
+		"setName": "Grimstitch Armor"
+	},
+	{
+		"id": 280875,
+		"name": "Grimstitch Gloves",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 11,
+			"agility": 16,
+			"stamina": 16,
+			"critRating": 14,
+			"armor": 123,
+			"natureResistance": 7
+		},
+		"classes": [
+			4
+		],
+		"setId": 2099,
+		"setName": "Grimstitch Armor"
+	},
+	{
+		"id": 280876,
+		"name": "Grimstitch Spaulders",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 10,
+			"agility": 18,
+			"stamina": 17,
+			"critRating": 14,
+			"armor": 148,
+			"natureResistance": 7
+		},
+		"classes": [
+			4
+		],
+		"setId": 2099,
+		"setName": "Grimstitch Armor"
+	},
+	{
 		"id": 280877,
 		"name": "Grimstitch Mask",
 		"slot": "head",
@@ -219345,6 +219506,27 @@
 			"hitRating": 16,
 			"armor": 160,
 			"natureResistance": 10
+		},
+		"classes": [
+			4
+		],
+		"setId": 2099,
+		"setName": "Grimstitch Armor"
+	},
+	{
+		"id": 280878,
+		"name": "Grimstitch Boots",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 23,
+			"stamina": 16,
+			"hitRating": 12,
+			"armor": 136,
+			"natureResistance": 7
 		},
 		"classes": [
 			4
@@ -219375,6 +219557,30 @@
 		"setName": "Grimstitch Armor"
 	},
 	{
+		"id": 280882,
+		"name": "Demonheart Spaulders",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 14,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hitRating": 10,
+			"critRating": 14,
+			"armor": 75,
+			"natureResistance": 7
+		},
+		"classes": [
+			9
+		],
+		"setId": 2100,
+		"setName": "Demonheart Raiment"
+	},
+	{
 		"id": 280883,
 		"name": "Demonheart Robes",
 		"slot": "chest",
@@ -219389,6 +219595,30 @@
 			"spellDamage": 20,
 			"hitRating": 20,
 			"armor": 100,
+			"natureResistance": 10
+		},
+		"classes": [
+			9
+		],
+		"setId": 2100,
+		"setName": "Demonheart Raiment"
+	},
+	{
+		"id": 280886,
+		"name": "Demonheart Leggings",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 17,
+			"intellect": 20,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"spirit": 11,
+			"hitRating": 12,
+			"armor": 88,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -219422,6 +219652,119 @@
 		"setName": "Demonheart Raiment"
 	},
 	{
+		"id": 280888,
+		"name": "Demonheart Gloves",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 15,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"critRating": 14,
+			"armor": 63,
+			"natureResistance": 7
+		},
+		"classes": [
+			9
+		],
+		"setId": 2100,
+		"setName": "Demonheart Raiment"
+	},
+	{
+		"id": 280889,
+		"name": "Demonheart Boots",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 16,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"armor": 69,
+			"natureResistance": 7
+		},
+		"classes": [
+			9
+		],
+		"setId": 2100,
+		"setName": "Demonheart Raiment"
+	},
+	{
+		"id": 280893,
+		"name": "Wildstalker's Gauntlets",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 16,
+			"stamina": 12,
+			"intellect": 13,
+			"spirit": 8,
+			"critRating": 14,
+			"armor": 260,
+			"natureResistance": 7
+		},
+		"classes": [
+			3
+		],
+		"setId": 2101,
+		"setName": "Wildstalker Armor"
+	},
+	{
+		"id": 280894,
+		"name": "Wildstalker's Greaves",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 16,
+			"stamina": 12,
+			"intellect": 11,
+			"spirit": 13,
+			"hitRating": 10,
+			"armor": 286,
+			"natureResistance": 7
+		},
+		"classes": [
+			3
+		],
+		"setId": 2101,
+		"setName": "Wildstalker Armor"
+	},
+	{
+		"id": 280895,
+		"name": "Wildstalker's Legguards",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 21,
+			"stamina": 19,
+			"intellect": 20,
+			"critRating": 14,
+			"armor": 364,
+			"natureResistance": 10
+		},
+		"classes": [
+			3
+		],
+		"setId": 2101,
+		"setName": "Wildstalker Armor"
+	},
+	{
 		"id": 280896,
 		"name": "Wildstalker's Breastplate",
 		"slot": "chest",
@@ -219436,6 +219779,28 @@
 			"critRating": 14,
 			"armor": 416,
 			"natureResistance": 10
+		},
+		"classes": [
+			3
+		],
+		"setId": 2101,
+		"setName": "Wildstalker Armor"
+	},
+	{
+		"id": 280897,
+		"name": "Wildstalker's Spaulders",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 24,
+			"stamina": 11,
+			"intellect": 8,
+			"critRating": 14,
+			"armor": 312,
+			"natureResistance": 7
 		},
 		"classes": [
 			3
@@ -219466,6 +219831,71 @@
 		"setName": "Wildstalker Armor"
 	},
 	{
+		"id": 280899,
+		"name": "Gauntlets of Glory",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"agility": 13,
+			"stamina": 16,
+			"expertiseRating": 12,
+			"armor": 461,
+			"natureResistance": 7
+		},
+		"classes": [
+			1
+		],
+		"setId": 2102,
+		"setName": "Battlegear of Glory"
+	},
+	{
+		"id": 280900,
+		"name": "Greaves of Glory",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"stamina": 15,
+			"critRating": 14,
+			"armor": 507,
+			"natureResistance": 7
+		},
+		"classes": [
+			1
+		],
+		"setId": 2102,
+		"setName": "Battlegear of Glory"
+	},
+	{
+		"id": 280901,
+		"name": "Legplates of Glory",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 24,
+			"agility": 16,
+			"stamina": 25,
+			"hitRating": 10,
+			"armor": 646,
+			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2102,
+		"setName": "Battlegear of Glory"
+	},
+	{
 		"id": 280902,
 		"name": "Breastplate of Glory",
 		"slot": "chest",
@@ -219480,6 +219910,28 @@
 			"expertiseRating": 16,
 			"armor": 738,
 			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2102,
+		"setName": "Battlegear of Glory"
+	},
+	{
+		"id": 280903,
+		"name": "Shoulders of Glory",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 18,
+			"agility": 12,
+			"stamina": 18,
+			"expertiseRating": 10,
+			"armor": 553,
+			"natureResistance": 7
 		},
 		"classes": [
 			1
@@ -219510,6 +219962,72 @@
 		"setName": "Battlegear of Glory"
 	},
 	{
+		"id": 280905,
+		"name": "Handguards of Glory",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"agility": 7,
+			"stamina": 22,
+			"defenseRating": 9,
+			"armor": 461,
+			"natureResistance": 7
+		},
+		"classes": [
+			1
+		],
+		"setId": 2103,
+		"setName": "Battleplate of Glory"
+	},
+	{
+		"id": 280906,
+		"name": "Sabatons of Glory",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 14,
+			"stamina": 22,
+			"expertiseRating": 8,
+			"defenseRating": 9,
+			"armor": 507,
+			"natureResistance": 7
+		},
+		"classes": [
+			1
+		],
+		"setId": 2103,
+		"setName": "Battleplate of Glory"
+	},
+	{
+		"id": 280907,
+		"name": "Legguards of Glory",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"stamina": 21,
+			"defenseRating": 12,
+			"parryRating": 15,
+			"armor": 646,
+			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2103,
+		"setName": "Battleplate of Glory"
+	},
+	{
 		"id": 280908,
 		"name": "Chestguard of Glory",
 		"slot": "chest",
@@ -219525,6 +220043,28 @@
 			"defenseRating": 9,
 			"armor": 738,
 			"natureResistance": 10
+		},
+		"classes": [
+			1
+		],
+		"setId": 2103,
+		"setName": "Battleplate of Glory"
+	},
+	{
+		"id": 280909,
+		"name": "Pauldrons of Glory",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 14,
+			"stamina": 23,
+			"expertiseRating": 10,
+			"defenseRating": 8,
+			"armor": 553,
+			"natureResistance": 7
 		},
 		"classes": [
 			1
@@ -219579,6 +220119,98 @@
 		"setName": "Vestments of Conviction"
 	},
 	{
+		"id": 280913,
+		"name": "Handguards of Conviction",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 22,
+			"spellDamage": 7,
+			"spirit": 12,
+			"armor": 63,
+			"mp5": 5,
+			"natureResistance": 7
+		},
+		"classes": [
+			5
+		],
+		"setId": 2104,
+		"setName": "Vestments of Conviction"
+	},
+	{
+		"id": 280914,
+		"name": "Boots of Conviction",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 23,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"armor": 69,
+			"natureResistance": 7
+		},
+		"classes": [
+			5
+		],
+		"setId": 2104,
+		"setName": "Vestments of Conviction"
+	},
+	{
+		"id": 280915,
+		"name": "Leggings of Conviction",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 21,
+			"armor": 88,
+			"natureResistance": 10
+		},
+		"classes": [
+			5
+		],
+		"setId": 2104,
+		"setName": "Vestments of Conviction"
+	},
+	{
+		"id": 280917,
+		"name": "Pauldrons of Conviction",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 14,
+			"armor": 75,
+			"natureResistance": 7
+		},
+		"classes": [
+			5
+		],
+		"setId": 2104,
+		"setName": "Vestments of Conviction"
+	},
+	{
 		"id": 280918,
 		"name": "Halo of Conviction",
 		"slot": "head",
@@ -219625,6 +220257,100 @@
 		"setName": "Raiments of Conviction"
 	},
 	{
+		"id": 280920,
+		"name": "Gloves of Conviction",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"spellPiercing": 6,
+			"armor": 63,
+			"natureResistance": 7
+		},
+		"classes": [
+			5
+		],
+		"setId": 2105,
+		"setName": "Raiments of Conviction"
+	},
+	{
+		"id": 280921,
+		"name": "Treads of Conviction",
+		"slot": "feet",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spirit": 12,
+			"hitRating": 10,
+			"armor": 69,
+			"natureResistance": 7
+		},
+		"classes": [
+			5
+		],
+		"setId": 2105,
+		"setName": "Raiments of Conviction"
+	},
+	{
+		"id": 280922,
+		"name": "Pants of Conviction",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 16,
+			"spellDamage": 16,
+			"spirit": 11,
+			"critRating": 14,
+			"armor": 88,
+			"natureResistance": 10
+		},
+		"classes": [
+			5
+		],
+		"setId": 2105,
+		"setName": "Raiments of Conviction"
+	},
+	{
+		"id": 280923,
+		"name": "Mantle of Conviction",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 18,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hitRating": 10,
+			"armor": 75,
+			"natureResistance": 7
+		},
+		"classes": [
+			5
+		],
+		"setId": 2105,
+		"setName": "Raiments of Conviction"
+	},
+	{
 		"id": 280924,
 		"name": "Crown of Conviction",
 		"slot": "head",
@@ -219648,6 +220374,78 @@
 		"setName": "Raiments of Conviction"
 	},
 	{
+		"id": 280925,
+		"name": "Justice Gauntlets",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 13,
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hitRating": 10,
+			"armor": 461,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2106,
+		"setName": "Justice Battlegear"
+	},
+	{
+		"id": 280926,
+		"name": "Justice Greaves",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 11,
+			"intellect": 10,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"critRating": 14,
+			"armor": 507,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2106,
+		"setName": "Justice Battlegear"
+	},
+	{
+		"id": 280927,
+		"name": "Justice Leggings",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"stamina": 20,
+			"intellect": 19,
+			"healingPower": 9,
+			"spellDamage": 9,
+			"critRating": 14,
+			"armor": 646,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2106,
+		"setName": "Justice Battlegear"
+	},
+	{
 		"id": 280928,
 		"name": "Justice Breastplate",
 		"slot": "chest",
@@ -219664,6 +220462,30 @@
 			"expertiseRating": 15,
 			"armor": 738,
 			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2106,
+		"setName": "Justice Battlegear"
+	},
+	{
+		"id": 280929,
+		"name": "Justice Spaulders",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 12,
+			"intellect": 12,
+			"healingPower": 11,
+			"spellDamage": 11,
+			"hitRating": 10,
+			"armor": 553,
+			"natureResistance": 7
 		},
 		"classes": [
 			2
@@ -219695,6 +220517,76 @@
 		"setName": "Justice Battlegear"
 	},
 	{
+		"id": 280931,
+		"name": "Justice Gloves",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 23,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"armor": 461,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2107,
+		"setName": "Justice Armor"
+	},
+	{
+		"id": 280932,
+		"name": "Justice Treads",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 20,
+			"spellDamage": 7,
+			"critRating": 14,
+			"armor": 507,
+			"mp5": 5,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2107,
+		"setName": "Justice Armor"
+	},
+	{
+		"id": 280933,
+		"name": "Justice Legplates",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 20,
+			"intellect": 17,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 15,
+			"critRating": 14,
+			"armor": 646,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2107,
+		"setName": "Justice Armor"
+	},
+	{
 		"id": 280934,
 		"name": "Justice Tunic",
 		"slot": "chest",
@@ -219710,6 +220602,30 @@
 			"critRating": 14,
 			"armor": 738,
 			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2107,
+		"setName": "Justice Armor"
+	},
+	{
+		"id": 280935,
+		"name": "Justice Epaulets",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 11,
+			"healingPower": 22,
+			"spellDamage": 7,
+			"spirit": 10,
+			"critRating": 14,
+			"armor": 553,
+			"natureResistance": 7
 		},
 		"classes": [
 			2
@@ -219765,6 +220681,77 @@
 		"setName": "Justice Battleplate"
 	},
 	{
+		"id": 280938,
+		"name": "Justice Handguards",
+		"slot": "hands",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 19,
+			"intellect": 14,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"defenseRating": 5,
+			"armor": 461,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2108,
+		"setName": "Justice Battleplate"
+	},
+	{
+		"id": 280939,
+		"name": "Justice Sabatons",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 11,
+			"spellDamage": 11,
+			"expertiseRating": 8,
+			"defenseRating": 5,
+			"armor": 507,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2108,
+		"setName": "Justice Battleplate"
+	},
+	{
+		"id": 280940,
+		"name": "Justice Legguards",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 25,
+			"intellect": 22,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"hitRating": 13,
+			"defenseRating": 7,
+			"armor": 646,
+			"natureResistance": 10
+		},
+		"classes": [
+			2
+		],
+		"setId": 2108,
+		"setName": "Justice Battleplate"
+	},
+	{
 		"id": 280941,
 		"name": "Justice Chestguard",
 		"slot": "chest",
@@ -219787,6 +220774,122 @@
 		],
 		"setId": 2108,
 		"setName": "Justice Battleplate"
+	},
+	{
+		"id": 280942,
+		"name": "Justice Pauldrons",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 11,
+			"spellDamage": 11,
+			"defenseRating": 5,
+			"blockValue": 12,
+			"armor": 553,
+			"natureResistance": 7
+		},
+		"classes": [
+			2
+		],
+		"setId": 2108,
+		"setName": "Justice Battleplate"
+	},
+	{
+		"id": 280944,
+		"name": "Spiritcaller Epaulets",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 16,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"spirit": 13,
+			"armor": 312,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2109,
+		"setName": "The Spiritcaller"
+	},
+	{
+		"id": 280945,
+		"name": "Spiritcaller Greaves",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"spirit": 12,
+			"armor": 286,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2109,
+		"setName": "The Spiritcaller"
+	},
+	{
+		"id": 280947,
+		"name": "Spiritcaller Pants",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"spirit": 14,
+			"critRating": 14,
+			"armor": 364,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2109,
+		"setName": "The Spiritcaller"
+	},
+	{
+		"id": 280949,
+		"name": "Spiritcaller Gauntlets",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 23,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"armor": 260,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2109,
+		"setName": "The Spiritcaller"
 	},
 	{
 		"id": 280950,
@@ -219836,6 +220939,76 @@
 		"setName": "The Spiritcaller"
 	},
 	{
+		"id": 280952,
+		"name": "Spiritcaller Grips",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 16,
+			"intellect": 14,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"armor": 260,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2110,
+		"setName": "The Spiritcaller's Rage"
+	},
+	{
+		"id": 280953,
+		"name": "Spiritcaller Treads",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"armor": 286,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2110,
+		"setName": "The Spiritcaller's Rage"
+	},
+	{
+		"id": 280954,
+		"name": "Spiritcaller Leggings",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"agility": 13,
+			"stamina": 20,
+			"intellect": 16,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"armor": 364,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2110,
+		"setName": "The Spiritcaller's Rage"
+	},
+	{
 		"id": 280955,
 		"name": "Spiritcaller Armor",
 		"slot": "chest",
@@ -219851,6 +221024,29 @@
 			"spellDamage": 12,
 			"armor": 416,
 			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2110,
+		"setName": "The Spiritcaller's Rage"
+	},
+	{
+		"id": 280956,
+		"name": "Spiritcaller Spaulders",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"stamina": 21,
+			"intellect": 11,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"armor": 312,
+			"natureResistance": 7
 		},
 		"classes": [
 			7
@@ -219883,6 +221079,74 @@
 		"setName": "The Spiritcaller's Rage"
 	},
 	{
+		"id": 280958,
+		"name": "Spiritcaller Gloves",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spirit": 12,
+			"hitRating": 10,
+			"armor": 260,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2111,
+		"setName": "The Spiritcaller's Storm"
+	},
+	{
+		"id": 280959,
+		"name": "Spiritcaller Boots",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"armor": 286,
+			"natureResistance": 7
+		},
+		"classes": [
+			7
+		],
+		"setId": 2111,
+		"setName": "The Spiritcaller's Storm"
+	},
+	{
+		"id": 280960,
+		"name": "Spiritcaller Kilt",
+		"slot": "legs",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 29,
+			"spellDamage": 29,
+			"armor": 364,
+			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2111,
+		"setName": "The Spiritcaller's Storm"
+	},
+	{
 		"id": 280961,
 		"name": "Spiritcaller Embrace",
 		"slot": "chest",
@@ -219898,6 +221162,29 @@
 			"critRating": 14,
 			"armor": 416,
 			"natureResistance": 10
+		},
+		"classes": [
+			7
+		],
+		"setId": 2111,
+		"setName": "The Spiritcaller's Storm"
+	},
+	{
+		"id": 280962,
+		"name": "Spiritcaller Mantle",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 16,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"critRating": 14,
+			"armor": 312,
+			"natureResistance": 7
 		},
 		"classes": [
 			7
@@ -219930,6 +221217,75 @@
 		"setName": "The Spiritcaller's Storm"
 	},
 	{
+		"id": 280965,
+		"name": "Grovekeeper Handguards",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 16,
+			"healingPower": 15,
+			"spellDamage": 5,
+			"spirit": 8,
+			"critRating": 14,
+			"armor": 123,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2112,
+		"setName": "Grovekeeper Raiment"
+	},
+	{
+		"id": 280967,
+		"name": "Grovekeeper Boots",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 23,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"armor": 136,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2112,
+		"setName": "Grovekeeper Raiment"
+	},
+	{
+		"id": 280971,
+		"name": "Grovekeeper Legguards",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 17,
+			"armor": 173,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2112,
+		"setName": "Grovekeeper Raiment"
+	},
+	{
 		"id": 280974,
 		"name": "Grovekeeper Chestguard",
 		"slot": "chest",
@@ -219945,6 +221301,30 @@
 			"spirit": 17,
 			"armor": 197,
 			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2112,
+		"setName": "Grovekeeper Raiment"
+	},
+	{
+		"id": 280976,
+		"name": "Grovekeeper Pauldrons",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"spirit": 12,
+			"armor": 148,
+			"mp5": 4,
+			"natureResistance": 7
 		},
 		"classes": [
 			11
@@ -219999,6 +221379,28 @@
 		"setName": "Grovekeeper Rage"
 	},
 	{
+		"id": 280987,
+		"name": "Grovekeeper Spaulders",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 14,
+			"agility": 9,
+			"stamina": 24,
+			"defenseRating": 8,
+			"armor": 148,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2113,
+		"setName": "Grovekeeper Rage"
+	},
+	{
 		"id": 280988,
 		"name": "Grovekeeper Armor",
 		"slot": "chest",
@@ -220013,6 +221415,72 @@
 			"defenseRating": 8,
 			"armor": 197,
 			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2113,
+		"setName": "Grovekeeper Rage"
+	},
+	{
+		"id": 280989,
+		"name": "Grovekeeper Leggings",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"agility": 16,
+			"stamina": 24,
+			"defenseRating": 8,
+			"armor": 173,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2113,
+		"setName": "Grovekeeper Rage"
+	},
+	{
+		"id": 280990,
+		"name": "Grovekeeper Treads",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 20,
+			"hitRating": 8,
+			"defenseRating": 8,
+			"armor": 136,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2113,
+		"setName": "Grovekeeper Rage"
+	},
+	{
+		"id": 280991,
+		"name": "Grovekeeper Gauntlets",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"stamina": 20,
+			"expertiseRating": 10,
+			"defenseRating": 8,
+			"armor": 123,
+			"natureResistance": 7
 		},
 		"classes": [
 			11
@@ -220043,6 +221511,28 @@
 		"setName": "Grovekeeper Ferocity"
 	},
 	{
+		"id": 280993,
+		"name": "Grovekeeper Mantle",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 16,
+			"agility": 9,
+			"stamina": 20,
+			"intellect": 13,
+			"armor": 148,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2115,
+		"setName": "Grovekeeper Ferocity"
+	},
+	{
 		"id": 280994,
 		"name": "Grovekeeper Leathers",
 		"slot": "chest",
@@ -220057,6 +221547,72 @@
 			"intellect": 14,
 			"armor": 197,
 			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2115,
+		"setName": "Grovekeeper Ferocity"
+	},
+	{
+		"id": 280995,
+		"name": "Grovekeeper Kilt",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"agility": 15,
+			"stamina": 22,
+			"intellect": 17,
+			"armor": 173,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2115,
+		"setName": "Grovekeeper Ferocity"
+	},
+	{
+		"id": 280996,
+		"name": "Grovekeeper Sandals",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 12,
+			"agility": 20,
+			"stamina": 16,
+			"intellect": 8,
+			"armor": 136,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2115,
+		"setName": "Grovekeeper Ferocity"
+	},
+	{
+		"id": 280997,
+		"name": "Grovekeeper Mitts",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 13,
+			"agility": 16,
+			"stamina": 16,
+			"intellect": 12,
+			"armor": 123,
+			"natureResistance": 7
 		},
 		"classes": [
 			11
@@ -220089,6 +221645,29 @@
 		"setName": "Grovekeeper Eclipse"
 	},
 	{
+		"id": 280999,
+		"name": "Grovekeeper Shoulderpads",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 17,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spellPiercing": 5,
+			"armor": 148,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2114,
+		"setName": "Grovekeeper Eclipse"
+	},
+	{
 		"id": 281000,
 		"name": "Grovekeeper Vest",
 		"slot": "chest",
@@ -220105,6 +221684,75 @@
 			"hitRating": 12,
 			"armor": 197,
 			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2114,
+		"setName": "Grovekeeper Eclipse"
+	},
+	{
+		"id": 281001,
+		"name": "Grovekeeper Trousers",
+		"slot": "legs",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 22,
+			"spellDamage": 22,
+			"spirit": 14,
+			"armor": 173,
+			"natureResistance": 10
+		},
+		"classes": [
+			11
+		],
+		"setId": 2114,
+		"setName": "Grovekeeper Eclipse"
+	},
+	{
+		"id": 281002,
+		"name": "Grovekeeper Stompers",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 13,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spirit": 12,
+			"hitRating": 10,
+			"armor": 136,
+			"natureResistance": 7
+		},
+		"classes": [
+			11
+		],
+		"setId": 2114,
+		"setName": "Grovekeeper Eclipse"
+	},
+	{
+		"id": 281003,
+		"name": "Grovekeeper Grips",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 16,
+			"intellect": 16,
+			"healingPower": 22,
+			"spellDamage": 22,
+			"armor": 123,
+			"natureResistance": 7
 		},
 		"classes": [
 			11
