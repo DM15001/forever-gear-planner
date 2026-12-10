@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T06:42:26.282Z",
-	"inputs": "a40d48f9de1e3178",
+	"generatedAt": "2026-12-10T09:31:29.550Z",
+	"inputs": "3fc3ab1204d0fe98",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -411,6 +411,10 @@
 			"name": "Whisper",
 			"mainHand": -30.06
 		},
+		"228166": {
+			"name": "Key to the Kingdom",
+			"mainHand": -9.51
+		},
 		"249453": {
 			"name": "Radiant Staff",
 			"mainHand": -61.54
@@ -541,6 +545,22 @@
 			"name": "Alcaz Willcrusher",
 			"mainHand": -35.89
 		},
+		"278477": {
+			"name": "Sorlandris, Branch of a Thousand Shapes",
+			"mainHand": -10.02
+		},
+		"278664": {
+			"name": "Gallowsbough",
+			"mainHand": -17.3
+		},
+		"278669": {
+			"name": "Blackmaw Chopper",
+			"mainHand": -4.37
+		},
+		"278991": {
+			"name": "Ancient Verdict",
+			"mainHand": -11.99
+		},
 		"280018": {
 			"name": "Hammer of Thundering Hooves",
 			"mainHand": -14.03
@@ -556,6 +576,18 @@
 		"280082": {
 			"name": "Staff of Sorrow",
 			"mainHand": -36.51
+		},
+		"280206": {
+			"name": "Abysswalker Greathammer",
+			"mainHand": -0.5,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -0.5
+				},
+				"mobType:Undead": {
+					"mainHand": 4.37
+				}
+			}
 		},
 		"282014": {
 			"name": "Twisted Shadow Staff",

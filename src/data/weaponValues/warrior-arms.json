@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T07:46:19.408Z",
-	"inputs": "d294bf3dc2c99340",
+	"generatedAt": "2026-12-10T11:15:24.846Z",
+	"inputs": "dbd3b3e2c0fe7ef5",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -605,6 +605,10 @@
 			"name": "Whisper",
 			"mainHand": -137.9
 		},
+		"228166": {
+			"name": "Key to the Kingdom",
+			"mainHand": -155.06
+		},
 		"249453": {
 			"name": "Radiant Staff",
 			"mainHand": -235.34
@@ -784,6 +788,34 @@
 			"name": "Alcaz Willcrusher",
 			"mainHand": -145.97
 		},
+		"278202": {
+			"name": "Dreampiercer",
+			"mainHand": -73.5
+		},
+		"278477": {
+			"name": "Sorlandris, Branch of a Thousand Shapes",
+			"mainHand": -109.63
+		},
+		"278614": {
+			"name": "Strataspike",
+			"mainHand": -37.77
+		},
+		"278661": {
+			"name": "Hexcalibur",
+			"mainHand": -44.17
+		},
+		"278664": {
+			"name": "Gallowsbough",
+			"mainHand": -156.31
+		},
+		"278669": {
+			"name": "Blackmaw Chopper",
+			"mainHand": -64.84
+		},
+		"278991": {
+			"name": "Ancient Verdict",
+			"mainHand": -93.2
+		},
 		"279910": {
 			"name": "Beastslayer's Trident",
 			"mainHand": -95.91,
@@ -816,6 +848,18 @@
 		"280082": {
 			"name": "Staff of Sorrow",
 			"mainHand": -182.15
+		},
+		"280206": {
+			"name": "Abysswalker Greathammer",
+			"mainHand": -66.45,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -66.45
+				},
+				"mobType:Undead": {
+					"mainHand": -58.4
+				}
+			}
 		},
 		"281588": {
 			"name": "Nature's Cull",

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T06:51:20.205Z",
-	"inputs": "20c9cb05cfdc0cb5",
+	"generatedAt": "2026-12-10T09:56:18.510Z",
+	"inputs": "a825087740b8e16e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -824,6 +824,14 @@
 			"name": "Hammer of the Fallen Thane",
 			"mainHand": -75.54
 		},
+		"228162": {
+			"name": "Deceit",
+			"mainHand": -39.37
+		},
+		"228166": {
+			"name": "Key to the Kingdom",
+			"mainHand": -38.38
+		},
 		"249453": {
 			"name": "Radiant Staff",
 			"mainHand": -64.38
@@ -1132,9 +1140,72 @@
 			"name": "Shimmerwine Shanker",
 			"mainHand": -65.14
 		},
+		"278202": {
+			"name": "Dreampiercer",
+			"mainHand": -2.3
+		},
+		"278220": {
+			"name": "Stormwraith's Talon",
+			"mainHand": -32.53
+		},
+		"278223": {
+			"name": "Fang of the Forlorn",
+			"mainHand": -65.11,
+			"inFight": {
+				"area:Snowy": {
+					"mainHand": -64.88
+				}
+			}
+		},
+		"278461": {
+			"name": "Secare'alas, Edge of Shattering Skies",
+			"mainHand": -35.77,
+			"inFight": {
+				"mobType:Dragonkin": {
+					"mainHand": -35.77
+				}
+			}
+		},
+		"278477": {
+			"name": "Sorlandris, Branch of a Thousand Shapes",
+			"mainHand": 12.32
+		},
+		"278551": {
+			"name": "Matron's Call",
+			"mainHand": -65.1
+		},
+		"278555": {
+			"name": "Deepscar Knucklebreaker",
+			"mainHand": -32.33,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -29.15
+				}
+			}
+		},
+		"278614": {
+			"name": "Strataspike",
+			"mainHand": 7.28
+		},
+		"278664": {
+			"name": "Gallowsbough",
+			"mainHand": -39.81
+		},
+		"278668": {
+			"name": "The Tangleclaw",
+			"mainHand": -63.75
+		},
+		"278991": {
+			"name": "Ancient Verdict",
+			"mainHand": -9.29
+		},
 		"279474": {
 			"name": "Dustwallow Dirk",
 			"mainHand": -54.8
+		},
+		"279513": {
+			"name": "Dream's Divide",
+			"mainHand": -63.21
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",
@@ -1176,6 +1247,18 @@
 		"280085": {
 			"name": "Tunnelweb Pincer",
 			"mainHand": -49.68
+		},
+		"280206": {
+			"name": "Abysswalker Greathammer",
+			"mainHand": 0.23,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": 0.23
+				},
+				"mobType:Undead": {
+					"mainHand": 7.2
+				}
+			}
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",

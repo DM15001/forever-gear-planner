@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T06:55:47.023Z",
-	"inputs": "659e73f97167a2c5",
+	"generatedAt": "2026-12-10T09:51:22.156Z",
+	"inputs": "9ec90904e925406a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -572,6 +572,26 @@
 			"name": "Alcaz Willcrusher",
 			"mainHand": -45.44
 		},
+		"278202": {
+			"name": "Dreampiercer",
+			"mainHand": -27.37
+		},
+		"278614": {
+			"name": "Strataspike",
+			"mainHand": 2.71
+		},
+		"278661": {
+			"name": "Hexcalibur",
+			"mainHand": -15.14
+		},
+		"278669": {
+			"name": "Blackmaw Chopper",
+			"mainHand": -15.1
+		},
+		"278991": {
+			"name": "Ancient Verdict",
+			"mainHand": -18.51
+		},
 		"279910": {
 			"name": "Beastslayer's Trident",
 			"mainHand": -32.27,
@@ -596,6 +616,18 @@
 		"280080": {
 			"name": "Claymore of Two Moons",
 			"mainHand": -45.67
+		},
+		"280206": {
+			"name": "Abysswalker Greathammer",
+			"mainHand": -5.33,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -5.95
+				},
+				"mobType:Undead": {
+					"mainHand": -1.49
+				}
+			}
 		},
 		"281588": {
 			"name": "Nature's Cull",

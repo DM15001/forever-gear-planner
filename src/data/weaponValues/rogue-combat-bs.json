@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T07:24:11.065Z",
-	"inputs": "452ecf8d5765eb6f",
+	"generatedAt": "2026-12-10T10:17:14.877Z",
+	"inputs": "7022806e5f76f6d6",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.37,
 			"mainHand": -39.13,
+			"offHand": -16.37,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.45,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -39.82,
-			"offHand": -13.11
+			"offHand": -13.11,
+			"mainHand": -39.82
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -383,6 +383,14 @@
 			"name": "Changuk Smasher",
 			"offHand": -22.29
 		},
+		"17068": {
+			"name": "Deathbringer",
+			"offHand": -16.37
+		},
+		"17075": {
+			"name": "Vis'kag the Bloodletter",
+			"offHand": -17.29
+		},
 		"17705": {
 			"name": "Thrash Blade",
 			"offHand": -28.64
@@ -397,12 +405,16 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"mainHand": -40.27,
-			"offHand": -21.91
+			"offHand": -21.91,
+			"mainHand": -40.27
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
 			"mainHand": -64.4
+		},
+		"18202": {
+			"name": "Eskhandar's Left Claw",
+			"offHand": 2.21
 		},
 		"18310": {
 			"name": "Fiendish Machete",
@@ -575,6 +587,10 @@
 			"name": "The Shadowfoot Stabber",
 			"mainHand": -29.88,
 			"offHand": -17.7
+		},
+		"228162": {
+			"name": "Deceit",
+			"mainHand": -16.19
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -765,6 +781,43 @@
 			"name": "Shimmerwine Shanker",
 			"mainHand": -50.09
 		},
+		"278220": {
+			"name": "Stormwraith's Talon",
+			"offHand": -8.53
+		},
+		"278223": {
+			"name": "Fang of the Forlorn",
+			"mainHand": -50.03,
+			"inFight": {
+				"area:Snowy": {
+					"mainHand": -49.67
+				}
+			}
+		},
+		"278447": {
+			"name": "Sacred Glade Talwar",
+			"offHand": -2.98
+		},
+		"278461": {
+			"name": "Secare'alas, Edge of Shattering Skies",
+			"mainHand": -10.12,
+			"offHand": -3.42,
+			"inFight": {
+				"mobType:Dragonkin": {
+					"mainHand": -10.12,
+					"offHand": -3.42
+				}
+			}
+		},
+		"278555": {
+			"name": "Deepscar Knucklebreaker",
+			"offHand": -5.34,
+			"inFight": {
+				"mobType:Humanoid": {
+					"offHand": -0.59
+				}
+			}
+		},
 		"279259": {
 			"name": "Ironwood Blade",
 			"offHand": -10.55
@@ -773,6 +826,10 @@
 			"name": "Dustwallow Dirk",
 			"mainHand": -36.98,
 			"offHand": -20.35
+		},
+		"279513": {
+			"name": "Dream's Divide",
+			"mainHand": -45.19
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
