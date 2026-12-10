@@ -417,6 +417,25 @@ function buildUse(spec) {
 	return use;
 }
 
+const RELEASED = 1; // an enchant's "phase": 1 is in the game, anything else is not (PHASE_RELEASED in build-data.mjs)
+const HIT_RATING = 17; // its place in an entry's stats (STATS in build-data.mjs)
+
+/**
+ * Whether an enchant changed in nothing but its "phase" (and what is ignored anyway), in a way that moves no measured
+ * number. The simulator never sees the phase (SimEnchant has no such field, build-data.mjs does not pass it on). It only
+ * decides whether the enchant is in src/data/enchants.json, and the measurements read two things there: which enchants
+ * with an effect to measure, and the hit rating of the enchants a build's set-up wears. So it is quiet for an enchant
+ * without hit rating that either has no effect or left the list for good. Not quiet: an effect that came into the list
+ * (it has to be measured), or one that left while another released entry has the same effect (that one is measured
+ * instead, maybe on another slot). Items are not covered: their phase decides which pieces a set is measured with.
+ */
+function quietPhase(a, b, now) {
+	const bare = entry => JSON.stringify(entry, (key, value) => (['phase', 'icon', 'sources', 'applySpellIds'].includes(key) ? undefined : value));
+	if (bare(a) !== bare(b) || b.stats?.[HIT_RATING]) return false;
+	const hasEffect = Boolean(b.enchantEffects?.length || b.procKind || b.pseudoStats?.some(Boolean)); // as in build-data.mjs
+	return !hasEffect || (b.phase !== RELEASED && !now.some(entry => entry.effectId === b.effectId && entry.phase === RELEASED));
+}
+
 /**
  * Which builds a change of the item database touches, per kind of measurement. Takes the file's text before and
  * after. Stat weights only depend on what the build's own set-up wears and eats. Item effects also depend on every
@@ -442,7 +461,8 @@ export function dbTouches(beforeText, afterText, list = specs, useOf = buildUse)
 		if (was.size !== old.length || is.size !== now.length) return 'all'; // two entries under one key: cannot pair them
 		for (const key of new Set([...was.keys(), ...is.keys()])) {
 			const [a, b] = [was.get(key), is.get(key)];
-			if (!a || !b || text(a) !== text(b)) changed[part].push(...[a, b].filter(Boolean));
+			if (a && b && (text(a) === text(b) || (part === 'enchants' && quietPhase(a, b, now)))) continue;
+			changed[part].push(...[a, b].filter(Boolean));
 		}
 	}
 	const result = { effects: [], weights: [], weapons: [] };

@@ -146,6 +146,35 @@ describe('which builds a WoWSims update touches', () => {
 		expect(run(db({ spellEffects: [{ id: 1 }] }))).toBe('all');
 	});
 
+	it('leaves out an enchant that only changed its phase, unless that changes what is measured', () => {
+		const mage = { id: 'mage', classId: 8, armorTypes: ['cloth'], weaponTypes: { oneHand: ['dagger'], twoHand: ['staff'], offHand: ['offHand'] }, rangedTypes: ['wand'], canDualWield: false };
+		const use = () => ({ items: new Set(), enchants: new Set([1]), suffixes: new Set(), consumables: new Set() });
+		const stats = (index = 0, value = 0) => Array.from({ length: 40 }, (_, i) => (i === index ? value : 0));
+		const effect = { enchantEffects: [{ buffId: 5 }] };
+		const run = (before: object[], after: object[]) => dbTouches(JSON.stringify({ enchants: before }), JSON.stringify({ enchants: after }), [mage], use);
+		const nobody = { effects: [], weights: [], weapons: [] };
+		const all = { effects: ['mage'], weights: ['mage'], weapons: ['mage'] };
+		const plain = { effectId: 1, itemId: 2, spellId: 3, stats: stats(11, 20), phase: 1 };
+		// Plain stats, worn by the build: not measured, and the simulator does not read the phase.
+		expect(run([plain], [{ ...plain, phase: 2, sources: [{}] }])).toEqual(nobody);
+		expect(run([{ ...plain, phase: 2 }], [plain])).toEqual(nobody);
+		// An effect that leaves the list is not measured any more; one that comes in has to be.
+		expect(run([{ ...plain, ...effect }], [{ ...plain, ...effect, phase: 2 }])).toEqual(nobody);
+		expect(run([{ ...plain, ...effect, phase: 2 }], [{ ...plain, ...effect }])).toEqual(all);
+		for (const kind of [{ procKind: 1 }, { pseudoStats: [0, 3] }]) expect(run([{ ...plain, ...kind, phase: 2 }], [{ ...plain, ...kind }])).toEqual(all);
+		// Another released entry with the same effect is measured in its place.
+		const twin = { ...plain, ...effect, itemId: 9 };
+		expect(run([{ ...plain, ...effect }, twin], [{ ...plain, ...effect, phase: 2 }, twin])).toEqual(all);
+		// Hit rating counts towards the hit cap of the stat weights, read from the released enchants.
+		const hit = { ...plain, stats: stats(17, 10) };
+		expect(run([hit], [{ ...hit, phase: 2 }])).toEqual(all);
+		// Anything else that changed along with the phase.
+		expect(run([plain], [{ ...plain, phase: 2, stats: stats(11, 21) }])).toEqual(all);
+		// An item's phase decides which pieces are measured: still counted.
+		const piece = { id: 10, type: 5, armorType: 1, setId: 7, phase: 1 };
+		expect(dbTouches(JSON.stringify({ items: [piece] }), JSON.stringify({ items: [{ ...piece, phase: 2 }] }), [mage], use).effects).toEqual(['mage']);
+	});
+
 	it('reads the generated spell data spell by spell', () => {
 		expect(touches('sim/core/spelldata/spells_auto_gen.go')).toBe('spells');
 		const file = (execute: string, proc: string, head = 'package spelldata') =>
