@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-09T21:48:21.953Z",
-	"inputs": "51572f02142bdc5a",
+	"generatedAt": "2026-12-10T01:40:13.061Z",
+	"inputs": "411b7681bde3e784",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -18.86,
-			"offHand": -10.78
+			"offHand": -10.78,
+			"mainHand": -18.86
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.37,
 			"mainHand": -39.13,
+			"offHand": -16.37,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.45,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.11,
-			"mainHand": -39.82
+			"mainHand": -39.82,
+			"offHand": -13.11
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -38.39,
-			"offHand": -24.85
+			"offHand": -24.85,
+			"mainHand": -38.39
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -14.07,
-			"offHand": -11.21
+			"offHand": -11.21,
+			"mainHand": -14.07
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -2.87,
-			"mainHand": -25.63
+			"mainHand": -25.63,
+			"offHand": -2.87
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -6.9,
-			"mainHand": -30.43
+			"mainHand": -30.43,
+			"offHand": -6.9
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -19.18,
 			"offHand": -11.64,
+			"mainHand": -19.18,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.58,
@@ -486,8 +486,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -10.46,
-			"mainHand": -13.98
+			"mainHand": -13.98,
+			"offHand": -10.46
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -15.2,
-			"offHand": -13.48
+			"offHand": -13.48,
+			"mainHand": -15.2
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -38.12,
-			"offHand": -19.11
+			"offHand": -19.11,
+			"mainHand": -38.12
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -596,8 +596,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.89,
-			"offHand": -26.39
+			"offHand": -26.39,
+			"mainHand": -46.89
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -752,8 +752,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -20.96,
 			"mainHand": -38.72,
+			"offHand": -20.96,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.13,
