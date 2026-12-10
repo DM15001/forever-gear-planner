@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T14:29:43.245Z",
-	"inputs": "b7a354b938487f35",
+	"generatedAt": "2026-12-10T22:43:34.355Z",
+	"inputs": "a57020519edeee25",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -117.33,
-			"offHand": -20.27
+			"offHand": -20.27,
+			"mainHand": -117.33
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -57.67,
 			"offHand": -29.66,
+			"mainHand": -57.67,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -53.44,
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -97.72,
-			"offHand": -24.52
+			"offHand": -24.52,
+			"mainHand": -97.72
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -69.16,
-			"offHand": -3.04
+			"offHand": -3.04,
+			"mainHand": -69.16
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -337,8 +337,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -16,
-			"mainHand": -85.37
+			"mainHand": -85.37,
+			"offHand": -16
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -405,18 +405,18 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"offHand": -25.46,
-			"mainHand": -66.61
+			"mainHand": -66.61,
+			"offHand": -25.46
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -33.78,
-			"mainHand": -69.41
+			"mainHand": -69.41,
+			"offHand": -33.78
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -28.57,
-			"mainHand": -69.79
+			"mainHand": -69.79,
+			"offHand": -28.57
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -434,8 +434,8 @@
 			"mainHand": -39.1,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -22.1,
-					"offHand": -1.86
+					"offHand": -1.86,
+					"mainHand": -22.1
 				}
 			}
 		},
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -64.74,
-			"offHand": -41.96
+			"offHand": -41.96,
+			"mainHand": -64.74
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -680,8 +680,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -30.02,
-			"offHand": -28.67
+			"offHand": -28.67,
+			"mainHand": -30.02
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -742,8 +742,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -64.3,
-			"offHand": -13.13
+			"offHand": -13.13,
+			"mainHand": -64.3
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -764,8 +764,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -30.16,
-			"mainHand": -76.55
+			"mainHand": -76.55,
+			"offHand": -30.16
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -824,8 +824,8 @@
 			"mainHand": -91.8,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -10.99,
-					"mainHand": -85.12
+					"mainHand": -85.12,
+					"offHand": -10.99
 				}
 			}
 		},
@@ -841,8 +841,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -20.46,
-			"offHand": -23.52
+			"offHand": -23.52,
+			"mainHand": -20.46
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -861,8 +861,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -25.01,
-			"mainHand": -113.32
+			"mainHand": -113.32,
+			"offHand": -25.01
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -881,8 +881,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -47.07,
-			"offHand": -34.66
+			"offHand": -34.66,
+			"mainHand": -47.07
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -956,8 +956,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -102.82,
-			"offHand": -24.82
+			"offHand": -24.82,
+			"mainHand": -102.82
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -979,8 +979,8 @@
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"mainHand": -17.28,
-			"offHand": -26.78
+			"offHand": -26.78,
+			"mainHand": -17.28
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -1076,8 +1076,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": -9.49,
-			"mainHand": 19.11
+			"mainHand": 19.11,
+			"offHand": -9.49
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1367,8 +1367,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -60.56,
-			"mainHand": -129.8
+			"mainHand": -129.8,
+			"offHand": -60.56
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

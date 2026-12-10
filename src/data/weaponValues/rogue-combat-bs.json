@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T14:10:53.720Z",
-	"inputs": "f24a605f9be1a3d2",
+	"generatedAt": "2026-12-10T22:36:13.850Z",
+	"inputs": "190f7c334bae9c24",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -18.86,
-			"offHand": -10.78
+			"offHand": -10.78,
+			"mainHand": -18.86
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.37,
 			"mainHand": -39.13,
+			"offHand": -16.37,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.45,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.11,
-			"mainHand": -39.82
+			"mainHand": -39.82,
+			"offHand": -13.11
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -38.39,
-			"offHand": -24.85
+			"offHand": -24.85,
+			"mainHand": -38.39
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -30.43,
-			"offHand": -6.9
+			"offHand": -6.9,
+			"mainHand": -30.43
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -405,8 +405,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"mainHand": -40.27,
-			"offHand": -21.91
+			"offHand": -21.91,
+			"mainHand": -40.27
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -486,8 +486,8 @@
 			"offHand": -11.64,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -5.04,
-					"mainHand": -12.58
+					"mainHand": -12.58,
+					"offHand": -5.04
 				}
 			}
 		},
@@ -674,8 +674,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 9.76,
-			"offHand": -0.21
+			"offHand": -0.21,
+			"mainHand": 9.76
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -708,8 +708,8 @@
 			"offHand": -23.17,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.12,
-					"mainHand": -27.78
+					"mainHand": -27.78,
+					"offHand": -17.12
 				}
 			}
 		},
@@ -768,8 +768,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -20.96,
 			"mainHand": -38.72,
+			"offHand": -20.96,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.13,
@@ -800,8 +800,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -10.12,
 			"offHand": -3.42,
+			"mainHand": -10.12,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -10.12,
@@ -824,8 +824,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -36.98,
-			"offHand": -20.35
+			"offHand": -20.35,
+			"mainHand": -36.98
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -884,8 +884,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -52.41,
-			"mainHand": -66.02
+			"mainHand": -66.02,
+			"offHand": -52.41
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
@@ -900,8 +900,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -27.11,
-			"mainHand": -54.44
+			"mainHand": -54.44,
+			"offHand": -27.11
 		}
 	},
 	"failed": [],
