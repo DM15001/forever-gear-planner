@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T10:17:14.877Z",
-	"inputs": "7022806e5f76f6d6",
+	"generatedAt": "2026-12-10T14:10:53.720Z",
+	"inputs": "f24a605f9be1a3d2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -10.78,
-			"mainHand": -18.86
+			"mainHand": -18.86,
+			"offHand": -10.78
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.13,
 			"offHand": -16.37,
+			"mainHand": -39.13,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.45,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -24.85,
-			"mainHand": -38.39
+			"mainHand": -38.39,
+			"offHand": -24.85
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -405,8 +405,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -21.91,
-			"mainHand": -40.27
+			"mainHand": -40.27,
+			"offHand": -21.91
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -486,8 +486,8 @@
 			"offHand": -11.64,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.58,
-					"offHand": -5.04
+					"offHand": -5.04,
+					"mainHand": -12.58
 				}
 			}
 		},
@@ -708,8 +708,8 @@
 			"offHand": -23.17,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -27.78,
-					"offHand": -17.12
+					"offHand": -17.12,
+					"mainHand": -27.78
 				}
 			}
 		},
@@ -768,8 +768,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.72,
 			"offHand": -20.96,
+			"mainHand": -38.72,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -32.13,
@@ -884,8 +884,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -66.02,
-			"offHand": -52.41
+			"offHand": -52.41,
+			"mainHand": -66.02
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
@@ -900,8 +900,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -54.44,
-			"offHand": -27.11
+			"offHand": -27.11,
+			"mainHand": -54.44
 		}
 	},
 	"failed": [],

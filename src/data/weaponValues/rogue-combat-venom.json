@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T10:44:48.900Z",
-	"inputs": "b7eaaf86b22d92da",
+	"generatedAt": "2026-12-10T14:57:12.661Z",
+	"inputs": "500b0fda540b1cad",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -105.06,
-			"offHand": -24.03
+			"offHand": -24.03,
+			"mainHand": -105.06
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -123,8 +123,8 @@
 			"offHand": -15.52,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -86.47,
-					"offHand": -10.28
+					"offHand": -10.28,
+					"mainHand": -86.47
 				}
 			}
 		},
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -96.88,
-			"offHand": -22.06
+			"offHand": -22.06,
+			"mainHand": -96.88
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -14.38,
-			"mainHand": -81.61
+			"mainHand": -81.61,
+			"offHand": -14.38
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": 4.94,
-			"mainHand": -48.25
+			"mainHand": -48.25,
+			"offHand": 4.94
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -52.25,
-			"offHand": -13.96
+			"offHand": -13.96,
+			"mainHand": -52.25
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -434,8 +434,8 @@
 			"mainHand": -29.78,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -13.71,
-					"offHand": 6.29
+					"offHand": 6.29,
+					"mainHand": -13.71
 				}
 			}
 		},
@@ -643,8 +643,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -48.17,
-			"offHand": -19.45
+			"offHand": -19.45,
+			"mainHand": -48.17
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -727,12 +727,12 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -36.99,
 			"offHand": -12.44,
+			"mainHand": -36.99,
 			"inFight": {
 				"mobType:Elemental": {
-					"offHand": -6.14,
-					"mainHand": -30.74
+					"mainHand": -30.74,
+					"offHand": -6.14
 				}
 			}
 		},
@@ -809,8 +809,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -7.29,
 			"mainHand": -46.87,
+			"offHand": -7.29,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -4.12,
@@ -841,8 +841,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -13.97,
-			"mainHand": -19.42
+			"mainHand": -19.42,
+			"offHand": -13.97
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -861,8 +861,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -17.05,
-			"mainHand": -92.45
+			"mainHand": -92.45,
+			"offHand": -17.05
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1076,8 +1076,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": 3.41,
-			"mainHand": 12.85
+			"mainHand": 12.85,
+			"offHand": 3.41
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1144,8 +1144,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -44.74,
-			"offHand": -24.29
+			"offHand": -24.29,
+			"mainHand": -44.74
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1311,13 +1311,13 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -30.21,
-			"offHand": -9.84
+			"offHand": -9.84,
+			"mainHand": -30.21
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"offHand": -12.23,
-			"mainHand": -25.97
+			"mainHand": -25.97,
+			"offHand": -12.23
 		},
 		"280077": {
 			"name": "Fist of Revelation",

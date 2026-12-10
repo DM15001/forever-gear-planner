@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T10:09:40.214Z",
-	"inputs": "01590dae2c35ff52",
+	"generatedAt": "2026-12-10T13:49:40.383Z",
+	"inputs": "ab0f0576135ef04b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -28.23,
-			"offHand": -3.33
+			"offHand": -3.33,
+			"mainHand": -28.23
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.08,
-			"mainHand": -35.7
+			"mainHand": -35.7,
+			"offHand": -14.08
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -11.9,
 			"mainHand": -38.99,
+			"offHand": -11.9,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.55,

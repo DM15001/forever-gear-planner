@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T10:57:23.213Z",
-	"inputs": "0692662e10f162c0",
+	"generatedAt": "2026-12-10T14:29:43.245Z",
+	"inputs": "b7a354b938487f35",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -126.87,
-			"offHand": -32.33
+			"offHand": -32.33,
+			"mainHand": -126.87
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -123,8 +123,8 @@
 			"offHand": -22.05,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -16.8,
-					"mainHand": -110.11
+					"mainHand": -110.11,
+					"offHand": -16.8
 				}
 			}
 		},
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -29.66,
 			"mainHand": -57.67,
+			"offHand": -29.66,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -53.44,
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -24.52,
-			"mainHand": -97.72
+			"mainHand": -97.72,
+			"offHand": -24.52
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -3.04,
-			"mainHand": -69.16
+			"mainHand": -69.16,
+			"offHand": -3.04
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -69.41,
-			"offHand": -33.78
+			"offHand": -33.78,
+			"mainHand": -69.41
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -434,8 +434,8 @@
 			"mainHand": -39.1,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -1.86,
-					"mainHand": -22.1
+					"mainHand": -22.1,
+					"offHand": -1.86
 				}
 			}
 		},
@@ -499,8 +499,8 @@
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
-			"mainHand": -39.7,
-			"offHand": -36.16
+			"offHand": -36.16,
+			"mainHand": -39.7
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -547,8 +547,8 @@
 		},
 		"15229": {
 			"name": "Blesswind Hammer",
-			"offHand": -48.32,
-			"mainHand": -84.78
+			"mainHand": -84.78,
+			"offHand": -48.32
 		},
 		"15236": {
 			"name": "Moon Cleaver",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -41.96,
-			"mainHand": -64.74
+			"mainHand": -64.74,
+			"offHand": -41.96
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -617,8 +617,8 @@
 			"mainHand": -112.39,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -107.65,
-					"offHand": -19.75
+					"offHand": -19.75,
+					"mainHand": -107.65
 				}
 			}
 		},
@@ -680,8 +680,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -28.67,
-			"mainHand": -30.02
+			"mainHand": -30.02,
+			"offHand": -28.67
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -731,8 +731,8 @@
 			"mainHand": -44.45,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -38.15,
-					"offHand": -15.57
+					"offHand": -15.57,
+					"mainHand": -38.15
 				}
 			}
 		},
@@ -881,8 +881,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"offHand": -34.66,
-			"mainHand": -47.07
+			"mainHand": -47.07,
+			"offHand": -34.66
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -933,8 +933,8 @@
 			"offHand": -22.46,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -70.83,
-					"offHand": -20.37
+					"offHand": -20.37,
+					"mainHand": -70.83
 				}
 			}
 		},
@@ -956,8 +956,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -24.82,
-			"mainHand": -102.82
+			"mainHand": -102.82,
+			"offHand": -24.82
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -979,8 +979,8 @@
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"offHand": -26.78,
-			"mainHand": -17.28
+			"mainHand": -17.28,
+			"offHand": -26.78
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -1058,8 +1058,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 13.27,
-			"offHand": -20.08
+			"offHand": -20.08,
+			"mainHand": 13.27
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1076,8 +1076,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 19.11,
-			"offHand": -9.49
+			"offHand": -9.49,
+			"mainHand": 19.11
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1099,8 +1099,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 13.27,
-			"offHand": -20.08
+			"offHand": -20.08,
+			"mainHand": 13.27
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1316,8 +1316,8 @@
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"offHand": -26.37,
-			"mainHand": -23.71
+			"mainHand": -23.71,
+			"offHand": -26.37
 		},
 		"280077": {
 			"name": "Fist of Revelation",

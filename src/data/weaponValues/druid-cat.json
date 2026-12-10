@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T09:56:18.510Z",
-	"inputs": "a825087740b8e16e",
+	"generatedAt": "2026-12-10T14:16:43.973Z",
+	"inputs": "7c5e440868b467a5",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -61,10 +61,10 @@
 			"name": "Hammer of Expertise",
 			"mainHand": -52.59,
 			"inFight": {
-				"family:EarthElemental": {
+				"family:FireElemental": {
 					"mainHand": -42.32
 				},
-				"family:FireElemental": {
+				"family:EarthElemental": {
 					"mainHand": -42.32
 				},
 				"family:MountainGiant": {
@@ -1250,13 +1250,13 @@
 		},
 		"280206": {
 			"name": "Abysswalker Greathammer",
-			"mainHand": 0.23,
+			"mainHand": 5.24,
 			"inFight": {
-				"mobType:Demon": {
-					"mainHand": 0.23
-				},
 				"mobType:Undead": {
-					"mainHand": 7.2
+					"mainHand": 25.29
+				},
+				"mobType:Demon": {
+					"mainHand": 18.33
 				}
 			}
 		},
