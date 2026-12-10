@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T03:00:42.530Z",
-	"inputs": "70709a8f73001034",
+	"generatedAt": "2026-12-10T08:11:58.100Z",
+	"inputs": "ed2704ea12d28fc7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -25.43,
 			"mainHand": -63.31,
+			"offHand": -25.43,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -21.78,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -2.74,
-			"mainHand": -59.05
+			"mainHand": -59.05,
+			"offHand": -2.74
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -16.78,
-			"mainHand": -68.01
+			"mainHand": -68.01,
+			"offHand": -16.78
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -405,13 +405,13 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"mainHand": -70.06,
-			"offHand": -21.51
+			"offHand": -21.51,
+			"mainHand": -70.06
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -17.73,
-			"mainHand": -72.75
+			"mainHand": -72.75,
+			"offHand": -17.73
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -108.53,
-			"offHand": -14.06
+			"offHand": -14.06,
+			"mainHand": -108.53
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -528,8 +528,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -101.99,
-			"offHand": -24.99
+			"offHand": -24.99,
+			"mainHand": -101.99
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -617,8 +617,8 @@
 			"mainHand": -110.29,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -21.79,
-					"mainHand": -106.07
+					"mainHand": -106.07,
+					"offHand": -21.79
 				}
 			}
 		},
@@ -779,8 +779,8 @@
 			"offHand": -15.84,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -63.98,
-					"offHand": -12.46
+					"offHand": -12.46,
+					"mainHand": -63.98
 				}
 			}
 		},
@@ -817,8 +817,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -83.88,
-			"offHand": -15.94
+			"offHand": -15.94,
+			"mainHand": -83.88
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -867,8 +867,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -48.33,
-			"offHand": -21.43
+			"offHand": -21.43,
+			"mainHand": -48.33
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -915,8 +915,8 @@
 		},
 		"22322": {
 			"name": "The Jaw Breaker",
-			"mainHand": -75.11,
 			"offHand": -6.27,
+			"mainHand": -75.11,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -4.42,
@@ -1040,8 +1040,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1058,8 +1058,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1110,12 +1110,12 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -108.34,
 			"offHand": -27.56,
+			"mainHand": -108.34,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -98.91,
-					"offHand": -22.66
+					"offHand": -22.66,
+					"mainHand": -98.91
 				}
 			}
 		},
@@ -1235,8 +1235,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -54.04,
-			"offHand": -15.84
+			"offHand": -15.84,
+			"mainHand": -54.04
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",

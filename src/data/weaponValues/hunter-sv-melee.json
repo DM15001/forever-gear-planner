@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T02:16:59.410Z",
-	"inputs": "9b7f371ace312f3b",
+	"generatedAt": "2026-12-10T07:58:59.167Z",
+	"inputs": "fc183b0895990edb",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -57.58,
-			"offHand": -20.17
+			"offHand": -20.17,
+			"mainHand": -57.58
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -87,8 +87,8 @@
 			"offHand": -15.07,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -71.68,
-					"offHand": -11.63
+					"offHand": -11.63,
+					"mainHand": -71.68
 				}
 			}
 		},
@@ -207,8 +207,8 @@
 			"offHand": -39.76,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -34.09,
-					"offHand": -39.76
+					"offHand": -39.76,
+					"mainHand": -34.09
 				}
 			}
 		},
@@ -269,8 +269,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -37.03,
-			"offHand": -30.87
+			"offHand": -30.87,
+			"mainHand": -37.03
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -46.14,
-			"mainHand": -47.41
+			"mainHand": -47.41,
+			"offHand": -46.14
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -703,8 +703,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"offHand": -42.18,
-			"mainHand": -36.58
+			"mainHand": -36.58,
+			"offHand": -42.18
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -727,8 +727,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"mainHand": -41.59,
 			"offHand": -28.27,
+			"mainHand": -41.59,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.43,
@@ -750,8 +750,8 @@
 			"mainHand": -40.68,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -14.57,
-					"mainHand": -38.66
+					"mainHand": -38.66,
+					"offHand": -14.57
 				}
 			}
 		},
@@ -786,8 +786,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -11.21,
-			"offHand": -45.53
+			"offHand": -45.53,
+			"mainHand": -11.21
 		},
 		"19107": {
 			"name": "Bloodseeker",
@@ -804,8 +804,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -16.1,
-			"mainHand": -57
+			"mainHand": -57,
+			"offHand": -16.1
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -920,8 +920,8 @@
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"mainHand": -10,
-			"offHand": -42.18
+			"offHand": -42.18,
+			"mainHand": -10
 		},
 		"259891": {
 			"name": "Berdun's Trusty Rifle",
@@ -982,8 +982,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -31.7,
-			"offHand": -14.93
+			"offHand": -14.93,
+			"mainHand": -31.7
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1008,8 +1008,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": -35.3,
-			"mainHand": 15.11
+			"mainHand": 15.11,
+			"offHand": -35.3
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1148,8 +1148,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -22.91,
-			"mainHand": -70.21
+			"mainHand": -70.21,
+			"offHand": -22.91
 		},
 		"279908": {
 			"name": "Crystal-Infused Cleaver",
@@ -1177,8 +1177,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -35.27,
-			"mainHand": -21.2
+			"mainHand": -21.2,
+			"offHand": -35.27
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1187,8 +1187,8 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"offHand": -44.28,
-			"mainHand": -63.65
+			"mainHand": -63.65,
+			"offHand": -44.28
 		},
 		"280083": {
 			"name": "Truesight Rifle",
@@ -1237,8 +1237,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -55.13,
-			"mainHand": -85.42
+			"mainHand": -85.42,
+			"offHand": -55.13
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

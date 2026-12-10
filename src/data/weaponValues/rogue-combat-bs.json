@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T01:40:13.061Z",
-	"inputs": "411b7681bde3e784",
+	"generatedAt": "2026-12-10T07:24:11.065Z",
+	"inputs": "452ecf8d5765eb6f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.33,
-			"mainHand": -25.16
+			"mainHand": -25.16,
+			"offHand": -9.33
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.13,
 			"offHand": -16.37,
+			"mainHand": -39.13,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.45,
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -11.21,
-			"mainHand": -14.07
+			"mainHand": -14.07,
+			"offHand": -11.21
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -470,8 +470,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -11.64,
 			"mainHand": -19.18,
+			"offHand": -11.64,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.58,
@@ -499,8 +499,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -13.48,
-			"mainHand": -15.2
+			"mainHand": -15.2,
+			"offHand": -13.48
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -519,8 +519,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -19.11,
-			"mainHand": -38.12
+			"mainHand": -38.12,
+			"offHand": -19.11
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -596,8 +596,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -26.39,
-			"mainHand": -46.89
+			"mainHand": -46.89,
+			"offHand": -26.39
 		},
 		"260213": {
 			"name": "Great Bear Claw",
