@@ -2,6 +2,112 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-10",
+			"summary": "Blizzard's hotfix notes for 9 December move the three big world buffs into every capital city and out of the starting zones, switch on the Darkmoon Faire decks and fix two Stratholme bosses, two defense enchants and several quests. WoWSims added more than 300 level 60 raid epics to its item list and dropped Innervate from its Mage presets.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "World buffs: now in every capital, no longer in the starting zones",
+							"text": "Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now reach players in all six capitals: Orgrimmar, Undercity, Thunder Bluff, Stormwind, Ironforge and Darnassus. The first two no longer land in Durotar, the Barrens, Elwynn Forest, Westfall or Redridge, so low-level characters have to visit a city to pick them up.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+							"source": "Blizzard forums",
+							"tags": [
+								"World"
+							]
+						},
+						{
+							"title": "Darkmoon Faire decks can be handed in",
+							"text": "The Darkmoon decks now work, which opens the way to the Darkmoon Card trinkets (Heroism, Blue Dragon, Maelstrom, Twisting Nether).",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"World"
+							]
+						},
+						{
+							"title": "Stratholme: Ezra Grimm and Dathrohan fixed",
+							"text": "Premium Grimm Tobacco now reliably calls Ezra Grimm, and Grand Crusader Dathrohan always transforms at 40% health instead of sometimes getting stuck.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Deflection enchants give the defense they promise",
+							"text": "Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now really give 5 defense; until now they only gave 2. A small gain for tanks who use them.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions",
+								"Items"
+							]
+						},
+						{
+							"title": "Quest fixes",
+							"text": "\"The Man in the Iron Chains\" can be handed in to Mason Connery at the entrance of Alcaz Prison once he is freed. Paladins who lost or never looted the item that starts \"The Bloody Missive\" can buy it from Bartender Lillian in Theramore. The Twilight Artifact for \"Release Them\" in Searing Gorge can be looted much sooner, Magregan Deepshadow respawns on a new timer for \"Amulet of Secrets\", and the Carved Figurine in \"Wet Job\" is easier to use with a gamepad.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests",
+								"Paladin"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "More than 300 raid epics added",
+							"text": "The simulator's item list grew by 316 items, nearly all level 60 epics of item level 65 and 75: Onyxia's loot (Deathbringer, Vis'kag the Bloodletter, Shard of the Scale and more) and a large batch of new pieces that have no listed source yet. This looks like preparation for the raids; none of it can be earned in the game so far.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Upcoming",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Two class relics from quests",
+							"text": "Idol of Shifting Tides for Druids (from the Aquatic Form quest) and Totem of Charged Flames for Shamans (from Call of Fire) are now in the simulator.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Druid",
+								"Shaman",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Deathblow and Abysswalker Greathammer: proc rates known",
+							"text": "Deathblow's Fatal Wound effect now has a trigger rate of about 1.95 per minute, so the weapon can be valued properly. The two-handed mace Abysswalker Greathammer was added with its proc at about 1.7 per minute.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Mage presets without Innervate",
+							"text": "All six Mage presets no longer assume a Druid's Innervate, so their simulated damage is a little lower and mana matters slightly more.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Mage",
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-09",
 			"summary": "Blizzard's hotfix notes for 8 December retune Hunter and Warlock pets, strengthen many healing and absorb items, make Craftsman's Writs one-time quests with far more reputation and weaken the Undead racial. WoWSims added three quest epics, removed 23 enchants from its data and changed a few caster presets.",
 			"sections": [
