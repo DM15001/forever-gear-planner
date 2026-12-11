@@ -3,8 +3,113 @@
 	"entries": [
 		{
 			"date": "2026-12-11",
-			"summary": "The planner now covers the three open raids.",
+			"summary": "Blizzard's hotfix notes for 10 December make Barrow Deeps and Hyjal Summit clearly easier, fix Hunter traps, make Draconic Infused Emblem unique and raise the honor for Warsong Gulch flag captures. WoWSims added 16 more raid items, among them a legendary staff. The planner now covers the three open raids.",
 			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Barrow Deeps: the whole raid is easier",
+							"text": "Blizzard found the early raid bosses too punishing and toned the raid down. Every enemy in Barrow Deeps hits 25% less hard in melee; Chillhowl, Elder Tangleclaw with his four totems and the Well of Sorrow have 20% less health, Khalith the Dreadspinner and Broodweaver Arrax 10% less, and many boss and trash abilities deal 10 to 40% less damage. Chillhowl's Stalagmite Upheaval can no longer hit the same player twice.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Hyjal Summit: less damage, less boss health",
+							"text": "The same treatment for Hyjal Summit: all melee damage is down by 25%, Bandalar, the Ancient of Decay and Anara Chillwind lose 20% health, Elder Minderel and Ala'ro 10%, and most boss abilities deal 10 to 20% less. Anara's Starfall lands half a second later and now shows where it will hit, and the Wild King no longer skips Dreamfall or Convoke the Spirits. Groups need less healing and less survival gear than in the first days.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Blackrock Spire: three bosses are now elite",
+							"text": "Rend Blackhand, Pyroguard Emberseer and Lord Valthalak count as elite enemies now. The Chromatic Elite Guards come back together with General Drakkisath when the fight resets.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Hunter: trap fixes",
+							"text": "Explosive Trap now hits its targets reliably and triggers Entrapment. Several Hunters can have Explosive Trap or Frost Trap on the same target at once, so traps from more than one Hunter no longer cancel each other.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Hunter"
+							]
+						},
+						{
+							"title": "Draconic Infused Emblem is unique",
+							"text": "Only one Draconic Infused Emblem can be worn at a time now, as intended. Wearing two of the trinket no longer works.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items"
+							]
+						},
+						{
+							"title": "Warsong Gulch: more honor for flag captures",
+							"text": "Capturing the flag gives 180 honor instead of 80. In the Ruins of Lordaeron, Ghoul Plague was weakened.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"PvP"
+							]
+						},
+						{
+							"title": "Enemy and quest fixes",
+							"text": "Ashen Acolytes in the Felblood Scar no longer just cast Shadow Bolt from maximum range, and Murloc Tideskimmers in the Riverglades heal less with their potion and need 1.5 seconds to drink it. In the Searing Gorge, \"Suntara Stones\" and the Singed Letter are now abandoned together, and the letter near Dorius can be picked up again without repeating the escort.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"World",
+								"Quests"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "16 more raid items, among them a legendary staff",
+							"text": "The simulator's item list grew by 16 level 60 raid pieces, including the healing staff Bough of the World Tree, its legendary form Taldramir, the Whispering Wood, Temerabor, Greatsword of Reckoning, Worldspine Maul and Thaloruun, Crown of the Wild King.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Raid items and flasks that depend on where you fight",
+							"text": "Moonwoven Leggings, Dawnbloom Bracers and Stillwater Striders are now modelled with part of their stats active only in a certain kind of terrain. The four Flasks of Natural Accuracy, Aggression, Precision and Swiftness now count in the new raid zones, and all presets are simulated in such a zone.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Presets: flasks for melee builds, new Hunter rotations",
+							"text": "The Warrior and Rogue presets now drink a Flask of Natural Aggression and the melee Survival Hunter switched to Natural Precision. The rotations of the Beast Mastery, Marksmanship and both ranged Survival presets were reworked, and all Hunter presets changed their potion.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Hunter",
+								"Rogue",
+								"Warrior"
+							]
+						}
+					]
+				},
 				{
 					"title": "Gear Planner",
 					"items": [
