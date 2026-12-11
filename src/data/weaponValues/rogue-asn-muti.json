@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T12:42:35.078Z",
-	"inputs": "2d2e61b72cf5e3d1",
+	"generatedAt": "2026-12-11T16:10:34.143Z",
+	"inputs": "bf0c33202c079a4f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -35.7,
-			"offHand": -14.08
+			"offHand": -14.08,
+			"mainHand": -35.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -259,8 +259,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -17.79,
-			"mainHand": -53.94
+			"mainHand": -53.94,
+			"offHand": -17.79
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -404,8 +404,8 @@
 			"offHand": -3.31,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 1.19,
-					"mainHand": -21.15
+					"mainHand": -21.15,
+					"offHand": 1.19
 				}
 			}
 		},

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T14:01:04.050Z",
-	"inputs": "c17a633649feee5a",
+	"generatedAt": "2026-12-11T17:29:06.550Z",
+	"inputs": "78c0de1e96ace277",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -123.96,
-			"offHand": -31.46
+			"offHand": -31.46,
+			"mainHand": -123.96
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -30.19,
-			"mainHand": -117.43
+			"mainHand": -117.43,
+			"offHand": -30.19
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -22.79,
-			"mainHand": -120.19
+			"mainHand": -120.19,
+			"offHand": -22.79
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -59.05,
-			"offHand": -2.74
+			"offHand": -2.74,
+			"mainHand": -59.05
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -327,8 +327,8 @@
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"offHand": -24.55,
-			"mainHand": -58.99
+			"mainHand": -58.99,
+			"offHand": -24.55
 		},
 		"12781": {
 			"name": "Serenity",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -17.73,
-			"mainHand": -72.75
+			"mainHand": -72.75,
+			"offHand": -17.73
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -430,8 +430,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -11.25,
 			"mainHand": -48.78,
+			"offHand": -11.25,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -1.68,
@@ -643,8 +643,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"mainHand": -61.98,
-			"offHand": -22.9
+			"offHand": -22.9,
+			"mainHand": -61.98
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -675,8 +675,8 @@
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"mainHand": -13.51,
-			"offHand": -11.53
+			"offHand": -11.53,
+			"mainHand": -13.51
 		},
 		"17705": {
 			"name": "Thrash Blade",
@@ -731,8 +731,8 @@
 			"mainHand": -50.64,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -45.17,
-					"offHand": -13.07
+					"offHand": -13.07,
+					"mainHand": -45.17
 				}
 			}
 		},
@@ -813,8 +813,8 @@
 			"mainHand": -73.35,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -70.66,
-					"offHand": -8.35
+					"offHand": -8.35,
+					"mainHand": -70.66
 				}
 			}
 		},
@@ -836,18 +836,18 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -83.88,
-			"offHand": -15.94
+			"offHand": -15.94,
+			"mainHand": -83.88
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -9.13,
-			"mainHand": -21.46
+			"mainHand": -21.46,
+			"offHand": -9.13
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"offHand": -9.13,
-			"mainHand": -21.46
+			"mainHand": -21.46,
+			"offHand": -9.13
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -861,8 +861,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -110.46,
-			"offHand": -24.97
+			"offHand": -24.97,
+			"mainHand": -110.46
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -886,8 +886,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -11.74,
-			"mainHand": -26.27
+			"mainHand": -26.27,
+			"offHand": -11.74
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -1040,13 +1040,13 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"offHand": 2.84,
-			"mainHand": 10.42
+			"mainHand": 10.42,
+			"offHand": 2.84
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": 0.63,
-			"mainHand": -54.73
+			"mainHand": -54.73,
+			"offHand": 0.63
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1176,8 +1176,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -28.6,
 			"mainHand": -65.64,
+			"offHand": -28.6,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -21.31,
@@ -1213,8 +1213,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -111.72,
 			"offHand": -27.12,
+			"mainHand": -111.72,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -20.78,
@@ -1256,8 +1256,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -84.8,
 			"offHand": -12.06,
+			"mainHand": -84.8,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -12.06,
@@ -1291,8 +1291,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -26.54,
-			"mainHand": -109.25
+			"mainHand": -109.25,
+			"offHand": -26.54
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -1310,8 +1310,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -88.47,
-			"offHand": -13.23
+			"offHand": -13.23,
+			"mainHand": -88.47
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -1372,8 +1372,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -54.27,
-			"offHand": -23
+			"offHand": -23,
+			"mainHand": -54.27
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1381,8 +1381,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -51.92,
-			"mainHand": -123.93
+			"mainHand": -123.93,
+			"offHand": -51.92
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T13:09:00.243Z",
-	"inputs": "e1afb45d0146886c",
+	"generatedAt": "2026-12-11T16:43:46.031Z",
+	"inputs": "f3efe443aed1fbef",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -126.87,
-			"offHand": -32.33
+			"offHand": -32.33,
+			"mainHand": -126.87
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -120.05,
-			"offHand": -29.63
+			"offHand": -29.63,
+			"mainHand": -120.05
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -268,8 +268,8 @@
 			"mainHand": -57.67,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -53.44,
-					"offHand": -25.44
+					"offHand": -25.44,
+					"mainHand": -53.44
 				}
 			}
 		},
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -22.39,
-			"mainHand": -65.62
+			"mainHand": -65.62,
+			"offHand": -22.39
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -337,8 +337,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -16,
-			"mainHand": -85.37
+			"mainHand": -85.37,
+			"offHand": -16
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -400,8 +400,8 @@
 		},
 		"13036": {
 			"name": "Assassination Blade",
-			"offHand": -26.91,
-			"mainHand": -34.78
+			"mainHand": -34.78,
+			"offHand": -26.91
 		},
 		"13182": {
 			"name": "Phase Blade",
@@ -489,8 +489,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"offHand": -15.11,
-			"mainHand": -99.19
+			"mainHand": -99.19,
+			"offHand": -15.11
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -76.38,
-			"offHand": -26.83
+			"offHand": -26.83,
+			"mainHand": -76.38
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -731,8 +731,8 @@
 			"offHand": -21.84,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -38.15,
-					"offHand": -15.57
+					"offHand": -15.57,
+					"mainHand": -38.15
 				}
 			}
 		},
@@ -804,8 +804,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -39.96,
-			"mainHand": -43.69
+			"mainHand": -43.69,
+			"offHand": -39.96
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -813,15 +813,15 @@
 			"offHand": -6.31,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -65.92,
-					"offHand": -3.11
+					"offHand": -3.11,
+					"mainHand": -65.92
 				}
 			}
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -18.34,
 			"mainHand": -91.8,
+			"offHand": -18.34,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -10.99,
@@ -861,13 +861,13 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -25.01,
-			"mainHand": -113.32
+			"mainHand": -113.32,
+			"offHand": -25.01
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -15.35,
-			"mainHand": -95.03
+			"mainHand": -95.03,
+			"offHand": -15.35
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -886,8 +886,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -25.68,
-			"mainHand": -24.95
+			"mainHand": -24.95,
+			"offHand": -25.68
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -1040,8 +1040,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"offHand": -9.49,
-			"mainHand": 19.11
+			"mainHand": 19.11,
+			"offHand": -9.49
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1144,8 +1144,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -45.28,
-			"offHand": -34.98
+			"offHand": -34.98,
+			"mainHand": -45.28
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1217,8 +1217,8 @@
 			"offHand": -27.18,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -19.81,
-					"mainHand": -107.68
+					"mainHand": -107.68,
+					"offHand": -19.81
 				}
 			}
 		},
@@ -1275,8 +1275,8 @@
 			"offHand": -26.16,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": 1.17,
-					"offHand": -20.95
+					"offHand": -20.95,
+					"mainHand": 1.17
 				}
 			}
 		},
@@ -1320,8 +1320,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -37.14,
-			"offHand": -19.21
+			"offHand": -19.21,
+			"mainHand": -37.14
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1372,8 +1372,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -27.54,
-			"mainHand": -48.13
+			"mainHand": -48.13,
+			"offHand": -27.54
 		},
 		"284230": {
 			"name": "Rage Paw",
