@@ -285,10 +285,11 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 				() => set(Object.fromEntries(OTHER_SOURCES.map(key => [key, true]))),
 				() => set(Object.fromEntries(OTHER_SOURCES.map(key => [key, false]))),
 				<>
-				<p className="hint tier-hint">All on and All off switch the six ordinary sources. "Only my professions" and the last three are special cases and stay as you set them.</p>
+				<p className="hint tier-hint">All on and All off switch the six ordinary sources. "Only what I craft myself" and the last three are special cases and stay as you set them.</p>
+				<p className="hint tier-hint">"Only what I craft myself" leaves out every craft of another profession, also the ones you could buy or have made for you. The planner cannot tell which crafts can be traded. If you buy some of them, leave it off and use "Hide" on the crafts you cannot get.</p>
 				{tile('Quest rewards', ['inv_scroll_03'], filter.quest, on => set({ quest: on }))}
 				{tile('Crafted items', ['trade_blacksmithing'], filter.crafted, on => set({ crafted: on }))}
-				{tile('Only my professions', ['trade_engineering', 'trade_blacksmithing'], filter.crafted && filter.ownCraftsOnly, on => set({ ownCraftsOnly: on }), !filter.crafted, character.professions.length ? character.professions.join(', ') : 'Crafts from your own professions only')}
+				{tile('Only what I craft myself', ['trade_engineering', 'trade_blacksmithing'], filter.crafted && filter.ownCraftsOnly, on => set({ ownCraftsOnly: on }), !filter.crafted, character.professions.length ? `Nothing bought: ${character.professions.join(', ')} only` : 'Nothing bought from other crafters')}
 				{tile('World drops', ['inv_misc_bag_08'], filter.drop, on => set({ drop: on }))}
 				{tile('Random-suffix items', ['inv_jewelry_ring_03'], filter.randomSuffix, on => set({ randomSuffix: on }), false, '"of Shadow Wrath", best roll')}
 				{tile('Currency vendors', ['inv_misc_coin_02', 'inv_misc_coin_01'], filter.currency, on => set({ currency: on }), false, 'Tarnished Undermine Reals')}
@@ -513,8 +514,9 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 					() => set({ crafted: true }),
 					() => set({ crafted: false }),
 					<>
+						<p className="hint tier-hint">"Only what I craft myself" leaves out every craft of another profession, also the ones you could buy or have made for you. The planner cannot tell which crafts can be traded. If you buy some of them, leave it off and use "Hide" on the crafts you cannot get.</p>
 						{tile('Crafted items', ['trade_blacksmithing'], filter.crafted, on => set({ crafted: on }))}
-						{tile('Only my professions', ['trade_engineering', 'trade_blacksmithing'], filter.crafted && filter.ownCraftsOnly, on => set({ ownCraftsOnly: on }), !filter.crafted, character.professions.length ? character.professions.join(', ') : 'None picked yet')}
+						{tile('Only what I craft myself', ['trade_engineering', 'trade_blacksmithing'], filter.crafted && filter.ownCraftsOnly, on => set({ ownCraftsOnly: on }), !filter.crafted, character.professions.length ? `Nothing bought: ${character.professions.join(', ')} only` : 'No professions picked yet')}
 					</>,
 				)}
 			{panels &&
