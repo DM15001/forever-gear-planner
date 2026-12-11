@@ -27,8 +27,8 @@ jobs:
     env:
       WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
       WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
-      WCL_CLIENT_ID_2: ${{ secrets.WCL_CLIENT_ID_2 }}
-      WCL_CLIENT_SECRET_2: ${{ secrets.WCL_CLIENT_SECRET_2 }}
+      WCL_CLIENT_ID_2: ${{ secrets.KEV_CLIENTID }}
+      WCL_CLIENT_SECRET_2: ${{ secrets.KEV_SECRET }}
       SCRIPT: ${{ inputs.script }}
       ARGS: ${{ inputs.args }}
     steps:
