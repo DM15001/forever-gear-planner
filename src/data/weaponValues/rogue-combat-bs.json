@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T07:00:12.558Z",
-	"inputs": "c6ec8333d2bc2a5e",
+	"generatedAt": "2026-12-11T13:13:12.403Z",
+	"inputs": "5bd770da5e8d25ef",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -51.3,
-			"offHand": -26.01
+			"offHand": -26.01,
+			"mainHand": -51.3
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.13,
 			"offHand": -16.37,
+			"mainHand": -39.13,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.45,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -24.85,
-			"mainHand": -38.39
+			"mainHand": -38.39,
+			"offHand": -24.85
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -6.9,
-			"mainHand": -30.43
+			"mainHand": -30.43,
+			"offHand": -6.9
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -31.44,
-			"mainHand": -59.95
+			"mainHand": -59.95,
+			"offHand": -31.44
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -21.28,
-			"mainHand": -36.16
+			"mainHand": -36.16,
+			"offHand": -21.28
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -708,8 +708,8 @@
 			"offHand": -23.17,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.12,
-					"mainHand": -27.78
+					"mainHand": -27.78,
+					"offHand": -17.12
 				}
 			}
 		},
@@ -798,6 +798,15 @@
 			"name": "Sacred Glade Talwar",
 			"offHand": -2.98
 		},
+		"278454": {
+			"name": "Astralthorn Dagger",
+			"mainHand": -47.85,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": -47.04
+				}
+			}
+		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
 			"mainHand": -10.12,
@@ -865,6 +874,10 @@
 			"mainHand": -33.38,
 			"offHand": -15.39
 		},
+		"280207": {
+			"name": "Amalgamation Splitter",
+			"offHand": -5.46
+		},
 		"281587": {
 			"name": "Greatflank Flayer",
 			"offHand": -25.34
@@ -893,8 +906,8 @@
 			"offHand": -7.52,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -2.79,
-					"mainHand": -17.49
+					"mainHand": -17.49,
+					"offHand": -2.79
 				}
 			}
 		},

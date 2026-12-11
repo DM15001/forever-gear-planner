@@ -8,6 +8,5 @@ truly special or valued wrongly by the simulator: look at how its effect works b
 - Flurry Axe (871, epic 47, weapon): top 3 for 5 builds (Warrior: Fury (Pre-BiS) #2, Rogue: Combat SS #1, Rogue: Subtlety Hemo #1, …); its effect is measured at up to 31.5
 - Oathbound Bracers (274599, rare 39, wrist): top 3 for 3 builds (Rogue: Subtlety Hemo #3, Rogue: Hemo Seal Fate #3, Hunter: Survival (melee) #3)
 - Precisely Calibrated Boomstick (2100, epic 48, ranged): top 3 for 2 builds (Warrior: Fury (Pre-BiS) #3, Hunter: Survival (melee weave) #3)
-- Gloves of Holy Might (867, epic 42, hands): top 3 for 1 build (Rogue: Combat BS #3); its effect is measured at up to 6.3
 - Gut Ripper (2164, epic 45, weapon): top 3 for 1 build (Hunter: Survival (melee) #3); its effect is measured at up to 6.8
 - Phantom Blade (7961, rare 49, weapon): top 3 for 1 build (Hunter: Survival (melee) #2); its effect is measured at up to 8.0

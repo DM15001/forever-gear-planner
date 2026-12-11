@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T06:36:01.738Z",
-	"inputs": "c7f1410c39d9a157",
+	"generatedAt": "2026-12-11T12:42:35.078Z",
+	"inputs": "2d2e61b72cf5e3d1",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.08,
-			"mainHand": -35.7
+			"mainHand": -35.7,
+			"offHand": -14.08
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,12 +32,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -11.9,
 			"mainHand": -38.99,
+			"offHand": -11.9,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -34.55,
-					"offHand": -7.41
+					"offHand": -7.41,
+					"mainHand": -34.55
 				}
 			}
 		},
@@ -259,8 +259,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -53.94,
-			"offHand": -17.79
+			"offHand": -17.79,
+			"mainHand": -53.94
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -349,6 +349,15 @@
 				}
 			}
 		},
+		"278454": {
+			"name": "Astralthorn Dagger",
+			"mainHand": -51.36,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": -50.54
+				}
+			}
+		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
 			"mainHand": -15.92,
@@ -362,8 +371,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -14.24,
-			"mainHand": -43.2
+			"mainHand": -43.2,
+			"offHand": -14.24
 		},
 		"279513": {
 			"name": "Dream's Divide",
