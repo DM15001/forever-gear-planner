@@ -26,7 +26,7 @@ export async function wcl(query, variables = {}) {
 			current = (current + 1) % CLIENTS.length;
 			continue;
 		}
-		if (!response.ok) throw new Error(`query failed (HTTP ${response.status})`);
+		if (!response.ok) throw new Error(`query failed (HTTP ${response.status}) with client ${current + 1}: ${(await response.text()).replace(/\s+/g, ' ').slice(0, 200)}`);
 		const body = await response.json();
 		if (body.errors) throw new Error(JSON.stringify(body.errors).slice(0, 400));
 		return body.data;
