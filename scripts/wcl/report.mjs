@@ -20,6 +20,8 @@ if (!Number.isInteger(source)) {
 	console.log('SOURCE', source);
 }
 for (const span of report.fights) {
+	// Dungeon runs logged in the same report are not what is asked about, and each fight costs quota.
+	if (span.encounterID > 10000) continue;
 	try {
 		const data = await wcl(
 			`query($code: String!, $fights: [Int]!, $source: Int!, $start: Float!, $openerEnd: Float!, $end: Float!) { rateLimitData { pointsSpentThisHour } reportData { report(code: $code) {
@@ -27,6 +29,7 @@ for (const span of report.fights) {
 				targets: table(dataType: DamageDone, fightIDs: $fights, sourceID: $source, viewBy: Target)
 				abilities: table(dataType: DamageDone, fightIDs: $fights, sourceID: $source)
 				casts: table(dataType: Casts, fightIDs: $fights, sourceID: $source)
+				taken: table(dataType: DamageTaken, fightIDs: $fights, sourceID: $source)
 				buffs: table(dataType: Buffs, fightIDs: $fights, sourceID: $source)
 				deaths: table(dataType: Deaths, fightIDs: $fights, sourceID: $source)
 				opener: events(dataType: Casts, fightIDs: $fights, sourceID: $source, startTime: $start, endTime: $openerEnd, limit: 200) { data }
@@ -58,6 +61,7 @@ for (const span of report.fights) {
 				deaths: (r.deaths?.data?.entries ?? []).map(d => [Math.round((d.timestamp - span.startTime) / 1000), d.killingBlow?.name]),
 				targets: (r.targets?.data?.entries ?? []).map(e => [e.name, Math.round(e.total / seconds)]).sort((a, b) => b[1] - a[1]).slice(0, 8),
 				abilities: (r.abilities?.data?.entries ?? []).map(e => [e.name, Math.round(e.total / seconds), e.hitCount ?? e.uses, e.critHitCount, e.missCount]).sort((a, b) => b[1] - a[1]).slice(0, 14),
+				taken: (r.taken?.data?.entries ?? []).map(e => [e.name, Math.round(e.total / seconds), e.hitCount ?? e.uses]).sort((x, y) => y[1] - x[1]).slice(0, 10),
 				casts: (r.casts?.data?.entries ?? []).map(e => [e.name, e.total]).sort((a, b) => b[1] - a[1]).slice(0, 25),
 				buffs: (r.buffs?.data?.auras ?? []).map(a => [a.name, a.guid, Math.round((a.totalUptime / (span.endTime - span.startTime)) * 100), (a.bands ?? []).slice(0, 6).map(b => Math.round((b.startTime - span.startTime) / 1000))]),
 				opener: (r.opener?.data ?? []).filter(e => e.type === 'cast').map(e => [Math.round((e.timestamp - span.startTime) / 100) / 10, names.get(e.abilityGameID) ?? e.abilityGameID]).slice(0, 40),
