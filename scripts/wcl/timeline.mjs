@@ -35,6 +35,11 @@ for (const id of encounterList.split(',').map(Number)) {
 				from = chunk.nextPageTimestamp;
 				spent = data.rateLimitData.pointsSpentThisHour;
 			}
+			// A proc buff on the player himself: asked for by its id, the name filter above does not always find it.
+			const buffId = Number(process.env.WCL_BUFF_ID ?? 17941);
+			const buffs = await wcl('query($code: String!, $fights: [Int]!, $source: Int!, $start: Float!, $end: Float!, $ability: Float!) { reportData { report(code: $code) { events(dataType: Buffs, fightIDs: $fights, sourceID: $source, startTime: $start, endTime: $end, abilityID: $ability, limit: 10000) { data } } } }', { code, fights: [fight], source: me.id, start: span.startTime, end: span.endTime, ability: buffId });
+			events.push(...(buffs.reportData.report.events.data ?? []));
+			events.sort((x, y) => x.timestamp - y.timestamp);
 			const names = new Map();
 			const abilities = (me.abilities ?? []).concat(...entries.filter(e => e.id === me.id).map(e => e.abilities ?? []));
 			for (const ability of abilities) names.set(ability.guid, ability.name);
