@@ -123,7 +123,12 @@
         "parryHaste": true,
         "canCrush": true
       }
-    ]
+    ],
+    "areaTypes": [
+      "AreaTypeForestGrassland",
+      "AreaTypeMountainous"
+    ],
+    "zoneId": 16597
   },
   "healingSettings": {
     "groupSize": 10

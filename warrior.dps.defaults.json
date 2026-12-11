@@ -43,6 +43,7 @@
       ]
     },
     "consumables": {
+      "flaskId": 274274,
       "foodId": 20452,
       "explosiveId": 260814,
       "mhImbueId": 12643,
@@ -116,7 +117,12 @@
         "parryHaste": true,
         "canCrush": true
       }
-    ]
+    ],
+    "areaTypes": [
+      "AreaTypeForestGrassland",
+      "AreaTypeMountainous"
+    ],
+    "zoneId": 16597
   },
   "healingSettings": {
     "groupSize": 10

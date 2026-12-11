@@ -120,8 +120,9 @@
         {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Summon Hawk"}},{"variableRef":{"name":"Use Arcane Shot"}}]}},"sequence":{"name":"HHA","actions":[{"castSpell":{"spellId":{"spellId":1293527,"rank":4}}},{"castSpell":{"spellId":{"spellId":1293527,"rank":4}}},{"castSpell":{"spellId":{"spellId":14287,"rank":8}}}]}}},
         {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Summon Hawk"}},{"not":{"val":{"variableRef":{"name":"Use Arcane Shot"}}}}]}},"castSpell":{"spellId":{"spellId":1293527,"rank":4}}}},
         {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Arcane Shot"}},{"not":{"val":{"variableRef":{"name":"Use Summon Hawk"}}}}]}},"castSpell":{"spellId":{"spellId":14287,"rank":8}}}},
+        {"notes":"Raptor Strike ready: the instant Multi-Shot, so the walk in waits for nothing. Otherwise Aimed Shot, which shares its cooldown.","action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Multi-Shot"}},{"spellIsReady":{"spellId":{"spellId":14266,"rank":8}}}]}},"castSpell":{"spellId":{"spellId":2643}}}},
+        {"action":{"condition":{"variableRef":{"name":"Use Aimed Shot"}},"castSpell":{"spellId":{"spellId":20904,"rank":6}}}},
         {"action":{"condition":{"variableRef":{"name":"Use Multi-Shot"}},"castSpell":{"spellId":{"spellId":2643}}}},
-        {"action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Use Aimed Shot"}},{"or":{"vals":[{"cmp":{"op":"OpLe","lhs":{"math":{"op":"OpAdd","lhs":{"spellCastTime":{"spellId":{"spellId":20904,"rank":6}}},"rhs":{"variableRef":{"name":"Time to melee"}}}},"rhs":{"autoTimeToNext":{"autoType":"MainHandAuto"}}}},{"not":{"val":{"variableRef":{"name":"Melee weave"}}}}]}}]}},"castSpell":{"spellId":{"spellId":20904,"rank":6}}}},
         {"notes":"Start of the fight, before the first weave: get to my spot without losing an Auto Shot.","action":{"condition":{"and":{"vals":[{"variableRef":{"name":"Walk to my spot first"}},{"cmp":{"op":"OpNe","lhs":{"unitDistance":{"sourceUnit":{"type":"Self"}}},"rhs":{"variableRef":{"name":"Shoot spot"}}}},{"variableRef":{"name":"Not weaving yet"}}]}},"groupReference":{"groupName":"Walk in"}}},
         {"action":{"condition":{"variableRef":{"name":"Melee weave"}},"groupReference":{"groupName":"Weave"}}}
       ],
@@ -132,13 +133,12 @@
       ],
       "valueVariables": [
         {"name":"Melee weave","value":{"const":{"val":"true"}}},
-        {"name":"Use Aimed Shot","value":{"const":{"val":"false"}}},
+        {"name":"Use Aimed Shot","value":{"const":{"val":"true"}}},
         {"name":"Use Multi-Shot","value":{"const":{"val":"true"}}},
         {"name":"Use Arcane Shot","value":{"const":{"val":"true"}}},
         {"name":"Use Summon Hawk","value":{"const":{"val":"false"}}},
         {"name":"Rapid Fire at the pull","value":{"const":{"val":"false"}}},
         {"name":"Walk to my spot first","value":{"const":{"val":"true"}}},
-        {"name":"Time to melee","value":{"math":{"op":"OpMul","lhs":{"const":{"val":"1s"}},"rhs":{"math":{"op":"OpDiv","lhs":{"math":{"op":"OpSub","lhs":{"unitDistance":{"sourceUnit":{"type":"Self"}}},"rhs":{"variableRef":{"name":"Melee spot"}}}},"rhs":{"unitMovementSpeed":{"sourceUnit":{"type":"Self"}}}}}}}},
         {"name":"Ranged range","value":{"const":{"val":"13.19"}}},
         {"name":"Walk-in range","value":{"const":{"val":"4.99"}}},
         {"name":"Melee spot","value":{"min":{"vals":[{"variableRef":{"name":"Walk-in range"}},{"const":{"val":"4.99"}}]}}},
@@ -176,7 +176,12 @@
         "parryHaste": true,
         "canCrush": true
       }
-    ]
+    ],
+    "areaTypes": [
+      "AreaTypeForestGrassland",
+      "AreaTypeMountainous"
+    ],
+    "zoneId": 16597
   },
   "healingSettings": {
     "groupSize": 10
