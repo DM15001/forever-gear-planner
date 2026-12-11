@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T18:32:01.892Z",
-	"inputs": "526abf11e52ef2f0",
+	"generatedAt": "2026-12-11T21:12:52.386Z",
+	"inputs": "301cc6ef26687ede",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.51,
-			"offHand": -5.26
+			"offHand": -5.26,
+			"mainHand": -29.51
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -13.49,
 			"mainHand": -39.67,
+			"offHand": -13.49,
 			"inFight": {
 				"mobType:Demon": {
 					"offHand": -8.93,
@@ -331,8 +331,8 @@
 			"offHand": -15.85,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -9.45,
-					"mainHand": -39.29
+					"mainHand": -39.29,
+					"offHand": -9.45
 				}
 			}
 		},
@@ -364,8 +364,8 @@
 			"offHand": -0.65,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -0.65,
-					"mainHand": -16.42
+					"mainHand": -16.42,
+					"offHand": -0.65
 				}
 			}
 		},
@@ -380,8 +380,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -26.38,
-			"offHand": -4.75
+			"offHand": -4.75,
+			"mainHand": -26.38
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -400,8 +400,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -26.48,
 			"offHand": -3.9,
+			"mainHand": -26.48,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -21.94,

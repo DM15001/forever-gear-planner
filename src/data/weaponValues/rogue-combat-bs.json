@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T18:32:38.322Z",
-	"inputs": "8f99021cbec5e757",
+	"generatedAt": "2026-12-11T21:24:07.326Z",
+	"inputs": "066d4e573c390e9f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -10.64,
-			"mainHand": -18.38
+			"mainHand": -18.38,
+			"offHand": -10.64
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.11,
-			"mainHand": -24.78
+			"mainHand": -24.78,
+			"offHand": -9.11
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.3,
 			"mainHand": -38.9,
+			"offHand": -16.3,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.14,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.09,
-			"mainHand": -39.54
+			"mainHand": -39.54,
+			"offHand": -13.09
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -2.58,
-			"mainHand": -25.13
+			"mainHand": -25.13,
+			"offHand": -2.58
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -35.63,
-			"offHand": -21.48
+			"offHand": -21.48,
+			"mainHand": -35.63
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -612,8 +612,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -46.96,
-			"offHand": -26.75
+			"offHand": -26.75,
+			"mainHand": -46.96
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -902,8 +902,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -21.68,
 			"offHand": -7.46,
+			"mainHand": -21.68,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -16.89,
