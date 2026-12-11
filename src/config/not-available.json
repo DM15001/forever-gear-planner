@@ -1,7 +1,22 @@
 {
 	"_comment": "Items the WoWSims database lists as released (it marks every item phase 1) but that cannot be had in WoW Forever yet. Kept by hand; checked 2026-11-22. `tags`: every item with this line under its name. `iconWords`: every item whose icon name holds this word. `zones`: every drop in these zones. `npcs`: every drop of these creatures. `items`: single items, with the reason. `reputations`: factions that cannot be gained yet; their rewards stay out of every plan until the line is taken out here.",
-	"tags": {
-		"Crafted": "A crafted class set (Spiritcaller, Grovekeeper, Glory, Demonheart, Grimstitch, Manaflare, Conviction): its patterns come from raids"
+	"tags": {},
+	"raidPatternTags": {
+		"_comment": "Crafted class sets (Spiritcaller, Grovekeeper, Glory, Demonheart, Grimstitch, Manaflare, Conviction): their patterns come from the new raids, so they count only with that raid switched on. Tag -> the raid's zone id.",
+		"Crafted": 9000001
+	},
+	"openRaids": [2159, 9000001],
+	"openRaidIcons": {
+		"_comment": "Artwork of raids that are open since 9 December 2026. Such an icon no longer marks an item as out of reach. The number is the raid's zone id.",
+		"raid[a-z]*hyjal": 9000001,
+		"raid[a-z]*barrow": 9000001
+	},
+	"ownRaidZones": [{ "id": 9000001, "name": "Barrow Deeps and Hyjal Summit", "kind": "raid" }],
+	"newRaidLoot": {
+		"_comment": "WoWSims added the loot of the two new raids without sources. Until it names bosses: an epic of item level 65 or more, new in Forever from this item id on, released, with no source at all, is filed under the two raids together, boss not known, marked as assumed.",
+		"zoneId": 9000001,
+		"firstItemId": 278000,
+		"minItemLevel": 65
 	},
 	"iconWords": {
 		"raid": "Carries the artwork of a raid that is not open yet, so its pattern or drop is most likely from there"

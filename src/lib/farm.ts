@@ -189,7 +189,7 @@ export const sourceKind = (source: ItemSource | undefined): PlanGroupKind => gro
 
 const groupOf = (source: ItemSource | undefined): PlanGroupKind => {
 	if (!source) return 'unknown';
-	if (source.kind === 'drop') return source.zoneKind === 'dungeon' ? 'dungeon' : 'world';
+	if (source.kind === 'drop') return source.zoneKind === 'dungeon' || source.zoneKind === 'raid' ? 'dungeon' : 'world';
 	const key = filterKey(source);
 	return key === 'currency' ? 'vendor' : (key as PlanGroupKind);
 };

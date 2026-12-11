@@ -24,7 +24,7 @@ interface Props {
 }
 
 const GROUP_TITLES: Record<PlanGroupKind, string> = {
-	dungeon: 'Dungeon drops',
+	dungeon: 'Dungeon and raid drops',
 	quest: 'Quests',
 	crafted: 'Crafted',
 	vendor: 'Vendors',
@@ -160,7 +160,7 @@ export function FarmTab({ spec, character, data, filter, onChange }: Props) {
 			</section>
 
 			<section className="panel" aria-labelledby="farm-dungeons">
-				<h2 id="farm-dungeons">Dungeons by upgrades</h2>
+				<h2 id="farm-dungeons">Dungeons and raids by upgrades</h2>
 				{/* The layout of 26 Nov (first tried on Dev): no explanation here at all. */}
 				{!NEW_LAYOUT && (
 				<p className="hint farm-hint">

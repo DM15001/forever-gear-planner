@@ -5,7 +5,7 @@ import simExport from './__fixtures__/sim-export.json';
 import { GEAR_SLOTS } from './constants';
 import { dataFor, type GameData, loadGameData } from './gameData';
 import { importCharacter } from './importCharacter';
-import { clash, DEFAULT_FILTER, notYetAvailable, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, usableSources } from './scoring';
+import { clash, DEFAULT_FILTER, EVERYTHING, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, usableSources } from './scoring';
 import { vendorReputation } from './stats';
 import type { Character, Item, SpecConfig } from './types';
 
@@ -301,18 +301,19 @@ describe('own crafts only', () => {
 	it('hides crafts of other professions but keeps the character\u2019s own', () => {
 		expect(slotCandidates(7, dwarf.gear, options).some(c => c.item.id === BELT_OF_THE_ARCHMAGE)).toBe(true);
 		expect(slotCandidates(7, dwarf.gear, own).some(c => c.item.id === BELT_OF_THE_ARCHMAGE)).toBe(false);
-		// The Spiritcaller set is not in the game yet, so it only shows with that switch on.
-		expect(slotCandidates(9, dwarf.gear, { ...own, filter: { ...own.filter, notYetAvailable: true } }).some(c => c.item.id === SPIRITCALLER_TREADS)).toBe(true);
+		// The Spiritcaller patterns come from the new raids, so the set only shows with that raid switched on.
+		expect(slotCandidates(9, dwarf.gear, { ...own, filter: { ...own.filter, raids: OPEN_RAIDS } }).some(c => c.item.id === SPIRITCALLER_TREADS)).toBe(true);
 		expect(slotCandidates(9, dwarf.gear, own).some(c => c.item.id === SPIRITCALLER_TREADS)).toBe(false);
 	});
 });
 
 describe('raid quest rewards', () => {
-	it('are never offered, like raid drops', () => {
+	it('are offered only with their raid switched on, like raid drops', () => {
 		const ONYXIA_TOOTH_PENDANT = 18404;
 		expect(data.itemById.has(ONYXIA_TOOTH_PENDANT)).toBe(true);
 		expect(slotCandidates(1, dwarf.gear, options).some(c => c.item.id === ONYXIA_TOOTH_PENDANT)).toBe(false);
 		expect(Object.values(suggestPlan(options))).not.toContain(ONYXIA_TOOTH_PENDANT);
+		expect(slotCandidates(1, dwarf.gear, { ...options, filter: { ...DEFAULT_FILTER, raids: OPEN_RAIDS } }).some(c => c.item.id === ONYXIA_TOOTH_PENDANT)).toBe(true);
 	});
 });
 
@@ -398,16 +399,24 @@ describe('items that are not in the game yet', () => {
 		expect(ids({ ...DEFAULT_FILTER, notYetAvailable: true })).toContain(ELEMENTAL_FOCUS_BAND);
 	});
 
-	it('leaves out the crafted class sets and items with raid artwork, by what the data says about them', () => {
-		const closed = [...data.itemById.values()].filter(item => notYetAvailable(item));
-		const names = closed.map(item => item.name);
-		expect(names).toContain('Spiritcaller Leggings');
-		expect(names).toContain('Spiritcaller Mantle');
-		expect(names).toContain("Forest Defender's Axe");
-		expect(names).not.toContain('The Unstoppable Force');
-		expect(closed.filter(item => item.tag === 'Crafted').every(item => item.setId !== undefined && item.quality === 'epic')).toBe(true);
+	it('counts crafts from raid patterns and raid loot only with their raid switched on', () => {
+		const closed = [...data.itemById.values()].filter(item => notYetAvailable(item)).map(item => item.name);
+		expect(closed).not.toContain('The Unstoppable Force');
+		const withRaids = { ...DEFAULT_FILTER, raids: OPEN_RAIDS };
+		const faction = spec.races.find(r => r.id === dwarf.race)?.faction;
+		const axe = [...data.itemById.values()].find(item => item.name === "Forest Defender's Axe")!;
+		expect(raidPatternOf(axe)).toBeDefined();
+		expect(usableSources(axe, faction, DEFAULT_FILTER)).toHaveLength(0);
+		expect(usableSources(axe, faction, withRaids).length).toBeGreaterThan(0);
+		const raidLoot = [...data.itemById.values()].filter(item => (item.sources ?? []).some(s => s.zoneKind === 'raid') && !item.unreleased);
+		expect(raidLoot.length).toBeGreaterThan(50);
+		for (const item of raidLoot.filter(item => item.sources!.every(s => s.zoneKind === 'raid'))) expect(usableSources(item, faction, DEFAULT_FILTER), item.name).toHaveLength(0);
+		expect(raidLoot.some(item => usableSources(item, faction, withRaids).length > 0)).toBe(true);
+		// Raids that are not open stay out, whatever is switched on.
+		const everything = suggestPlan({ character: dwarf, data, spec, filter: { ...EVERYTHING, notYetAvailable: false } });
+		for (const id of Object.values(everything)) expect(notYetAvailable(data.itemById.get(id)!) ?? '', data.itemById.get(id)?.name).toBe('');
 		const plan = suggestPlan({ character: dwarf, data, spec, filter: DEFAULT_FILTER });
-		for (const id of Object.values(plan)) expect(notYetAvailable(data.itemById.get(id)!) ?? '', data.itemById.get(id)?.name).toBe('');
+		for (const id of Object.values(plan)) expect((data.itemById.get(id)!.sources ?? []).some(s => s.zoneKind === 'raid'), data.itemById.get(id)?.name).toBe(false);
 	});
 });
 

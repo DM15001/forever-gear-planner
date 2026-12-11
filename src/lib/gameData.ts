@@ -69,7 +69,7 @@ export async function loadGameData(spec: SpecConfig = DEFAULT_SPEC): Promise<Gam
 	for (const list of enchantsBySlot.values()) list.sort((a, b) => a.name.localeCompare(b.name));
 	// The item records are copied: loading adds dungeon names and drop chances to their sources.
 	const itemById = new Map((items.default as unknown as Item[]).filter(item => usableBy(item, spec)).map(item => [item.id, { ...item, sources: item.sources?.map(source => ({ ...source })) }]));
-	const zoneById = byId<Zone>(zones.default);
+	const zoneById = byId<Zone>([...(zones.default as Zone[]), ...(notAvailable.ownRaidZones as Zone[])]);
 	const npcById = byId<Npc>(npcs.default);
 	// An item with a random suffix is planned with the suffix that is worth most to this spec.
 	const suffixById = byId<RandomSuffix>(suffixes.default);
@@ -89,6 +89,7 @@ export async function loadGameData(spec: SpecConfig = DEFAULT_SPEC): Promise<Gam
 		}
 	}
 	applyLoot(itemById, npcById, zoneById);
+	fileNewRaidLoot(itemById);
 	tagDungeons([...itemById.values(), ...specEnchants], zoneById, npcById);
 	return {
 		itemById,
@@ -113,13 +114,31 @@ export async function loadGameData(spec: SpecConfig = DEFAULT_SPEC): Promise<Gam
 const WINGS = wingConfig as unknown as Record<string, Record<string, string[]> | string>;
 
 /**
+ * The loot of the two new raids has no source in the WoWSims data yet. What is clearly theirs (see `newRaidLoot` in
+ * src/config/not-available.json, or the raid's own artwork as icon) is filed under the two raids together, boss not
+ * known, marked as assumed. Runs after the loot tables, so a real source always wins.
+ */
+function fileNewRaidLoot(itemById: Map<number, Item>) {
+	const rule = notAvailable.newRaidLoot;
+	const artwork = Object.entries(notAvailable.openRaidIcons).filter((entry): entry is [string, number] => typeof entry[1] === 'number').map(([pattern, zoneId]) => [new RegExp(pattern), zoneId] as const);
+	for (const item of itemById.values()) {
+		if (item.sources?.length || item.unreleased) continue;
+		const byIcon = item.icon ? artwork.find(([pattern]) => pattern.test(item.icon!))?.[1] : undefined;
+		const byRule = item.quality === 'epic' && item.id >= rule.firstItemId && (item.ilvl ?? 0) >= rule.minItemLevel ? rule.zoneId : undefined;
+		const zoneId = byIcon ?? byRule;
+		if (zoneId !== undefined) item.sources = [{ kind: 'drop', zoneId, zoneKind: 'raid', otherName: 'Boss not known yet', assumed: true }];
+	}
+}
+
+/**
  * Marks every dungeon drop with the dungeon, or the wing of it, that it belongs to. Bosses
  * a wing list does not name, and trash, stay under the dungeon's plain name.
  */
 function tagDungeons(entries: { sources?: Item['sources'] }[], zoneById: Map<number, Zone>, npcById: Map<number, Npc>) {
 	for (const entry of entries) {
 		for (const source of entry.sources ?? []) {
-			if (source.kind !== 'drop' || source.zoneKind !== 'dungeon' || !source.zoneId) continue;
+			// A raid is tagged like a dungeon, so the farm list and the group see its bosses the same way; the filter tells them apart by `zoneKind`.
+			if (source.kind !== 'drop' || (source.zoneKind !== 'dungeon' && source.zoneKind !== 'raid') || !source.zoneId) continue;
 			const zone = zoneById.get(source.zoneId);
 			if (!zone) continue;
 			const boss = ((source.npcId ? npcById.get(source.npcId)?.name : undefined) ?? source.otherName ?? '').trim();

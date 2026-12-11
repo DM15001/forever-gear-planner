@@ -2,6 +2,25 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-11",
+			"summary": "The planner now covers the three open raids.",
+			"sections": [
+				{
+					"title": "Gear Planner",
+					"items": [
+						{
+							"title": "Raids can be switched on",
+							"text": "Content Selection has a working Raids section: Onyxia's Lair, and Barrow Deeps with Hyjal Summit on one switch. Raid loot is off by default, so existing plans do not change. Switched on, it counts in the plan, Customize, Farm it and Group up, and so do the crafted class sets and other crafts whose patterns come from the new raids. WoWSims lists the loot of the two new raids without bosses, so the planner cannot say yet which boss or which of the two raids an item is from. A new preset \"With raids\" switches all open raids on.",
+							"source": "Gear Planner",
+							"tags": [
+								"Content"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-10",
 			"summary": "Blizzard's hotfix notes for 9 December move the three big world buffs into every capital city and out of the starting zones, switch on the Darkmoon Faire decks and fix two Stratholme bosses, two defense enchants and several quests. WoWSims added more than 300 level 60 raid epics to its item list and dropped Innervate from its Mage presets.",
 			"sections": [

@@ -56,7 +56,7 @@ const FILTER_KEY = 'forever-gear-planner.content.v1';
 /** A saved content choice with today's fields: missing ones take their default. */
 export function normalFilter(saved: Partial<SourceFilter>): SourceFilter | null {
 	const merged: SourceFilter = { ...DEFAULT_FILTER, ...saved };
-	if (![merged.excludedDungeons, merged.excludedReputations, merged.hiddenItems, merged.hiddenEnchants, merged.tierSlots, merged.ignoredSets].every(Array.isArray)) return null;
+	if (![merged.excludedDungeons, merged.excludedReputations, merged.hiddenItems, merged.hiddenEnchants, merged.raids, merged.tierSlots, merged.ignoredSets].every(Array.isArray)) return null;
 	// A faction that is not in the game yet is out, whatever was saved.
 	merged.excludedReputations = [...new Set([...merged.excludedReputations, ...CLOSED_REPUTATIONS])];
 	if (![0, 2, 3, 4, 6, 8].includes(merged.tierMinimum)) merged.tierMinimum = 0;

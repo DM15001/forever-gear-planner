@@ -12,19 +12,19 @@ import { DungeonIcon, ItemIcon } from './ItemIcon';
 
 const SLOT_NAMES: Record<string, string> = { head: 'Head', neck: 'Neck', shoulder: 'Shoulders', back: 'Back', chest: 'Chest', wrist: 'Wrists', hands: 'Hands', waist: 'Waist', legs: 'Legs', feet: 'Feet', finger: 'Ring', trinket: 'Trinket', weapon: 'Weapon', ranged: 'Ranged' };
 
-/** The raids the planner will cover, with the game's own icon for each. Shown greyed out until their loot is in the data. */
-const RAIDS: [name: string, icon: string][] = [
-	// The first three open together, on 9 December 2026: they come first.
-	['Barrow Deeps', 'spell_nature_sentinal'],
-	['Hyjal Summit', 'achievement_zone_mount-hyjal'],
-	["Onyxia's Lair", 'achievement_boss_onyxia'],
-	['Molten Core', 'achievement_boss_ragnaros'],
-	['Blackwing Lair', 'achievement_boss_nefarion'],
-	["Zul'Gurub", 'achievement_boss_hakkar'],
-	["Ruins of Ahn'Qiraj", 'achievement_boss_ossiriantheunscarred'],
-	["Temple of Ahn'Qiraj", 'achievement_boss_cthun'],
-	['Naxxramas', 'achievement_boss_kelthuzad_01'],
+/** The raids, with the game's own icon for each. `zoneId` is set for the ones that are open: those are real switches, the rest stay greyed out. */
+const RAIDS: { name: string; icon: string; zoneId?: number; note?: string }[] = [
+	// Open since 9 December 2026. WoWSims lists the loot of the two new raids without bosses, so they share one switch for now.
+	{ name: "Onyxia's Lair", icon: 'achievement_boss_onyxia', zoneId: 2159, note: '40 players' },
+	{ name: 'Barrow Deeps and Hyjal Summit', icon: 'achievement_zone_mount-hyjal', zoneId: 9000001, note: '10 and 20 players, bosses not known yet' },
+	{ name: 'Molten Core', icon: 'achievement_boss_ragnaros' },
+	{ name: 'Blackwing Lair', icon: 'achievement_boss_nefarion' },
+	{ name: "Zul'Gurub", icon: 'achievement_boss_hakkar' },
+	{ name: "Ruins of Ahn'Qiraj", icon: 'achievement_boss_ossiriantheunscarred' },
+	{ name: "Temple of Ahn'Qiraj", icon: 'achievement_boss_cthun' },
+	{ name: 'Naxxramas', icon: 'achievement_boss_kelthuzad_01' },
 ];
+const OPEN_RAID_IDS = RAIDS.flatMap(raid => (raid.zoneId ? [raid.zoneId] : []));
 
 /** The ordinary sources under "Everything else": the ones All on and All off switch. */
 const OTHER_SOURCES = ['quest', 'crafted', 'drop', 'randomSuffix', 'currency', 'vendor'] as const;
@@ -335,9 +335,6 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 						{preset.label}
 					</button>
 				))}
-				<button className="button content-preset" disabled title="Raid loot is not in the planner yet.">
-					Dungeons and raids <span className="badge badge-plan">coming soon</span>
-				</button>
 			</div>}
 
 			{group(
@@ -358,18 +355,17 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 
 			{group(
 				'raids',
+				'Raids',
+				OPEN_RAID_IDS.filter(id => filter.raids.includes(id)).length,
+				OPEN_RAID_IDS.length,
+				() => set({ raids: [...new Set([...filter.raids, ...OPEN_RAID_IDS])] }),
+				() => set({ raids: filter.raids.filter(id => !OPEN_RAID_IDS.includes(id)) }),
 				<>
-					Raids <span className="badge badge-plan">coming soon</span>
+				<p className="hint tier-hint">
+					Raid loot is off until you switch a raid on, so a plan stays the way into the raids. Switched on, it counts everywhere: the plan, the single slots, the farm list and the group. For the two new raids the data does not name bosses yet, and not which of the two an item is from.
+				</p>
+				{RAIDS.map(raid => (raid.zoneId ? tile(raid.name, [raid.icon], filter.raids.includes(raid.zoneId), on => set({ raids: on ? [...filter.raids, raid.zoneId!] : filter.raids.filter(id => id !== raid.zoneId) }), false, raid.note) : tile(raid.name, [raid.icon], false, () => undefined, true, 'Coming soon')))}
 				</>,
-				0,
-				0,
-				null,
-				null,
-				<>
-				<p className="hint tier-hint">Raid loot is not in the planner yet. When it is, you switch the raids on here and they count everywhere: the plan, the single slots, the farm list and the group.</p>
-				{RAIDS.map(([name, icon]) => tile(name, [icon], false, () => undefined, true, 'Coming soon'))}
-				</>,
-				'content-soon',
 			)}
 
 			{group(

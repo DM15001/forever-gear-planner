@@ -1,6 +1,6 @@
 import vendors from '../config/vendors.json';
 import type { GameData } from './gameData';
-import { DEFAULT_FILTER, reputationOf, type SourceFilter } from './scoring';
+import { DEFAULT_FILTER, OPEN_RAIDS, reputationOf, type SourceFilter } from './scoring';
 import type { Faction } from './types';
 
 const BATTLEGROUND_REPUTATIONS: string[] = vendors.battlegroundReputations;
@@ -31,7 +31,7 @@ export function contentCatalog(data: GameData, faction: Faction | undefined): Co
 	const reputations = new Set<string>();
 	for (const item of data.itemById.values()) {
 		for (const source of item.sources ?? []) {
-			if (source.dungeonKey) {
+			if (source.dungeonKey && source.zoneKind !== 'raid') {
 				const known = dungeons.get(source.dungeonKey) ?? { name: source.dungeonName ?? source.dungeonKey, maxItemLevel: 0 };
 				known.maxItemLevel = Math.max(known.maxItemLevel, item.ilvl ?? 0);
 				dungeons.set(source.dungeonKey, known);
@@ -63,7 +63,8 @@ export interface Preset {
 export function presets(_catalog: ContentCatalog): Preset[] {
 	return [
 		{ id: 'standard', label: 'Everything but PvP', hint: 'All content except PvP: no rank rewards, no battleground reputations or quests.', filter: DEFAULT_FILTER },
-		{ id: 'all', label: 'Everything', hint: 'Nothing left out that is in the game.', filter: { ...DEFAULT_FILTER, pvp: true } },
+		{ id: 'all', label: 'Everything', hint: 'Nothing left out that is in the game: PvP and the open raids too.', filter: { ...DEFAULT_FILTER, pvp: true, raids: [...OPEN_RAIDS] } },
+		{ id: 'raids', label: 'With raids', hint: 'All content and the open raids, without PvP.', filter: { ...DEFAULT_FILTER, raids: [...OPEN_RAIDS] } },
 		{
 			id: 'dungeons',
 			label: 'Dungeons and quests only',

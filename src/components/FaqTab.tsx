@@ -25,7 +25,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 			},
 			{
 				q: 'Who is it for?',
-				a: <p>Level 60 characters gearing up before raids: dungeons, quests, crafting, reputation and world drops. Every class has at least one damage build, and priests have healing builds too. Tanks and the other healers are not covered yet.</p>,
+				a: <p>Level 60 characters gearing up for raids, and in the first raids: dungeons, quests, crafting, reputation and world drops, plus the loot of the open raids once you switch them on. Every class has at least one damage build, and priests have healing builds too. Tanks and the other healers are not covered yet.</p>,
 			},
 			{
 				q: 'Does it cost anything, and do I need an account?',
@@ -171,7 +171,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 				q: 'What can the site not do?',
 				a: (
 					<ul>
-						<li><strong>No raids yet.</strong> Raid loot is not planned for. The raids are already listed, greyed out, under {NEW_LAYOUT ? '"Content Selection"' : '"What content do you do?"'}; that is where you will switch them on.</li>
+						<li><strong>Raids are new and thin.</strong> Onyxia's Lair, Barrow Deeps and Hyjal Summit can be switched on under {NEW_LAYOUT ? '"Content Selection"' : '"What content do you do?"'}; they are off by default. For the two new raids the data names no bosses yet and does not say which of the two an item is from, so they share one switch and the farm list cannot tell you where to go. The later raids are listed greyed out.</li>
 						<li><strong>No tanks.</strong> There is no number for survival.</li>
 						<li><strong>One target, one standard fight</strong> unless you change it with "Sim setup" in the simulator card on "Build plan". Movement, mistakes and your group's real buffs are not in it.</li>
 						<li><strong>Some item effects are unknown.</strong> Where WoWSims has no trigger rate for an effect, the item is left out instead of guessed. "News" lists them under "On the radar".</li>
