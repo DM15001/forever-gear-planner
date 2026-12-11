@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T00:49:01.057Z",
-	"inputs": "065682a3304095e5",
+	"generatedAt": "2026-12-11T13:08:54.561Z",
+	"inputs": "2a35719e99fb2483",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -55.32,
-			"offHand": -18.2
+			"offHand": -18.2,
+			"mainHand": -55.32
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -46,18 +46,18 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -10.7,
-			"mainHand": -80.09
+			"mainHand": -80.09,
+			"offHand": -10.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -25.07,
-			"mainHand": -80.13
+			"mainHand": -80.13,
+			"offHand": -25.07
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -20.17,
-			"mainHand": -57.58
+			"mainHand": -57.58,
+			"offHand": -20.17
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -24.41,
-			"mainHand": -74.9
+			"mainHand": -74.9,
+			"offHand": -24.41
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -39.84,
-			"offHand": -40.08
+			"offHand": -40.08,
+			"mainHand": -39.84
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -447,13 +447,13 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -46.14,
-			"mainHand": -47.41
+			"mainHand": -47.41,
+			"offHand": -46.14
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -23.91,
-			"mainHand": -60.47
+			"mainHand": -60.47,
+			"offHand": -23.91
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -501,8 +501,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -69.59,
-			"offHand": -25.15
+			"offHand": -25.15,
+			"mainHand": -69.59
 		},
 		"15288": {
 			"name": "Blasthorn Bow",
@@ -567,15 +567,15 @@
 			"offHand": -22.07,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -67.11,
-					"offHand": -18.66
+					"offHand": -18.66,
+					"mainHand": -67.11
 				}
 			}
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -40.47,
-			"mainHand": -49.33
+			"mainHand": -49.33,
+			"offHand": -40.47
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -760,8 +760,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -16.62,
 			"mainHand": -40.68,
+			"offHand": -16.62,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -38.66,
@@ -779,8 +779,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -21.68,
 			"mainHand": -56.97,
+			"offHand": -21.68,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -52.51,
@@ -823,8 +823,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -20.85,
-			"mainHand": -70.26
+			"mainHand": -70.26,
+			"offHand": -20.85
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -898,8 +898,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.93,
-			"mainHand": -46.39
+			"mainHand": -46.39,
+			"offHand": -8.93
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1074,8 +1074,8 @@
 			"mainHand": -27.86,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -49.46,
-					"mainHand": -16.07
+					"mainHand": -16.07,
+					"offHand": -49.46
 				}
 			}
 		},
@@ -1097,8 +1097,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -30.75,
-			"offHand": -52.62
+			"offHand": -52.62,
+			"mainHand": -30.75
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1131,8 +1131,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.39,
 			"offHand": -47.51,
+			"mainHand": -40.39,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.88,
@@ -1161,8 +1161,8 @@
 		},
 		"278220": {
 			"name": "Stormwraith's Talon",
-			"offHand": -25.49,
-			"mainHand": -16.16
+			"mainHand": -16.16,
+			"offHand": -25.49
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -1178,10 +1178,19 @@
 			"mainHand": -13.12,
 			"offHand": -23.05
 		},
+		"278454": {
+			"name": "Astralthorn Dagger",
+			"mainHand": -77.15,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": -76.51
+				}
+			}
+		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -48.71,
 			"offHand": -13.32,
+			"mainHand": -48.71,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -48.71,
@@ -1199,8 +1208,8 @@
 		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"mainHand": -9.44,
-			"offHand": -32.84
+			"offHand": -32.84,
+			"mainHand": -9.44
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
@@ -1232,8 +1241,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -31.07,
-			"offHand": -34.48
+			"offHand": -34.48,
+			"mainHand": -31.07
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
@@ -1242,13 +1251,13 @@
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"mainHand": -19.84,
-			"offHand": -39.92
+			"offHand": -39.92,
+			"mainHand": -19.84
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -63.65,
-			"offHand": -44.28
+			"offHand": -44.28,
+			"mainHand": -63.65
 		},
 		"280083": {
 			"name": "Truesight Rifle",
@@ -1258,6 +1267,11 @@
 			"name": "Tunnelweb Pincer",
 			"mainHand": -66.86,
 			"offHand": -14.95
+		},
+		"280207": {
+			"name": "Amalgamation Splitter",
+			"mainHand": -22.06,
+			"offHand": -22.58
 		},
 		"281587": {
 			"name": "Greatflank Flayer",

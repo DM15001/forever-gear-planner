@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T06:29:44.167Z",
-	"inputs": "eec8b890a998a90b",
+	"generatedAt": "2026-12-11T12:25:53.992Z",
+	"inputs": "b264b6369b7cea1f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -575,6 +575,19 @@
 		"278202": {
 			"name": "Dreampiercer",
 			"mainHand": -27.37
+		},
+		"278427": {
+			"name": "Worldspine Maul",
+			"mainHand": -0.03
+		},
+		"278478": {
+			"name": "Temerabor, Greatsword of Reckoning",
+			"mainHand": -10.07,
+			"inFight": {
+				"mobType:Humanoid": {
+					"mainHand": -6.48
+				}
+			}
 		},
 		"278614": {
 			"name": "Strataspike",

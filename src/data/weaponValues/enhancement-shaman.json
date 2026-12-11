@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T06:33:15.625Z",
-	"inputs": "3faa284f39a1e4f5",
+	"generatedAt": "2026-12-11T12:09:59.036Z",
+	"inputs": "2c4bd62fa1e8df9c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -447,6 +447,18 @@
 			"name": "Wild Malleus",
 			"mainHand": -37.25
 		},
+		"266151": {
+			"name": "Twisted Bough of the World Tree",
+			"mainHand": -27.53
+		},
+		"266152": {
+			"name": "Bough of the World Tree",
+			"mainHand": -21.66
+		},
+		"266153": {
+			"name": "Taldramir, the Whispering Wood",
+			"mainHand": -21.66
+		},
 		"270108": {
 			"name": "Bloodied Longmace",
 			"mainHand": -69.39
@@ -545,6 +557,10 @@
 			"name": "Alcaz Willcrusher",
 			"mainHand": -35.89
 		},
+		"278427": {
+			"name": "Worldspine Maul",
+			"mainHand": 7.36
+		},
 		"278477": {
 			"name": "Sorlandris, Branch of a Thousand Shapes",
 			"mainHand": -10.02
@@ -581,11 +597,11 @@
 			"name": "Abysswalker Greathammer",
 			"mainHand": 11.47,
 			"inFight": {
-				"mobType:Demon": {
-					"mainHand": 35.14
-				},
 				"mobType:Undead": {
 					"mainHand": 40.01
+				},
+				"mobType:Demon": {
+					"mainHand": 35.14
 				}
 			}
 		},
