@@ -201,7 +201,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 			},
 			{
 				q: 'What is in a share link?',
-				a: <p>The character itself: name, race, build, talents, professions, worn and planned gear with enchants. Nothing else, and it is not stored on a server: the link is the data.</p>,
+				a: <p>The character and everything its plan was made with: name, race, build, talents, professions, worn and planned gear with enchants, locked slots, your Content Selection (dungeons, raids, reputations, hidden items and enchants), the enemy you picked and your changes on Sim setup. Whoever opens it sees the same plan for the same reasons. Only the settings of a WoWSims export (rotation and so on) are too long for a link. Nothing is stored on a server: the link is the data.</p>,
 			},
 		],
 	},

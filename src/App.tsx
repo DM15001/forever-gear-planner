@@ -1095,7 +1095,7 @@ export function App() {
 			names={roster.characters.map((c, i) => characterLabel(c, i, specOf(c)))}
 			builds={specsOfClass(baseSpec.className)}
 			activeIndex={roster.active}
-			shareLink={shareUrl(character, window.location.href)}
+			shareLink={shareUrl(character, window.location.href, filter)}
 			onOpenTalents={() => setSimSetupOpen(true)}
 			next={
 				<>

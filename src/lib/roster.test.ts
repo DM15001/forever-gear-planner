@@ -86,3 +86,21 @@ describe('a group link', () => {
 		expect(await groupFromShareText('https://example.test/#group=nonsense')).toBeNull();
 	});
 });
+
+describe('a share link carries what the plan was made with', () => {
+	it('keeps the content choice, locks, enemy and sim setup, and drops what does not hold up', async () => {
+		const { decodeShare, encodeShare } = await import('./roster');
+		const { DEFAULT_FILTER } = await import('./scoring');
+		const gear = Array.from({ length: 17 }, () => null);
+		const character = { race: 'RaceGnome', level: 60, talents: '', professions: [], gear, plan: { 12: 16022 }, planEnchants: {}, planLocks: [12, 99], hitTarget: 12, fight: { mobType: 'Dragonkin' }, consumables: { foodId: 1, elixirIds: [2, 3] } } as never;
+		const back = decodeShare(encodeShare(character, { ...DEFAULT_FILTER, raids: [2159], ownCraftsOnly: true }))!;
+		expect(back.content?.raids).toEqual([2159]);
+		expect(back.content?.ownCraftsOnly).toBe(true);
+		expect(back.planLocks).toEqual([12]);
+		expect(back.hitTarget).toBe(12);
+		expect(back.fight).toEqual({ mobType: 'Dragonkin' });
+		expect(back.consumables).toEqual({ foodId: 1, elixirIds: [2, 3] });
+		// A link from before carries none of it and still opens.
+		expect(decodeShare(encodeShare({ race: null, level: null, talents: '', professions: [], gear } as never))?.content).toBeUndefined();
+	});
+});

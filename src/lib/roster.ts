@@ -1,4 +1,5 @@
 import { GEAR_SLOTS } from './constants';
+import { normalFilter } from './storage';
 import type { Character, SpecConfig } from './types';
 
 /** All saved characters and which one is shown. */
@@ -109,6 +110,30 @@ const fromBase64Url = (code: string) => {
 	return new TextDecoder().decode(Uint8Array.from(binary, ch => ch.charCodeAt(0)));
 };
 
+/**
+ * A value from a link as plain settings: numbers, booleans, short strings, and lists and objects of those, a few
+ * levels deep and small. Anything else (too big, too deep, odd keys) gives undefined, so the setting is left out.
+ */
+function plainSettings(value: unknown, depth = 0): unknown {
+	if (typeof value === 'number') return Number.isFinite(value) ? value : undefined;
+	if (typeof value === 'boolean') return value;
+	if (typeof value === 'string') return value.length <= 80 ? value : undefined;
+	if (depth >= 4 || value === null || typeof value !== 'object') return undefined;
+	if (Array.isArray(value)) {
+		if (value.length > 60) return undefined;
+		const list = value.map(entry => plainSettings(entry, depth + 1));
+		return list.includes(undefined) ? undefined : list;
+	}
+	const entries = Object.entries(value as Record<string, unknown>);
+	if (entries.length > 60 || entries.some(([key]) => !/^[\w.:-]{1,40}$/.test(key))) return undefined;
+	const cleaned = entries.map(([key, entry]) => [key, plainSettings(entry, depth + 1)] as const).filter(([, entry]) => entry !== undefined);
+	return Object.fromEntries(cleaned);
+}
+const settings = <T,>(value: unknown): T | undefined => {
+	const cleaned = value !== undefined ? plainSettings(value) : undefined;
+	return cleaned !== undefined && typeof cleaned === 'object' && JSON.stringify(cleaned).length <= 3000 ? (cleaned as T) : undefined;
+};
+
 /** Keeps only the fields the app knows, so a hand-made link cannot plant anything else in storage. Null when it is not a character. */
 function cleanCharacter(value: unknown): Character | null {
 	if (!isCharacter(value)) return null;
@@ -124,14 +149,29 @@ function cleanCharacter(value: unknown): Character | null {
 		gear: c.gear.map(p => (p ? { id: p.id, ...(Number.isInteger(p.enchant) ? { enchant: p.enchant } : {}), ...(Number.isInteger(p.randomSuffix) ? { randomSuffix: p.randomSuffix } : {}) } : null)),
 		plan: c.plan,
 		planEnchants: c.planEnchants,
+		// Everything the plan was made with travels along, so the reader sees the same plan for the same reasons and a
+		// problem can be looked at from the link alone: the content choice, locks, the hit target, the enemy and the
+		// changes on Sim setup. Each is checked like the rest; what does not hold up is left out.
+		...(() => {
+			const content = c.content && typeof c.content === 'object' ? normalFilter(settings<Record<string, unknown>>(c.content) as never) : null;
+			return content ? { content } : {};
+		})(),
+		...(Array.isArray(c.planLocks) ? { planLocks: [...new Set(c.planLocks.filter(slot => Number.isInteger(slot) && slot >= 0 && slot < GEAR_SLOTS.length))] } : {}),
+		...(typeof c.hitTarget === 'number' && c.hitTarget >= 0 && c.hitTarget <= 100 ? { hitTarget: c.hitTarget } : {}),
+		...Object.fromEntries((['fight', 'healing', 'simFight', 'consumables', 'buffs'] as const).flatMap(key => { const kept = settings(c[key]); return kept ? [[key, kept]] : []; })),
 		// Which spell books are learned: it changes what the simulation casts, so a shared character keeps it.
 		...(c.bookRanks && typeof c.bookRanks === 'object' ? { bookRanks: Object.fromEntries(Object.entries(c.bookRanks).filter(([id, learned]) => /^\d{1,9}$/.test(id) && typeof learned === 'boolean').slice(0, 20)) } : {}),
 	};
 }
 
-/** A character with its plan, packed into text that fits in a link. Only what the reader keeps is sent: sim settings stay behind. */
-export function encodeShare(character: Character): string {
-	return toBase64Url(JSON.stringify({ v: SHARE_VERSION, c: cleanCharacter(character) ?? character }));
+/**
+ * A character with its plan and everything the plan was made with, packed into text that fits in a link. `content`
+ * is the content choice in force, for a character that has none of its own yet. The settings of a WoWSims export
+ * (rotation and all) are too long for a link and stay behind.
+ */
+export function encodeShare(character: Character, content?: Character['content']): string {
+	const whole = character.content || !content ? character : { ...character, content };
+	return toBase64Url(JSON.stringify({ v: SHARE_VERSION, c: cleanCharacter(whole) ?? whole }));
 }
 
 /** The character from a share code, or null when the code is broken or from an unknown version. */
@@ -147,7 +187,7 @@ export function decodeShare(code: string): Character | null {
 const SHARE_PARAM = 'share=';
 
 /** The link that opens this character on another device. */
-export const shareUrl = (character: Character, pageUrl: string) => `${pageUrl.split('#')[0]}#${SHARE_PARAM}${encodeShare(character)}`;
+export const shareUrl = (character: Character, pageUrl: string, content?: Character['content']) => `${pageUrl.split('#')[0]}#${SHARE_PARAM}${encodeShare(character, content)}`;
 
 /** The character in a pasted share link, or in the bare code after "share=". Null for anything else. */
 export function characterFromShareText(text: string): Character | null {
