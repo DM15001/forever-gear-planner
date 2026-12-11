@@ -1166,8 +1166,8 @@ function SetStatus({ worn, planned, data }: { worn: Gear; planned: Gear; data: G
 									? 'Its bonuses are worth nothing measurable for this build.'
 									: (will?.reached ?? 0) > 0
 										? `${will!.reached}-piece bonus active (${formatDelta(will!.worth)}). Bonuses at ${steps} pieces.`
-										: `No bonus active. Bonuses at ${steps} pieces.`}
-							{broken && ` The plan drops your ${was!.reached}-piece bonus (${formatDelta((will?.worth ?? 0) - was!.worth)}, already counted).`}
+										: `No bonus in the plan. Bonuses at ${steps} pieces.`}
+							{broken && ` You wear the ${was!.reached}-piece bonus now; the plan gives it up (${formatDelta((will?.worth ?? 0) - was!.worth)}, already counted) because the other items are worth more. To keep the set, plan its pieces yourself in the slots below.`}
 						</li>
 					);
 				})}
