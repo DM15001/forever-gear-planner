@@ -1,15 +1,24 @@
 // What one player did in every boss fight of one public report: damage by target and ability, casts, buffs with
 // their times, deaths, what they wore and had on them at the pull, and their first casts. One JSON line per fight.
 // The player is named by the report's own source id; no player, guild or server names are printed.
-//   node scripts/wcl/report.mjs <report code> <source id>
+//   node scripts/wcl/report.mjs <report code> <source id, or Class-Spec when the raid has exactly one of them>
 import { wcl } from './lib.mjs';
 const [code, sourceText] = process.argv.slice(2);
-const source = Number(sourceText);
-if (!/^[A-Za-z0-9]{10,24}$/.test(code ?? '') || !Number.isInteger(source)) throw new Error('usage: report.mjs <report code> <source id>');
+if (!/^[A-Za-z0-9]{10,24}$/.test(code ?? '') || !/^(\d+|[A-Za-z]+-[A-Za-z]+)$/.test(sourceText ?? '')) throw new Error('usage: report.mjs <report code> <source id, or Class-Spec when the raid has one of them>');
+let source = Number(sourceText);
 const OPENER_SECONDS = 45;
 const head = await wcl('query($code: String!) { reportData { report(code: $code) { startTime zone { id name } fights(killType: Encounters) { id encounterID name kill startTime endTime fightPercentage size } } } }', { code });
 const report = head.reportData.report;
 console.log('REPORT', JSON.stringify({ zone: report.zone?.name, day: new Date(report.startTime).toISOString().slice(0, 10), fights: report.fights.map(f => [f.id, f.encounterID, f.name, f.kill ? 'kill' : `wipe ${Math.round(f.fightPercentage ?? 0)}%`, Math.round((f.endTime - f.startTime) / 1000)]) }));
+if (!Number.isInteger(source)) {
+	// Class-Spec, as the damage table names it: taken from the first kill, and only when exactly one player matches.
+	const kill = report.fights.find(f => f.kill) ?? report.fights[0];
+	const table = await wcl('query($code: String!, $fights: [Int]!) { reportData { report(code: $code) { table(dataType: DamageDone, fightIDs: $fights) } } }', { code, fights: [kill.id] });
+	const matches = (table.reportData.report.table?.data?.entries ?? []).filter(e => e.icon === sourceText);
+	if (matches.length !== 1) throw new Error(`${matches.length} players are ${sourceText} in fight ${kill.id}`);
+	source = matches[0].id;
+	console.log('SOURCE', source);
+}
 for (const span of report.fights) {
 	try {
 		const data = await wcl(
