@@ -14,9 +14,11 @@ const SLOT_NAMES: Record<string, string> = { head: 'Head', neck: 'Neck', shoulde
 
 /** The raids, with the game's own icon for each. `zoneId` is set for the ones that are open: those are real switches, the rest stay greyed out. */
 const RAIDS: { name: string; icon: string; zoneId?: number; note?: string }[] = [
-	// Open since 9 December 2026. WoWSims lists the loot of the two new raids without bosses, so they share one switch for now.
+	// Open since 9 December 2026. AtlasLoot places most of the two new raids' loot; the rest has its own switch until somebody knows the boss.
+	{ name: 'Barrow Deeps', icon: 'spell_nature_sentinal', zoneId: 9900003, note: '10 players' },
+	{ name: 'Hyjal Summit', icon: 'achievement_zone_mount-hyjal', zoneId: 9900002, note: '20 players' },
 	{ name: "Onyxia's Lair", icon: 'achievement_boss_onyxia', zoneId: 2159, note: '40 players' },
-	{ name: 'Barrow Deeps and Hyjal Summit', icon: 'achievement_zone_mount-hyjal', zoneId: 9000001, note: '10 and 20 players, bosses not known yet' },
+	{ name: 'New raid loot, not placed yet', icon: 'inv_misc_questionmark', zoneId: 9000004, note: 'Barrow Deeps or Hyjal Summit, boss not known' },
 	{ name: 'Molten Core', icon: 'achievement_boss_ragnaros' },
 	{ name: 'Blackwing Lair', icon: 'achievement_boss_nefarion' },
 	{ name: "Zul'Gurub", icon: 'achievement_boss_hakkar' },
@@ -362,7 +364,7 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 				() => set({ raids: filter.raids.filter(id => !OPEN_RAID_IDS.includes(id)) }),
 				<>
 				<p className="hint tier-hint">
-					Raid loot is off until you switch a raid on, so a plan stays the way into the raids. Switched on, it counts everywhere: the plan, the single slots, the farm list and the group. For the two new raids the data does not name bosses yet, and not which of the two an item is from.
+					Raid loot is off until you switch a raid on, so a plan stays the way into the raids. Switched on, it counts everywhere: the plan, the single slots, the farm list and the group. Bosses come from the AtlasLoot addon. About half of the new raids' loot is not placed by anyone yet: it has a switch of its own.
 				</p>
 				{RAIDS.map(raid => (raid.zoneId ? tile(raid.name, [raid.icon], filter.raids.includes(raid.zoneId), on => set({ raids: on ? [...filter.raids, raid.zoneId!] : filter.raids.filter(id => id !== raid.zoneId) }), false, raid.note) : tile(raid.name, [raid.icon], false, () => undefined, true, 'Coming soon')))}
 				</>,

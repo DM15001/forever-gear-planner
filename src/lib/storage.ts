@@ -58,6 +58,8 @@ export function normalFilter(saved: Partial<SourceFilter>): SourceFilter | null 
 	const merged: SourceFilter = { ...DEFAULT_FILTER, ...saved };
 	if (![merged.excludedDungeons, merged.excludedReputations, merged.hiddenItems, merged.hiddenEnchants, merged.raids, merged.tierSlots, merged.ignoredSets].every(Array.isArray)) return null;
 	// A faction that is not in the game yet is out, whatever was saved.
+	// Until 11 Dec 2026 one switch (9000001) stood for both new raids; now each has its own, plus one for the loot nobody has placed yet.
+	if (merged.raids.includes(9000001)) merged.raids = [...new Set([...merged.raids.filter(id => id !== 9000001), 9900002, 9900003, 9000004])];
 	merged.excludedReputations = [...new Set([...merged.excludedReputations, ...CLOSED_REPUTATIONS])];
 	if (![0, 2, 3, 4, 6, 8].includes(merged.tierMinimum)) merged.tierMinimum = 0;
 	if (!Number.isInteger(merged.pvpMaxRank) || merged.pvpMaxRank < 0 || merged.pvpMaxRank > 14) merged.pvpMaxRank = 14;

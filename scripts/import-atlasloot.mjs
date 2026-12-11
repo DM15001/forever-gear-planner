@@ -78,13 +78,20 @@ const withoutSource = new Set(items.filter(i => !i.sources?.length).map(i => i.i
 
 // Dungeons and raids the WoWSims data does not know get an id of their own, far from real zone ids.
 const newZones = new Map();
+const FIXED_ZONE_IDS = { 'world bosses': 9_900_001, 'hyjal summit': 9_900_002, 'barrow deeps': 9_900_003 };
 const zoneOf = instance => {
 	if (instance.mapId && zoneById.has(instance.mapId)) return instance.mapId;
 	if (!instance.name) return undefined;
 	const known = zoneByName.get(plain(instance.name));
 	if (known) return known.id;
 	const key = plain(instance.name);
-	if (!newZones.has(key)) newZones.set(key, { id: 9_900_000 + newZones.size + 1, name: instance.name, kind: instance.raid ? 'raid' : 'dungeon' });
+	// Saved content choices name raids by these ids, so a zone keeps its id from import to import. New names get the next free one.
+	if (!newZones.has(key)) {
+		const taken = new Set([...Object.values(FIXED_ZONE_IDS), ...[...newZones.values()].map(z => z.id)]);
+		let id = FIXED_ZONE_IDS[key];
+		for (let next = 9_900_001; id === undefined; next++) if (!taken.has(next)) id = next;
+		newZones.set(key, { id, name: instance.name, kind: instance.raid ? 'raid' : 'dungeon' });
+	}
 	return newZones.get(key).id;
 };
 

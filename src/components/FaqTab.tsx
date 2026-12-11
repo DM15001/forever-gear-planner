@@ -171,7 +171,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 				q: 'What can the site not do?',
 				a: (
 					<ul>
-						<li><strong>Raids are new and thin.</strong> Onyxia's Lair, Barrow Deeps and Hyjal Summit can be switched on under {NEW_LAYOUT ? '"Content Selection"' : '"What content do you do?"'}; they are off by default. For the two new raids the data names no bosses yet and does not say which of the two an item is from, so they share one switch and the farm list cannot tell you where to go. The later raids are listed greyed out.</li>
+						<li><strong>Raid data is still filling up.</strong> Onyxia's Lair, Barrow Deeps and Hyjal Summit can be switched on under {NEW_LAYOUT ? '"Content Selection"' : '"What content do you do?"'}; they are off by default. Bosses come from the AtlasLoot addon. About half of the loot of the two new raids has no known boss yet: it sits under its own switch, "New raid loot, not placed yet", and the farm list cannot tell you where to go for it. The later raids are listed greyed out.</li>
 						<li><strong>No tanks.</strong> There is no number for survival.</li>
 						<li><strong>One target, one standard fight</strong> unless you change it with "Sim setup" in the simulator card on "Build plan". Movement, mistakes and your group's real buffs are not in it.</li>
 						<li><strong>Some item effects are unknown.</strong> Where WoWSims has no trigger rate for an effect, the item is left out instead of guessed. "News" lists them under "On the radar".</li>

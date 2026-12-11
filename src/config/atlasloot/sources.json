@@ -1,10 +1,20 @@
 {
 	"_comment": "Sources for items the WoWSims data has none for, from the loot tables of the addons AtlasLoot Classic Forever (CurseForge, by Sliccer, GPL v2) and AtlasLoot Continued (by Okrah and Lag, GPL v2). Written by scripts/import-atlasloot.mjs; do not edit by hand. \"zones\" are dungeons and raids the WoWSims data does not know, with made-up ids.",
-	"importedAt": "2026-11-26",
+	"importedAt": "2026-12-11",
 	"zones": [
 		{
 			"id": 9900001,
 			"name": "World Bosses",
+			"kind": "raid"
+		},
+		{
+			"id": 9900002,
+			"name": "Hyjal Summit",
+			"kind": "raid"
+		},
+		{
+			"id": 9900003,
+			"name": "Barrow Deeps",
 			"kind": "raid"
 		}
 	],
@@ -36,7 +46,38 @@
 				"npcId": 12397
 			}
 		],
+		"18202": [
+			{
+				"zoneId": 9900001,
+				"boss": "Azuregos",
+				"npcId": 6109
+			},
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"18204": [
+			{
+				"zoneId": 9900001,
+				"boss": "Lord Kazzak",
+				"npcId": 12397
+			},
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
 		"18316": [
+			{
+				"zoneId": 2557,
+				"boss": "Pusillin",
+				"npcId": 14354
+			}
+		],
+		"18320": [
 			{
 				"zoneId": 2557,
 				"boss": "Pusillin",
@@ -105,6 +146,27 @@
 				"zoneId": 9900001,
 				"boss": "Ysondre",
 				"npcId": 14887
+			}
+		],
+		"228162": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"228165": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"228166": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
 			}
 		],
 		"274606": [
@@ -177,32 +239,1255 @@
 				"npcId": 258968
 			}
 		],
-		"276069": [
+		"278202": [
 			{
-				"zoneId": 2057,
-				"boss": "Marduk Blackpool",
-				"npcId": 10433
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
 			}
 		],
-		"276072": [
+		"278203": [
 			{
-				"zoneId": 2057,
-				"boss": "Vectus",
-				"npcId": 10432
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
 			}
 		],
-		"276073": [
+		"278204": [
 			{
-				"zoneId": 2057,
-				"boss": "Vectus",
-				"npcId": 10432
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
 			}
 		],
-		"277117": [
+		"278205": [
 			{
-				"zoneId": 1584,
-				"boss": "Grizzle",
-				"npcId": 9028
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278206": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278207": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278208": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278209": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278210": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278211": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278212": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278213": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278214": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278215": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278217": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278218": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278219": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278220": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278221": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278226": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278227": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278228": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278229": [
+			{
+				"zoneId": 9900002,
+				"boss": "Kathris the Haunted",
+				"npcId": 250077
+			}
+		],
+		"278236": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278237": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278238": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278239": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278240": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278247": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278248": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278250": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278251": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278253": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278254": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278256": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278257": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278259": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278260": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278264": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278266": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278267": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278269": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278270": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278271": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278272": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278273": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278275": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278278": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278280": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278294": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278299": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278300": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278301": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278302": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278303": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278304": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278305": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278306": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278307": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278309": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278310": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278311": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278312": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278313": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278317": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278318": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278319": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278320": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278389": [
+			{
+				"zoneId": 9900002,
+				"boss": "Tracker Stillwind",
+				"npcId": 250074
+			}
+		],
+		"278390": [
+			{
+				"zoneId": 9900002,
+				"boss": "Tracker Stillwind",
+				"npcId": 250074
+			}
+		],
+		"278394": [
+			{
+				"zoneId": 9900002,
+				"boss": "Nythus the Dreambound",
+				"npcId": 250078
+			}
+		],
+		"278405": [
+			{
+				"zoneId": 9900002,
+				"boss": "Nythus the Dreambound",
+				"npcId": 250078
+			}
+		],
+		"278412": [
+			{
+				"zoneId": 9900002,
+				"boss": "Tracker Stillwind",
+				"npcId": 250074
+			}
+		],
+		"278413": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278414": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278416": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278417": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278418": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278419": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278420": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278421": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278422": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278424": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278425": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278426": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278428": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278429": [
+			{
+				"zoneId": 9900002,
+				"boss": "Nythus the Dreambound",
+				"npcId": 250078
+			}
+		],
+		"278431": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278432": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278434": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278435": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278436": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278439": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278442": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278443": [
+			{
+				"zoneId": 9900002,
+				"boss": "Council of Thorns",
+				"npcId": 250082
+			}
+		],
+		"278445": [
+			{
+				"zoneId": 9900002,
+				"boss": "Kathris the Haunted",
+				"npcId": 250077
+			}
+		],
+		"278449": [
+			{
+				"zoneId": 9900002,
+				"boss": "Kathris the Haunted",
+				"npcId": 250077
+			}
+		],
+		"278450": [
+			{
+				"zoneId": 9900002,
+				"boss": "Kathris the Haunted",
+				"npcId": 250077
+			}
+		],
+		"278453": [
+			{
+				"zoneId": 9900002,
+				"boss": "Kathris the Haunted",
+				"npcId": 250077
+			}
+		],
+		"278456": [
+			{
+				"zoneId": 9900002,
+				"boss": "Council of Thorns",
+				"npcId": 250082
+			}
+		],
+		"278464": [
+			{
+				"zoneId": 9900002,
+				"boss": "Nythus the Dreambound",
+				"npcId": 250078
+			}
+		],
+		"278473": [
+			{
+				"zoneId": 9900002,
+				"boss": "Nythus the Dreambound",
+				"npcId": 250078
+			}
+		],
+		"278475": [
+			{
+				"zoneId": 9900002,
+				"boss": "Nythus the Dreambound",
+				"npcId": 250078
+			}
+		],
+		"278477": [
+			{
+				"zoneId": 9900002,
+				"boss": "The Wild King",
+				"npcId": 256409
+			}
+		],
+		"278480": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278496": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278503": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278504": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278508": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278509": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278510": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278511": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"278513": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278514": [
+			{
+				"zoneId": 9900002,
+				"boss": "Old Gloomlurker",
+				"npcId": 250070
+			}
+		],
+		"278519": [
+			{
+				"zoneId": 9900002,
+				"boss": "Bandalar",
+				"npcId": 249790
+			}
+		],
+		"278520": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278524": [
+			{
+				"zoneId": 9900002,
+				"boss": "Anara Chillwind",
+				"npcId": 249787
+			}
+		],
+		"278526": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"278541": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278542": [
+			{
+				"zoneId": 9900002,
+				"boss": "Elder Minderel",
+				"npcId": 253861
+			}
+		],
+		"278545": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"278546": [
+			{
+				"zoneId": 9900002,
+				"boss": "Sylvestris Dusksong",
+				"npcId": 257638
+			}
+		],
+		"278548": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"278549": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"278550": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"278551": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"278552": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"278553": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"278555": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278607": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278611": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278614": [
+			{
+				"zoneId": 9900003,
+				"boss": "Amethrax",
+				"npcId": 259907
+			}
+		],
+		"278615": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278616": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278656": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278657": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278658": [
+			{
+				"zoneId": 9900003,
+				"boss": "Amethrax",
+				"npcId": 259907
+			}
+		],
+		"278659": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278660": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278661": [
+			{
+				"zoneId": 9900003,
+				"boss": "Well of Sorrow",
+				"npcId": 259866
+			}
+		],
+		"278662": [
+			{
+				"zoneId": 9900003,
+				"boss": "Amethrax",
+				"npcId": 259907
+			}
+		],
+		"278664": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278666": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"278668": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278669": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278918": [
+			{
+				"zoneId": 9900003,
+				"boss": "Amethrax",
+				"npcId": 259907
+			}
+		],
+		"278919": [
+			{
+				"zoneId": 9900003,
+				"boss": "Amethrax",
+				"npcId": 259907
+			}
+		],
+		"278921": [
+			{
+				"zoneId": 9900003,
+				"boss": "Amethrax",
+				"npcId": 259907
+			}
+		],
+		"278931": [
+			{
+				"zoneId": 9900003,
+				"boss": "Well of Sorrow",
+				"npcId": 259866
+			}
+		],
+		"278933": [
+			{
+				"zoneId": 9900003,
+				"boss": "Well of Sorrow",
+				"npcId": 259866
+			}
+		],
+		"278934": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278935": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278938": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278939": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278942": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"278947": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278958": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278960": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278961": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278962": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278963": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"278992": [
+			{
+				"zoneId": 9900003,
+				"boss": "Trash"
+			}
+		],
+		"279047": [
+			{
+				"zoneId": 2159,
+				"boss": "Onyxia",
+				"npcId": 10184
+			}
+		],
+		"279484": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"279485": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"279486": [
+			{
+				"zoneId": 9900002,
+				"boss": "Ancient of Decay",
+				"npcId": 250076
+			}
+		],
+		"279489": [
+			{
+				"zoneId": 9900002,
+				"boss": "Time-Lost Battalion",
+				"npcId": 250081
+			}
+		],
+		"279491": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"279492": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"279493": [
+			{
+				"zoneId": 9900003,
+				"boss": "Chillhowl",
+				"npcId": 259867
+			}
+		],
+		"279496": [
+			{
+				"zoneId": 9900003,
+				"boss": "Khalith the Dreadspinner",
+				"npcId": 259902
+			}
+		],
+		"279497": [
+			{
+				"zoneId": 9900003,
+				"boss": "Elder Tangleclaw",
+				"npcId": 259904
+			}
+		],
+		"279511": [
+			{
+				"zoneId": 9900003,
+				"boss": "Trash"
+			}
+		],
+		"279512": [
+			{
+				"zoneId": 9900003,
+				"boss": "Trash"
+			}
+		],
+		"279513": [
+			{
+				"zoneId": 9900002,
+				"boss": "Trash"
+			}
+		],
+		"279514": [
+			{
+				"zoneId": 9900002,
+				"boss": "Trash"
+			}
+		],
+		"279515": [
+			{
+				"zoneId": 9900002,
+				"boss": "Trash"
+			}
+		],
+		"279516": [
+			{
+				"zoneId": 9900002,
+				"boss": "Trash"
+			}
+		],
+		"279517": [
+			{
+				"zoneId": 9900002,
+				"boss": "Trash"
+			}
+		],
+		"279518": [
+			{
+				"zoneId": 9900002,
+				"boss": "Trash"
 			}
 		],
 		"279857": [
@@ -217,13 +1502,6 @@
 				"zoneId": 16842,
 				"boss": "Kroog",
 				"npcId": 262716
-			}
-		],
-		"280011": [
-			{
-				"zoneId": 16667,
-				"boss": "Titanosaur",
-				"npcId": 253201
 			}
 		],
 		"280012": [
@@ -245,27 +1523,6 @@
 				"zoneId": 16667,
 				"boss": "Izha'Rel and Tor'Rel",
 				"npcId": 253218
-			}
-		],
-		"280015": [
-			{
-				"zoneId": 16667,
-				"boss": "Venomridge",
-				"npcId": 261813
-			}
-		],
-		"280019": [
-			{
-				"zoneId": 16667,
-				"boss": "Thunderhoof",
-				"npcId": 261812
-			}
-		],
-		"280023": [
-			{
-				"zoneId": 16667,
-				"boss": "Nanaya",
-				"npcId": 261809
 			}
 		],
 		"280077": [
@@ -296,6 +1553,18 @@
 				"npcId": 269104
 			}
 		],
+		"280081": [
+			{
+				"zoneId": 16554,
+				"boss": "Trash"
+			}
+		],
+		"280082": [
+			{
+				"zoneId": 16554,
+				"boss": "Trash"
+			}
+		],
 		"280085": [
 			{
 				"zoneId": 16554,
@@ -308,6 +1577,26 @@
 				"zoneId": 16554,
 				"boss": "Tunnelweb Matriarch",
 				"npcId": 250034
+			}
+		],
+		"280206": [
+			{
+				"zoneId": 9900002,
+				"boss": "Gharalis the Abyssal",
+				"npcId": 250075
+			}
+		],
+		"280213": [
+			{
+				"zoneId": 9900002,
+				"boss": "The Wild King",
+				"npcId": 256409
+			}
+		],
+		"284587": [
+			{
+				"zoneId": 1583,
+				"boss": "Trash"
 			}
 		],
 		"286428": [
@@ -365,31 +1654,7 @@
 				"boss": "Trash"
 			}
 		],
-		"286997": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
-		"286998": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
 		"286999": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
-		"287000": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
-		"287001": [
 			{
 				"zoneId": 16550,
 				"boss": "Trash"
@@ -401,79 +1666,7 @@
 				"boss": "Trash"
 			}
 		],
-		"287003": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
-		"287004": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
-		"287005": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
-		"287006": [
-			{
-				"zoneId": 16550,
-				"boss": "Trash"
-			}
-		],
 		"287007": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287008": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287009": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287011": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287012": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287013": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287014": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287015": [
-			{
-				"zoneId": 16842,
-				"boss": "Trash"
-			}
-		],
-		"287016": [
 			{
 				"zoneId": 16842,
 				"boss": "Trash"
@@ -533,37 +1726,43 @@
 				"boss": "Trash"
 			}
 		],
-		"287028": [
+		"287026": [
 			{
-				"zoneId": 16554,
-				"boss": "Trash"
-			}
-		],
-		"287029": [
-			{
-				"zoneId": 16554,
-				"boss": "Trash"
-			}
-		],
-		"287030": [
-			{
-				"zoneId": 16554,
-				"boss": "Trash"
-			}
-		],
-		"287032": [
-			{
-				"zoneId": 16554,
-				"boss": "Trash"
-			}
-		],
-		"287033": [
-			{
-				"zoneId": 16554,
+				"zoneId": 16620,
 				"boss": "Trash"
 			}
 		],
 		"287037": [
+			{
+				"zoneId": 16667,
+				"boss": "Trash"
+			}
+		],
+		"287038": [
+			{
+				"zoneId": 16667,
+				"boss": "Trash"
+			}
+		],
+		"287039": [
+			{
+				"zoneId": 16667,
+				"boss": "Trash"
+			}
+		],
+		"287040": [
+			{
+				"zoneId": 16667,
+				"boss": "Trash"
+			}
+		],
+		"287041": [
+			{
+				"zoneId": 16667,
+				"boss": "Trash"
+			}
+		],
+		"287043": [
 			{
 				"zoneId": 16667,
 				"boss": "Trash"
@@ -576,6 +1775,12 @@
 			}
 		],
 		"287045": [
+			{
+				"zoneId": 16667,
+				"boss": "Trash"
+			}
+		],
+		"287046": [
 			{
 				"zoneId": 16667,
 				"boss": "Trash"

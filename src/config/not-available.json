@@ -3,18 +3,18 @@
 	"tags": {},
 	"raidPatternTags": {
 		"_comment": "Crafted class sets (Spiritcaller, Grovekeeper, Glory, Demonheart, Grimstitch, Manaflare, Conviction): their patterns come from the new raids, so they count only with that raid switched on. Tag -> the raid's zone id.",
-		"Crafted": 9000001
+		"Crafted": 9900002
 	},
-	"openRaids": [2159, 9000001],
+	"openRaids": [2159, 9900003, 9900002, 9000004],
 	"openRaidIcons": {
-		"_comment": "Artwork of raids that are open since 9 December 2026. Such an icon no longer marks an item as out of reach. The number is the raid's zone id.",
-		"raid[a-z]*hyjal": 9000001,
-		"raid[a-z]*barrow": 9000001
+		"_comment": "Artwork of raids that are open since 9 December 2026. Such an icon no longer marks an item as out of reach. The number is the raid's zone id (9900002 Hyjal Summit, 9900003 Barrow Deeps: the ids scripts/import-atlasloot.mjs gives them).",
+		"raid[a-z]*hyjal": 9900002,
+		"raid[a-z]*barrow": 9900003
 	},
-	"ownRaidZones": [{ "id": 9000001, "name": "Barrow Deeps and Hyjal Summit", "kind": "raid" }],
+	"ownRaidZones": [{ "id": 9000004, "name": "Barrow Deeps or Hyjal Summit", "kind": "raid" }],
 	"newRaidLoot": {
-		"_comment": "WoWSims added the loot of the two new raids without sources. Until it names bosses: an epic of item level 65 or more, new in Forever from this item id on, released, with no source at all, is filed under the two raids together, boss not known, marked as assumed.",
-		"zoneId": 9000001,
+		"_comment": "WoWSims added the loot of the two new raids without sources, and AtlasLoot does not place all of it yet. What is left: an epic of item level 65 or more, new in Forever from this item id on, released, with no source at all, is filed under 'Barrow Deeps or Hyjal Summit', boss not known, marked as assumed. Until 11 Dec 2026 this zone had the id 9000001 and held all of the new raid loot; src/lib/storage.ts turns that id into the three of today.",
+		"zoneId": 9000004,
 		"firstItemId": 278000,
 		"minItemLevel": 65
 	},

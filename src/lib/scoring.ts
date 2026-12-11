@@ -510,7 +510,7 @@ export function usableSources(item: Item, faction: Faction | undefined, filter: 
 }
 
 /** A filter that lets every source kind through. */
-export const EVERYTHING: SourceFilter = { ...DEFAULT_FILTER, pvp: true, randomSuffix: true, excludedReputations: [], raids: RAID_ZONES.map(zone => zone.id) };
+export const EVERYTHING: SourceFilter = { ...DEFAULT_FILTER, pvp: true, randomSuffix: true, excludedReputations: [], raids: [...OPEN_RAIDS] };
 
 /** Can this character get and use the item at all, given faction, professions and the filter? */
 export function isObtainable(item: Item, character: Character, faction: Faction | undefined, filter: SourceFilter, spec: SpecConfig): boolean {
