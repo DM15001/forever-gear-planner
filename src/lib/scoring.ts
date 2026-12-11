@@ -123,6 +123,36 @@ export function plannedGear(character: Character, data?: Pick<GameData, 'itemByI
 	return gear;
 }
 
+/**
+ * A plan that asks for a ring or trinket in one slot while the very same piece is worn in the other, and plans
+ * something else there, reads as "get a second one". It means: keep it and get the other piece. This puts the
+ * plan that way round: the worn piece stays where it is, the new piece goes into the other slot. Locks and planned
+ * enchants move with their pieces. Returns the same object when there is nothing to change.
+ */
+export function untangledPlan<T extends Pick<Character, 'gear' | 'plan' | 'planEnchants' | 'planLocks'>>(character: T): T {
+	let plan = character.plan;
+	let planEnchants = character.planEnchants;
+	let planLocks = character.planLocks;
+	for (const [a, b] of [[10, 11], [12, 13]]) {
+		for (const [from, to] of [[a, b], [b, a]]) {
+			const wornThere = character.gear[to]?.id;
+			const other = plan?.[to];
+			if (!plan || wornThere === undefined || plan[from] !== wornThere || other === undefined || other === wornThere) continue;
+			// `from` asks for what `to` wears, and `to` is planned to change: the new piece goes to `from`, `to` keeps its own.
+			const { [to]: _kept, ...rest } = plan;
+			plan = { ...rest, [from]: other };
+			if (planEnchants) {
+				const { [from]: mine, [to]: theirs, ...others } = planEnchants;
+				planEnchants = { ...others, ...(theirs !== undefined ? { [from]: theirs } : {}), ...(mine !== undefined ? { [to]: mine } : {}) };
+			}
+			// A lock follows the new piece; the worn piece needs none, it is not planned any more.
+			if (planLocks?.some(slot => slot === from || slot === to)) planLocks = [...new Set(planLocks.filter(slot => slot !== from).map(slot => (slot === to ? from : slot)))];
+			break;
+		}
+	}
+	return plan === character.plan ? character : { ...character, plan, planEnchants, planLocks };
+}
+
 /** The slot paired with a ring or trinket slot, if any. */
 export const pairedSlot = (slotIndex: number): number | undefined => PAIRED[slotIndex];
 

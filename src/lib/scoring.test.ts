@@ -5,7 +5,7 @@ import simExport from './__fixtures__/sim-export.json';
 import { GEAR_SLOTS } from './constants';
 import { dataFor, type GameData, loadGameData } from './gameData';
 import { importCharacter } from './importCharacter';
-import { clash, DEFAULT_FILTER, EVERYTHING, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, usableSources } from './scoring';
+import { clash, DEFAULT_FILTER, EVERYTHING, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, untangledPlan, usableSources } from './scoring';
 import { vendorReputation } from './stats';
 import type { Character, Item, SpecConfig } from './types';
 
@@ -417,6 +417,25 @@ describe('items that are not in the game yet', () => {
 		for (const id of Object.values(everything)) expect(notYetAvailable(data.itemById.get(id)!) ?? '', data.itemById.get(id)?.name).toBe('');
 		const plan = suggestPlan({ character: dwarf, data, spec, filter: DEFAULT_FILTER });
 		for (const id of Object.values(plan)) expect((data.itemById.get(id)!.sources ?? []).some(s => s.zoneKind === 'raid'), data.itemById.get(id)?.name).toBe(false);
+	});
+});
+
+describe('a worn trinket the plan moves to the other slot', () => {
+	const gear = Array.from({ length: 17 }, () => null) as Gear;
+	gear[12] = { id: 272438 };
+	gear[13] = { id: 13968 };
+
+	it('stays where it is, and the new piece takes the other slot', () => {
+		const out = untangledPlan({ gear, plan: { 12: 16022, 13: 272438 }, planEnchants: {}, planLocks: [12] });
+		expect(out.plan).toEqual({ 13: 16022 });
+		expect(out.planLocks).toEqual([13]);
+	});
+
+	it('leaves other plans alone, also a second copy on purpose', () => {
+		const second = { gear, plan: { 13: 272438 }, planEnchants: {} };
+		expect(untangledPlan(second)).toBe(second);
+		const plain = { gear, plan: { 12: 16022 }, planEnchants: {} };
+		expect(untangledPlan(plain)).toBe(plain);
 	});
 });
 

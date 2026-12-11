@@ -31,7 +31,7 @@ import { simClient } from './lib/sim/client';
 import { UpgradesTab } from './components/UpgradesTab';
 import { type GameData, loadGameData, dataFor } from './lib/gameData';
 import type { ImportResult } from './lib/importCharacter';
-import { DEFAULT_FILTER, type SourceFilter } from './lib/scoring';
+import { DEFAULT_FILTER, type SourceFilter, untangledPlan } from './lib/scoring';
 import { activeCharacter, addCharacter, addGroup, addSet, characterLabel, groupFromShareText, removeActive, removeAt, replaceActive, type Roster, selectCharacter, setsOf, sharedCharacter, shareUrl } from './lib/roster';
 import { specOf, specsOfClass } from './lib/specs';
 import { loadFilter, loadRoster, loadWeights, normalFilter, saveRoster, saveWeights } from './lib/storage';
@@ -902,10 +902,11 @@ export function App() {
 	}, []);
 	// A character that arrives in a share link is added next to the saved ones, never over them.
 	const [roster, setRoster] = useState<Roster>(() => {
-		const saved = loadRoster();
+		const loaded = loadRoster();
+		const saved = { ...loaded, characters: loaded.characters.map(untangledPlan) };
 		const shared = sharedCharacter(window.location.hash);
 		if (!shared) return saved;
-		const next = addCharacter(saved, { ...shared, name: shared.name ? `${shared.name} (shared)` : 'Shared character' });
+		const next = addCharacter(saved, { ...untangledPlan(shared), name: shared.name ? `${shared.name} (shared)` : 'Shared character' });
 		saveRoster(next);
 		history.replaceState(null, '', window.location.pathname + window.location.search);
 		return next;
@@ -958,7 +959,9 @@ export function App() {
 		saveWeights(weightsKey, weights);
 		setWeightsVersion(version => version + 1);
 	};
-	const changeRoster = (next: Roster) => {
+	const changeRoster = (changed: Roster) => {
+		// A worn ring or trinket the plan only moves to the other slot stays where it is (see untangledPlan).
+		const next = { ...changed, characters: changed.characters.map(untangledPlan) };
 		// One character fewer: the groups of "Group up" know their members by place, so everybody after it moves up there too.
 		if (next.characters.length === roster.characters.length - 1) {
 			const gone = roster.characters.findIndex((character, index) => character !== next.characters[index]);

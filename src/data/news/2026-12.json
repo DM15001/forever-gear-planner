@@ -9,6 +9,14 @@
 					"title": "Gear Planner",
 					"items": [
 						{
+							"title": "A worn ring or trinket is no longer planned a second time",
+							"text": "When the plan kept a ring or trinket you wear but moved it to the other slot, it showed up as an item to get, as if you needed a second one. The worn piece now stays in its slot and the new piece is planned for the other one, in the plan, the to-do list and Farm it. Saved plans are put right when the page loads.",
+							"source": "Gear Planner",
+							"tags": [
+								"Fix"
+							]
+						},
+						{
 							"title": "Raid bosses from AtlasLoot: Barrow Deeps and Hyjal Summit split",
 							"text": "The newest loot tables of the AtlasLoot Continued addon are in: 177 items of the two new raids now name their boss, 137 in Hyjal Summit and 40 in Barrow Deeps, and each raid has its own switch in Content Selection. About 190 raid epics are not placed by anyone yet; they sit under a fourth switch, \"New raid loot, not placed yet\". Whoever had the combined switch on keeps all three.",
 							"source": "Gear Planner",
