@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T22:24:50.549Z",
-	"inputs": "b06d00bbb8c53220",
+	"generatedAt": "2026-12-11T00:49:01.057Z",
+	"inputs": "065682a3304095e5",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -80.09,
-			"offHand": -10.7
+			"offHand": -10.7,
+			"mainHand": -80.09
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -40.08,
-			"mainHand": -39.84
+			"mainHand": -39.84,
+			"offHand": -40.08
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -74.75,
-			"offHand": -13.27
+			"offHand": -13.27,
+			"mainHand": -74.75
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -42.23,
-			"offHand": -28.35
+			"offHand": -28.35,
+			"mainHand": -42.23
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -41.12,
-			"mainHand": -13.24
+			"mainHand": -13.24,
+			"offHand": -41.12
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -47.41,
-			"offHand": -46.14
+			"offHand": -46.14,
+			"mainHand": -47.41
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -50.23,
-			"offHand": -35.99
+			"offHand": -35.99,
+			"mainHand": -50.23
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -501,8 +501,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -25.15,
-			"mainHand": -69.59
+			"mainHand": -69.59,
+			"offHand": -25.15
 		},
 		"15288": {
 			"name": "Blasthorn Bow",
@@ -764,8 +764,8 @@
 			"mainHand": -40.68,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -14.57,
-					"mainHand": -38.66
+					"mainHand": -38.66,
+					"offHand": -14.57
 				}
 			}
 		},
@@ -818,13 +818,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -16.1,
-			"mainHand": -57
+			"mainHand": -57,
+			"offHand": -16.1
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -70.26,
-			"offHand": -20.85
+			"offHand": -20.85,
+			"mainHand": -70.26
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -1031,8 +1031,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.11,
-			"offHand": -35.3
+			"offHand": -35.3,
+			"mainHand": 15.11
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1131,8 +1131,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -47.51,
 			"mainHand": -40.39,
+			"offHand": -47.51,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.88,
