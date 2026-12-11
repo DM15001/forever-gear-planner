@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T15:57:33.099Z",
-	"inputs": "754359085d288a69",
+	"generatedAt": "2026-12-11T18:23:36.997Z",
+	"inputs": "76dc35e0fb4d1db1",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1277,11 +1277,11 @@
 			"name": "Abysswalker Greathammer",
 			"mainHand": 5.24,
 			"inFight": {
-				"mobType:Undead": {
-					"mainHand": 25.29
-				},
 				"mobType:Demon": {
 					"mainHand": 18.33
+				},
+				"mobType:Undead": {
+					"mainHand": 25.29
 				}
 			}
 		},

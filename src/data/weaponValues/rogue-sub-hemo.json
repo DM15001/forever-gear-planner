@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T17:29:58.848Z",
-	"inputs": "b08f6afd161db210",
+	"generatedAt": "2026-12-11T19:59:57.489Z",
+	"inputs": "12b0db6e36931983",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -22.09,
-			"mainHand": -67.03
+			"mainHand": -67.03,
+			"offHand": -22.09
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -404,8 +404,8 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"mainHand": -67.73,
-			"offHand": -29.02
+			"offHand": -29.02,
+			"mainHand": -67.73
 		},
 		"13183": {
 			"name": "Venomspitter",
@@ -433,8 +433,8 @@
 			"offHand": -18.21,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -6.15,
-					"mainHand": -24.4
+					"mainHand": -24.4,
+					"offHand": -6.15
 				}
 			}
 		},
@@ -556,13 +556,13 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -45.09,
-			"mainHand": -72.29
+			"mainHand": -72.29,
+			"offHand": -45.09
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"mainHand": -73.41,
-			"offHand": -38.91
+			"offHand": -38.91,
+			"mainHand": -73.41
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -571,13 +571,13 @@
 		},
 		"15240": {
 			"name": "Demon's Claw",
-			"mainHand": -61.96,
-			"offHand": -36.23
+			"offHand": -36.23,
+			"mainHand": -61.96
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -28.75,
-			"mainHand": -76.38
+			"mainHand": -76.38,
+			"offHand": -28.75
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -591,13 +591,13 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"mainHand": -64.33,
-			"offHand": -40.66
+			"offHand": -40.66,
+			"mainHand": -64.33
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
-			"offHand": -16.54,
-			"mainHand": -61.34
+			"mainHand": -61.34,
+			"offHand": -16.54
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -80.02,
-			"offHand": -34.33
+			"offHand": -34.33,
+			"mainHand": -80.02
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -788,8 +788,8 @@
 			"offHand": -22.61,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -58.65,
-					"offHand": -18.74
+					"offHand": -18.74,
+					"mainHand": -58.65
 				}
 			}
 		},
@@ -815,12 +815,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -15.5,
 			"mainHand": -27.25,
+			"offHand": -15.5,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -19.23,
-					"offHand": -7.43
+					"offHand": -7.43,
+					"mainHand": -19.23
 				}
 			}
 		},
@@ -831,8 +831,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -15.22,
-			"mainHand": -22.13
+			"mainHand": -22.13,
+			"offHand": -15.22
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -861,8 +861,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -29.71,
-			"offHand": -11.61
+			"offHand": -11.61,
+			"mainHand": -29.71
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -881,8 +881,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -32.94,
-			"mainHand": -34.71
+			"mainHand": -34.71,
+			"offHand": -32.94
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -952,8 +952,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -40.12,
-			"offHand": -20.17
+			"offHand": -20.17,
+			"mainHand": -40.12
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -975,8 +975,8 @@
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"offHand": -29.47,
-			"mainHand": -30.98
+			"mainHand": -30.98,
+			"offHand": -29.47
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -1124,8 +1124,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -23.76,
 			"mainHand": -49.42,
+			"offHand": -23.76,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -39.97,
@@ -1187,8 +1187,8 @@
 			"offHand": -29.31,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -46.59,
-					"offHand": -23.58
+					"offHand": -23.58,
+					"mainHand": -46.59
 				}
 			}
 		},
@@ -1213,8 +1213,8 @@
 			"offHand": -20.27,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -43.71,
-					"offHand": -12.15
+					"offHand": -12.15,
+					"mainHand": -43.71
 				}
 			}
 		},
@@ -1252,8 +1252,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -17.95,
 			"offHand": -10.46,
+			"mainHand": -17.95,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -10.46,
@@ -1377,8 +1377,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -51.66,
-			"mainHand": -82.27
+			"mainHand": -82.27,
+			"offHand": -51.66
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
