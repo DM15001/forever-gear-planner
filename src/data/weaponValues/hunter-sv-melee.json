@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T13:08:54.561Z",
-	"inputs": "2a35719e99fb2483",
+	"generatedAt": "2026-12-11T15:02:52.718Z",
+	"inputs": "50be54a6136586b2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -51,13 +51,13 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -80.13,
-			"offHand": -25.07
+			"offHand": -25.07,
+			"mainHand": -80.13
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -57.58,
-			"offHand": -20.17
+			"offHand": -20.17,
+			"mainHand": -57.58
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -350,8 +350,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -28.63,
-			"mainHand": -48.42
+			"mainHand": -48.42,
+			"offHand": -28.63
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -428,8 +428,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"offHand": -3.53,
-			"mainHand": -58.85
+			"mainHand": -58.85,
+			"offHand": -3.53
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
@@ -567,8 +567,8 @@
 			"offHand": -22.07,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -18.66,
-					"mainHand": -67.11
+					"mainHand": -67.11,
+					"offHand": -18.66
 				}
 			}
 		},
@@ -637,8 +637,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -46.1,
-			"mainHand": -14.45
+			"mainHand": -14.45,
+			"offHand": -46.1
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -760,8 +760,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"mainHand": -40.68,
 			"offHand": -16.62,
+			"mainHand": -40.68,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -38.66,
@@ -779,8 +779,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -56.97,
 			"offHand": -21.68,
+			"mainHand": -56.97,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -52.51,
@@ -818,13 +818,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -57,
-			"offHand": -16.1
+			"offHand": -16.1,
+			"mainHand": -57
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -70.26,
-			"offHand": -20.85
+			"offHand": -20.85,
+			"mainHand": -70.26
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -947,8 +947,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -77.85,
-			"offHand": -29.08
+			"offHand": -29.08,
+			"mainHand": -77.85
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -1097,8 +1097,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -52.62,
-			"mainHand": -30.75
+			"mainHand": -30.75,
+			"offHand": -52.62
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1131,8 +1131,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -47.51,
 			"mainHand": -40.39,
+			"offHand": -47.51,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.88,
@@ -1161,8 +1161,8 @@
 		},
 		"278220": {
 			"name": "Stormwraith's Talon",
-			"mainHand": -16.16,
-			"offHand": -25.49
+			"offHand": -25.49,
+			"mainHand": -16.16
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -1246,8 +1246,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -21.2,
-			"offHand": -35.27
+			"offHand": -35.27,
+			"mainHand": -21.2
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
