@@ -1,15 +1,13 @@
 // What the top players of one class and spec did on a boss: damage by target and by ability, casts, buffs with
 // their times, what they wore and had on them at the pull, and their first casts. One JSON line per ranked fight.
 // Prints no player, guild or server names: a player is "rank 1", "rank 2".
-//   node scripts/wcl/fights.mjs <zone ids> <how many per boss> [encounter ids or "all"] [class] [spec] [raw]
+//   node scripts/wcl/fights.mjs <zone ids> <how many per boss> [encounter ids or "all"] [class] [spec]
 import { wcl } from './lib.mjs';
-const [zoneList = '3001,3002,3003', count = '5', only = 'all', className = 'Shaman', specName = 'Enhancement', raw = ''] = process.argv.slice(2);
+const [zoneList = '3001,3002,3003', count = '5', only = 'all', className = 'Shaman', specName = 'Enhancement'] = process.argv.slice(2);
 const zones = zoneList.split(',').map(Number);
 const wanted = only === 'all' ? null : only.split(',').map(Number);
 const OPENER_SECONDS = 45;
-const cut = (value, length) => JSON.stringify(value).slice(0, length);
 const world = await wcl('{ worldData { expansions { zones { id name encounters { id name } } } } }');
-let rawShown = false;
 for (const zone of world.worldData.expansions.flatMap(e => e.zones ?? []).filter(z => zones.includes(z.id))) {
 	for (const encounter of (zone.encounters ?? []).filter(e => !wanted || wanted.includes(e.id))) {
 		let rows = [];
@@ -47,12 +45,6 @@ for (const zone of world.worldData.expansions.flatMap(e => e.zones ?? []).filter
 					{ code, fights: [fight], source: me.id, start: span.startTime, openerEnd: span.startTime + OPENER_SECONDS * 1000, end: span.endTime },
 				);
 				const r = second.reportData.report;
-				if (raw && !rawShown) {
-					rawShown = true;
-					for (const key of ['targets', 'abilities', 'casts', 'buffs']) console.log('RAW', key, cut({ keys: Object.keys(r[key]?.data ?? {}), first: r[key]?.data?.entries?.[0] ?? r[key]?.data?.auras?.[0] }, 1500));
-					console.log('RAW opener', cut(r.opener?.data?.slice(0, 3), 1200));
-					console.log('RAW info', cut(r.info?.data?.[0], 4000));
-				}
 				const seconds = (span.endTime - span.startTime) / 1000;
 				const names = new Map();
 				for (const entry of [...(r.casts?.data?.entries ?? []), ...(r.abilities?.data?.entries ?? [])]) names.set(entry.guid, entry.name);
