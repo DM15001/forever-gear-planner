@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (44)
+## In a build's top 10 for a slot (42)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -45,16 +45,14 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 2 builds, best #10 (Mage: Arcane, Mage: Arcane Fire)
 - [Heartseeking Crossbow](https://www.wowhead.com/forever/item=13040) (13040, rare 56, ranged): no source; 1 build, best #2 (Hunter: Survival (melee weave))
 - [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #5 (Warlock: SM/Ruin)
-- [Bow of Searing Arrows](https://www.wowhead.com/forever/item=2825) (2825, epic 42, ranged): no source; 1 build, best #7 (Hunter: Survival (melee weave))
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #9 (Warrior: Fury (Pre-BiS))
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Blade of Senseless Slaughter](https://www.wowhead.com/forever/item=284101) (284101, rare 62, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
-- [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (449)
+## Other rare and epic items (451)
 
 - [Aerieguard Breastplate](https://www.wowhead.com/forever/item=278296) (278296, epic 65, chest): guessed world drop
 - [Amalgamation Splitter](https://www.wowhead.com/forever/item=280207) (280207, epic 65, weapon): guessed world drop
@@ -335,6 +333,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Bladebane Armguards](https://www.wowhead.com/forever/item=14550) (14550, epic 49, wrist): no source
 - [Edgemaster's Handguards](https://www.wowhead.com/forever/item=14551) (14551, epic 49, hands): no source
 - [Emerald Watcher's Dreamstaff](https://www.wowhead.com/forever/item=282007) (282007, rare 49, weapon): no source
+- [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source
 - [Bonechewer](https://www.wowhead.com/forever/item=13055) (13055, rare 48, weapon): no source
 - [Giantslayer Bracers](https://www.wowhead.com/forever/item=13076) (13076, rare 48, wrist): no source
 - [Wardcleaver](https://www.wowhead.com/forever/item=275824) (275824, rare 48, weapon): no source
@@ -355,4 +354,3 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Curve-bladed Ripper](https://www.wowhead.com/forever/item=2815) (2815, rare 45, weapon): no source
 - [Fermented Restoration Potion](https://www.wowhead.com/forever/item=277259) (277259, rare 45, weapon): no source
 - [Heaven's Light](https://www.wowhead.com/forever/item=13026) (13026, rare 45, weapon): no source
-- [Notched Ritual Rib](https://www.wowhead.com/forever/item=277248) (277248, rare 45, weapon): no source
