@@ -174423,6 +174423,102 @@
 		]
 	},
 	{
+		"id": 266151,
+		"name": "Twisted Bough of the World Tree",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 62,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 36,
+			"healingPower": 169,
+			"spellDamage": 56,
+			"spirit": 15
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3,
+			"dps": 43.51,
+			"damageMin": 104,
+			"damageMax": 157
+		},
+		"classes": [
+			5,
+			7,
+			11
+		],
+		"effects": [
+			{
+				"name": " (1277950)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 266152,
+		"name": "Bough of the World Tree",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 38,
+			"healingPower": 176,
+			"spellDamage": 58,
+			"spirit": 15
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3,
+			"dps": 45.76,
+			"damageMin": 109,
+			"damageMax": 165
+		},
+		"classes": [
+			5,
+			7,
+			11
+		]
+	},
+	{
+		"id": 266153,
+		"name": "Taldramir, the Whispering Wood",
+		"slot": "weapon",
+		"quality": "legendary",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"intellect": 38,
+			"healingPower": 176,
+			"spellDamage": 58,
+			"spirit": 15
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3,
+			"dps": 45.76,
+			"damageMin": 109,
+			"damageMax": 165
+		},
+		"classes": [
+			5,
+			7,
+			11
+		],
+		"effects": [
+			{
+				"name": "Taldramir, the Whispering Wood (1277872)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
 		"id": 267090,
 		"name": "Semblance of Twilight",
 		"icon": "inv_misc_ear_human_01",
@@ -211754,6 +211850,25 @@
 		}
 	},
 	{
+		"id": 278411,
+		"name": "Legplates of Predatory Instinct",
+		"icon": "inv_pants_mail_21",
+		"slot": "legs",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"hitRating": 14,
+			"armor": 646
+		}
+	},
+	{
 		"id": 278412,
 		"name": "Cloak of the Unerring",
 		"slot": "back",
@@ -211995,6 +212110,29 @@
 			"hitRating": 15
 		},
 		"unique": true
+	},
+	{
+		"id": 278427,
+		"name": "Worldspine Maul",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 21,
+			"stamina": 31,
+			"healingPower": 17,
+			"spellDamage": 17,
+			"critRating": 14
+		},
+		"weapon": {
+			"type": "mace",
+			"hand": "twoHand",
+			"speed": 3.5,
+			"dps": 61.54,
+			"damageMin": 172,
+			"damageMax": 258
+		}
 	},
 	{
 		"id": 278428,
@@ -212510,6 +212648,43 @@
 		}
 	},
 	{
+		"id": 278454,
+		"name": "Astralthorn Dagger",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 6,
+			"healingPower": 94,
+			"spellDamage": 94,
+			"spellPiercing": 5
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"spellDamage": 14
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		},
+		"weapon": {
+			"type": "dagger",
+			"hand": "mainHand",
+			"speed": 1.7,
+			"dps": 31.56,
+			"damageMin": 37,
+			"damageMax": 70
+		}
+	},
+	{
 		"id": 278455,
 		"name": "Footwraps of Serenity",
 		"icon": "inv_boots_cloth_05",
@@ -212583,6 +212758,23 @@
 			"stamina": 12,
 			"intellect": 11,
 			"armor": 182
+		}
+	},
+	{
+		"id": 278459,
+		"name": "Direclaw Greaves",
+		"icon": "inv_boots_plate_06",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 24,
+			"intellect": 8,
+			"holyDamage": 20,
+			"critRating": 14,
+			"armor": 507
 		}
 	},
 	{
@@ -212840,6 +213032,43 @@
 		}
 	},
 	{
+		"id": 278478,
+		"name": "Temerabor, Greatsword of Reckoning",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 30,
+			"agility": 19,
+			"stamina": 19
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 27,
+					"rangedAttackPower": 27
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "twoHand",
+			"speed": 3.3,
+			"dps": 61.54,
+			"damageMin": 162,
+			"damageMax": 244
+		}
+	},
+	{
 		"id": 278480,
 		"name": "Foreststalker Treads",
 		"icon": "inv_boots_cloth_02",
@@ -212929,6 +213158,39 @@
 			]
 		},
 		"limitCategory": 721
+	},
+	{
+		"id": 278488,
+		"name": "Thaloruun, Crown of the Wild King",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 28,
+			"agility": 15,
+			"stamina": 20,
+			"critRating": 21,
+			"expertiseRating": 10,
+			"armor": 180
+		},
+		"unreleased": true
+	},
+	{
+		"id": 278495,
+		"name": "King's Covenant",
+		"icon": "inv_jewelry_amulet_02",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 10,
+			"healingPower": 25,
+			"spellDamage": 25,
+			"hitRating": 6
+		}
 	},
 	{
 		"id": 278496,
@@ -213041,6 +213303,23 @@
 				"kind": "passive"
 			}
 		]
+	},
+	{
+		"id": 278502,
+		"name": "Stillwind's Bindings",
+		"icon": "inv_bracer_13",
+		"slot": "wrist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 13,
+			"stamina": 14,
+			"hitRating": 10,
+			"armor": 97
+		},
+		"unreleased": true
 	},
 	{
 		"id": 278503,
@@ -215527,6 +215806,24 @@
 				"faction": "alliance"
 			}
 		]
+	},
+	{
+		"id": 279482,
+		"name": "Mantle of Malignant Ascension",
+		"icon": "inv_shoulder_04",
+		"slot": "shoulder",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 11,
+			"healingPower": 25,
+			"spellDamage": 25,
+			"critRating": 14,
+			"armor": 148
+		}
 	},
 	{
 		"id": 279484,
@@ -218815,6 +219112,24 @@
 		}
 	},
 	{
+		"id": 280205,
+		"name": "Cloak of Wild Majesty",
+		"icon": "inv_misc_cape_03",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 12,
+			"healingPower": 31,
+			"spellDamage": 10,
+			"spirit": 10,
+			"hasteRating": 10,
+			"armor": 50
+		}
+	},
+	{
 		"id": 280206,
 		"name": "Abysswalker Greathammer",
 		"slot": "weapon",
@@ -218859,6 +219174,57 @@
 		]
 	},
 	{
+		"id": 280207,
+		"name": "Amalgamation Splitter",
+		"icon": "spell_fire_enchantweapon",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 13,
+			"stamina": 9
+		},
+		"weapon": {
+			"type": "axe",
+			"hand": "oneHand",
+			"speed": 2,
+			"dps": 47.34,
+			"damageMin": 66,
+			"damageMax": 123
+		},
+		"effects": [
+			{
+				"name": "Split (1308463)",
+				"kind": "proc",
+				"durationMs": 5000
+			}
+		]
+	},
+	{
+		"id": 280209,
+		"name": "Gloves of Stolen Divinity",
+		"icon": "inv_gauntlets_25",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 11,
+			"agility": 21,
+			"stamina": 11,
+			"critRating": 14,
+			"armor": 123
+		},
+		"effects": [
+			{
+				"name": "Improved Pick Pocket and Distract 03 (1307943)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
 		"id": 280210,
 		"name": "Ritualforged Breastplate",
 		"icon": "inv_chest_leather_08",
@@ -218874,6 +219240,23 @@
 			"healingPower": 22,
 			"spellDamage": 22,
 			"armor": 416
+		}
+	},
+	{
+		"id": 280211,
+		"name": "Bracers of Borrowed Power",
+		"slot": "wrist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 65,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 15,
+			"agility": 8,
+			"stamina": 11,
+			"intellect": 8,
+			"holyDamage": 11,
+			"armor": 323
 		}
 	},
 	{

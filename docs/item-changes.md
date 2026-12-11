@@ -2,6 +2,28 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-11: WoWSims 9a96feab58
+
+16 new items
+
+**New items (16)**
+- Twisted Bough of the World Tree (266151, epic 62, weapon): no source
+- Bough of the World Tree (266152, epic 65, weapon): no source
+- Taldramir, the Whispering Wood (266153, legendary 65, weapon): no source
+- Legplates of Predatory Instinct (278411, epic 65, legs): no source
+- Worldspine Maul (278427, epic 65, weapon): no source
+- Astralthorn Dagger (278454, epic 65, weapon): no source
+- Direclaw Greaves (278459, epic 65, feet): no source
+- Temerabor, Greatsword of Reckoning (278478, epic 65, weapon): no source
+- Thaloruun, Crown of the Wild King (278488, epic 75, head): no source
+- King's Covenant (278495, epic 65, neck): no source
+- Stillwind's Bindings (278502, epic 75, wrist): no source
+- Mantle of Malignant Ascension (279482, epic 65, shoulder): no source
+- Cloak of Wild Majesty (280205, epic 65, back): no source
+- Amalgamation Splitter (280207, epic 65, weapon): no source
+- Gloves of Stolen Divinity (280209, epic 65, hands): no source
+- Bracers of Borrowed Power (280211, epic 65, wrist): no source
+
 ## 2026-12-10: WoWSims 51aafc4e69
 
 72 new items, 1 other changes
