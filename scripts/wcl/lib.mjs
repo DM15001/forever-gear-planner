@@ -13,7 +13,10 @@ async function tokenOf(index) {
 		const [id, secret] = CLIENTS[index];
 		const response = await fetch(`${HOST}/oauth/token`, { method: 'POST', headers: { Authorization: `Basic ${Buffer.from(`${id}:${secret}`).toString('base64')}` }, body: new URLSearchParams({ grant_type: 'client_credentials' }) });
 		if (!response.ok) throw new Error(`no token for client ${index + 1} (HTTP ${response.status})`);
-		tokens[index] = (await response.json()).access_token;
+		const answer = await response.json();
+		if (!answer.access_token) throw new Error(`client ${index + 1} got no access token: the answer has ${Object.keys(answer).join(', ')}`);
+		console.log(`NOTE client ${index + 1}: token of type ${answer.token_type}, ${String(answer.access_token).length} characters, valid ${answer.expires_in} s`);
+		tokens[index] = answer.access_token;
 	}
 	return tokens[index];
 }
