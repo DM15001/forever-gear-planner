@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T22:12:14.130Z",
-	"inputs": "c7566aab75857289",
+	"generatedAt": "2026-12-11T06:36:01.738Z",
+	"inputs": "c7f1410c39d9a157",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -35.7,
-			"offHand": -14.08
+			"offHand": -14.08,
+			"mainHand": -35.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -38.99,
 			"offHand": -11.9,
+			"mainHand": -38.99,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.55,
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -12.38,
-			"mainHand": -36.42
+			"mainHand": -36.42,
+			"offHand": -12.38
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -151,8 +151,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -13.61,
 			"mainHand": -42.84,
+			"offHand": -13.61,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -38.39,
@@ -183,8 +183,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -6.73,
 			"mainHand": -29.8,
+			"offHand": -6.73,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -23.57,
@@ -264,8 +264,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -17.79,
-			"mainHand": -53.94
+			"mainHand": -53.94,
+			"offHand": -17.79
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -15.05,
 			"mainHand": -44.62,
+			"offHand": -15.05,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.29,
@@ -362,8 +362,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -43.2,
-			"offHand": -14.24
+			"offHand": -14.24,
+			"mainHand": -43.2
 		},
 		"279513": {
 			"name": "Dream's Divide",

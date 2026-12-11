@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T22:58:30.026Z",
-	"inputs": "3ca2f19bc7e1053b",
+	"generatedAt": "2026-12-11T07:30:41.625Z",
+	"inputs": "4ec5706797f6c418",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -113,11 +113,11 @@
 			"name": "Angerforge's Battle Axe",
 			"mainHand": -132.81,
 			"inFight": {
-				"family:Orc": {
-					"mainHand": -128.89
-				},
 				"family:Troll": {
 					"mainHand": -119.8
+				},
+				"family:Orc": {
+					"mainHand": -128.89
 				}
 			}
 		},

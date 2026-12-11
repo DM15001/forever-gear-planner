@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-10T23:39:26.309Z",
-	"inputs": "d508570570da328b",
+	"generatedAt": "2026-12-11T08:07:12.786Z",
+	"inputs": "a771692d0ef572fb",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
-			"offHand": -23.86,
-			"mainHand": -98.18
+			"mainHand": -98.18,
+			"offHand": -23.86
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.26,
-			"mainHand": -56.64
+			"mainHand": -56.64,
+			"offHand": -13.26
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -31,
 			"mainHand": -62.32,
+			"offHand": -31,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -57.66,
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -25.72,
-			"mainHand": -75.96
+			"mainHand": -75.96,
+			"offHand": -25.72
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -424,8 +424,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -21.58,
-			"mainHand": -43.98
+			"mainHand": -43.98,
+			"offHand": -21.58
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -571,8 +571,8 @@
 		},
 		"15240": {
 			"name": "Demon's Claw",
-			"mainHand": -61.96,
-			"offHand": -36.23
+			"offHand": -36.23,
+			"mainHand": -61.96
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
@@ -596,13 +596,13 @@
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
-			"mainHand": -61.34,
-			"offHand": -16.54
+			"offHand": -16.54,
+			"mainHand": -61.34
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"mainHand": -66.12,
 			"offHand": -28.11,
+			"mainHand": -66.12,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -60.32,
@@ -612,12 +612,12 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -50.03,
 			"offHand": -17.78,
+			"mainHand": -50.03,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -44.27,
-					"offHand": -11.99
+					"offHand": -11.99,
+					"mainHand": -44.27
 				}
 			}
 		},
@@ -669,18 +669,18 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"offHand": -30.9,
-			"mainHand": -7.93
+			"mainHand": -7.93,
+			"offHand": -30.9
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"mainHand": -15.53,
-			"offHand": -28.06
+			"offHand": -28.06,
+			"mainHand": -15.53
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -34.77,
-			"mainHand": -42.1
+			"mainHand": -42.1,
+			"offHand": -34.77
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -730,8 +730,8 @@
 			"mainHand": -48.02,
 			"inFight": {
 				"mobType:Elemental": {
-					"offHand": -17.69,
-					"mainHand": -41.07
+					"mainHand": -41.07,
+					"offHand": -17.69
 				}
 			}
 		},
@@ -788,8 +788,8 @@
 			"offHand": -22.61,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -18.74,
-					"mainHand": -58.65
+					"mainHand": -58.65,
+					"offHand": -18.74
 				}
 			}
 		},
@@ -952,8 +952,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -20.17,
-			"mainHand": -40.12
+			"mainHand": -40.12,
+			"offHand": -20.17
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -965,8 +965,8 @@
 		},
 		"250614": {
 			"name": "Thorium Cestus",
-			"offHand": -30.16,
-			"mainHand": -59.96
+			"mainHand": -59.96,
+			"offHand": -30.16
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -1077,8 +1077,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -16.95,
-			"mainHand": 5.22
+			"mainHand": 5.22,
+			"offHand": -16.95
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1108,8 +1108,8 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -3.13,
-			"mainHand": -37.19
+			"mainHand": -37.19,
+			"offHand": -3.13
 		},
 		"274265": {
 			"name": "Brush Cutter",
@@ -1117,8 +1117,8 @@
 			"mainHand": -54.54,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -36.07,
-					"mainHand": -42.12
+					"mainHand": -42.12,
+					"offHand": -36.07
 				}
 			}
 		},
@@ -1135,13 +1135,13 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -15.09,
-			"mainHand": -49.41
+			"mainHand": -49.41,
+			"offHand": -15.09
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -36.94,
-			"mainHand": -54.71
+			"mainHand": -54.71,
+			"offHand": -36.94
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1161,8 +1161,8 @@
 			"offHand": -26.96,
 			"inFight": {
 				"mobType:Mechanical": {
-					"offHand": -21.18,
-					"mainHand": -81.65
+					"mainHand": -81.65,
+					"offHand": -21.18
 				}
 			}
 		},
@@ -1183,12 +1183,12 @@
 		},
 		"276398": {
 			"name": "Scarlet Malice",
-			"mainHand": -52.4,
 			"offHand": -29.31,
+			"mainHand": -52.4,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -23.58,
-					"mainHand": -46.59
+					"mainHand": -46.59,
+					"offHand": -23.58
 				}
 			}
 		},
@@ -1224,8 +1224,8 @@
 		},
 		"278220": {
 			"name": "Stormwraith's Talon",
-			"mainHand": -34.1,
-			"offHand": -17.47
+			"offHand": -17.47,
+			"mainHand": -34.1
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -1317,8 +1317,8 @@
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"mainHand": -101.63,
-			"offHand": -35.78
+			"offHand": -35.78,
+			"mainHand": -101.63
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -1379,8 +1379,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -23.49,
-			"mainHand": -70.93
+			"mainHand": -70.93,
+			"offHand": -23.49
 		}
 	},
 	"failed": [],
