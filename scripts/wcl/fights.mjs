@@ -1,9 +1,9 @@
 // What the top players of one class and spec did on a boss: damage by target and by ability, casts, buffs with
 // their times, what they wore and had on them at the pull, and their first casts. One JSON line per ranked fight.
 // Prints no player, guild or server names: a player is "rank 1", "rank 2".
-//   node scripts/wcl/fights.mjs <zone ids> <how many per boss> [encounter ids or "all"] [class] [spec]
+//   node scripts/wcl/fights.mjs <zone ids> <how many per boss> [encounter ids or "all"] [class] [spec] [from rank]
 import { wcl } from './lib.mjs';
-const [zoneList = '3001,3002,3003', count = '5', only = 'all', className = 'Shaman', specName = 'Enhancement'] = process.argv.slice(2);
+const [zoneList = '3001,3002,3003', count = '5', only = 'all', className = 'Shaman', specName = 'Enhancement', fromRank = '1'] = process.argv.slice(2);
 const zones = zoneList.split(',').map(Number);
 const wanted = only === 'all' ? null : only.split(',').map(Number);
 const OPENER_SECONDS = 45;
@@ -19,7 +19,9 @@ for (const zone of world.worldData.expansions.flatMap(e => e.zones ?? []).filter
 		}
 		const all = rows.map(r => Math.round(r.amount));
 		console.log('BOSS', JSON.stringify({ zone: zone.name, id: encounter.id, name: encounter.name, ranked: rows.length, dps: { top: all[0], tenth: all[9], fiftieth: all[49], hundredth: all[99] } }));
-		for (const [index, row] of rows.slice(0, Number(count)).entries()) {
+		const first = Math.max(1, Number(fromRank)) - 1;
+		for (const [offset, row] of rows.slice(first, first + Number(count)).entries()) {
+			const index = first + offset;
 			const code = row.report?.code;
 			const fight = row.report?.fightID;
 			try {
@@ -63,11 +65,11 @@ for (const zone of world.worldData.expansions.flatMap(e => e.zones ?? []).filter
 						raidDps: raidDps.slice(0, 5),
 						placeInRaid: raidDps.indexOf(Math.round(me.total / seconds)) + 1,
 						targets: (r.targets?.data?.entries ?? []).map(e => [e.name, Math.round(e.total / seconds)]).sort((a, b) => b[1] - a[1]).slice(0, 8),
-						abilities: (r.abilities?.data?.entries ?? []).map(e => [e.name, Math.round(e.total / seconds), e.hitCount ?? e.uses]).sort((a, b) => b[1] - a[1]).slice(0, 14),
+						abilities: (r.abilities?.data?.entries ?? []).map(e => [e.name, Math.round(e.total / seconds), e.hitCount ?? e.uses, e.critHitCount, e.missCount]).sort((a, b) => b[1] - a[1]).slice(0, 14),
 						casts: (r.casts?.data?.entries ?? []).map(e => [e.name, e.total]).sort((a, b) => b[1] - a[1]).slice(0, 25),
 						buffs: (r.buffs?.data?.auras ?? []).map(a => [a.name, a.guid, Math.round((a.totalUptime / (span.endTime - span.startTime)) * 100), (a.bands ?? []).slice(0, 6).map(b => Math.round((b.startTime - span.startTime) / 1000))]),
 						opener: (r.opener?.data ?? []).filter(e => e.type === 'cast').map(e => [Math.round((e.timestamp - span.startTime) / 100) / 10, names.get(e.abilityGameID) ?? e.abilityGameID]).slice(0, 40),
-						atPull: { auras: (info.auras ?? []).map(a => a.name ?? a.ability), gear: (info.gear ?? []).map(g => [g.id, g.permanentEnchant, g.temporaryEnchant].filter(v => v !== undefined && v !== null)), talents: info.talents, talentTree: info.talentTree?.map?.(t => [t.id, t.rank]) },
+						atPull: { auras: (info.auras ?? []).map(a => a.name ?? a.ability), gear: (info.gear ?? []).map(g => [g.id, g.itemLevel, g.permanentEnchant, g.temporaryEnchant].filter(v => v !== undefined && v !== null)), talents: info.talents, talentTree: info.talentTree?.map?.(t => [t.id, t.rank]) },
 						spent: second.rateLimitData.pointsSpentThisHour,
 					}),
 				);
