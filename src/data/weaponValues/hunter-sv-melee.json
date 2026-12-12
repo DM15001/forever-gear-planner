@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T21:22:13.379Z",
-	"inputs": "629909219120ea2d",
+	"generatedAt": "2026-12-12T00:12:55.574Z",
+	"inputs": "3c03ef64bff4932d",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -60.06,
-			"offHand": -17.72
+			"offHand": -17.72,
+			"mainHand": -60.06
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -40.8,
-			"offHand": -37.92
+			"offHand": -37.92,
+			"mainHand": -40.8
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -238,8 +238,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -34.26,
-			"offHand": -11.52
+			"offHand": -11.52,
+			"mainHand": -34.26
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -274,8 +274,8 @@
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"offHand": -42.06,
-			"mainHand": -34.63
+			"mainHand": -34.63,
+			"offHand": -42.06
 		},
 		"12783": {
 			"name": "Heartseeker",
@@ -328,8 +328,8 @@
 		},
 		"13036": {
 			"name": "Assassination Blade",
-			"offHand": -40.87,
-			"mainHand": -18.62
+			"mainHand": -18.62,
+			"offHand": -40.87
 		},
 		"13040": {
 			"name": "Heartseeking Crossbow",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -38.49,
-			"mainHand": -14.94
+			"mainHand": -14.94,
+			"offHand": -38.49
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -452,8 +452,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -61.22,
-			"offHand": -24.55
+			"offHand": -24.55,
+			"mainHand": -61.22
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -637,8 +637,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -43.96,
-			"mainHand": -15.66
+			"mainHand": -15.66,
+			"offHand": -43.96
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -833,8 +833,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -20.08,
-			"mainHand": -70.57
+			"mainHand": -70.57,
+			"offHand": -20.08
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -898,8 +898,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.31,
-			"mainHand": -46.77
+			"mainHand": -46.77,
+			"offHand": -8.31
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1031,8 +1031,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.19,
-			"offHand": -33.17
+			"offHand": -33.17,
+			"mainHand": 15.19
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1070,8 +1070,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -28.65,
 			"offHand": -52.59,
+			"mainHand": -28.65,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -16.7,
@@ -1131,8 +1131,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.4,
 			"offHand": -45.85,
+			"mainHand": -40.4,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.86,
@@ -1189,8 +1189,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -51.88,
 			"offHand": -13.38,
+			"mainHand": -51.88,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -13.38,
@@ -1246,8 +1246,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -22.31,
-			"offHand": -34.9
+			"offHand": -34.9,
+			"mainHand": -22.31
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
