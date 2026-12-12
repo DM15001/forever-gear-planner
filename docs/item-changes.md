@@ -2,6 +2,33 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-12: WoWSims 09ff1b358c
+
+21 other changes
+
+**Other changes (21)**
+- Fiery War Axe (870, epic 40, weapon): effects
+- Black Duskwood Staff (937, rare 38, weapon): effects
+- Nightblade (1982, epic 44, weapon): effects
+- Black Malice (3194, rare 21, weapon): effects
+- Loksey's Training Stick (7710, rare 36, weapon): effects
+- Cobalt Crusher (7730, rare 34, weapon): effects
+- Blight (7959, rare 50, weapon): effects
+- Pendulum of Doom (9425, rare 44, weapon): effects
+- Gahz'rilla Fang (9467, rare 48, weapon): effects
+- Diabolic Skiver (9475, rare 49, weapon): effects
+- Supercharger Battle Axe (9486, rare 28, weapon): effects
+- Winter's Bite (10623, rare 48, weapon): effects
+- Bludgeon of the Grinning Dog (10627, rare 47, weapon): effects
+- Volcanic Hammer (12792, uncommon 58, weapon): effects
+- Searing Blade (12992, rare 23, weapon): effects
+- Shimmering Platinum Warhammer (15418, rare 63, weapon): effects
+- Boneslicer (273819, rare 28, weapon): effects
+- Twilight Maul (273841, rare 28, weapon): effects
+- Axe of Inevitable Ruin (274484, rare 42, weapon): effects
+- Ironforge Greathammer (279895, rare 18, weapon): effects
+- Whipfang's Skinsearer (284386, rare 24, weapon): effects
+
 ## 2026-12-12: WoWSims 775eed4e42
 
 9 other changes
