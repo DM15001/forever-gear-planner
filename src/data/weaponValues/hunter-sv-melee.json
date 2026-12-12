@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T16:05:21.536Z",
-	"inputs": "16fafe2b77f44a22",
+	"generatedAt": "2026-12-12T18:21:55.848Z",
+	"inputs": "86e8f182e24a294f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -61,8 +61,8 @@
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
-			"mainHand": -62.78,
-			"offHand": -29.79
+			"offHand": -29.79,
+			"mainHand": -62.78
 		},
 		"9478": {
 			"name": "Ripsaw",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -13.36,
-			"mainHand": -77.19
+			"mainHand": -77.19,
+			"offHand": -13.36
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -38.49,
-			"mainHand": -14.94
+			"mainHand": -14.94,
+			"offHand": -38.49
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -428,8 +428,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"mainHand": -60.29,
-			"offHand": -3.39
+			"offHand": -3.39,
+			"mainHand": -60.29
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
@@ -491,8 +491,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -27.65,
-			"mainHand": -88.91
+			"mainHand": -88.91,
+			"offHand": -27.65
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -51.11,
-			"offHand": -38.95
+			"offHand": -38.95,
+			"mainHand": -51.11
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -627,8 +627,8 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"mainHand": 5.59,
-			"offHand": -44.26
+			"offHand": -44.26,
+			"mainHand": 5.59
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
@@ -760,12 +760,12 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -15.86,
 			"mainHand": -41.56,
+			"offHand": -15.86,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.53,
-					"offHand": -13.79
+					"offHand": -13.79,
+					"mainHand": -39.53
 				}
 			}
 		},
@@ -813,18 +813,18 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -55.6,
-			"offHand": -23.91
+			"offHand": -23.91,
+			"mainHand": -55.6
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -15.34,
-			"mainHand": -57.22
+			"mainHand": -57.22,
+			"offHand": -15.34
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -70.57,
-			"offHand": -20.08
+			"offHand": -20.08,
+			"mainHand": -70.57
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -833,8 +833,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -70.57,
-			"offHand": -20.08
+			"offHand": -20.08,
+			"mainHand": -70.57
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -898,8 +898,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"mainHand": -46.77,
-			"offHand": -8.31
+			"offHand": -8.31,
+			"mainHand": -46.77
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -947,8 +947,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -27.63,
-			"mainHand": -81.42
+			"mainHand": -81.42,
+			"offHand": -27.63
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -1021,8 +1021,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -21.4,
-			"offHand": -7.76
+			"offHand": -7.76,
+			"mainHand": -21.4
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1031,8 +1031,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.19,
-			"offHand": -33.17
+			"offHand": -33.17,
+			"mainHand": 15.19
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1074,8 +1074,8 @@
 			"mainHand": -28.65,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -16.7,
-					"offHand": -48.59
+					"offHand": -48.59,
+					"mainHand": -16.7
 				}
 			}
 		},
@@ -1097,8 +1097,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -50.84,
-			"mainHand": -31.33
+			"mainHand": -31.33,
+			"offHand": -50.84
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1189,12 +1189,12 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"offHand": -3.02,
 			"mainHand": -30.16,
+			"offHand": -3.02,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -30.16,
-					"offHand": -3.02
+					"offHand": -3.02,
+					"mainHand": -30.16
 				}
 			}
 		},
@@ -1241,13 +1241,13 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -31.59,
-			"offHand": -32.97
+			"offHand": -32.97,
+			"mainHand": -31.59
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -34.9,
-			"mainHand": -22.31
+			"mainHand": -22.31,
+			"offHand": -34.9
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
