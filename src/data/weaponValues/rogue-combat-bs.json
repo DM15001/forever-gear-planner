@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T06:46:57.665Z",
-	"inputs": "a29cf2726e4a9d79",
+	"generatedAt": "2026-12-12T09:59:11.002Z",
+	"inputs": "5d8fe85d2f600968",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.11,
-			"mainHand": -24.78
+			"mainHand": -24.78,
+			"offHand": -9.11
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -26.38,
-			"mainHand": -51.14
+			"mainHand": -51.14,
+			"offHand": -26.38
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.3,
 			"mainHand": -38.9,
+			"offHand": -16.3,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.14,
@@ -389,7 +389,7 @@
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"offHand": -17.04
+			"offHand": -14.37
 		},
 		"17705": {
 			"name": "Thrash Blade",
@@ -414,7 +414,7 @@
 		},
 		"18202": {
 			"name": "Eskhandar's Left Claw",
-			"offHand": 2.53
+			"offHand": 4.67
 		},
 		"18310": {
 			"name": "Fiendish Machete",
@@ -598,8 +598,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"mainHand": -36.29,
-			"offHand": -20.01
+			"offHand": -20.01,
+			"mainHand": -36.29
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -768,8 +768,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.3,
 			"offHand": -21.2,
+			"mainHand": -38.3,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -31.6,
@@ -809,12 +809,12 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -9.45,
-			"offHand": -3.1,
+			"mainHand": -2.22,
+			"offHand": 1.66,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -9.45,
-					"offHand": -3.1
+					"mainHand": 12.04,
+					"offHand": 11.46
 				}
 			}
 		},
@@ -850,8 +850,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -8.33,
-			"mainHand": -17.93
+			"mainHand": -17.93,
+			"offHand": -8.33
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",

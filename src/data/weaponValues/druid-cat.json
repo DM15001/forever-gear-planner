@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T06:32:07.312Z",
-	"inputs": "5c46648a2c56be6c",
+	"generatedAt": "2026-12-12T09:56:49.067Z",
+	"inputs": "8ddc70e0b3ab6e6f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1184,10 +1184,10 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -35.77,
+			"mainHand": -31.38,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -35.77
+					"mainHand": -22.54
 				}
 			}
 		},
@@ -1275,13 +1275,13 @@
 		},
 		"280206": {
 			"name": "Abysswalker Greathammer",
-			"mainHand": 5.24,
+			"mainHand": 4.8,
 			"inFight": {
-				"mobType:Demon": {
-					"mainHand": 18.33
-				},
 				"mobType:Undead": {
-					"mainHand": 25.29
+					"mainHand": 23.22
+				},
+				"mobType:Demon": {
+					"mainHand": 16.25
 				}
 			}
 		},

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T08:33:36.341Z",
-	"inputs": "d3b032abb53ec01b",
+	"generatedAt": "2026-12-12T11:22:23.823Z",
+	"inputs": "8a3dd1e334be2f5b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -63.75,
 			"offHand": -25.37,
+			"mainHand": -63.75,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -60.03,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -4.67,
-			"mainHand": -61.99
+			"mainHand": -61.99,
+			"offHand": -4.67
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -18,
-			"mainHand": -69.39
+			"mainHand": -69.39,
+			"offHand": -18
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"offHand": -18.57,
-			"mainHand": -73.85
+			"mainHand": -73.85,
+			"offHand": -18.57
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -14.82,
-			"mainHand": -110.58
+			"mainHand": -110.58,
+			"offHand": -14.82
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -592,8 +592,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"mainHand": -60.51,
-			"offHand": -27.23
+			"offHand": -27.23,
+			"mainHand": -60.51
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -670,13 +670,13 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"offHand": -12.23,
-			"mainHand": -0.76
+			"mainHand": -0.76,
+			"offHand": -12.23
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"offHand": -12.52,
-			"mainHand": -13.94
+			"offHand": -9.26,
+			"mainHand": -7.35
 		},
 		"17705": {
 			"name": "Thrash Blade",
@@ -723,12 +723,12 @@
 		},
 		"18202": {
 			"name": "Eskhandar's Left Claw",
-			"offHand": 0.94
+			"offHand": 2.86
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -50.92,
 			"offHand": -18.23,
+			"mainHand": -50.92,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -45.32,
@@ -774,8 +774,8 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"offHand": -18.59,
 			"mainHand": -49.17,
+			"offHand": -18.59,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -9.29,
@@ -1045,8 +1045,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": -55.52,
-			"offHand": -0.91
+			"offHand": -0.91,
+			"mainHand": -55.52
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1180,8 +1180,8 @@
 			"offHand": -29.33,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -60.34,
-					"offHand": -21.88
+					"offHand": -21.88,
+					"mainHand": -60.34
 				}
 			}
 		},
@@ -1213,8 +1213,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -114.11,
 			"offHand": -27.61,
+			"mainHand": -114.11,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -21.12,
@@ -1256,12 +1256,12 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"offHand": -13.51,
-			"mainHand": -86.34,
+			"mainHand": -78.25,
+			"offHand": -9.54,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -13.51,
-					"mainHand": -86.34
+					"offHand": -1.64,
+					"mainHand": -63.51
 				}
 			}
 		},
@@ -1275,8 +1275,8 @@
 			"offHand": -6.19,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -1.09,
-					"offHand": -1.53
+					"offHand": -1.53,
+					"mainHand": -1.09
 				}
 			}
 		},
@@ -1291,8 +1291,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -111.88,
-			"offHand": -27.07
+			"offHand": -27.07,
+			"mainHand": -111.88
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -1310,8 +1310,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -14.29,
-			"mainHand": -91.64
+			"mainHand": -91.64,
+			"offHand": -14.29
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -1335,8 +1335,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -108.31,
-			"offHand": -21.58
+			"offHand": -21.58,
+			"mainHand": -108.31
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
@@ -1381,8 +1381,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -53.98,
-			"mainHand": -127.06
+			"mainHand": -127.06,
+			"offHand": -53.98
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

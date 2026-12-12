@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T00:12:55.574Z",
-	"inputs": "3c03ef64bff4932d",
+	"generatedAt": "2026-12-12T10:35:03.445Z",
+	"inputs": "35e1ec0b67bd7aae",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -76.78,
-			"offHand": -24.45
+			"offHand": -24.45,
+			"mainHand": -76.78
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -37.92,
-			"mainHand": -40.8
+			"mainHand": -40.8,
+			"offHand": -37.92
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -274,8 +274,8 @@
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -34.63,
-			"offHand": -42.06
+			"offHand": -42.06,
+			"mainHand": -34.63
 		},
 		"12783": {
 			"name": "Heartseeker",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"offHand": -28.65,
-			"mainHand": -44.53
+			"mainHand": -44.53,
+			"offHand": -28.65
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -328,8 +328,8 @@
 		},
 		"13036": {
 			"name": "Assassination Blade",
-			"mainHand": -18.62,
-			"offHand": -40.87
+			"offHand": -40.87,
+			"mainHand": -18.62
 		},
 		"13040": {
 			"name": "Heartseeking Crossbow",
@@ -350,8 +350,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -27.22,
-			"mainHand": -51.07
+			"mainHand": -51.07,
+			"offHand": -27.22
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"mainHand": -14.94,
-			"offHand": -38.49
+			"offHand": -38.49,
+			"mainHand": -14.94
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -44.59,
-			"mainHand": -48.84
+			"mainHand": -48.84,
+			"offHand": -44.59
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -567,8 +567,8 @@
 			"offHand": -21.38,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -67.41,
-					"offHand": -17.95
+					"offHand": -17.95,
+					"mainHand": -67.41
 				}
 			}
 		},
@@ -632,13 +632,13 @@
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"mainHand": -5.44,
-			"offHand": -40.65
+			"mainHand": -2.42,
+			"offHand": -39.98
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -15.66,
-			"offHand": -43.96
+			"offHand": -43.96,
+			"mainHand": -15.66
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -671,7 +671,7 @@
 		},
 		"18202": {
 			"name": "Eskhandar's Left Claw",
-			"offHand": -5.04
+			"offHand": -4.04
 		},
 		"18310": {
 			"name": "Fiendish Machete",
@@ -779,8 +779,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -60.48,
 			"offHand": -20.24,
+			"mainHand": -60.48,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -56.02,
@@ -833,8 +833,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -70.57,
-			"offHand": -20.08
+			"offHand": -20.08,
+			"mainHand": -70.57
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -1131,8 +1131,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -45.85,
 			"mainHand": -40.4,
+			"offHand": -45.85,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.86,
@@ -1189,12 +1189,12 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"offHand": -13.38,
-			"mainHand": -51.88,
+			"offHand": -3.02,
+			"mainHand": -30.16,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": -13.38,
-					"mainHand": -51.88
+					"mainHand": -30.16,
+					"offHand": -3.02
 				}
 			}
 		},
@@ -1246,8 +1246,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -34.9,
-			"mainHand": -22.31
+			"mainHand": -22.31,
+			"offHand": -34.9
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",

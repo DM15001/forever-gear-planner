@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T07:35:29.880Z",
-	"inputs": "f387b672867c8bdb",
+	"generatedAt": "2026-12-12T10:44:33.682Z",
+	"inputs": "940bb513c27561bc",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -815,7 +815,7 @@
 		},
 		"278661": {
 			"name": "Hexcalibur",
-			"mainHand": -44.19
+			"mainHand": -44
 		},
 		"278664": {
 			"name": "Gallowsbough",
@@ -864,13 +864,13 @@
 		},
 		"280206": {
 			"name": "Abysswalker Greathammer",
-			"mainHand": -49.03,
+			"mainHand": -51.74,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -14.05
+					"mainHand": -20.81
 				},
 				"mobType:Undead": {
-					"mainHand": -5.86
+					"mainHand": -12.62
 				}
 			}
 		},

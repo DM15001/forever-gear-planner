@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T06:35:48.683Z",
-	"inputs": "8f3d511dea101efb",
+	"generatedAt": "2026-12-12T09:37:46.811Z",
+	"inputs": "aca6a682ebeb6a88",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -36,8 +36,8 @@
 			"offHand": -13.49,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -8.93,
-					"mainHand": -35.15
+					"mainHand": -35.15,
+					"offHand": -8.93
 				}
 			}
 		},
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -60.75,
-			"offHand": -24.77
+			"offHand": -24.77,
+			"mainHand": -60.75
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -25.45,
-			"offHand": -6.48
+			"offHand": -6.48,
+			"mainHand": -25.45
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -360,12 +360,12 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -16.42,
-			"offHand": -0.65,
+			"mainHand": -7.83,
+			"offHand": 2.72,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -16.42,
-					"offHand": -0.65
+					"mainHand": 6.92,
+					"offHand": 13.86
 				}
 			}
 		},
@@ -380,8 +380,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -26.38,
-			"offHand": -4.75
+			"offHand": -4.75,
+			"mainHand": -26.38
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -390,8 +390,8 @@
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
-			"offHand": -19.06,
-			"mainHand": -54.49
+			"mainHand": -54.49,
+			"offHand": -19.06
 		},
 		"284283": {
 			"name": "Horn of Antilos",
