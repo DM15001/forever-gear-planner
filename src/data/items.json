@@ -106530,7 +106530,7 @@
 			{
 				"name": "Fatal Wound (1305394)",
 				"kind": "proc",
-				"ppm": 0.6
+				"ppm": 0.95
 			}
 		],
 		"sources": [
@@ -110587,7 +110587,7 @@
 				"name": "Eskhandar's Rake (22639)",
 				"kind": "proc",
 				"durationMs": 5000,
-				"ppm": 1
+				"ppm": 2.1
 			}
 		]
 	},
@@ -110615,7 +110615,7 @@
 				"name": "Eskhandar's Rage (22640)",
 				"kind": "proc",
 				"durationMs": 6000,
-				"ppm": 1
+				"ppm": 1.5
 			}
 		],
 		"sources": [
@@ -210046,7 +210046,8 @@
 		"effects": [
 			{
 				"name": "Rotcleaver (1306622)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 2
 			}
 		]
 	},
@@ -210096,7 +210097,7 @@
 			{
 				"name": "Storm Shot (1306765)",
 				"kind": "proc",
-				"ppm": 2
+				"ppm": 1.95
 			}
 		]
 	},
@@ -210257,7 +210258,8 @@
 		"effects": [
 			{
 				"name": "Yjn'raathma, Sword of the Still Wind (1306933)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 2.05
 			}
 		]
 	},
@@ -212826,7 +212828,8 @@
 		"effects": [
 			{
 				"name": "Skyshatter (1307696)",
-				"kind": "proc"
+				"kind": "proc",
+				"ppm": 3.1
 			}
 		]
 	},
@@ -214307,7 +214310,8 @@
 				"stats": {
 					"healingPower": 50,
 					"spellDamage": 50
-				}
+				},
+				"ppm": 1.95
 			}
 		]
 	},
@@ -219169,7 +219173,7 @@
 			{
 				"name": "Light in the Dark (1307940)",
 				"kind": "proc",
-				"ppm": 1.7
+				"ppm": 1.5
 			}
 		]
 	},

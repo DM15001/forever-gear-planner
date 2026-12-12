@@ -2,6 +2,21 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-12: WoWSims 775eed4e42
+
+9 other changes
+
+**Other changes (9)**
+- Vis'kag the Bloodletter (17075, epic 65, weapon): effects
+- Eskhandar's Left Claw (18202, epic 65, weapon): effects
+- Eskhandar's Right Claw (18203, epic 65, weapon): effects
+- Wyr'raendor, the Rotcleaver (278217, epic 65, weapon): effects
+- Featherstorm Longbow (278219, epic 65, ranged): effects
+- Yjn'raathma, Sword of the Still Wind (278224, epic 65, weapon): effects
+- Secare'alas, Edge of Shattering Skies (278461, epic 65, weapon): effects
+- Hexcalibur (278661, epic 65, weapon): effects
+- Abysswalker Greathammer (280206, epic 65, weapon): effects
+
 ## 2026-12-11: WoWSims 9a96feab58
 
 16 new items
