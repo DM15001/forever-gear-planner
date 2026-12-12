@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T21:24:07.326Z",
-	"inputs": "066d4e573c390e9f",
+	"generatedAt": "2026-12-12T06:46:57.665Z",
+	"inputs": "a29cf2726e4a9d79",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -18.38,
-			"offHand": -10.64
+			"offHand": -10.64,
+			"mainHand": -18.38
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -24.78,
-			"offHand": -9.11
+			"offHand": -9.11,
+			"mainHand": -24.78
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -51.14,
-			"offHand": -26.38
+			"offHand": -26.38,
+			"mainHand": -51.14
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -38.9,
 			"offHand": -16.3,
+			"mainHand": -38.9,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.14,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -39.54,
-			"offHand": -13.09
+			"offHand": -13.09,
+			"mainHand": -39.54
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25,
-			"mainHand": -38.04
+			"mainHand": -38.04,
+			"offHand": -25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -60.04,
-			"offHand": -31.73
+			"offHand": -31.73,
+			"mainHand": -60.04
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -21.48,
-			"mainHand": -35.63
+			"mainHand": -35.63,
+			"offHand": -21.48
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -612,8 +612,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -26.75,
-			"mainHand": -46.96
+			"mainHand": -46.96,
+			"offHand": -26.75
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -850,8 +850,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -17.93,
-			"offHand": -8.33
+			"offHand": -8.33,
+			"mainHand": -17.93
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -902,8 +902,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -7.46,
 			"mainHand": -21.68,
+			"offHand": -7.46,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -16.89,

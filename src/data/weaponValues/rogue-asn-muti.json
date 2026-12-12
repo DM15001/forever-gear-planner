@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T21:12:52.386Z",
-	"inputs": "301cc6ef26687ede",
+	"generatedAt": "2026-12-12T06:35:48.683Z",
+	"inputs": "8f3d511dea101efb",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -15.54,
-			"mainHand": -37.04
+			"mainHand": -37.04,
+			"offHand": -15.54
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -380,8 +380,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -4.75,
-			"mainHand": -26.38
+			"mainHand": -26.38,
+			"offHand": -4.75
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -390,8 +390,8 @@
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
-			"mainHand": -54.49,
-			"offHand": -19.06
+			"offHand": -19.06,
+			"mainHand": -54.49
 		},
 		"284283": {
 			"name": "Horn of Antilos",
@@ -400,8 +400,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -3.9,
 			"mainHand": -26.48,
+			"offHand": -3.9,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -21.94,

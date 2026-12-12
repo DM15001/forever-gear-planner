@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-11T22:33:42.241Z",
-	"inputs": "de727c1b41bbef73",
+	"generatedAt": "2026-12-12T08:33:36.341Z",
+	"inputs": "d3b032abb53ec01b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -33.31,
-			"mainHand": -127.17
+			"mainHand": -127.17,
+			"offHand": -33.31
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -123,8 +123,8 @@
 			"offHand": -25.72,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -116.87,
-					"offHand": -21.11
+					"offHand": -21.11,
+					"mainHand": -116.87
 				}
 			}
 		},
@@ -289,8 +289,8 @@
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
-			"offHand": -14.91,
-			"mainHand": -76.71
+			"mainHand": -76.71,
+			"offHand": -14.91
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -69.39,
-			"offHand": -18
+			"offHand": -18,
+			"mainHand": -69.39
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"mainHand": -87.9,
-			"offHand": -24.44
+			"offHand": -24.44,
+			"mainHand": -87.9
 		},
 		"13015": {
 			"name": "Serathil",
@@ -405,8 +405,8 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"mainHand": -70.22,
-			"offHand": -20.54
+			"offHand": -20.54,
+			"mainHand": -70.22
 		},
 		"13183": {
 			"name": "Venomspitter",
@@ -459,8 +459,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -110.58,
-			"offHand": -14.82
+			"offHand": -14.82,
+			"mainHand": -110.58
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -489,8 +489,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"offHand": -21.17,
-			"mainHand": -103.65
+			"mainHand": -103.65,
+			"offHand": -21.17
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -34.6,
-			"mainHand": -70.59
+			"mainHand": -70.59,
+			"offHand": -34.6
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -592,8 +592,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"offHand": -27.23,
-			"mainHand": -60.51
+			"mainHand": -60.51,
+			"offHand": -27.23
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -111.95,
 			"offHand": -25.6,
+			"mainHand": -111.95,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -20.99,
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"mainHand": -69.94,
-			"offHand": -8.44
+			"offHand": -8.44,
+			"mainHand": -69.94
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -670,8 +670,8 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"mainHand": -0.76,
-			"offHand": -12.23
+			"offHand": -12.23,
+			"mainHand": -0.76
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
@@ -727,8 +727,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"offHand": -18.23,
 			"mainHand": -50.92,
+			"offHand": -18.23,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -45.32,
@@ -751,8 +751,8 @@
 		},
 		"18376": {
 			"name": "Timeworn Mace",
-			"offHand": -16.35,
-			"mainHand": -57.31
+			"mainHand": -57.31,
+			"offHand": -16.35
 		},
 		"18392": {
 			"name": "Distracting Dagger",
@@ -778,8 +778,8 @@
 			"mainHand": -49.17,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -39.87,
-					"offHand": -9.29
+					"offHand": -9.29,
+					"mainHand": -39.87
 				}
 			}
 		},
@@ -1045,8 +1045,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": -0.91,
-			"mainHand": -55.52
+			"mainHand": -55.52,
+			"offHand": -0.91
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1176,8 +1176,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -29.33,
 			"mainHand": -67.81,
+			"offHand": -29.33,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -60.34,
@@ -1256,8 +1256,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -86.34,
 			"offHand": -13.51,
+			"mainHand": -86.34,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -13.51,
@@ -1310,8 +1310,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -91.64,
-			"offHand": -14.29
+			"offHand": -14.29,
+			"mainHand": -91.64
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -1325,8 +1325,8 @@
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"offHand": -15.44,
-			"mainHand": -34.67
+			"mainHand": -34.67,
+			"offHand": -15.44
 		},
 		"280077": {
 			"name": "Fist of Revelation",
@@ -1335,8 +1335,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -21.58,
-			"mainHand": -108.31
+			"mainHand": -108.31,
+			"offHand": -21.58
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
@@ -1372,8 +1372,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -55.45,
-			"offHand": -22.74
+			"offHand": -22.74,
+			"mainHand": -55.45
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1381,8 +1381,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -127.06,
-			"offHand": -53.98
+			"offHand": -53.98,
+			"mainHand": -127.06
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
