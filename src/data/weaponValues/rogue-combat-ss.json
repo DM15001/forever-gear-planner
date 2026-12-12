@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T10:21:45.375Z",
-	"inputs": "721c7e70fa6922f3",
+	"generatedAt": "2026-12-12T16:13:40.562Z",
+	"inputs": "6c271b27a849862b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -102.92,
-			"offHand": -14.73
+			"offHand": -14.73,
+			"mainHand": -102.92
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -129.57,
-			"offHand": -33.29
+			"offHand": -33.29,
+			"mainHand": -129.57
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -30.34,
-			"mainHand": -122.38
+			"mainHand": -122.38,
+			"offHand": -30.34
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -30.24,
 			"mainHand": -58.73,
+			"offHand": -30.24,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -54.42,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -71.78,
-			"offHand": -4.1
+			"offHand": -4.1,
+			"mainHand": -71.78
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,8 +322,8 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -66.76,
-			"offHand": -23.17
+			"offHand": -23.17,
+			"mainHand": -66.76
 		},
 		"12777": {
 			"name": "Blazing Rapier",
@@ -337,8 +337,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -87.32,
-			"offHand": -16.74
+			"offHand": -16.74,
+			"mainHand": -87.32
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -405,13 +405,13 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"offHand": -26.24,
-			"mainHand": -67.59
+			"mainHand": -67.59,
+			"offHand": -26.24
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -70.75,
-			"offHand": -34.44
+			"offHand": -34.44,
+			"mainHand": -70.75
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -504,8 +504,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"mainHand": -98.16,
-			"offHand": -7.8
+			"offHand": -7.8,
+			"mainHand": -98.16
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -27.6,
-			"mainHand": -77.68
+			"mainHand": -77.68,
+			"offHand": -27.6
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -643,8 +643,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"offHand": -29.11,
-			"mainHand": -56.68
+			"mainHand": -56.68,
+			"offHand": -29.11
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -675,8 +675,8 @@
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"offHand": -15.48,
-			"mainHand": -0.66
+			"mainHand": -0.66,
+			"offHand": -15.48
 		},
 		"17705": {
 			"name": "Thrash Blade",
@@ -742,8 +742,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"offHand": -13.55,
-			"mainHand": -65.45
+			"mainHand": -65.45,
+			"offHand": -13.55
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -764,8 +764,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -30.96,
-			"mainHand": -78.55
+			"mainHand": -78.55,
+			"offHand": -30.96
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -813,8 +813,8 @@
 			"mainHand": -70.03,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -3.56,
-					"mainHand": -66.89
+					"mainHand": -66.89,
+					"offHand": -3.56
 				}
 			}
 		},
@@ -841,8 +841,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -20.83,
-			"offHand": -23.8
+			"offHand": -23.8,
+			"mainHand": -20.83
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -881,8 +881,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -47.93,
-			"offHand": -35.15
+			"offHand": -35.15,
+			"mainHand": -47.93
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -956,8 +956,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -25.52,
-			"mainHand": -105.24
+			"mainHand": -105.24,
+			"offHand": -25.52
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -969,8 +969,8 @@
 		},
 		"250614": {
 			"name": "Thorium Cestus",
-			"offHand": -34.83,
-			"mainHand": -50.45
+			"mainHand": -50.45,
+			"offHand": -34.83
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -1076,8 +1076,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": -10.01,
-			"mainHand": 19.28
+			"mainHand": 19.28,
+			"offHand": -10.01
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1176,12 +1176,12 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -40.55,
 			"mainHand": -57.63,
+			"offHand": -40.55,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -32,
-					"mainHand": -48.96
+					"mainHand": -48.96,
+					"offHand": -32
 				}
 			}
 		},
@@ -1310,8 +1310,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -95.39,
-			"offHand": -14
+			"offHand": -14,
+			"mainHand": -95.39
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -1335,8 +1335,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -20.65,
-			"mainHand": -111.22
+			"mainHand": -111.22,
+			"offHand": -20.65
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
@@ -1372,8 +1372,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -28.13,
-			"mainHand": -49.03
+			"mainHand": -49.03,
+			"offHand": -28.13
 		},
 		"284230": {
 			"name": "Rage Paw",
@@ -1381,8 +1381,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -61.87,
-			"mainHand": -132.57
+			"mainHand": -132.57,
+			"offHand": -61.87
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
@@ -1390,8 +1390,8 @@
 			"offHand": -12.12,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -6.75,
-					"mainHand": -94.16
+					"mainHand": -94.16,
+					"offHand": -6.75
 				}
 			}
 		},

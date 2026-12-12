@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T11:22:23.823Z",
-	"inputs": "8a3dd1e334be2f5b",
+	"generatedAt": "2026-12-12T17:13:24.545Z",
+	"inputs": "f9f546cc6fd66d34",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -127.17,
-			"offHand": -33.31
+			"offHand": -33.31,
+			"mainHand": -127.17
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -22.26,
-			"mainHand": -124.93
+			"mainHand": -124.93,
+			"offHand": -22.26
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -25.37,
 			"mainHand": -63.75,
+			"offHand": -25.37,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -60.03,
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -61.99,
-			"offHand": -4.67
+			"offHand": -4.67,
+			"mainHand": -61.99
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -405,8 +405,8 @@
 		},
 		"13182": {
 			"name": "Phase Blade",
-			"offHand": -20.54,
-			"mainHand": -70.22
+			"mainHand": -70.22,
+			"offHand": -20.54
 		},
 		"13183": {
 			"name": "Venomspitter",
@@ -680,8 +680,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -16.49,
-			"mainHand": -27.87
+			"mainHand": -27.87,
+			"offHand": -16.49
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -774,12 +774,12 @@
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
-			"mainHand": -49.17,
 			"offHand": -18.59,
+			"mainHand": -49.17,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -9.29,
-					"mainHand": -39.87
+					"mainHand": -39.87,
+					"offHand": -9.29
 				}
 			}
 		},
@@ -1040,13 +1040,13 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"offHand": 2.82,
-			"mainHand": 10.85
+			"mainHand": 10.85,
+			"offHand": 2.82
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"offHand": -0.91,
-			"mainHand": -55.52
+			"mainHand": -55.52,
+			"offHand": -0.91
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1076,8 +1076,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"offHand": 2.82,
-			"mainHand": 10.85
+			"mainHand": 10.85,
+			"offHand": 2.82
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1099,8 +1099,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"mainHand": 10.85,
-			"offHand": 2.82
+			"offHand": 2.82,
+			"mainHand": 10.85
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1213,8 +1213,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -27.61,
 			"mainHand": -114.11,
+			"offHand": -27.61,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -21.12,
@@ -1256,8 +1256,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -78.25,
 			"offHand": -9.54,
+			"mainHand": -78.25,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": -1.64,
@@ -1291,8 +1291,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -27.07,
-			"mainHand": -111.88
+			"mainHand": -111.88,
+			"offHand": -27.07
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -1372,8 +1372,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -22.74,
-			"mainHand": -55.45
+			"mainHand": -55.45,
+			"offHand": -22.74
 		},
 		"284230": {
 			"name": "Rage Paw",

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T09:59:11.002Z",
-	"inputs": "5d8fe85d2f600968",
+	"generatedAt": "2026-12-12T16:02:19.416Z",
+	"inputs": "917607ea754168f6",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -13.09,
-			"mainHand": -39.54
+			"mainHand": -39.54,
+			"offHand": -13.09
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -31.73,
-			"mainHand": -60.04
+			"mainHand": -60.04,
+			"offHand": -31.73
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -598,8 +598,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -20.01,
-			"mainHand": -36.29
+			"mainHand": -36.29,
+			"offHand": -20.01
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -768,8 +768,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -21.2,
 			"mainHand": -38.3,
+			"offHand": -21.2,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -31.6,

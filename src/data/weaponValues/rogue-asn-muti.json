@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T09:37:46.811Z",
-	"inputs": "aca6a682ebeb6a88",
+	"generatedAt": "2026-12-12T15:48:17.869Z",
+	"inputs": "70f42f9b27f49d9c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -183,8 +183,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -30.23,
 			"offHand": -8.57,
+			"mainHand": -30.23,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -23.89,
@@ -264,8 +264,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -54.5,
-			"offHand": -19.39
+			"offHand": -19.39,
+			"mainHand": -54.5
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -380,8 +380,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -4.75,
-			"mainHand": -26.38
+			"mainHand": -26.38,
+			"offHand": -4.75
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -390,8 +390,8 @@
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
-			"mainHand": -54.49,
-			"offHand": -19.06
+			"offHand": -19.06,
+			"mainHand": -54.49
 		},
 		"284283": {
 			"name": "Horn of Antilos",
@@ -400,8 +400,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -26.48,
 			"offHand": -3.9,
+			"mainHand": -26.48,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -21.94,
