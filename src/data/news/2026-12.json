@@ -2,6 +2,133 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-12",
+			"summary": "Blizzard's hotfix notes for 11 December make raid consumables cheaper and longer lasting and tone down Anara Chillwind in Hyjal Summit. Two announcements followed: most raid drops are being reworked by 14 December, and Holy Paladins, Priests, Shamans and Warriors get buffs with maintenance on 15 December. WoWSims adjusted the proc rates of about 30 weapons.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Raid loot is being reworked, keep your drops",
+							"text": "Blizzard agrees that the loot of Barrow Deeps and Hyjal Summit is too weak next to good pre-raid gear and is reworking most raid drops, with the hotfixes expected to be done by Monday, 14 December. Items from the first half of each raid become more useful; items from the second half also get a modest item level increase. No numbers are out yet, so keep the raid pieces you have instead of disenchanting or selling them.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Dungeons",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "Elixirs last an hour, flasks and potions are cheaper",
+							"text": "Every stat elixir that lasted 30 minutes now lasts 1 hour, and Winterfall Firewater and Distilled Firewater last 30 minutes instead of 20. The four flasks need 20 herbs of their main kind instead of 30 and 6 of the second ingredient instead of 10 (Stonescale Oil, Icecap or Mountain Silversage), and most elixirs and the Major Mana, Superior Mana and Mighty Rage potions need one herb less per kind. Several recipes take a Crystal Vial instead of an Imbued Vial. Raiding with full consumables costs clearly less now.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions"
+							]
+						},
+						{
+							"title": "Damaged Undermine Supply Crate: more raid herbs",
+							"text": "The crate gives much more material, leans towards the herbs raiders need, has a far better chance of a rare extra and can now hold Dark Rune and Death Lotus. Raw Winter Squid, Stonescale Eel, Devilsaur Leather and Huge Emerald no longer come out of it. Separately, disenchanting crafted raid items no longer yields a Malleable Essence of Nature.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
+							"source": "Blizzard forums",
+							"tags": [
+								"Professions",
+								"Items"
+							]
+						},
+						{
+							"title": "Hyjal Summit: Anara Chillwind toned down again",
+							"text": "Singularity, Starfall and Lunar Venting deal 35% less damage, and Singularity and Starfall can be resisted. Starfall starts 2 seconds later, and Lunar Mark comes 7 seconds less often, hits 5 players instead of 6 and deals slightly less damage; Lunar Fire comes 2 seconds more often. The two enemies that stood right outside the Barrow Deeps portal in Winterspring are gone.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Low ranks of shields and Drain Life are stronger",
+							"text": "To fit the higher health of levelling characters, the lower ranks of Ice Barrier, Mana Shield, Fire Ward, Frost Ward, Power Word: Shield and Drain Life absorb or drain 7 to 30% more. The highest rank of each spell is unchanged, so nothing moves at level 60.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
+							"source": "Blizzard forums",
+							"tags": [
+								"Mage",
+								"Priest",
+								"Warlock"
+							]
+						},
+						{
+							"title": "15 December: Holy Paladin buffs",
+							"text": "Announced for next week's maintenance: Holy Shock heals twice as much before spell power, Oath of Light adds 600 to Holy Shock (now 345) and 350 to Flash of Light (now 175) at level 60 and costs no mana, and Infusion of Light shortens every Holy Light by 1 second for its full 15 seconds instead of using charges. Illumination returns 70% of the base mana cost instead of 50%, and Light's Vigil costs 20% less mana.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+							"source": "Blizzard forums",
+							"tags": [
+								"Paladin",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "15 December: Priest healing buffs",
+							"text": "Penance will heal twice as much before spell power, and Soul Warding will cut the mana cost of Power Word: Shield by 60% instead of 15%. Power Infusion will always also apply to the Priest who casts it, and Power Word: Shield will profit from it.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+							"source": "Blizzard forums",
+							"tags": [
+								"Priest",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "15 December: Restoration Shaman buffs",
+							"text": "Riptide gets an 8 second cooldown instead of 12, heals once right away, takes twice as much from spell power per tick and boosts Chain Heal by 50% instead of 25%. Purification will also shorten Healing Wave and Chain Heal by up to 0.5 seconds, Tidal Focus saves up to 10% mana instead of 5%, and Mana Tide Totem gives 25% more mana.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+							"source": "Blizzard forums",
+							"tags": [
+								"Shaman",
+								"Upcoming"
+							]
+						},
+						{
+							"title": "15 December: Warrior buffs",
+							"text": "Mortal Strike will deal 150% weapon damage instead of 100%. Spearing Strike will generate 15 rage instead of costing it and also deal its bonus damage to targets behind an absorb shield. Enrage will give up to 10% more physical damage with a 30% chance after any hit taken and up to 25% after every critical hit taken, for 12 seconds. Iron Will becomes a 3-point talent with the same 15% at full rank, which frees two talent points for Protection. The changes are aimed mostly at PvP.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
+							"source": "Blizzard forums",
+							"tags": [
+								"Warrior",
+								"PvP",
+								"Upcoming"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Proc rates of about 30 weapons adjusted",
+							"text": "Four raid weapons now have a known trigger rate: Wyr'raendor, the Rotcleaver (about 2 per minute), Yjn'raathma, Sword of the Still Wind (2.05), Secare'alas, Edge of Shattering Skies (3.1) and Hexcalibur (1.95). Vis'kag the Bloodletter rose from 0.6 to 0.95, Eskhandar's Left Claw from 1 to 2.1 and the Right Claw from 1 to 1.5; Volcanic Hammer was halved to 0.5 and Abysswalker Greathammer dropped from 1.7 to 1.5. About twenty levelling weapons, among them Nightblade, Supercharger Battle Axe and Pendulum of Doom, moved by small amounts.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Hunter presets use a different weapon oil",
+							"text": "The Beast Mastery, Marksmanship and ranged Survival presets switched the oil on their melee weapon.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Hunter",
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-11",
 			"summary": "Blizzard's hotfix notes for 10 December make Barrow Deeps and Hyjal Summit clearly easier, fix Hunter traps, make Draconic Infused Emblem unique and raise the honor for Warsong Gulch flag captures. WoWSims added 16 more raid items, among them a legendary staff. The planner now covers the three open raids.",
 			"sections": [
