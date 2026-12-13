@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-13: WoWSims 5bb3c7237b
+
+1 other changes
+
+**Other changes (1)**
+- Deathbringer (17068, epic 65, weapon): effects
+
 ## 2026-12-12: WoWSims 09ff1b358c
 
 21 other changes
