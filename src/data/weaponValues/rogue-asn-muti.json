@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-13T07:43:56.874Z",
-	"inputs": "abd048c8fc4e278c",
+	"generatedAt": "2026-12-13T10:30:06.090Z",
+	"inputs": "8685737b6d63edcb",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.51,
-			"offHand": -5.26
+			"offHand": -5.26,
+			"mainHand": -29.51
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -15.54,
-			"mainHand": -37.04
+			"mainHand": -37.04,
+			"offHand": -15.54
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,12 +32,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -13.49,
 			"mainHand": -39.67,
+			"offHand": -13.49,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -8.93,
-					"mainHand": -35.15
+					"mainHand": -35.15,
+					"offHand": -8.93
 				}
 			}
 		},
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -4.62,
-			"mainHand": -26.1
+			"mainHand": -26.1,
+			"offHand": -4.62
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -13.09,
-			"mainHand": -37.17
+			"mainHand": -37.17,
+			"offHand": -13.09
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -7.5,
-			"mainHand": -28.08
+			"mainHand": -28.08,
+			"offHand": -7.5
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -24.77,
-			"mainHand": -60.75
+			"mainHand": -60.75,
+			"offHand": -24.77
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -15.59,
-			"mainHand": -45.47
+			"mainHand": -45.47,
+			"offHand": -15.59
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -245,8 +245,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -13.63,
-			"mainHand": -39.61
+			"mainHand": -39.61,
+			"offHand": -13.63
 		},
 		"228162": {
 			"name": "Deceit",
@@ -380,8 +380,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -4.75,
-			"mainHand": -26.38
+			"mainHand": -26.38,
+			"offHand": -4.75
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
@@ -400,8 +400,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -3.9,
 			"mainHand": -26.48,
+			"offHand": -3.9,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -21.94,
