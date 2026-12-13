@@ -317,6 +317,17 @@ describe('raid quest rewards', () => {
 	});
 });
 
+describe('rewards of a reputation gained only inside a raid', () => {
+	it('count with that raid switched on and not without it', () => {
+		const ring = data.itemById.get(275981)!; // Warden's Signet of Ferocity, The Watchers
+		expect(ring.sources?.some(source => source.repFaction === 'The Watchers')).toBe(true);
+		expect(notYetAvailable(ring)).toBeUndefined();
+		expect(usableSources(ring, undefined, DEFAULT_FILTER)).toHaveLength(0);
+		expect(usableSources(ring, undefined, { ...DEFAULT_FILTER, raids: [9900003] }).length).toBeGreaterThan(0);
+		expect(usableSources(ring, undefined, { ...DEFAULT_FILTER, raids: [9900003], excludedReputations: ['The Watchers'] })).toHaveLength(0);
+	});
+});
+
 describe('custom weights', () => {
 	it('change the score', () => {
 		const strengthOnly = { ...spec, weights: { ...spec.weights, mainHandDps: 0, stats: { strength: 1 } } };

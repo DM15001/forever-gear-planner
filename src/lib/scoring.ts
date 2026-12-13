@@ -16,6 +16,8 @@ const CLOSED_NPCS: Record<string, string> = notAvailable.npcs;
 const CLOSED_ZONES: Record<string, string> = notAvailable.zones;
 /** Factions that cannot be gained in the game yet: left out of every content choice, whatever was saved. */
 export const CLOSED_REPUTATIONS: string[] = Object.keys(notAvailable.reputations);
+/** Factions whose reputation is only gained inside one raid, with that raid's zone id: their rewards need the raid switched on. */
+export const RAID_REPUTATIONS: Record<string, number> = Object.fromEntries(Object.entries(notAvailable.raidReputations as Record<string, number | string>).filter((entry): entry is [string, number] => typeof entry[1] === 'number'));
 const CLOSED_TAGS: Record<string, string> = notAvailable.tags;
 const CLOSED_ICON_WORDS = Object.entries(notAvailable.iconWords as Record<string, string>);
 /** The raids that are open in the game, by zone id (src/config/not-available.json). The others stay "coming soon". */
@@ -533,6 +535,8 @@ export function usableSources(item: Item, faction: Faction | undefined, filter: 
 		} else if (!s.dungeonKey && !filter[filterKey(s)]) return false;
 		const reputation = reputationOf(s) ?? battleground;
 		if (reputation && filter.excludedReputations.includes(reputation)) return false;
+		// Reputation that is only gained inside a raid: nothing to buy without that raid.
+		if (reputation && RAID_REPUTATIONS[reputation] !== undefined && !filter.raids.includes(RAID_REPUTATIONS[reputation])) return false;
 		if (s.faction && faction && s.faction !== faction) return false;
 		if (s.kind === 'crafted' && s.profession && filter.ownCraftsOnly && professions && !professions.includes(s.profession)) return false;
 		return true;

@@ -67,7 +67,9 @@ export function normalFilter(saved: Partial<SourceFilter>): SourceFilter | null 
 }
 
 /** Counts changes to the default content choice that saved choices should pick up once. */
-const FILTER_DEFAULTS = 1;
+const FILTER_DEFAULTS = 2;
+/** Factions that were closed and are in the game now: every saved choice had them switched off, so they come back on once. */
+const REOPENED_REPUTATIONS = ['The Watchers'];
 const FILTER_DEFAULTS_KEY = 'forever-gear-planner.filter.defaults';
 
 export function loadFilter(): SourceFilter {
@@ -83,7 +85,7 @@ export function loadFilter(): SourceFilter {
 		// A reputation that became off by default is taken out of a saved choice once; ticking it again sticks.
 		const applied = Number(localStorage.getItem(FILTER_DEFAULTS_KEY) ?? 0);
 		if (applied < FILTER_DEFAULTS) {
-			merged.excludedReputations = [...new Set([...merged.excludedReputations, ...DEFAULT_FILTER.excludedReputations])];
+			merged.excludedReputations = [...new Set([...merged.excludedReputations, ...DEFAULT_FILTER.excludedReputations])].filter(name => !REOPENED_REPUTATIONS.includes(name));
 			localStorage.setItem(FILTER_KEY, JSON.stringify(merged));
 		}
 		localStorage.setItem(FILTER_DEFAULTS_KEY, String(FILTER_DEFAULTS));

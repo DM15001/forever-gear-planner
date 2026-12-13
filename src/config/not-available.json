@@ -94,7 +94,9 @@
 			"agility": 15
 		}
 	},
-	"reputations": {
-		"The Watchers": "The faction is not in the game yet (reported by players, 2026-11-26)"
+	"reputations": {},
+	"raidReputations": {
+		"_comment": "Factions whose reputation is only gained inside one raid: their rewards count only with that raid switched on. Faction -> the raid's zone id. The Watchers came into the game with Barrow Deeps on 9 December 2026.",
+		"The Watchers": 9900003
 	}
 }
