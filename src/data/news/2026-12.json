@@ -2,6 +2,53 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-13",
+			"summary": "A quiet day: Blizzard posted no new hotfix notes after 11 December, and the raid loot rework is still expected by Monday, 14 December. European realms get the announced class buffs one day later, on 16 December. WoWSims now models the raid trinket Prism of Duality and doubled Deathbringer's proc rate.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Europe: class buffs come on 16 December",
+							"text": "The buffs for Holy Paladins, Priests, Restoration Shamans and Warriors announced for 15 December reach the European realms with their own maintenance one day later, on 16 December. The changes themselves are the same as listed yesterday.",
+							"url": "https://www.bluetracker.gg/wow/topic/eu-en/650314-wow-forever-class-tuning-incoming-16-december/",
+							"source": "BlueTracker",
+							"tags": [
+								"Paladin",
+								"Priest",
+								"Upcoming"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Prism of Duality is now simulated",
+							"text": "The effect of the raid trinket Prism of Duality is modelled now, so the trinket is rated with its effect and not only by its plain stats. For caster damage builds it comes out as a solid, mid-strength trinket effect.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Deathbringer procs twice as often",
+							"text": "The Shadow Bolt of Onyxia's axe Deathbringer is now assumed to trigger about twice a minute instead of once, which makes the weapon a little stronger in the simulator.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-12",
 			"summary": "Blizzard's hotfix notes for 11 December make raid consumables cheaper and longer lasting and tone down Anara Chillwind in Hyjal Summit. Two announcements followed: most raid drops are being reworked by 14 December, and Holy Paladins, Priests, Shamans and Warriors get buffs with maintenance on 15 December. WoWSims adjusted the proc rates of about 30 weapons.",
 			"sections": [
