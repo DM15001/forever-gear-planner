@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (42)
+## In a build's top 10 for a slot (41)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -28,10 +28,10 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Warmonger](https://www.wowhead.com/forever/item=13052) (13052, rare 52, weapon): no source; 3 builds, best #3 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
 - [Mageflame Cloak](https://www.wowhead.com/forever/item=13007) (13007, rare 58, back): no source; 3 builds, best #4 (Warlock: Demo (Fire Brand), Mage: Fire, Mage: FFB)
 - [Personal Spellbook](https://www.wowhead.com/forever/item=221344) (221344, rare 55, weapon): no source; 3 builds, best #5 (Mage: Fire, Mage: Arcane, Mage: Arcane Fire)
+- [Widowmaker](https://www.wowhead.com/forever/item=4091) (4091, rare 47, weapon): no source; 3 builds, best #5 (Rogue: Combat BS, Rogue: Subtlety Hemo, Hunter: Survival (melee))
 - [Ankh of Life](https://www.wowhead.com/forever/item=1713) (1713, rare 45, trinket): no source; 3 builds, best #5 (Priest: Smite Testing, Priest: Holy (healing), Priest: Discipline (healing))
 - [Wolfrunner Shoes](https://www.wowhead.com/forever/item=13101) (13101, rare 59, feet): no source; 3 builds, best #6 (Priest: Smite Testing, Mage: Arcane, Mage: Arcane Fire)
 - [Shell Launcher Shotgun](https://www.wowhead.com/forever/item=13146) (13146, rare 58, ranged): no source; 3 builds, best #6 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
-- [Widowmaker](https://www.wowhead.com/forever/item=4091) (4091, rare 47, weapon): no source; 3 builds, best #6 (Rogue: Combat BS, Rogue: Subtlety Hemo, Hunter: Survival (melee))
 - [Dark Phantom Cape](https://www.wowhead.com/forever/item=13122) (13122, rare 55, back): no source; 3 builds, best #8 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
 - [Scarlet Kris](https://www.wowhead.com/forever/item=5267) (5267, rare 63, weapon): no source; 3 builds, best #9 (Rogue: Combat BS, Rogue: Asn Muti, Rogue: Hemo Seal Fate)
 - [Cloudkeeper Legplates](https://www.wowhead.com/forever/item=14554) (14554, epic 62, legs): no source; 2 builds, best #2 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS))
@@ -44,15 +44,14 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Skull Splitting Crossbow](https://www.wowhead.com/forever/item=13039) (13039, rare 48, ranged): no source; 2 builds, best #7 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS))
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 2 builds, best #10 (Mage: Arcane, Mage: Arcane Fire)
 - [Heartseeking Crossbow](https://www.wowhead.com/forever/item=13040) (13040, rare 56, ranged): no source; 1 build, best #2 (Hunter: Survival (melee weave))
-- [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #5 (Warlock: SM/Ruin)
+- [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #3 (Warlock: SM/Ruin)
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #9 (Warrior: Fury (Pre-BiS))
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #9 (Hunter: Survival (melee weave))
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
-- [Bow of Searing Arrows](https://www.wowhead.com/forever/item=2825) (2825, epic 42, ranged): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 
-## Other rare and epic items (451)
+## Other rare and epic items (452)
 
 - [Aerieguard Breastplate](https://www.wowhead.com/forever/item=278296) (278296, epic 65, chest): guessed world drop
 - [Amalgamation Splitter](https://www.wowhead.com/forever/item=280207) (280207, epic 65, weapon): guessed world drop
