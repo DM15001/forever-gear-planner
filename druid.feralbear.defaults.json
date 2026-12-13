@@ -151,12 +151,12 @@
     "inFrontOfTarget": true,
     "distanceFromTarget": 25,
     "healingModel": {
-      "hps": 985,
-      "cadenceSeconds": 0.3,
-      "cadenceVariation": 0.64,
-      "absorbFrac": 0.015,
+      "hps": 550,
+      "cadenceSeconds": 0.63,
+      "cadenceVariation": 1.45,
+      "absorbFrac": 0.033,
       "burstWindow": 6,
-      "inspirationUptime": 0.25
+      "inspirationUptime": 0.53
     }
   },
   "encounter": {
@@ -170,12 +170,13 @@
         "id": 31146,
         "name": "Raid Target",
         "level": 63,
-        "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,320,0,0,0,0,0,0,0,0,0,54,0,0,3731,0,1428900,0,0,0,0,0,0,0,0,0,0],
-        "minBaseDamage": 7640,
-        "damageSpread": 0.5,
-        "swingSpeed": 2,
+        "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,337.47,0,0,0,0,0,0,0,0,0,54,0,0,3731,0,1428900,0,0,0,0,0,0,0,0,0,0],
+        "minBaseDamage": 5085.15,
+        "damageSpread": 0.116,
+        "swingSpeed": 3,
         "parryHaste": true,
-        "canCrush": true
+        "canCrush": true,
+        "creatureMeleeDamageMod": 1.05
       }
     ],
     "areaTypes": [
