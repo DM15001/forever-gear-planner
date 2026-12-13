@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T18:10:52.878Z",
-	"inputs": "5775768b2d94c95a",
+	"generatedAt": "2026-12-13T07:43:56.874Z",
+	"inputs": "abd048c8fc4e278c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -5.26,
-			"mainHand": -29.51
+			"mainHand": -29.51,
+			"offHand": -5.26
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -36,8 +36,8 @@
 			"mainHand": -39.67,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -35.15,
-					"offHand": -8.93
+					"offHand": -8.93,
+					"mainHand": -35.15
 				}
 			}
 		},
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -26.1,
-			"offHand": -4.62
+			"offHand": -4.62,
+			"mainHand": -26.1
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -37.17,
-			"offHand": -13.09
+			"offHand": -13.09,
+			"mainHand": -37.17
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -131,8 +131,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -60.75,
-			"offHand": -24.77
+			"offHand": -24.77,
+			"mainHand": -60.75
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -166,8 +166,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"mainHand": -45.47,
-			"offHand": -15.59
+			"offHand": -15.59,
+			"mainHand": -45.47
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -6.48,
-			"mainHand": -25.45
+			"mainHand": -25.45,
+			"offHand": -6.48
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -380,8 +380,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -26.38,
-			"offHand": -4.75
+			"offHand": -4.75,
+			"mainHand": -26.38
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",

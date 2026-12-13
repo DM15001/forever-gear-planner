@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T18:54:35.655Z",
-	"inputs": "b7ad2774a2d4bde3",
+	"generatedAt": "2026-12-13T08:39:13.847Z",
+	"inputs": "4a138be8abf3335e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -123,8 +123,8 @@
 			"offHand": -15.33,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": -9.99,
-					"mainHand": -87.79
+					"mainHand": -87.79,
+					"offHand": -9.99
 				}
 			}
 		},
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -15.14,
-			"mainHand": -90.36
+			"mainHand": -90.36,
+			"offHand": -15.14
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -327,8 +327,8 @@
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"offHand": -20.38,
-			"mainHand": -47.83
+			"mainHand": -47.83,
+			"offHand": -20.38
 		},
 		"12781": {
 			"name": "Serenity",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -20.79,
-			"mainHand": -65.34
+			"mainHand": -65.34,
+			"offHand": -20.79
 		},
 		"13015": {
 			"name": "Serathil",
@@ -420,8 +420,8 @@
 		},
 		"13204": {
 			"name": "Bashguuder",
-			"mainHand": -50.44,
-			"offHand": -16.67
+			"offHand": -16.67,
+			"mainHand": -50.44
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -434,15 +434,15 @@
 			"mainHand": -29.75,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -13.39,
-					"offHand": 6.52
+					"offHand": 6.52,
+					"mainHand": -13.39
 				}
 			}
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"offHand": -24.81,
-			"mainHand": -32.02
+			"mainHand": -32.02,
+			"offHand": -24.81
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -30.65,
-			"mainHand": -60.42
+			"mainHand": -60.42,
+			"offHand": -30.65
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -592,8 +592,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"offHand": -25.66,
-			"mainHand": -53.03
+			"mainHand": -53.03,
+			"offHand": -25.66
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -602,8 +602,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"mainHand": -53.91,
 			"offHand": -17.75,
+			"mainHand": -53.91,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -48.61,
@@ -764,8 +764,8 @@
 		},
 		"18462": {
 			"name": "Jagged Bone Fist",
-			"offHand": -19.29,
-			"mainHand": -63.06
+			"mainHand": -63.06,
+			"offHand": -19.29
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
@@ -804,13 +804,13 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"offHand": -19.51,
-			"mainHand": -39.3
+			"mainHand": -39.3,
+			"offHand": -19.51
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -7.32,
 			"mainHand": -47.34,
+			"offHand": -7.32,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -44.19,
@@ -820,8 +820,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -7.62,
 			"mainHand": -76.61,
+			"offHand": -7.62,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -0.13,
@@ -841,13 +841,13 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"offHand": -14.09,
-			"mainHand": -19.27
+			"mainHand": -19.27,
+			"offHand": -14.09
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"offHand": -16.32,
-			"mainHand": -20.99
+			"mainHand": -20.99,
+			"offHand": -16.32
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -866,8 +866,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -76.58,
-			"offHand": -7.88
+			"offHand": -7.88,
+			"mainHand": -76.58
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -886,8 +886,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -16.26,
-			"mainHand": -23.51
+			"mainHand": -23.51,
+			"offHand": -16.26
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -1040,8 +1040,8 @@
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
-			"offHand": 3.78,
-			"mainHand": 13.38
+			"mainHand": 13.38,
+			"offHand": 3.78
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
@@ -1058,8 +1058,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": 1.41,
-			"mainHand": 11.12
+			"mainHand": 11.12,
+			"offHand": 1.41
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1176,8 +1176,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -25.57,
 			"mainHand": -56.21,
+			"offHand": -25.57,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -16.98,
@@ -1335,8 +1335,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -11.72,
-			"mainHand": -88.11
+			"mainHand": -88.11,
+			"offHand": -11.72
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
@@ -1390,8 +1390,8 @@
 			"offHand": -3.44,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 1.92,
-					"mainHand": -71.77
+					"mainHand": -71.77,
+					"offHand": 1.92
 				}
 			}
 		},

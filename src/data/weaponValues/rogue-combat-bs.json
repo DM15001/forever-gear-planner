@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-12T18:12:19.276Z",
-	"inputs": "60cad806e6c21ec6",
+	"generatedAt": "2026-12-13T07:57:58.995Z",
+	"inputs": "2fcf172d6dba1312",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -10.64,
-			"mainHand": -18.38
+			"mainHand": -18.38,
+			"offHand": -10.64
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -24.78,
-			"offHand": -9.11
+			"offHand": -9.11,
+			"mainHand": -24.78
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -38.9,
 			"offHand": -16.3,
+			"mainHand": -38.9,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.14,
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -21.48,
-			"mainHand": -35.63
+			"mainHand": -35.63,
+			"offHand": -21.48
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
