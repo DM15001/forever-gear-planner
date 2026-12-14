@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T18:37:09.142Z",
-	"inputs": "e6f71d37345fb501",
+	"generatedAt": "2026-12-14T21:13:50.238Z",
+	"inputs": "b6f87399ae8f3cdf",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.28,
-			"mainHand": -25.39
+			"mainHand": -25.39,
+			"offHand": -9.28
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -163,7 +163,7 @@
 		},
 		"12794": {
 			"name": "Masterwork Stormhammer",
-			"offHand": -7.55
+			"offHand": -6.93
 		},
 		"12797": {
 			"name": "Frostguard",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -7.89,
-			"mainHand": -29.27
+			"mainHand": -29.27,
+			"offHand": -7.89
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -322,8 +322,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -24.24,
-			"mainHand": -36.94
+			"mainHand": -36.94,
+			"offHand": -24.24
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -336,8 +336,8 @@
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
-			"offHand": -19.97,
-			"mainHand": -45.4
+			"mainHand": -45.4,
+			"offHand": -19.97
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
@@ -373,7 +373,7 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"offHand": -27.76
+			"offHand": -22.7
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -460,10 +460,10 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -17.61,
+			"offHand": -17.67,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -13.4
+					"offHand": -13.25
 				}
 			}
 		},
@@ -585,8 +585,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -17.79,
-			"mainHand": -29.7
+			"mainHand": -29.7,
+			"offHand": -17.79
 		},
 		"228162": {
 			"name": "Deceit",
@@ -674,8 +674,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 11.39,
-			"offHand": -0.68
+			"offHand": -0.68,
+			"mainHand": 11.39
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -708,8 +708,8 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.07,
-					"mainHand": -27.04
+					"mainHand": -27.04,
+					"offHand": -17.07
 				}
 			}
 		},
@@ -813,8 +813,8 @@
 			"offHand": 2.24,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 11.78,
-					"offHand": 12.03
+					"offHand": 12.03,
+					"mainHand": 11.78
 				}
 			}
 		},

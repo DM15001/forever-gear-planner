@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T18:50:54.582Z",
-	"inputs": "01432c1df9220c6c",
+	"generatedAt": "2026-12-14T21:10:02.334Z",
+	"inputs": "9519addd9c5f9fde",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -11,7 +11,7 @@
 	"weapons": {
 		"810": {
 			"name": "Hammer of the Northern Wind",
-			"mainHand": -48.74
+			"mainHand": -48.54
 		},
 		"812": {
 			"name": "Glowing Brightwood Staff",
@@ -35,7 +35,7 @@
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
-			"mainHand": -66.61
+			"mainHand": -66.66
 		},
 		"2915": {
 			"name": "Taran Icebreaker",
@@ -55,7 +55,7 @@
 		},
 		"7959": {
 			"name": "Blight",
-			"mainHand": -40.28
+			"mainHand": -40.02
 		},
 		"8708": {
 			"name": "Hammer of Expertise",
@@ -64,10 +64,10 @@
 				"family:EarthElemental": {
 					"mainHand": -41.16
 				},
-				"family:MountainGiant": {
+				"family:FireElemental": {
 					"mainHand": -41.16
 				},
-				"family:FireElemental": {
+				"family:MountainGiant": {
 					"mainHand": -41.16
 				}
 			}
@@ -293,7 +293,7 @@
 		},
 		"12794": {
 			"name": "Masterwork Stormhammer",
-			"mainHand": -46.5
+			"mainHand": -46.16
 		},
 		"12795": {
 			"name": "Blood Talon",
@@ -1281,11 +1281,11 @@
 			"name": "Abysswalker Greathammer",
 			"mainHand": 6.13,
 			"inFight": {
-				"mobType:Demon": {
-					"mainHand": 17.68
-				},
 				"mobType:Undead": {
 					"mainHand": 24.64
+				},
+				"mobType:Demon": {
+					"mainHand": 17.68
 				}
 			}
 		},

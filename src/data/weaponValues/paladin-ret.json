@@ -1,684 +1,684 @@
 {
-	"generatedAt": "2026-12-14T16:36:12.478Z",
-	"inputs": "73ad3fd4631ea209",
+	"generatedAt": "2026-12-14T21:04:27.820Z",
+	"inputs": "0ecac175ec999d12",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
-		"dps": 915.23,
+		"dps": 913.74,
 		"mainHand": 647,
 		"ranged": 23203
 	},
 	"weapons": {
 		"1263": {
 			"name": "Brain Hacker",
-			"mainHand": -29.24
+			"mainHand": -27.75
 		},
 		"2801": {
 			"name": "Blade of Hanna",
-			"mainHand": -80.02
+			"mainHand": -78.54
 		},
 		"2915": {
 			"name": "Taran Icebreaker",
-			"mainHand": -25.16
+			"mainHand": -23.68
 		},
 		"7959": {
 			"name": "Blight",
-			"mainHand": -64.08
+			"mainHand": -62.34
 		},
 		"9372": {
 			"name": "Sul'thraze the Lasher",
-			"mainHand": -82.7,
+			"mainHand": -81.22,
 			"inFight": {
 				"family:Troll": {
-					"mainHand": -73.31
+					"mainHand": -71.83
 				}
 			}
 		},
 		"10626": {
 			"name": "Ragehammer",
-			"mainHand": -42.74
+			"mainHand": -41.26
 		},
 		"10652": {
 			"name": "Will of the Mountain Giant",
-			"mainHand": -122.57
+			"mainHand": -121.08
 		},
 		"10799": {
 			"name": "Headspike",
-			"mainHand": -101.4
+			"mainHand": -99.91
 		},
 		"11608": {
 			"name": "Dark Iron Pulverizer",
-			"mainHand": -64.42
+			"mainHand": -62.93
 		},
 		"11786": {
 			"name": "Stone of the Earth",
-			"mainHand": -95.16
+			"mainHand": -93.68
 		},
 		"11803": {
 			"name": "Force of Magma",
-			"mainHand": -69.67
+			"mainHand": -68.18
 		},
 		"11809": {
 			"name": "Flame Wrath",
-			"mainHand": -64.33
+			"mainHand": -62.84
 		},
 		"11816": {
 			"name": "Angerforge's Battle Axe",
-			"mainHand": -91.14,
+			"mainHand": -89.65,
 			"inFight": {
 				"family:Troll": {
-					"mainHand": -78.31
+					"mainHand": -76.82
 				},
 				"family:Orc": {
-					"mainHand": -83.49
+					"mainHand": -82.01
 				}
 			}
 		},
 		"11864": {
 			"name": "White Bone Spear",
-			"mainHand": -126.01
+			"mainHand": -124.53
 		},
 		"11907": {
 			"name": "Beastslayer",
-			"mainHand": -95.3,
+			"mainHand": -93.82,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -88.48
+					"mainHand": -86.99
 				}
 			}
 		},
 		"11921": {
 			"name": "Impervious Giant",
-			"mainHand": -97.03
+			"mainHand": -95.54
 		},
 		"11931": {
 			"name": "Dreadforge Retaliator",
-			"mainHand": -40.46
+			"mainHand": -38.98
 		},
 		"12000": {
 			"name": "Limb Cleaver",
-			"mainHand": -124.25,
+			"mainHand": -122.77,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -122.73
+					"mainHand": -121.25
 				}
 			}
 		},
 		"12243": {
 			"name": "Smoldering Claw",
-			"mainHand": -109.04
+			"mainHand": -107.55
 		},
 		"12463": {
 			"name": "Drakefang Butcher",
-			"mainHand": -94.92,
+			"mainHand": -93.44,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -82.38
+					"mainHand": -80.89
 				}
 			}
 		},
 		"12528": {
 			"name": "The Judge's Gavel",
-			"mainHand": -90.64
+			"mainHand": -89.15
 		},
 		"12583": {
 			"name": "Blackhand Doomsaw",
-			"mainHand": -25.28
+			"mainHand": -23.79
 		},
 		"12592": {
 			"name": "Blackblade of Shahram",
-			"mainHand": -21.56
+			"mainHand": -20.08
 		},
 		"12764": {
 			"name": "Thorium Greatsword",
-			"mainHand": -81.52
+			"mainHand": -80.03
 		},
 		"12772": {
 			"name": "Inlaid Thorium Hammer",
-			"mainHand": -103.64
+			"mainHand": -102.16
 		},
 		"12775": {
 			"name": "Huge Thorium Battleaxe",
-			"mainHand": -83
+			"mainHand": -81.51
 		},
 		"12776": {
 			"name": "Enchanted Battlehammer",
-			"mainHand": -73.32
+			"mainHand": -71.83
 		},
 		"12782": {
 			"name": "Corruption",
-			"mainHand": -69.58
+			"mainHand": -68.1
 		},
 		"12784": {
 			"name": "Arcanite Reaper",
-			"mainHand": -28.45
+			"mainHand": -26.97
 		},
 		"12790": {
 			"name": "Arcanite Champion",
-			"mainHand": -24.4
+			"mainHand": -22.92
 		},
 		"12796": {
 			"name": "Hammer of the Titans",
-			"mainHand": -33.71
+			"mainHand": -32.22
 		},
 		"12802": {
 			"name": "Darkspear",
-			"mainHand": -81.19
+			"mainHand": -79.71
 		},
 		"12969": {
 			"name": "Seeping Willow",
-			"mainHand": -33.45
+			"mainHand": -31.96
 		},
 		"13003": {
 			"name": "Lord Alexander's Battle Axe",
-			"mainHand": -82.77
+			"mainHand": -81.29
 		},
 		"13044": {
 			"name": "Demonslayer",
-			"mainHand": -84.47,
+			"mainHand": -82.99,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -73.96
+					"mainHand": -72.41
 				}
 			}
 		},
 		"13046": {
 			"name": "Blanchard's Stout",
-			"mainHand": -99.24
+			"mainHand": -97.75
 		},
 		"13047": {
 			"name": "Twig of the World Tree",
-			"mainHand": -51.04
+			"mainHand": -49.55
 		},
 		"13052": {
 			"name": "Warmonger",
-			"mainHand": -98.32
+			"mainHand": -96.83
 		},
 		"13053": {
 			"name": "Doombringer",
-			"mainHand": -90.93
+			"mainHand": -89.44
 		},
 		"13056": {
 			"name": "Frenzied Striker",
-			"mainHand": -99.68
+			"mainHand": -98.19
 		},
 		"13059": {
 			"name": "Stoneraven",
-			"mainHand": -86.3
+			"mainHand": -84.81
 		},
 		"13060": {
 			"name": "The Needler",
-			"mainHand": -105.04
+			"mainHand": -103.56
 		},
 		"13163": {
 			"name": "Relentless Scythe",
-			"mainHand": -52.75
+			"mainHand": -51.27
 		},
 		"13167": {
 			"name": "Fist of Omokk",
-			"mainHand": -65.54
+			"mainHand": -64.05
 		},
 		"13285": {
 			"name": "The Blackrock Slicer",
-			"mainHand": -19.36
+			"mainHand": -17.88
 		},
 		"13348": {
 			"name": "Demonshear",
-			"mainHand": -25.56
+			"mainHand": -24.07
 		},
 		"13393": {
 			"name": "Malown's Slam",
-			"mainHand": -25.01
+			"mainHand": -23.53
 		},
 		"13505": {
 			"name": "Runeblade of Baron Rivendare",
-			"mainHand": -38.89
+			"mainHand": -37.4
 		},
 		"13982": {
 			"name": "Warblade of Caer Darrow",
-			"mainHand": -38.37
+			"mainHand": -36.88
 		},
 		"13983": {
 			"name": "Gravestone War Axe",
-			"mainHand": -57.98
+			"mainHand": -56.49
 		},
 		"14531": {
 			"name": "Frightskull Shaft",
-			"mainHand": -68.09
+			"mainHand": -66.6
 		},
 		"14541": {
 			"name": "Barovian Family Sword",
-			"mainHand": -96.27
+			"mainHand": -94.78
 		},
 		"15253": {
 			"name": "Beheading Blade",
-			"mainHand": -97.66
+			"mainHand": -96.17
 		},
 		"15254": {
 			"name": "Dark Espadon",
-			"mainHand": -104.13
+			"mainHand": -102.65
 		},
 		"15255": {
 			"name": "Gallant Flamberge",
-			"mainHand": -92.61
+			"mainHand": -91.13
 		},
 		"15256": {
 			"name": "Massacre Sword",
-			"mainHand": -64.07
+			"mainHand": -62.58
 		},
 		"15257": {
 			"name": "Shin Blade",
-			"mainHand": -124.75
+			"mainHand": -123.27
 		},
 		"15258": {
 			"name": "Divine Warblade",
-			"mainHand": -102.42
+			"mainHand": -100.93
 		},
 		"15263": {
 			"name": "Royal Mallet",
-			"mainHand": -131.05
+			"mainHand": -129.56
 		},
 		"15264": {
 			"name": "Backbreaker",
-			"mainHand": -108.08
+			"mainHand": -106.6
 		},
 		"15265": {
 			"name": "Painbringer",
-			"mainHand": -115.89
+			"mainHand": -114.4
 		},
 		"15266": {
 			"name": "Fierce Mauler",
-			"mainHand": -89.26
+			"mainHand": -87.77
 		},
 		"15267": {
 			"name": "Brutehammer",
-			"mainHand": -79.96
+			"mainHand": -78.47
 		},
 		"15271": {
 			"name": "Colossal Great Axe",
-			"mainHand": -70.88
+			"mainHand": -69.39
 		},
 		"15272": {
 			"name": "Razor Axe",
-			"mainHand": -123.58
+			"mainHand": -122.09
 		},
 		"15273": {
 			"name": "Death Striker",
-			"mainHand": -105.86
+			"mainHand": -104.37
 		},
 		"15418": {
 			"name": "Shimmering Platinum Warhammer",
-			"mainHand": -51.56
+			"mainHand": -50.08
 		},
 		"16039": {
 			"name": "Ta'Kierthan Songblade",
-			"mainHand": -67.4
+			"mainHand": -65.92
 		},
 		"17730": {
 			"name": "Gatorbite Axe",
-			"mainHand": -87.92
+			"mainHand": -86.43
 		},
 		"17766": {
 			"name": "Princess Theradras' Scepter",
-			"mainHand": -60.45
+			"mainHand": -58.96
 		},
 		"18324": {
 			"name": "Waveslicer",
-			"mainHand": -66.86,
+			"mainHand": -65.37,
 			"inFight": {
 				"family:Aquatic": {
-					"mainHand": -51.09
+					"mainHand": -49.61
 				}
 			}
 		},
 		"18410": {
 			"name": "Sprinter's Sword",
-			"mainHand": -117.19
+			"mainHand": -115.71
 		},
 		"18420": {
 			"name": "Bonecrusher",
-			"mainHand": -65.77,
+			"mainHand": -64.29,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -58.67
+					"mainHand": -57.13
 				}
 			}
 		},
 		"18481": {
 			"name": "Skullcracking Mace",
-			"mainHand": -87.23,
+			"mainHand": -85.75,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -81.56
+					"mainHand": -80.01
 				}
 			}
 		},
 		"18502": {
 			"name": "Monstrous Glaive",
-			"mainHand": -88.49,
+			"mainHand": -87,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -82.02
+					"mainHand": -80.53
 				}
 			}
 		},
 		"18520": {
 			"name": "Barbarous Blade",
-			"mainHand": -64.35,
+			"mainHand": -62.87,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -58.14
+					"mainHand": -56.66
 				}
 			}
 		},
 		"18531": {
 			"name": "Unyielding Maul",
-			"mainHand": -82.55
+			"mainHand": -81.07
 		},
 		"18538": {
 			"name": "Treant's Bane",
-			"mainHand": -47.9,
+			"mainHand": -44.73,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -13.81
+					"mainHand": -5.61
 				}
 			}
 		},
 		"18717": {
 			"name": "Hammer of the Grand Crusader",
-			"mainHand": -101.82
+			"mainHand": -100.33
 		},
 		"18725": {
 			"name": "Peacemaker",
-			"mainHand": -58.63
+			"mainHand": -57.15
 		},
 		"18759": {
 			"name": "Malicious Axe",
-			"mainHand": -78.58
+			"mainHand": -77.09
 		},
 		"19106": {
 			"name": "Ice Barbed Spear",
-			"mainHand": -41.19
+			"mainHand": -39.7
 		},
 		"19323": {
 			"name": "The Unstoppable Force",
-			"mainHand": -24.68
+			"mainHand": -23.19
 		},
 		"20504": {
 			"name": "Lightforged Blade",
-			"mainHand": -85.41
+			"mainHand": -83.93
 		},
 		"22208": {
 			"name": "Lavastone Hammer",
-			"mainHand": -60.82
+			"mainHand": -59.34
 		},
 		"22314": {
 			"name": "Huntsman's Harpoon",
-			"mainHand": -48.77,
+			"mainHand": -47.28,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -41.6
+					"mainHand": -40.11
 				}
 			}
 		},
 		"22333": {
 			"name": "Hammer of Divine Might",
-			"mainHand": -116.36
+			"mainHand": -114.87
 		},
 		"211940": {
 			"name": "Ecks'av's Tribal Guardian",
-			"mainHand": -41.1
+			"mainHand": -39.62
 		},
 		"221518": {
 			"name": "Whisper",
-			"mainHand": -69.18
+			"mainHand": -67.7
 		},
 		"250613": {
 			"name": "Thorium Greatmace",
-			"mainHand": -53.74
+			"mainHand": -52.26
 		},
 		"250615": {
 			"name": "Thorium Poleaxe",
-			"mainHand": -66.26
+			"mainHand": -64.78
 		},
 		"250617": {
 			"name": "Stormcarver",
-			"mainHand": -34.89
+			"mainHand": -33.4
 		},
 		"250619": {
 			"name": "Legionite Glaive",
-			"mainHand": -64.36
+			"mainHand": -62.88
 		},
 		"260166": {
 			"name": "Rageroar's Best Club",
-			"mainHand": -101.37
+			"mainHand": -99.88
 		},
 		"260215": {
 			"name": "Wild Malleus",
-			"mainHand": -77.37
+			"mainHand": -75.88
 		},
 		"270108": {
 			"name": "Bloodied Longmace",
-			"mainHand": -131.05
+			"mainHand": -129.56
 		},
 		"271924": {
 			"name": "Rebels' Rugged Reaper",
-			"mainHand": -66.52
+			"mainHand": -65.04
 		},
 		"271925": {
 			"name": "Rebels' Rugged Reaper",
-			"mainHand": -90.1
+			"mainHand": -88.62
 		},
 		"272079": {
 			"name": "Darkspear Raider's Reaper",
-			"mainHand": -66.52
+			"mainHand": -65.04
 		},
 		"272080": {
 			"name": "Darkspear Raider's Reaper",
-			"mainHand": -90.1
+			"mainHand": -88.62
 		},
 		"272593": {
 			"name": "Premier High Warlord's Battle Axe",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272601": {
 			"name": "Premier High Warlord's Pulverizer",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272602": {
 			"name": "Premier High Warlord's Pig Sticker",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272604": {
 			"name": "Premier High Warlord's Greatsword",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272682": {
 			"name": "Premier High Warlord's Destroyer",
-			"mainHand": 4.96
+			"mainHand": 6.45
 		},
 		"272840": {
 			"name": "Premier Grand Marshal's Sunderer",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272848": {
 			"name": "Premier Grand Marshal's Battle Hammer",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272849": {
 			"name": "Premier Grand Marshal's Glaive",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272851": {
 			"name": "Premier Grand Marshal's Claymore",
-			"mainHand": -0.21
+			"mainHand": 1.28
 		},
 		"272858": {
 			"name": "Premier Grand Marshal's Demolisher",
-			"mainHand": 4.96
+			"mainHand": 6.45
 		},
 		"274270": {
 			"name": "Weed Whacker",
-			"mainHand": -91.39,
+			"mainHand": -89.9,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -75.45
+					"mainHand": -73.97
 				}
 			}
 		},
 		"274419": {
 			"name": "Bear Poking Stick",
-			"mainHand": -78.78
+			"mainHand": -77.3
 		},
 		"275645": {
 			"name": "Reforged Spear",
-			"mainHand": -82.15
+			"mainHand": -80.67
 		},
 		"275729": {
 			"name": "Rusty Propeller Blade",
-			"mainHand": -71.4
+			"mainHand": -69.92
 		},
 		"275742": {
 			"name": "Demonbane Blade",
-			"mainHand": -81.39,
+			"mainHand": -79.9,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -67.88
+					"mainHand": -66.33
 				}
 			}
 		},
 		"276069": {
 			"name": "Gravetoll Gavel",
-			"mainHand": -92.9
+			"mainHand": -91.41
 		},
 		"276335": {
 			"name": "Polished Doomguard Edge",
-			"mainHand": -78.26
+			"mainHand": -76.78
 		},
 		"276397": {
 			"name": "Hand of the Zealous",
-			"mainHand": -52.58
+			"mainHand": -51.1
 		},
 		"276403": {
 			"name": "Scarlet Bonebreaker",
-			"mainHand": -56.94,
+			"mainHand": -55.46,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -49.79
+					"mainHand": -48.24
 				}
 			}
 		},
 		"276732": {
 			"name": "Alcaz Willcrusher",
-			"mainHand": -88.1
+			"mainHand": -86.62
 		},
 		"278202": {
 			"name": "Dreampiercer",
-			"mainHand": -55.09
+			"mainHand": -53.61
 		},
 		"278427": {
 			"name": "Worldspine Maul",
-			"mainHand": -17.04
+			"mainHand": -15.55
 		},
 		"278478": {
 			"name": "Temerabor, Greatsword of Reckoning",
-			"mainHand": -31.65,
+			"mainHand": -30.17,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -26.49
+					"mainHand": -25
 				}
 			}
 		},
 		"278614": {
 			"name": "Strataspike",
-			"mainHand": -10.74
+			"mainHand": -9.25
 		},
 		"278661": {
 			"name": "Hexcalibur",
-			"mainHand": -31.63
+			"mainHand": -29.96
 		},
 		"278669": {
 			"name": "Blackmaw Chopper",
-			"mainHand": -45.02
+			"mainHand": -43.53
 		},
 		"278991": {
 			"name": "Ancient Verdict",
-			"mainHand": -45.07
+			"mainHand": -43.59
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",
-			"mainHand": -63.87,
+			"mainHand": -62.38,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -57.55
+					"mainHand": -56.06
 				}
 			}
 		},
 		"280018": {
 			"name": "Hammer of Thundering Hooves",
-			"mainHand": -54.3
+			"mainHand": -52.81
 		},
 		"280056": {
 			"name": "Flameslash Crescent",
-			"mainHand": -40.53
+			"mainHand": -39.04
 		},
 		"280059": {
 			"name": "Tuskblade Halberd",
-			"mainHand": -37.11
+			"mainHand": -35.62
 		},
 		"280080": {
 			"name": "Claymore of Two Moons",
-			"mainHand": -83.24
+			"mainHand": -81.76
 		},
 		"280206": {
 			"name": "Abysswalker Greathammer",
-			"mainHand": 1.46,
+			"mainHand": 2.95,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": 40.04
+					"mainHand": 41.59
 				},
 				"mobType:Undead": {
-					"mainHand": 46.54
+					"mainHand": 48.08
 				}
 			}
 		},
 		"281588": {
 			"name": "Nature's Cull",
-			"mainHand": -74.45
+			"mainHand": -72.96
 		},
 		"282070": {
 			"name": "Gruklash's Basher",
-			"mainHand": -64.09
+			"mainHand": -62.6
 		},
 		"282085": {
 			"name": "Dragonblood Greatsword",
-			"mainHand": -56.71,
+			"mainHand": -55.22,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -48.56
+					"mainHand": -47.08
 				}
 			}
 		},
 		"284257": {
 			"name": "Icesworn Decapitator",
-			"mainHand": -50.7
+			"mainHand": -49.21
 		},
 		"286408": {
 			"name": "Sword of Mourning",
-			"mainHand": -54.38
+			"mainHand": -52.89
 		},
 		"286641": {
 			"name": "Cannibal's Cleaver",
-			"mainHand": -79.9,
+			"mainHand": -78.42,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -74.99
+					"mainHand": -73.51
 				}
 			}
 		},
 		"286645": {
 			"name": "Reforged Atal'ai Spear",
-			"mainHand": -54.93
+			"mainHand": -53.45
 		}
 	},
 	"failed": []
