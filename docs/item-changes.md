@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-14: WoWSims fe8d17ea5a
+
+1 other changes
+
+**Other changes (1)**
+- Amalgamation Splitter (280207, epic 65, weapon): effects
+
 ## 2026-12-14: WoWSims 5d7df500f4
 
 2 other changes

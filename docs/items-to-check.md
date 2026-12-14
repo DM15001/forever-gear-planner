@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (42)
+## In a build's top 10 for a slot (43)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -47,6 +47,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #3 (Warlock: SM/Ruin)
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #9 (Warrior: Fury (Pre-BiS))
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
+- [Orphic Bracers](https://www.wowhead.com/forever/item=18337) (18337, uncommon 59, wrist): guessed world drop; 1 build, best #9 (Mage: Arcane)
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
 - [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #10 (Hunter: Survival (melee weave))
