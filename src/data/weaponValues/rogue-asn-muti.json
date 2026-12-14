@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-13T22:35:10.024Z",
-	"inputs": "e8f5c2591c8fc790",
+	"generatedAt": "2026-12-14T07:33:47.828Z",
+	"inputs": "8b3f6681a93cf2f8",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.09,
-			"offHand": -3.31
+			"offHand": -3.31,
+			"mainHand": -29.09
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -199,8 +199,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -26.18,
-			"offHand": -6.18
+			"offHand": -6.18,
+			"mainHand": -26.18
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -259,13 +259,13 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -53.63,
-			"offHand": -17.57
+			"offHand": -17.57,
+			"mainHand": -53.63
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -17.57,
-			"mainHand": -53.63
+			"mainHand": -53.63,
+			"offHand": -17.57
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -15.91,
 			"mainHand": -46.09,
+			"offHand": -15.91,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -327,8 +327,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"offHand": -15.82,
 			"mainHand": -43.31,
+			"offHand": -15.82,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -36.96,
@@ -364,8 +364,8 @@
 			"offHand": 3.69,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": 14.93,
-					"mainHand": 5.97
+					"mainHand": 5.97,
+					"offHand": 14.93
 				}
 			}
 		},
@@ -400,12 +400,12 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -4,
 			"mainHand": -25.88,
+			"offHand": -4,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -21.35,
-					"offHand": 0.57
+					"offHand": 0.57,
+					"mainHand": -21.35
 				}
 			}
 		},
