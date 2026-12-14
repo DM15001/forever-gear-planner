@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T16:43:42.392Z",
-	"inputs": "8b566fdc38e8a731",
+	"generatedAt": "2026-12-14T18:50:54.582Z",
+	"inputs": "01432c1df9220c6c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -64,10 +64,10 @@
 				"family:EarthElemental": {
 					"mainHand": -41.16
 				},
-				"family:FireElemental": {
+				"family:MountainGiant": {
 					"mainHand": -41.16
 				},
-				"family:MountainGiant": {
+				"family:FireElemental": {
 					"mainHand": -41.16
 				}
 			}
@@ -565,6 +565,10 @@
 		"18048": {
 			"name": "Mastersmith's Hammer",
 			"mainHand": -69.9
+		},
+		"18203": {
+			"name": "Eskhandar's Right Claw",
+			"mainHand": -34.79
 		},
 		"18311": {
 			"name": "Quel'dorai Channeling Rod",

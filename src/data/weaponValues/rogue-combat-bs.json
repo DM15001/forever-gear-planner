@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T16:54:23.324Z",
-	"inputs": "ebdf022799569182",
+	"generatedAt": "2026-12-14T18:37:09.142Z",
+	"inputs": "e6f71d37345fb501",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -17.83,
-			"offHand": -9.49
+			"offHand": -9.49,
+			"mainHand": -17.83
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -14.46,
-			"mainHand": -38.97
+			"mainHand": -38.97,
+			"offHand": -14.46
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -24.38,
-			"offHand": -3.8
+			"offHand": -3.8,
+			"mainHand": -24.38
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -29.27,
-			"offHand": -7.89
+			"offHand": -7.89,
+			"mainHand": -29.27
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -336,8 +336,8 @@
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
-			"mainHand": -45.4,
-			"offHand": -19.97
+			"offHand": -19.97,
+			"mainHand": -45.4
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
@@ -482,8 +482,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -11.61,
 			"mainHand": -18.83,
+			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.12,
@@ -585,8 +585,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.7,
-			"offHand": -17.79
+			"offHand": -17.79,
+			"mainHand": -29.7
 		},
 		"228162": {
 			"name": "Deceit",
@@ -708,8 +708,8 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -27.04,
-					"offHand": -17.07
+					"offHand": -17.07,
+					"mainHand": -27.04
 				}
 			}
 		},
