@@ -18740,6 +18740,9 @@
 				"name": "Basilisk Skin (10351)",
 				"kind": "proc",
 				"durationMs": 5000,
+				"stats": {
+					"defenseRating": 48
+				},
 				"ppm": 1.05
 			}
 		],
@@ -111858,8 +111861,10 @@
 				"durationMs": 10000,
 				"stats": {
 					"attackPower": 30,
+					"defenseRating": 13,
 					"armorNoMods": 300
-				}
+				},
+				"ppm": 2
 			}
 		],
 		"sources": [

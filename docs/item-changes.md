@@ -2,6 +2,14 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-14: WoWSims 5d7df500f4
+
+2 other changes
+
+**Other changes (2)**
+- Blade of the Basilisk (8223, rare 39, weapon): effects
+- Quel'Serrar (18348, epic 65, weapon): effects
+
 ## 2026-12-14: WoWSims 7d4feebe8b
 
 1 new items
