@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-13T21:35:39.711Z",
-	"inputs": "4151739536832c92",
+	"generatedAt": "2026-12-13T23:44:24.399Z",
+	"inputs": "ee8836f995c18a6a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
-			"mainHand": -96.79,
-			"offHand": -20.56
+			"offHand": -20.56,
+			"mainHand": -96.79
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -54.07,
-			"offHand": -13.31
+			"offHand": -13.31,
+			"mainHand": -54.07
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"mainHand": -74.32,
-			"offHand": -10.9
+			"offHand": -10.9,
+			"mainHand": -74.32
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -60.86,
 			"offHand": -30.71,
+			"mainHand": -60.86,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -56.2,
@@ -294,8 +294,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -35.27,
-			"offHand": -20.17
+			"offHand": -20.17,
+			"mainHand": -35.27
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -414,8 +414,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -73.69,
-			"offHand": -24.36
+			"offHand": -24.36,
+			"mainHand": -73.69
 		},
 		"13204": {
 			"name": "Bashguuder",
@@ -424,8 +424,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -18.31,
-			"mainHand": -42.71
+			"mainHand": -42.71,
+			"offHand": -18.31
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -433,8 +433,8 @@
 			"offHand": -18.23,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -6.25,
-					"mainHand": -22.49
+					"mainHand": -22.49,
+					"offHand": -6.25
 				}
 			}
 		},
@@ -527,8 +527,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -22.23,
-			"mainHand": -89.43
+			"mainHand": -89.43,
+			"offHand": -22.23
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -581,8 +581,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -26.13,
-			"mainHand": -48.31
+			"mainHand": -48.31,
+			"offHand": -26.13
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -79.72,
-			"offHand": -32.74
+			"offHand": -32.74,
+			"mainHand": -79.72
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -764,8 +764,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"mainHand": -60.47,
-			"offHand": -30.33
+			"offHand": -30.33,
+			"mainHand": -60.47
 		},
 		"18484": {
 			"name": "Cho'Rush's Blade",
@@ -788,8 +788,8 @@
 			"offHand": -21.24,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -58.16,
-					"offHand": -17.31
+					"offHand": -17.31,
+					"mainHand": -58.16
 				}
 			}
 		},
@@ -819,8 +819,8 @@
 			"offHand": -14.14,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -6.08,
-					"mainHand": -18.79
+					"mainHand": -18.79,
+					"offHand": -6.08
 				}
 			}
 		},
@@ -861,8 +861,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -27.59,
-			"offHand": -10.05
+			"offHand": -10.05,
+			"mainHand": -27.59
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -881,8 +881,8 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"mainHand": -33.11,
-			"offHand": -30.97
+			"offHand": -30.97,
+			"mainHand": -33.11
 		},
 		"19555": {
 			"name": "Protector's Sword",
@@ -952,8 +952,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -18.81,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -18.81
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -1108,24 +1108,24 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"mainHand": -34.87,
-			"offHand": -1.64
+			"offHand": -1.64,
+			"mainHand": -34.87
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -53.92,
 			"offHand": -38.64,
+			"mainHand": -53.92,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -32.25,
-					"mainHand": -41.47
+					"mainHand": -41.47,
+					"offHand": -32.25
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -48.84,
 			"offHand": -20.98,
+			"mainHand": -48.84,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -39.37,
@@ -1135,8 +1135,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -13.58,
-			"mainHand": -47.31
+			"mainHand": -47.31,
+			"offHand": -13.58
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1202,8 +1202,8 @@
 			"offHand": -24.22,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -14.87,
-					"mainHand": -21.77
+					"mainHand": -21.77,
+					"offHand": -14.87
 				}
 			}
 		},
@@ -1386,8 +1386,8 @@
 			"offHand": -5.52,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -23.86,
-					"offHand": 0.27
+					"offHand": 0.27,
+					"mainHand": -23.86
 				}
 			}
 		},

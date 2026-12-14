@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-13T20:57:41.380Z",
-	"inputs": "44ee21774335252a",
+	"generatedAt": "2026-12-13T22:35:44.939Z",
+	"inputs": "38801e7a4fca0eb5",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -51.46,
-			"offHand": -27.72
+			"offHand": -27.72,
+			"mainHand": -51.46
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -264,8 +264,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"offHand": 0.14,
-			"mainHand": -16.15
+			"mainHand": -16.15,
+			"offHand": 0.14
 		},
 		"15216": {
 			"name": "Rune Sword",
@@ -317,13 +317,13 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -32.62,
-			"mainHand": -58.73
+			"mainHand": -58.73,
+			"offHand": -32.62
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -24.24,
-			"mainHand": -36.94
+			"mainHand": -36.94,
+			"offHand": -24.24
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -498,8 +498,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -15.01,
-			"offHand": -10.34
+			"offHand": -10.34,
+			"mainHand": -15.01
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -511,8 +511,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -14.31,
-			"offHand": -13.85
+			"offHand": -13.85,
+			"mainHand": -14.31
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -850,8 +850,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -18.2,
-			"offHand": -9.78
+			"offHand": -9.78,
+			"mainHand": -18.2
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -902,8 +902,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -20.36,
 			"offHand": -8.31,
+			"mainHand": -20.36,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -15.57,

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-13T20:40:04.403Z",
-	"inputs": "3ee4e5833e7b67dc",
+	"generatedAt": "2026-12-13T22:35:10.024Z",
+	"inputs": "e8f5c2591c8fc790",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.31,
-			"mainHand": -29.09
+			"mainHand": -29.09,
+			"offHand": -3.31
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -36.98,
-			"offHand": -14.6
+			"offHand": -14.6,
+			"mainHand": -36.98
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -36.83,
-			"offHand": -11.26
+			"offHand": -11.26,
+			"mainHand": -36.83
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -6.62,
-			"mainHand": -28.22
+			"mainHand": -28.22,
+			"offHand": -6.62
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -264,8 +264,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -53.63,
-			"offHand": -17.57
+			"offHand": -17.57,
+			"mainHand": -53.63
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -294,8 +294,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": 5.7,
-			"mainHand": -5.42
+			"mainHand": -5.42,
+			"offHand": 5.7
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -46.09,
 			"offHand": -15.91,
+			"mainHand": -46.09,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -327,8 +327,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -43.31,
 			"offHand": -15.82,
+			"mainHand": -43.31,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -36.96,
@@ -364,8 +364,8 @@
 			"offHand": 3.69,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 5.97,
-					"offHand": 14.93
+					"offHand": 14.93,
+					"mainHand": 5.97
 				}
 			}
 		},
@@ -400,8 +400,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -25.88,
 			"offHand": -4,
+			"mainHand": -25.88,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -21.35,
