@@ -2,6 +2,96 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-14: WoWSims 0f86444001
+
+215 source gained, 21 other changes
+
+**Source gained (215)**
+- Eskhandar's Left Claw (18202, epic 65, weapon): drop npc 249790 zone 16597
+- Eskhandar's Pelt (18204, epic 65, back): drop npc 259867 zone 16871
+- Dreampiercer (278202, epic 65, weapon): drop npc 249790 zone 16597
+- Moonwoven Leggings (278203, epic 65, legs): drop npc 249790 zone 16597
+- Wildkeeper's Cord (278204, epic 65, waist): drop npc 249790 zone 16597
+- Longwatch Handguards (278205, epic 65, hands): drop npc 249790 zone 16597
+- Dreamcaller's Visage (278206, epic 65, head): drop npc 249790 zone 16597
+- Ironoak Breastplate (278207, epic 65, chest): drop npc 249790 zone 16597
+- Seed of Eternity (278208, epic 65, trinket): drop npc 249790 zone 16597
+- Bandalar's Grasp (278209, epic 65, weapon): drop npc 249790 zone 16597
+- Moonwake Bands (278210, epic 65, wrist): drop npc 249790 zone 16597
+- Grovewalker Treads (278211, epic 65, feet): drop npc 249790 zone 16597
+- Mantle of the Greatstag (278212, epic 65, shoulder): drop npc 249790 zone 16597
+- Stormroot Bindings (278213, epic 65, wrist): drop npc 249790 zone 16597
+- Rootbreaker Boots (278214, epic 65, feet): drop npc 249790 zone 16597
+- Drape of the Black Thorn (278215, epic 65, back): drop npc 249790 zone 16597
+- Bulwark of Lost Seasons (278216, epic 65, weapon): drop npc 250076 zone 16597
+- Wyr'raendor, the Rotcleaver (278217, epic 65, weapon): drop npc 250076 zone 16597
+- Rumination (278218, epic 65, weapon): drop npc 250081 zone 16597
+- Featherstorm Longbow (278219, epic 65, ranged): drop npc 257638 zone 16597
+- Stormwraith's Talon (278220, epic 65, weapon): drop npc 257638 zone 16597
+- Eventide Blade (278221, epic 65, weapon): drop npc 249787 zone 16597
+- Beastbreaker (278222, epic 65, weapon): drop npc 253861 zone 16597
+- Wand of Forgotten Wails (278226, epic 65, ranged): drop npc 250070 zone 16597
+- Dreadmire Hatchet (278227, epic 65, weapon): drop npc 250070 zone 16597
+- Soulrip Staff (278229, epic 65, weapon): drop npc 250077 zone 16597
+- Robe of Withered Boughs (278236, epic 65, chest): drop npc 250076 zone 16597
+- Mask of Festering Madness (278237, epic 65, head): drop npc 250076 zone 16597
+- Thornrot Treads (278238, epic 65, feet): drop npc 250076 zone 16597
+- Grips of Fading Life (278239, epic 65, hands): drop npc 250076 zone 16597
+- Rootbound Girdle (278240, epic 65, waist): drop npc 250076 zone 16597
+- Hood of Twisted Renewal (278247, epic 65, head): drop npc 250076 zone 16597
+- Leggings of Forgotten Duty (278248, epic 65, legs): drop npc 250076 zone 16597
+- Sporebloom Bracers (278250, epic 65, wrist): drop npc 250076 zone 16597
+- Blightbark Hauberk (278251, epic 65, chest): drop npc 250076 zone 16597
+- Fallen Grove Sabatons (278253, epic 65, feet): drop npc 250076 zone 16597
+- Footwraps of the Fallen Watch (278254, epic 65, feet): drop npc 250081 zone 16597
+- Echoesworn Brigandine (278255, epic 65, chest): drop npc 250081 zone 16597
+- Belt of Endless Marches (278256, epic 65, waist): drop npc 250081 zone 16597
+- Spiritbound Wristguards (278257, epic 65, wrist): drop npc 250081 zone 16597
+- Greathelm of the Colossus (278258, epic 65, head): drop npc 250081 zone 16597
+- Phantom Commander Cloak (278259, epic 65, back): drop npc 250081 zone 16597
+- Wraithfang Knives (278260, epic 65, ranged): drop npc 250081 zone 16597
+- Spritewing Mantle (278263, epic 65, shoulder): drop npc 250081 zone 16597
+- Vaelorian's Clutches (278264, epic 65, hands): drop npc 250081 zone 16597
+- Legionstriders (278266, epic 65, feet): drop npc 250081 zone 16597
+- Legguards of the Last Stand (278267, epic 65, legs): drop npc 250081 zone 16597
+- Girdle of Living Granite (278268, epic 65, waist): drop npc 250081 zone 16597
+- Basaltus' Seal (278269, epic 65, finger): drop npc 250081 zone 16597
+- Decayer's Drape (278270, epic 65, back): drop npc 250076 zone 16597
+- Seed of Unreason (278271, epic 65, neck): drop npc 250076 zone 16597
+- Belt of Restorative Gales (278272, epic 65, waist): drop npc 257638 zone 16597
+- Roostkeeper's Visage (278273, epic 65, head): drop npc 257638 zone 16597
+- Summitrider Footpads (278274, epic 65, feet): drop npc 257638 zone 16597
+- Cuirass of the Broken Oath (278275, epic 65, chest): drop npc 257638 zone 16597
+- Huntmaster's Gauntlets (278277, epic 65, hands): drop npc 257638 zone 16597
+- Libram of the Wild Sky (278278, epic 65, ranged): drop npc 257638 zone 16597
+- Tempestwing Circlet (278280, epic 65, head): drop npc 257638 zone 16597
+- Dusksong Dungarees (278294, epic 65, legs): drop npc 257638 zone 16597
+- Girdle of Soothing Winds (278295, epic 65, waist): drop npc 257638 zone 16597
+- … and 155 more
+
+**Other changes (21)**
+- Eskhandar's Right Claw (18203, epic 65, weapon): unreleased true → -
+- Sun Shades (208424, uncommon 100, head): unreleased true → -
+- Thaloruun, Crown of the Wild King (278488, epic 75, head): unreleased true → -
+- Starbreaker Gauntlets (278496, epic 75, hands): unreleased true → -
+- Cord of Ancient Burden (278497, epic 75, waist): unreleased true → -
+- Astraea's Promise (278498, epic 75, finger): unreleased true → -
+- Kindred Bands (278499, epic 75, wrist): unreleased true → -
+- Convergence Plate (278500, epic 75, chest): unreleased true → -
+- Blackthorne Boots (278501, epic 75, feet): unreleased true → -
+- Stillwind's Bindings (278502, epic 75, wrist): unreleased true → -
+- Boots of Hidden Tracks (278503, epic 75, feet): unreleased true → -
+- Gharalis' Nightmare (278504, epic 75, neck): unreleased true → -
+- Shackles of Lost Sisters (278505, epic 75, wrist): unreleased true → -
+- Ring of Root and Star (278506, epic 75, finger): unreleased true → -
+- Dream Prison Shackles (278507, epic 75, wrist): unreleased true → -
+- Black Court Bindings (279047, epic 75, wrist): unreleased true → -
+- Chillhowl's Dominion (279493, epic 75, hands): unreleased true → -
+- Vambraces of Echoing Stone (279494, epic 75, wrist): unreleased true → -
+- Leggings of Overwhelming Power (279495, epic 75, legs): unreleased true → -
+- Broodweaver's Sabatons (279496, epic 75, feet): unreleased true → -
+- Warbelt of the Wildlord (279497, epic 75, waist): unreleased true → -
+
 ## 2026-12-14: WoWSims fe8d17ea5a
 
 1 other changes

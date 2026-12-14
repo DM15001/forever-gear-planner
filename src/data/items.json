@@ -110592,6 +110592,14 @@
 				"durationMs": 5000,
 				"ppm": 2.1
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -110610,7 +110618,6 @@
 			"damageMin": 49,
 			"damageMax": 92
 		},
-		"unreleased": true,
 		"setId": 261,
 		"setName": "Spirit of Eskhandar",
 		"effects": [
@@ -110646,7 +110653,15 @@
 			"armor": 50
 		},
 		"setId": 261,
-		"setName": "Spirit of Eskhandar"
+		"setName": "Spirit of Eskhandar",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 18205,
@@ -156383,7 +156398,6 @@
 			"armor": 101
 		},
 		"unique": true,
-		"unreleased": true,
 		"effects": [
 			{
 				"name": "Time Step (463001)",
@@ -209707,6 +209721,14 @@
 				"name": "Dispel Magic (16908)",
 				"kind": "proc"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -209725,7 +209747,15 @@
 			"spellDamage": 7,
 			"armor": 88,
 			"mp5": 12
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278204,
@@ -209742,7 +209772,15 @@
 			"hitRating": 15,
 			"armor": 111,
 			"mp5": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278205,
@@ -209758,7 +209796,15 @@
 			"intellect": 13,
 			"critRating": 14,
 			"armor": 260
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278206,
@@ -209776,7 +209822,15 @@
 			"spellDamage": 13,
 			"armor": 338,
 			"mp5": 8
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278207,
@@ -209793,7 +209847,15 @@
 			"defenseRating": 11,
 			"armor": 738,
 			"bonusArmor": 200
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278208,
@@ -209813,6 +209875,14 @@
 				"name": "Seed of Eternity (1308118)",
 				"kind": "onUse",
 				"durationMs": 20000
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -209852,7 +209922,15 @@
 			"dps": 31.56,
 			"damageMin": 57,
 			"damageMax": 107
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278210,
@@ -209870,7 +209948,15 @@
 			"spellDamage": 15,
 			"spirit": 12,
 			"armor": 44
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278211,
@@ -209897,6 +209983,14 @@
 				"kind": "passive",
 				"durationMs": -1
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -209914,7 +210008,15 @@
 			"spirit": 16,
 			"defenseRating": 7,
 			"armor": 148
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278213,
@@ -209932,7 +210034,15 @@
 			"spirit": 10,
 			"armor": 182,
 			"natureResistance": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278214,
@@ -209965,7 +210075,15 @@
 			"mobTypes": [
 				"Elemental"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278215,
@@ -209982,7 +210100,15 @@
 			"rangedAttackPower": 14,
 			"critRating": 14,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278216,
@@ -210005,6 +210131,14 @@
 			{
 				"name": "Bulwark of Lost Seasons (1306676)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -210054,6 +210188,14 @@
 				"kind": "proc",
 				"ppm": 2
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210081,6 +210223,14 @@
 				"name": "Rumination (1306682)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210104,6 +210254,14 @@
 				"kind": "proc",
 				"ppm": 1.95
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210125,7 +210283,15 @@
 			"dps": 47.34,
 			"damageMin": 69,
 			"damageMax": 129
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278221,
@@ -210163,7 +210329,15 @@
 			"dps": 31.56,
 			"damageMin": 48,
 			"damageMax": 90
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278222,
@@ -210201,7 +210375,15 @@
 			"dps": 47.34,
 			"damageMin": 62,
 			"damageMax": 117
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278223,
@@ -210288,7 +210470,15 @@
 			"dps": 76.72,
 			"damageMin": 107,
 			"damageMax": 199
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278227,
@@ -210325,7 +210515,15 @@
 			"dps": 47.34,
 			"damageMin": 89,
 			"damageMax": 166
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278228,
@@ -210385,6 +210583,14 @@
 				"kind": "proc",
 				"icdMs": 1000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210407,6 +210613,14 @@
 			{
 				"name": "Resist Snare/Root 15 (1306362)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -210431,6 +210645,14 @@
 				"name": "Reduce Dispel Type Duration - Disease 15 (1306607)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210454,6 +210676,14 @@
 				"name": "Efficiency - Mana 01 (1306650)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210470,7 +210700,15 @@
 			"critRating": 21,
 			"armor": 461,
 			"stat39": 9
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278240,
@@ -210488,7 +210726,15 @@
 			"hitRating": 10,
 			"defenseRating": 6,
 			"armor": 415
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278247,
@@ -210504,7 +210750,15 @@
 			"spirit": 21,
 			"critRating": 28,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278248,
@@ -210520,7 +210774,15 @@
 			"expertiseRating": 5,
 			"defenseRating": 14,
 			"armor": 173
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278250,
@@ -210548,6 +210810,14 @@
 				"name": "Sporebloom (1306672)",
 				"kind": "passive",
 				"durationMs": -1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -210581,7 +210851,15 @@
 			"mobTypes": [
 				"Elemental"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278253,
@@ -210611,7 +210889,15 @@
 			"areas": [
 				"Wasteland"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278254,
@@ -210643,7 +210929,15 @@
 			"mobTypes": [
 				"Undead"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278255,
@@ -210661,7 +210955,15 @@
 			"spellDamage": 12,
 			"spirit": 18,
 			"armor": 197
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278256,
@@ -210677,7 +210979,15 @@
 			"intellect": 8,
 			"spirit": 8,
 			"armor": 234
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278257,
@@ -210694,7 +211004,15 @@
 			"spellDamage": 10,
 			"spirit": 18,
 			"armor": 182
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278258,
@@ -210720,6 +211038,14 @@
 				"name": "Greathelm of the Colossus (1306687)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210740,6 +211066,14 @@
 			{
 				"name": "Resist Fear 05 (1306680)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -210779,7 +211113,15 @@
 			"dps": 42.61,
 			"damageMin": 53,
 			"damageMax": 100
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278263,
@@ -210797,7 +211139,15 @@
 			"spellDamage": 8,
 			"critRating": 14,
 			"armor": 75
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278264,
@@ -210835,6 +211185,14 @@
 				"name": "Increased Off Hand Hit 02 (1306681)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -210868,7 +211226,15 @@
 			"mobTypes": [
 				"Demon"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278267,
@@ -210887,7 +211253,15 @@
 			"defenseRating": 10,
 			"blockRating": 5,
 			"armor": 646
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278268,
@@ -210917,7 +211291,15 @@
 			"areas": [
 				"Mountainous"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278269,
@@ -210932,7 +211314,15 @@
 			"defenseRating": 6,
 			"blockValue": 21
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278270,
@@ -210947,7 +211337,15 @@
 			"spellPiercing": 7,
 			"hitRating": 10,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278271,
@@ -210962,7 +211360,15 @@
 			"attackPower": 36,
 			"rangedAttackPower": 36,
 			"critRating": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278272,
@@ -210978,7 +211384,15 @@
 			"spellDamage": 19,
 			"spirit": 14,
 			"armor": 56
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278273,
@@ -210996,7 +211410,15 @@
 			"defenseRating": 10,
 			"armor": 160,
 			"natureResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278274,
@@ -211013,7 +211435,15 @@
 			"spirit": 10,
 			"hitRating": 18,
 			"armor": 136
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278275,
@@ -211030,7 +211460,15 @@
 			"intellect": 16,
 			"critRating": 14,
 			"armor": 416
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278277,
@@ -211049,7 +211487,15 @@
 			"healingPower": 12,
 			"spellDamage": 12,
 			"armor": 461
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278278,
@@ -211070,6 +211516,14 @@
 				"name": "Libram of the Wild Sky (1306786)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -211088,7 +211542,15 @@
 			"spellDamage": 9,
 			"critRating": 21,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278294,
@@ -211105,7 +211567,15 @@
 			"critRating": 14,
 			"armor": 173,
 			"shadowResistance": 17
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278295,
@@ -211123,7 +211593,15 @@
 			"spellDamage": 5,
 			"critRating": 14,
 			"armor": 234
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278296,
@@ -211141,7 +211619,15 @@
 			"spellDamage": 7,
 			"spirit": 17,
 			"armor": 738
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278297,
@@ -211159,7 +211645,15 @@
 			"hitRating": 10,
 			"defenseRating": 7,
 			"armor": 553
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278298,
@@ -211178,6 +211672,14 @@
 			{
 				"name": "Skywarden Pedant (1306759)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -211202,6 +211704,14 @@
 				"name": "Decrease Threat All 04 (1298505)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -211220,7 +211730,15 @@
 			"expertiseRating": 9,
 			"defenseRating": 6,
 			"armor": 86
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278301,
@@ -211237,7 +211755,15 @@
 			"spellDamage": 28,
 			"spellPiercing": 5,
 			"armor": 286
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278302,
@@ -211254,7 +211780,15 @@
 			"intellect": 14,
 			"spirit": 13,
 			"armor": 338
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278303,
@@ -211271,7 +211805,15 @@
 			"hitRating": 5,
 			"critRating": 14,
 			"armor": 415
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278304,
@@ -211289,6 +211831,14 @@
 			{
 				"name": "Prism of Duality (1308128)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -211311,7 +211861,15 @@
 			"dps": 76.72,
 			"damageMin": 91,
 			"damageMax": 170
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278306,
@@ -211328,7 +211886,15 @@
 			"spellDamage": 10,
 			"armor": 69,
 			"mp5": 7
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278307,
@@ -211346,7 +211912,15 @@
 			"spellDamage": 18,
 			"critRating": 14,
 			"armor": 197
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278308,
@@ -211379,7 +211953,15 @@
 			"spirit": 22,
 			"armor": 364,
 			"arcaneResistance": 18
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278310,
@@ -211397,7 +211979,15 @@
 			"spellDamage": 12,
 			"spirit": 15,
 			"armor": 461
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278311,
@@ -211412,7 +212002,15 @@
 			"stamina": 10,
 			"critRating": 14
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278312,
@@ -211429,7 +212027,15 @@
 			"frostDamage": 26,
 			"armor": 75,
 			"frostResistance": 15
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278313,
@@ -211448,7 +212054,15 @@
 			"critRating": 14,
 			"armor": 160,
 			"frostResistance": 15
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278314,
@@ -211466,7 +212080,15 @@
 			"healingPower": 19,
 			"spellDamage": 19,
 			"armor": 416
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278315,
@@ -211484,7 +212106,15 @@
 			"defenseRating": 8,
 			"armor": 599,
 			"frostResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278316,
@@ -211530,7 +212160,15 @@
 			"spellDamage": 12,
 			"spirit": 14,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278318,
@@ -211548,7 +212186,15 @@
 			"spellDamage": 10,
 			"spirit": 29,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278319,
@@ -211564,7 +212210,15 @@
 			"critRating": 14,
 			"armor": 173,
 			"frostResistance": 17
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278320,
@@ -211582,7 +212236,15 @@
 			"spellDamage": 20,
 			"hitRating": 10,
 			"armor": 234
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278321,
@@ -211600,7 +212262,15 @@
 			"spellDamage": 6,
 			"critRating": 7,
 			"armor": 182
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278322,
@@ -211615,7 +212285,15 @@
 			"stamina": 14,
 			"critRating": 14,
 			"armor": 323
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278323,
@@ -211649,7 +212327,15 @@
 			"hitRating": 10,
 			"armor": 88,
 			"fireResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278390,
@@ -211682,7 +212368,15 @@
 			"mobTypes": [
 				"Beast"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278392,
@@ -211734,7 +212428,15 @@
 			"stamina": 15,
 			"parryRating": 12,
 			"armor": 553
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250078,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278395,
@@ -211784,7 +212486,15 @@
 		"weapon": {
 			"type": "offHand",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250078,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278407,
@@ -211802,7 +212512,15 @@
 			"spellDamage": 9,
 			"critRating": 14,
 			"armor": 63
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278408,
@@ -211836,7 +212554,15 @@
 			"hitRating": 11,
 			"defenseRating": 7,
 			"armor": 136
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278410,
@@ -211854,7 +212580,15 @@
 			"spirit": 9,
 			"hitRating": 10,
 			"armor": 312
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278411,
@@ -211889,7 +212623,15 @@
 			"stamina": 12,
 			"hitRating": 10,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278413,
@@ -211906,7 +212648,15 @@
 			"shadowDamage": 26,
 			"spirit": 12,
 			"armor": 63
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278414,
@@ -211923,7 +212673,15 @@
 			"spellDamage": 36,
 			"critRating": 14,
 			"armor": 173
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278416,
@@ -211939,7 +212697,15 @@
 			"intellect": 14,
 			"critRating": 14,
 			"armor": 234
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278417,
@@ -211958,7 +212724,15 @@
 			"spirit": 12,
 			"hitRating": 10,
 			"armor": 338
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278418,
@@ -211975,7 +212749,15 @@
 			"defenseRating": 7,
 			"blockRating": 10,
 			"armor": 461
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278419,
@@ -212010,6 +212792,14 @@
 				"kind": "onUse",
 				"durationMs": 10000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -212028,7 +212818,15 @@
 			"spellDamage": 13,
 			"spirit": 19,
 			"armor": 100
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278421,
@@ -212046,7 +212844,15 @@
 			"dodgeRating": 12,
 			"armor": 148,
 			"natureResistance": 8
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278422,
@@ -212064,7 +212870,15 @@
 			"spirit": 31,
 			"critRating": 14,
 			"armor": 416
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278424,
@@ -212083,7 +212897,15 @@
 			"spellDamage": 14,
 			"hitRating": 10,
 			"armor": 415
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278425,
@@ -212101,7 +212923,15 @@
 			"spellDamage": 8,
 			"spirit": 16,
 			"armor": 553
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278426,
@@ -212116,7 +212946,15 @@
 			"stamina": 13,
 			"hitRating": 15
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278427,
@@ -212139,7 +212977,15 @@
 			"dps": 61.54,
 			"damageMin": 172,
 			"damageMax": 258
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278428,
@@ -212172,7 +213018,15 @@
 			"stamina": 25,
 			"defenseRating": 11,
 			"armor": 197
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250078,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278430,
@@ -212439,7 +213293,15 @@
 			"spellDamage": 23,
 			"critRating": 21,
 			"armor": 364
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278444,
@@ -212473,7 +213335,15 @@
 			"defenseRating": 4,
 			"parryRating": 12,
 			"armor": 323
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278446,
@@ -212512,7 +213382,15 @@
 			"dps": 47.34,
 			"damageMin": 72,
 			"damageMax": 135
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278448,
@@ -212563,7 +213441,15 @@
 			"mobTypes": [
 				"Undead"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278450,
@@ -212595,7 +213481,15 @@
 			"areas": [
 				"Haunted"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278451,
@@ -212652,7 +213546,15 @@
 			"spellDamage": 7,
 			"critRating": 14,
 			"shadowResistance": 13
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278454,
@@ -212689,7 +213591,15 @@
 			"dps": 31.56,
 			"damageMin": 37,
 			"damageMax": 70
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278455,
@@ -212730,6 +213640,14 @@
 				"kind": "onUse",
 				"durationMs": 10000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -212748,7 +213666,15 @@
 			"spellDamage": 28,
 			"spellPiercing": 5,
 			"armor": 160
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278458,
@@ -212870,7 +213796,15 @@
 			"hitRating": 10,
 			"defenseRating": 9,
 			"armor": 123
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250078,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278468,
@@ -212953,7 +213887,15 @@
 			"mobTypes": [
 				"Dragonkin"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250078,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278474,
@@ -212971,7 +213913,15 @@
 			"spellDamage": 10,
 			"armor": 646,
 			"mp5": 8
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278475,
@@ -212987,7 +213937,15 @@
 			"spirit": 5,
 			"hitRating": 5,
 			"expertiseRating": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250078,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278476,
@@ -213102,6 +214060,14 @@
 				"kind": "passive",
 				"durationMs": -1
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -213119,7 +214085,15 @@
 			"spellDamage": 18,
 			"armor": 312,
 			"mp5": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278486,
@@ -213182,8 +214156,7 @@
 			"critRating": 21,
 			"expertiseRating": 10,
 			"armor": 180
-		},
-		"unreleased": true
+		}
 	},
 	{
 		"id": 278495,
@@ -213216,7 +214189,14 @@
 			"critRating": 14,
 			"armor": 298
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278497,
@@ -213233,7 +214213,14 @@
 			"defenseRating": 12,
 			"armor": 125
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278498,
@@ -213249,8 +214236,7 @@
 			"spellDamage": 13,
 			"spirit": 19
 		},
-		"unique": true,
-		"unreleased": true
+		"unique": true
 	},
 	{
 		"id": 278499,
@@ -213265,8 +214251,7 @@
 			"stamina": 12,
 			"intellect": 16,
 			"armor": 208
-		},
-		"unreleased": true
+		}
 	},
 	{
 		"id": 278500,
@@ -213284,8 +214269,7 @@
 			"intellect": 16,
 			"holyDamage": 24,
 			"armor": 846
-		},
-		"unreleased": true
+		}
 	},
 	{
 		"id": 278501,
@@ -213304,11 +214288,18 @@
 			"spirit": 11,
 			"armor": 79
 		},
-		"unreleased": true,
 		"effects": [
 			{
 				"name": "Mod Crit Chance At Target Health 06% (1306900)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -213326,8 +214317,7 @@
 			"stamina": 14,
 			"hitRating": 10,
 			"armor": 97
-		},
-		"unreleased": true
+		}
 	},
 	{
 		"id": 278503,
@@ -213343,11 +214333,18 @@
 			"stamina": 26,
 			"armor": 153
 		},
-		"unreleased": true,
 		"effects": [
 			{
 				"name": "Stealth 10 (1293069)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -213376,11 +214373,18 @@
 				"Undead"
 			]
 		},
-		"unreleased": true,
 		"effects": [
 			{
 				"name": "Resist Charm 10 (1300925)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250075,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -213400,7 +214404,14 @@
 			"spirit": 13,
 			"armor": 50
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278506,
@@ -213417,7 +214428,6 @@
 			"defenseRating": 4
 		},
 		"unique": true,
-		"unreleased": true,
 		"effects": [
 			{
 				"name": "Bramble Root (1307508)",
@@ -213445,8 +214455,7 @@
 			"hitRating": 9,
 			"defenseRating": 5,
 			"armor": 370
-		},
-		"unreleased": true
+		}
 	},
 	{
 		"id": 278508,
@@ -213464,7 +214473,15 @@
 			"spellDamage": 11,
 			"spirit": 10,
 			"armor": 63
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278509,
@@ -213481,7 +214498,15 @@
 			"stamina": 23,
 			"critRating": 14,
 			"armor": 197
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278510,
@@ -213499,7 +214524,15 @@
 			"spellDamage": 20,
 			"hitRating": 10,
 			"armor": 260
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278511,
@@ -213532,7 +214565,15 @@
 			"mobTypes": [
 				"Demon"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278513,
@@ -213549,7 +214590,15 @@
 			"defenseRating": 7,
 			"parryRating": 15,
 			"armor": 415
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278514,
@@ -213565,7 +214614,15 @@
 			"stamina": 12,
 			"intellect": 11,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250070,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278519,
@@ -213582,7 +214639,15 @@
 			"spellDamage": 11,
 			"spirit": 11
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249790,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278520,
@@ -213600,7 +214665,15 @@
 			"spellDamage": 26,
 			"spirit": 10,
 			"armor": 88
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278522,
@@ -213651,7 +214724,15 @@
 			"mobTypes": [
 				"Demon"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278526,
@@ -213669,7 +214750,15 @@
 			"healingPower": 18,
 			"spellDamage": 18,
 			"armor": 553
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278537,
@@ -213701,7 +214790,15 @@
 			"mobTypes": [
 				"Beast"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278538,
@@ -213716,7 +214813,15 @@
 			"stamina": 18,
 			"defenseRating": 5,
 			"dodgeRating": 12
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278539,
@@ -213733,7 +214838,15 @@
 			"spellDamage": 18,
 			"hitRating": 11,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278540,
@@ -213792,7 +214905,15 @@
 			"mobTypes": [
 				"Humanoid"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278542,
@@ -213811,7 +214932,15 @@
 			"spirit": 11,
 			"hitRating": 10,
 			"armor": 86
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278544,
@@ -213844,7 +214973,15 @@
 			"mobTypes": [
 				"Beast"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278545,
@@ -213876,7 +215013,15 @@
 			"intellect": 10,
 			"spellPiercing": 3,
 			"critRating": 14
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278547,
@@ -213895,7 +215040,15 @@
 			"spellDamage": 6,
 			"spellPiercing": 2
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278548,
@@ -214062,7 +215215,15 @@
 			"damageMin": 89,
 			"damageMax": 166
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278570,
@@ -214094,7 +215255,15 @@
 			"spellDamage": 26,
 			"hitRating": 10,
 			"armor": 148
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278611,
@@ -214121,7 +215290,15 @@
 			"areas": [
 				"Snowy"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278614,
@@ -214143,7 +215320,15 @@
 			"dps": 61.54,
 			"damageMin": 177,
 			"damageMax": 266
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278615,
@@ -214161,7 +215346,15 @@
 			"spellDamage": 29,
 			"spellPiercing": 3,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278616,
@@ -214179,7 +215372,15 @@
 			"intellect": 13,
 			"expertiseRating": 9,
 			"armor": 111
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278656,
@@ -214210,7 +215411,15 @@
 			"areas": [
 				"Snowy"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278657,
@@ -214228,7 +215437,15 @@
 			"spellDamage": 9,
 			"armor": 323,
 			"mp5": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278658,
@@ -214249,7 +215466,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278659,
@@ -214267,7 +215492,15 @@
 			"spirit": 24,
 			"hitRating": 10,
 			"armor": 56
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278660,
@@ -214285,7 +215518,15 @@
 			"intellect": 11,
 			"hitRating": 5,
 			"armor": 148
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278661,
@@ -214318,6 +215559,14 @@
 				},
 				"ppm": 1.95
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -214337,7 +215586,15 @@
 			"critRating": 14,
 			"armor": 100,
 			"arcaneResistance": 12
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278663,
@@ -214356,7 +215613,15 @@
 			"critRating": 14,
 			"armor": 173,
 			"arcaneResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278664,
@@ -214379,7 +215644,15 @@
 			"dps": 45.76,
 			"damageMin": 120,
 			"damageMax": 181
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278666,
@@ -214400,7 +215673,15 @@
 			"dps": 36.93,
 			"damageMin": 69,
 			"damageMax": 130
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278667,
@@ -214421,7 +215702,15 @@
 			"dps": 76.72,
 			"damageMin": 96,
 			"damageMax": 180
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278668,
@@ -214445,7 +215734,15 @@
 			"dps": 31.56,
 			"damageMin": 53,
 			"damageMax": 98
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278669,
@@ -214467,7 +215764,15 @@
 			"dps": 61.54,
 			"damageMin": 157,
 			"damageMax": 236
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278914,
@@ -214483,7 +215788,15 @@
 			"spellDamage": 18,
 			"spirit": 23,
 			"armor": 338
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278918,
@@ -214516,7 +215829,15 @@
 			"mobTypes": [
 				"Elemental"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278919,
@@ -214548,7 +215869,15 @@
 			"mobTypes": [
 				"Elemental"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278920,
@@ -214579,7 +215908,15 @@
 			"areas": [
 				"Mountainous"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278921,
@@ -214595,7 +215932,15 @@
 			"spellDamage": 19,
 			"expertiseRating": 10
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278927,
@@ -214611,7 +215956,15 @@
 			"holyDamage": 21,
 			"defenseRating": 6
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278928,
@@ -214628,7 +215981,15 @@
 			"frostDamage": 17,
 			"armor": 44,
 			"mp5": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278929,
@@ -214651,6 +216012,14 @@
 				"name": "Decrease Threat All 02 (1298502)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -214667,7 +216036,15 @@
 			"stamina": 16,
 			"critRating": 14,
 			"armor": 136
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278931,
@@ -214685,7 +216062,15 @@
 			"spellDamage": 27,
 			"critRating": 7,
 			"armor": 416
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278932,
@@ -214702,7 +216087,15 @@
 			"holyDamage": 26,
 			"critRating": 21,
 			"armor": 646
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278933,
@@ -214717,7 +216110,15 @@
 			"stamina": 10,
 			"critRating": 14,
 			"frostResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278934,
@@ -214736,7 +216137,15 @@
 			"critRating": 14,
 			"armor": 88,
 			"shadowResistance": 12
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278935,
@@ -214751,7 +216160,15 @@
 			"spellPiercing": 6,
 			"hitRating": 20,
 			"armor": 197
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278936,
@@ -214773,6 +216190,14 @@
 			{
 				"name": "Reduce Dispel Type Duration - Poison 10 (1294777)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -214799,6 +216224,14 @@
 				"procChance": 0.07,
 				"icdMs": 100
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -214821,6 +216254,14 @@
 				"kind": "onUse",
 				"durationMs": 10000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -214839,7 +216280,15 @@
 			"spellDamage": 11,
 			"armor": 312,
 			"mp5": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278947,
@@ -214856,7 +216305,15 @@
 			"spellDamage": 18,
 			"spirit": 16,
 			"armor": 123
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278958,
@@ -214874,7 +216331,15 @@
 			"expertiseRating": 10,
 			"defenseRating": 10,
 			"armor": 173
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278959,
@@ -214891,7 +216356,15 @@
 			"spellDamage": 28,
 			"spellPiercing": 5,
 			"armor": 312
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278960,
@@ -214924,7 +216397,15 @@
 			"mobTypes": [
 				"Beast"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278961,
@@ -214942,7 +216423,15 @@
 			"armor": 507,
 			"fireResistance": 8,
 			"natureResistance": 9
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278962,
@@ -214957,7 +216446,15 @@
 			"stamina": 16,
 			"hitRating": 5,
 			"armor": 50
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278963,
@@ -214977,6 +216474,14 @@
 			{
 				"name": "Totem of Elders (1308939)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -215001,7 +216506,15 @@
 			"dps": 58.52,
 			"damageMin": 159,
 			"damageMax": 239
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278992,
@@ -215021,7 +216534,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279047,
@@ -215037,7 +216558,14 @@
 			"hitRating": 10,
 			"armor": 50
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279246,
@@ -215832,7 +217360,15 @@
 			"spellDamage": 25,
 			"critRating": 14,
 			"armor": 148
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279484,
@@ -215849,7 +217385,15 @@
 			"spirit": 15,
 			"hitRating": 10,
 			"armor": 81
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279485,
@@ -215867,7 +217411,15 @@
 			"spellDamage": 12,
 			"critRating": 7,
 			"armor": 123
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279486,
@@ -215883,7 +217435,15 @@
 			"stamina": 27,
 			"critRating": 21,
 			"armor": 738
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250076,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279487,
@@ -215900,7 +217460,15 @@
 			"spellDamage": 12,
 			"spirit": 24,
 			"armor": 75
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279488,
@@ -215922,6 +217490,14 @@
 				"name": "Nightsaber Leggings (1308020)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -215940,7 +217516,15 @@
 			"spellDamage": 18,
 			"spellPiercing": 3,
 			"armor": 234
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279490,
@@ -216011,11 +217595,18 @@
 			"defenseRating": 6,
 			"armor": 529
 		},
-		"unreleased": true,
 		"effects": [
 			{
 				"name": "Increase Threat All 02 (1292684)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259867,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -216036,7 +217627,14 @@
 			"critRating": 14,
 			"armor": 208
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259907,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279495,
@@ -216053,7 +217651,14 @@
 			"shadowDamage": 54,
 			"armor": 100
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259866,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279496,
@@ -216071,7 +217676,14 @@
 			"spellDamage": 22,
 			"armor": 581
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259902,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279497,
@@ -216091,7 +217703,14 @@
 			"spellDamage": 9,
 			"armor": 268
 		},
-		"unreleased": true
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259904,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279511,
@@ -216109,7 +217728,15 @@
 			"spellDamage": 7,
 			"armor": 44,
 			"bonusArmor": 110
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279512,
@@ -216126,7 +217753,15 @@
 			"healingPower": 13,
 			"spellDamage": 13
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279513,
@@ -216150,7 +217785,15 @@
 			"dps": 30.01,
 			"damageMin": 37,
 			"damageMax": 70
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279514,
@@ -216168,7 +217811,15 @@
 			"spellDamage": 8,
 			"armor": 111,
 			"mp5": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279515,
@@ -216184,7 +217835,15 @@
 			"intellect": 21,
 			"armor": 338,
 			"frostResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279516,
@@ -216202,7 +217861,15 @@
 			"spellDamage": 27,
 			"hitRating": 10,
 			"armor": 364
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279517,
@@ -216218,7 +217885,15 @@
 			"stamina": 10,
 			"armor": 415,
 			"frostResistance": 20
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279518,
@@ -216234,7 +217909,15 @@
 			"defenseRating": 8,
 			"bonusArmor": 80
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Trash",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279824,
@@ -219208,6 +220891,14 @@
 				"kind": "proc",
 				"durationMs": 5000,
 				"ppm": 2.1
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -230240,6 +231931,14 @@
 		"stats": {
 			"natureResistance": 20
 		},
-		"limitCategory": 721
+		"limitCategory": 721,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	}
 ]
