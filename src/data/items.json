@@ -26,7 +26,7 @@
 				"stats": {
 					"strength": 200
 				},
-				"ppm": 1.05
+				"ppm": 1
 			}
 		],
 		"sources": [
@@ -221,7 +221,7 @@
 				"name": "Frostbolt (13439)",
 				"kind": "proc",
 				"durationMs": 5000,
-				"ppm": 4.6
+				"ppm": 4.65
 			}
 		]
 	},
@@ -3304,7 +3304,7 @@
 				"name": "Focus (18803)",
 				"kind": "proc",
 				"durationMs": 4000,
-				"ppm": 1.15
+				"ppm": 1
 			}
 		]
 	},
@@ -16808,7 +16808,7 @@
 				"name": "Blight (9796)",
 				"kind": "proc",
 				"durationMs": 60000,
-				"ppm": 0.95
+				"ppm": 1
 			}
 		],
 		"sources": [
@@ -57380,7 +57380,7 @@
 			{
 				"name": "Chain Lightning (16921)",
 				"kind": "proc",
-				"ppm": 0.9
+				"ppm": 1
 			}
 		],
 		"sources": [
@@ -59774,7 +59774,7 @@
 			{
 				"name": "Wound (14126)",
 				"kind": "proc",
-				"ppm": 0.9
+				"ppm": 1
 			}
 		],
 		"sources": [
@@ -95976,7 +95976,8 @@
 			{
 				"name": "Windreaper (20586)",
 				"kind": "proc",
-				"durationMs": 10000
+				"durationMs": 10000,
+				"ppm": 2
 			}
 		],
 		"sources": [
@@ -106502,14 +106503,6 @@
 				"durationMs": 3000,
 				"ppm": 2.1
 			}
-		],
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11982,
-				"zoneKind": "raid"
-			}
 		]
 	},
 	{
@@ -110631,8 +110624,8 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11982,
+				"zoneId": 16597,
+				"npcId": 257638,
 				"zoneKind": "raid"
 			}
 		]
@@ -115514,7 +115507,7 @@
 			{
 				"name": "Hedgecutter (1302344)",
 				"kind": "proc",
-				"ppm": 1.95
+				"ppm": 2.05
 			}
 		],
 		"sources": [
@@ -116385,7 +116378,7 @@
 			{
 				"name": "Treant Slayer (1302354)",
 				"kind": "proc",
-				"ppm": 1.8
+				"ppm": 2.05
 			}
 		],
 		"sources": [
@@ -116669,14 +116662,6 @@
 				"name": "Eye of Divinity (23101)",
 				"kind": "passive",
 				"durationMs": -1
-			}
-		],
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12018,
-				"zoneKind": "raid"
 			}
 		]
 	},
@@ -118688,15 +118673,7 @@
 			"healingPower": 34,
 			"spellDamage": 34
 		},
-		"unreleased": true,
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11502,
-				"zoneKind": "raid"
-			}
-		]
+		"unreleased": true
 	},
 	{
 		"id": 18815,
@@ -118712,14 +118689,6 @@
 			{
 				"name": "Fiery Aura (23266)",
 				"kind": "passive"
-			}
-		],
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11502,
-				"zoneKind": "raid"
 			}
 		]
 	},
@@ -118743,32 +118712,6 @@
 					"spellDamage": 175
 				}
 			}
-		],
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11982,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12057,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12056,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11988,
-				"zoneKind": "raid"
-			}
 		]
 	},
 	{
@@ -118787,33 +118730,7 @@
 			"critRating": 14
 		},
 		"unique": true,
-		"unreleased": true,
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11982,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12057,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12056,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11988,
-				"zoneKind": "raid"
-			}
-		]
+		"unreleased": true
 	},
 	{
 		"id": 18825,
@@ -120365,33 +120282,7 @@
 			"bonusArmor": 110
 		},
 		"unique": true,
-		"unreleased": true,
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12118,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12259,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12264,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12098,
-				"zoneKind": "raid"
-			}
-		]
+		"unreleased": true
 	},
 	{
 		"id": 18948,
@@ -122275,15 +122166,7 @@
 			"spirit": 10
 		},
 		"unique": true,
-		"unreleased": true,
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 11502,
-				"zoneKind": "raid"
-			}
-		]
+		"unreleased": true
 	},
 	{
 		"id": 19140,
@@ -122299,15 +122182,7 @@
 			"healingPower": 46,
 			"spellDamage": 15
 		},
-		"unreleased": true,
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12018,
-				"zoneKind": "raid"
-			}
-		]
+		"unreleased": true
 	},
 	{
 		"id": 19141,
@@ -122343,33 +122218,7 @@
 			"healingPower": 33,
 			"spellDamage": 33
 		},
-		"unreleased": true,
-		"sources": [
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12118,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12259,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12264,
-				"zoneKind": "raid"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 2717,
-				"npcId": 12098,
-				"zoneKind": "raid"
-			}
-		]
+		"unreleased": true
 	},
 	{
 		"id": 19148,
@@ -215557,7 +215406,7 @@
 					"healingPower": 50,
 					"spellDamage": 50
 				},
-				"ppm": 1.95
+				"ppm": 2
 			}
 		],
 		"sources": [

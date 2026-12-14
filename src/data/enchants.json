@@ -2965,6 +2965,35 @@
 		]
 	},
 	{
+		"effectId": 2504,
+		"itemId": 18259,
+		"spellId": 22747,
+		"name": "Enchant Weapon - Spell Power",
+		"icon": "inv_misc_note_01",
+		"slots": [
+			"weapon"
+		],
+		"quality": "rare",
+		"stats": {
+			"healingPower": 30,
+			"spellDamage": 30
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "raid"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "raid"
+			}
+		]
+	},
+	{
 		"effectId": 2543,
 		"itemId": 18329,
 		"spellId": 22841,
@@ -3473,6 +3502,50 @@
 		]
 	},
 	{
+		"effectId": 7659,
+		"itemId": 274391,
+		"spellId": 1219577,
+		"name": "Enchant Off-Hand - Superior Intellect",
+		"icon": "inv_enchant_formulasuperior_01",
+		"slots": [
+			"weapon"
+		],
+		"quality": "rare",
+		"only": "offHand",
+		"stats": {
+			"intellect": 9
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96422,
+				"name": "Dust to Dust"
+			}
+		]
+	},
+	{
+		"effectId": 7660,
+		"itemId": 274392,
+		"spellId": 1219578,
+		"name": "Enchant Off-Hand - Excellent Spirit",
+		"icon": "inv_enchant_formulasuperior_01",
+		"slots": [
+			"weapon"
+		],
+		"quality": "rare",
+		"only": "offHand",
+		"stats": {
+			"spirit": 12
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96422,
+				"name": "Dust to Dust"
+			}
+		]
+	},
+	{
 		"effectId": 7661,
 		"itemId": 274393,
 		"spellId": 1219579,
@@ -3533,6 +3606,48 @@
 				"npcName": "Alynsia",
 				"zoneId": 44,
 				"faction": "alliance"
+			}
+		]
+	},
+	{
+		"effectId": 7663,
+		"itemId": 274395,
+		"spellId": 1219581,
+		"name": "Enchant Shield - Excellent Stamina",
+		"icon": "inv_enchant_formulasuperior_01",
+		"slots": [
+			"weapon"
+		],
+		"quality": "rare",
+		"only": "shield",
+		"stats": {
+			"stamina": 12
+		},
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96422,
+				"name": "Dust to Dust"
+			}
+		]
+	},
+	{
+		"effectId": 7664,
+		"itemId": 274400,
+		"spellId": 1220596,
+		"name": "Enchant Shield - Critical Strike",
+		"icon": "inv_enchant_formulasuperior_01",
+		"slots": [
+			"weapon"
+		],
+		"quality": "rare",
+		"only": "shield",
+		"hasEffect": true,
+		"sources": [
+			{
+				"kind": "quest",
+				"questId": 96422,
+				"name": "Dust to Dust"
 			}
 		]
 	},

@@ -2,6 +2,37 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-14: WoWSims 3e9640d89e
+
+10 source lost, 1 source changed, 10 other changes
+
+**Source lost (10)**
+- Earthshaker (17073, epic 66, weapon): was drop npc 11982 zone 2717
+- The Eye of Divinity (18646, epic 71, trinket): was drop npc 12018 zone 2717
+- Choker of the Fire Lord (18814, epic 78, neck): was drop npc 11502 zone 2717
+- Essence of the Pure Flame (18815, epic 75, trinket): was drop npc 11502 zone 2717
+- Talisman of Ephemeral Power (18820, epic 66, trinket): was drop npc 11982 zone 2717; drop npc 11988 zone 2717; drop npc 12056 zone 2717; drop npc 12057 zone 2717
+- Quick Strike Ring (18821, epic 67, finger): was drop npc 11982 zone 2717; drop npc 11988 zone 2717; drop npc 12056 zone 2717; drop npc 12057 zone 2717
+- Heavy Dark Iron Ring (18879, epic 66, finger): was drop npc 12098 zone 2717; drop npc 12118 zone 2717; drop npc 12259 zone 2717; drop npc 12264 zone 2717
+- Band of Sulfuras (19138, epic 78, finger): was drop npc 11502 zone 2717
+- Cauterizing Band (19140, epic 71, finger): was drop npc 12018 zone 2717
+- Ring of Spell Power (19147, epic 66, finger): was drop npc 12098 zone 2717; drop npc 12118 zone 2717; drop npc 12259 zone 2717; drop npc 12264 zone 2717
+
+**Source changed (1)**
+- Eskhandar's Right Claw (18203, epic 65, weapon): drop npc 11982 zone 2717 → drop npc 257638 zone 16597
+
+**Other changes (10)**
+- Destiny (647, epic 57, weapon): effects
+- Hammer of the Northern Wind (810, epic 54, weapon): effects
+- Hand of Edward the Odd (2243, epic 62, weapon): effects
+- Blight (7959, rare 50, weapon): effects
+- Masterwork Stormhammer (12794, rare 63, weapon): effects
+- Grim Reaper (13054, rare 40, weapon): effects
+- Windreaper (15853, rare 60, weapon): effects
+- Hedgecutter (18498, rare 60, weapon): effects
+- Treant's Bane (18538, epic 63, weapon): effects
+- Hexcalibur (278661, epic 65, weapon): effects
+
 ## 2026-12-14: WoWSims 0f86444001
 
 215 source gained, 21 other changes
