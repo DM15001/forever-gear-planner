@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T07:33:47.828Z",
-	"inputs": "8b3f6681a93cf2f8",
+	"generatedAt": "2026-12-14T16:35:54.902Z",
+	"inputs": "f76a3125e7e95e9c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.31,
-			"mainHand": -29.09
+			"mainHand": -29.09,
+			"offHand": -3.31
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -40.25,
 			"offHand": -11.17,
+			"mainHand": -40.25,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -11.26,
-			"mainHand": -36.83
+			"mainHand": -36.83,
+			"offHand": -11.26
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -183,12 +183,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -29.4,
 			"offHand": -6.4,
+			"mainHand": -29.4,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -23.05,
-					"offHand": -0.01
+					"offHand": -0.01,
+					"mainHand": -23.05
 				}
 			}
 		},
@@ -219,8 +219,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -26.48,
-			"offHand": -6.36
+			"offHand": -6.36,
+			"mainHand": -26.48
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -245,8 +245,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -38.79,
-			"offHand": -11.47
+			"offHand": -11.47,
+			"mainHand": -38.79
 		},
 		"228162": {
 			"name": "Deceit",
@@ -259,8 +259,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -17.57,
-			"mainHand": -53.63
+			"mainHand": -53.63,
+			"offHand": -17.57
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -46.09,
 			"offHand": -15.91,
+			"mainHand": -46.09,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -331,8 +331,8 @@
 			"offHand": -15.82,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -36.96,
-					"offHand": -9.42
+					"offHand": -9.42,
+					"mainHand": -36.96
 				}
 			}
 		},
@@ -364,15 +364,15 @@
 			"offHand": 3.69,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 5.97,
-					"offHand": 14.93
+					"offHand": 14.93,
+					"mainHand": 5.97
 				}
 			}
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"mainHand": -42,
-			"offHand": -15.56
+			"offHand": -15.56,
+			"mainHand": -42
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -395,8 +395,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -80.01,
-			"offHand": -35.21
+			"offHand": -35.21,
+			"mainHand": -80.01
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
@@ -404,8 +404,8 @@
 			"offHand": -4,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": 0.57,
-					"mainHand": -21.35
+					"mainHand": -21.35,
+					"offHand": 0.57
 				}
 			}
 		},

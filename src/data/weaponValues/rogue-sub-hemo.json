@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T08:43:42.381Z",
-	"inputs": "82e7191005060b63",
+	"generatedAt": "2026-12-14T17:39:39.911Z",
+	"inputs": "eff64dbb4553ee98",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
-			"offHand": -20.56,
-			"mainHand": -96.79
+			"mainHand": -96.79,
+			"offHand": -20.56
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"mainHand": -60.86,
 			"offHand": -30.71,
+			"mainHand": -60.86,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -56.2,
@@ -414,23 +414,23 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"offHand": -24.36,
-			"mainHand": -73.69
+			"mainHand": -73.69,
+			"offHand": -24.36
 		},
 		"13204": {
 			"name": "Bashguuder",
-			"offHand": -19.75,
-			"mainHand": -68.01
+			"mainHand": -68.01,
+			"offHand": -19.75
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -18.31,
-			"mainHand": -42.71
+			"mainHand": -42.71,
+			"offHand": -18.31
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"offHand": -18.23,
 			"mainHand": -39.21,
+			"offHand": -18.23,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -22.49,
@@ -440,8 +440,8 @@
 		},
 		"13286": {
 			"name": "Rivenspike",
-			"offHand": -38.9,
-			"mainHand": -43.09
+			"mainHand": -43.09,
+			"offHand": -38.9
 		},
 		"13349": {
 			"name": "Scepter of the Unholy",
@@ -517,8 +517,8 @@
 		},
 		"15217": {
 			"name": "Widow Blade",
-			"offHand": -34.95,
-			"mainHand": -87.5
+			"mainHand": -87.5,
+			"offHand": -34.95
 		},
 		"15218": {
 			"name": "Crystal Sword",
@@ -591,8 +591,8 @@
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
-			"offHand": -37.85,
-			"mainHand": -62.61
+			"mainHand": -62.61,
+			"offHand": -37.85
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -601,8 +601,8 @@
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
-			"offHand": -25.99,
 			"mainHand": -65.28,
+			"offHand": -25.99,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -59.48,
@@ -623,8 +623,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -32.74,
-			"mainHand": -79.72
+			"mainHand": -79.72,
+			"offHand": -32.74
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -632,8 +632,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"offHand": -13.67,
-			"mainHand": -61.86
+			"mainHand": -61.86,
+			"offHand": -13.67
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -642,8 +642,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"offHand": -33.23,
-			"mainHand": -58.33
+			"mainHand": -58.33,
+			"offHand": -33.23
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -669,8 +669,8 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"offHand": -25.54,
-			"mainHand": 2.06
+			"mainHand": 2.06,
+			"offHand": -25.54
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
@@ -679,8 +679,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -32.65,
-			"mainHand": -40.51
+			"mainHand": -40.51,
+			"offHand": -32.65
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -741,8 +741,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -60.47,
-			"offHand": -17.85
+			"offHand": -17.85,
+			"mainHand": -60.47
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -819,8 +819,8 @@
 			"mainHand": -26.8,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -6.08,
-					"mainHand": -18.79
+					"mainHand": -18.79,
+					"offHand": -6.08
 				}
 			}
 		},
@@ -841,8 +841,8 @@
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"mainHand": -28.64,
-			"offHand": -29.39
+			"offHand": -29.39,
+			"mainHand": -28.64
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -861,8 +861,8 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"offHand": -10.05,
-			"mainHand": -27.59
+			"mainHand": -27.59,
+			"offHand": -10.05
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
@@ -871,8 +871,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -33.11,
-			"offHand": -30.97
+			"offHand": -30.97,
+			"mainHand": -33.11
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -975,8 +975,8 @@
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"offHand": -27.44,
-			"mainHand": -29.33
+			"mainHand": -29.33,
+			"offHand": -27.44
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -1082,8 +1082,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": 11.13,
-			"offHand": -7.07
+			"offHand": -7.07,
+			"mainHand": 11.13
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1095,8 +1095,8 @@
 		},
 		"272847": {
 			"name": "Premier Grand Marshal's Punisher",
-			"offHand": -17.21,
-			"mainHand": 5.32
+			"mainHand": 5.32,
+			"offHand": -17.21
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -1113,12 +1113,12 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -53.92,
 			"offHand": -38.64,
+			"mainHand": -53.92,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -41.47,
-					"offHand": -32.25
+					"offHand": -32.25,
+					"mainHand": -41.47
 				}
 			}
 		},
@@ -1135,13 +1135,13 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -47.31,
-			"offHand": -13.58
+			"offHand": -13.58,
+			"mainHand": -47.31
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -35.96,
-			"mainHand": -54.16
+			"mainHand": -54.16,
+			"offHand": -35.96
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1213,8 +1213,8 @@
 			"offHand": -18.71,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -41.63,
-					"offHand": -10.6
+					"offHand": -10.6,
+					"mainHand": -41.63
 				}
 			}
 		},
@@ -1271,8 +1271,8 @@
 			"offHand": -21.32,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -15.58,
-					"mainHand": -2.53
+					"mainHand": -2.53,
+					"offHand": -15.58
 				}
 			}
 		},
@@ -1336,8 +1336,8 @@
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
-			"mainHand": -35.17,
-			"offHand": -15.27
+			"mainHand": -31.11,
+			"offHand": -9.72
 		},
 		"281586": {
 			"name": "Elderwild Construction Hammer",

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T07:34:18.314Z",
-	"inputs": "38e94407968c52be",
+	"generatedAt": "2026-12-14T16:54:23.324Z",
+	"inputs": "ebdf022799569182",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.39,
-			"offHand": -9.28
+			"offHand": -9.28,
+			"mainHand": -25.39
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.97,
-			"offHand": -14.46
+			"offHand": -14.46,
+			"mainHand": -38.97
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -322,8 +322,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"mainHand": -36.94,
-			"offHand": -24.24
+			"offHand": -24.24,
+			"mainHand": -36.94
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -482,8 +482,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -18.83,
 			"offHand": -11.61,
+			"mainHand": -18.83,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -12.12,
@@ -876,7 +876,7 @@
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
-			"offHand": -5.52
+			"offHand": -2.87
 		},
 		"281587": {
 			"name": "Greatflank Flayer",
@@ -902,8 +902,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -20.36,
 			"offHand": -8.31,
+			"mainHand": -20.36,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -15.57,
