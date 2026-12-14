@@ -1,22 +1,26 @@
 {
 	"note": "Stat weights of this build, measured with the WoWSims simulator on its preset by scripts/build-weights.mjs. The planner uses them instead of the weights in src/specs, unless \"held\" is true: then a weight moved so far that a person should look first.",
-	"inputs": "db75a5e15e0a11fe",
+	"inputs": "a70630a7ad545710",
 	"measuredOn": "2026-12-14",
 	"iterations": 8000,
 	"unit": "spellDamage",
-	"referenceDps": 944.2,
-	"dpsPerPoint": 0.6941,
+	"referenceDps": 1001.6,
+	"dpsPerPoint": 0.7067,
 	"stats": {
-		"intellect": 0.41,
-		"spirit": 0.09,
+		"intellect": 0.63,
+		"spirit": 0.29,
 		"spellDamage": 1,
 		"arcaneDamage": 0.12,
 		"fireDamage": 0.88,
-		"critRating": 0.85,
-		"hasteRating": 0.5,
-		"spellPiercing": 2.2,
-		"hitRating": 1.71
+		"critRating": 0.93,
+		"hasteRating": 0.47,
+		"spellPiercing": 2.33,
+		"hitRating": 1.7
 	},
-	"hitCapPercent": 16.1,
-	"hitRatingOverCap": 0
+	"hitCapPercent": 16.2,
+	"hitRatingOverCap": 0,
+	"held": true,
+	"reasons": [
+		"intellect: 0.41 in use, 0.63 measured"
+	]
 }
