@@ -106375,11 +106375,21 @@
 		"icon": "inv_misc_monsterscales_15",
 		"slot": "trinket",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"mp5": 10
+			"mp5": 8
 		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Dragonkin"
+				],
+				"stats": {
+					"spellDamage": 33
+				}
+			}
+		],
 		"fightTags": {
 			"mobTypes": [
 				"Dragonkin"
@@ -106410,13 +106420,13 @@
 		"icon": "inv_misc_book_07",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 8,
 			"intellect": 14,
-			"healingPower": 20,
-			"spellDamage": 20,
+			"healingPower": 21,
+			"spellDamage": 21,
 			"spirit": 7
 		},
 		"weapon": {
@@ -106449,15 +106459,15 @@
 		"icon": "inv_axe_09",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"weapon": {
 			"type": "axe",
 			"hand": "oneHand",
 			"speed": 2.9,
-			"dps": 47.34,
-			"damageMin": 96,
-			"damageMax": 178
+			"dps": 51.64,
+			"damageMin": 104,
+			"damageMax": 195
 		},
 		"effects": [
 			{
@@ -106511,15 +106521,15 @@
 		"icon": "inv_sword_18",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"weapon": {
 			"type": "sword",
 			"hand": "oneHand",
 			"speed": 2.6,
-			"dps": 47.34,
-			"damageMin": 86,
-			"damageMax": 160
+			"dps": 51.64,
+			"damageMin": 93,
+			"damageMax": 175
 		},
 		"unique": true,
 		"effects": [
@@ -106545,15 +106555,15 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 9,
 			"intellect": 11,
-			"healingPower": 16,
-			"spellDamage": 16,
+			"healingPower": 18,
+			"spellDamage": 18,
 			"critRating": 7,
-			"armor": 50,
+			"armor": 52,
 			"arcaneResistance": 6,
 			"frostResistance": 6
 		},
@@ -110562,19 +110572,19 @@
 		"icon": "inv_misc_monsterclaw_04",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 7,
-			"agility": 8
+			"agility": 9
 		},
 		"weapon": {
 			"type": "fist",
 			"hand": "offHand",
 			"speed": 1.5,
-			"dps": 47.34,
-			"damageMin": 49,
-			"damageMax": 92
+			"dps": 51.64,
+			"damageMin": 54,
+			"damageMax": 101
 		},
 		"setId": 261,
 		"setName": "Spirit of Eskhandar",
@@ -110601,15 +110611,15 @@
 		"icon": "inv_misc_monsterclaw_04",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"weapon": {
 			"type": "fist",
 			"hand": "mainHand",
 			"speed": 1.5,
-			"dps": 47.34,
-			"damageMin": 49,
-			"damageMax": 92
+			"dps": 51.64,
+			"damageMin": 54,
+			"damageMax": 101
 		},
 		"setId": 261,
 		"setName": "Spirit of Eskhandar",
@@ -110640,10 +110650,28 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
+			"stamina": 10,
+			"attackPower": 16,
+			"rangedAttackPower": 16,
 			"hitRating": 10,
 			"critRating": 14,
 			"armor": 50
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 15,
+					"rangedAttackPower": 15
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
 		},
 		"setId": 261,
 		"setName": "Spirit of Eskhandar",
@@ -110662,12 +110690,29 @@
 		"icon": "inv_belt_12",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 14,
-			"critRating": 14,
-			"dodgeRating": 12
+			"stamina": 12,
+			"attackPower": 22,
+			"rangedAttackPower": 22,
+			"critRating": 14
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 27,
+					"rangedAttackPower": 27
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
 		},
 		"setId": 261,
 		"setName": "Spirit of Eskhandar",
@@ -111839,10 +111884,10 @@
 		"icon": "inv_sword_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 11
+			"stamina": 13
 		},
 		"fightTags": {
 			"mobTypes": [
@@ -111853,9 +111898,9 @@
 			"type": "sword",
 			"hand": "mainHand",
 			"speed": 2,
-			"dps": 47.34,
-			"damageMin": 75,
-			"damageMax": 114
+			"dps": 51.64,
+			"damageMin": 82,
+			"damageMax": 124
 		},
 		"unique": true,
 		"classes": [
@@ -118638,11 +118683,12 @@
 		"icon": "inv_jewelry_ring_13",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"defenseRating": 4,
-			"bonusArmor": 50,
+			"expertiseRating": 5,
+			"defenseRating": 6,
+			"bonusArmor": 40,
 			"arcaneResistance": 8,
 			"fireResistance": 8,
 			"frostResistance": 8,
@@ -144655,6 +144701,7 @@
 				"Dragonkin"
 			]
 		},
+		"unique": true,
 		"effects": [
 			{
 				"name": "Draconic Infused Emblem (1318931)",
@@ -162411,19 +162458,19 @@
 		"name": "Deceit",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 7,
+			"stamina": 9,
 			"dodgeRating": 12
 		},
 		"weapon": {
 			"type": "dagger",
 			"hand": "mainHand",
 			"speed": 1.6,
-			"dps": 47.34,
-			"damageMin": 53,
-			"damageMax": 98
+			"dps": 51.64,
+			"damageMin": 57,
+			"damageMax": 107
 		},
 		"effects": [
 			{
@@ -162440,10 +162487,10 @@
 		"slot": "ranged",
 		"rangedType": "thrown",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 8,
+			"stamina": 4,
 			"attackPower": 12,
 			"rangedAttackPower": 12,
 			"critRating": 7
@@ -162454,8 +162501,8 @@
 					"Dragonkin"
 				],
 				"stats": {
-					"attackPower": 12,
-					"rangedAttackPower": 12
+					"attackPower": 27,
+					"rangedAttackPower": 27
 				}
 			}
 		],
@@ -162466,9 +162513,9 @@
 		},
 		"weapon": {
 			"speed": 2.6,
-			"dps": 42.61,
-			"damageMin": 77,
-			"damageMax": 144
+			"dps": 46.47,
+			"damageMin": 84,
+			"damageMax": 157
 		}
 	},
 	{
@@ -162477,23 +162524,24 @@
 		"icon": "inv_misc_key_15",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 27,
-			"intellect": 20,
-			"healingPower": 94,
-			"spellDamage": 94,
+			"stamina": 22,
+			"intellect": 23,
+			"healingPower": 98,
+			"spellDamage": 98,
 			"spellPiercing": 5,
-			"spirit": 17
+			"spirit": 18,
+			"critRating": 14
 		},
 		"weapon": {
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 3.3,
-			"dps": 45.76,
-			"damageMin": 120,
-			"damageMax": 181
+			"dps": 49.92,
+			"damageMin": 131,
+			"damageMax": 198
 		}
 	},
 	{
@@ -196404,10 +196452,10 @@
 		"ilvl": 60,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 17,
-			"stamina": 17,
-			"intellect": 11,
-			"spirit": 9,
+			"agility": 22,
+			"stamina": 10,
+			"intellect": 6,
+			"critRating": 14,
 			"armor": 290,
 			"natureResistance": 7
 		},
@@ -197372,11 +197420,11 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 18,
-			"agility": 12,
 			"stamina": 19,
-			"intellect": 14,
+			"intellect": 12,
 			"healingPower": 11,
 			"spellDamage": 11,
+			"critRating": 14,
 			"armor": 338,
 			"natureResistance": 10
 		},
@@ -197406,10 +197454,11 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 14,
-			"stamina": 15,
-			"intellect": 13,
+			"stamina": 13,
+			"intellect": 10,
 			"healingPower": 12,
 			"spellDamage": 12,
+			"hitRating": 9,
 			"armor": 242,
 			"natureResistance": 7
 		},
@@ -197439,10 +197488,11 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 14,
-			"stamina": 19,
+			"stamina": 15,
 			"intellect": 10,
-			"healingPower": 11,
-			"spellDamage": 11,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"expertiseRating": 10,
 			"armor": 290,
 			"natureResistance": 7
 		},
@@ -197471,11 +197521,12 @@
 		"ilvl": 60,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 14,
-			"stamina": 15,
-			"intellect": 12,
+			"strength": 13,
+			"stamina": 10,
+			"intellect": 9,
 			"healingPower": 13,
 			"spellDamage": 13,
+			"critRating": 14,
 			"armor": 266,
 			"natureResistance": 7
 		},
@@ -209550,20 +209601,20 @@
 		"name": "Dreampiercer",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 21,
-			"stamina": 18,
-			"spirit": 14
+			"strength": 22,
+			"stamina": 19,
+			"spirit": 15
 		},
 		"weapon": {
 			"type": "polearm",
 			"hand": "twoHand",
-			"speed": 3,
-			"dps": 61.54,
-			"damageMin": 147,
-			"damageMax": 222
+			"speed": 3.2,
+			"dps": 67.13,
+			"damageMin": 171,
+			"damageMax": 258
 		},
 		"effects": [
 			{
@@ -209616,8 +209667,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
-			"intellect": 14,
+			"stamina": 13,
+			"intellect": 11,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"hitRating": 15,
 			"armor": 111,
 			"mp5": 5
@@ -209692,10 +209745,9 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 10,
-			"stamina": 32,
+			"stamina": 37,
 			"defenseRating": 11,
-			"armor": 738,
-			"bonusArmor": 200
+			"armor": 738
 		},
 		"sources": [
 			{
@@ -209741,13 +209793,13 @@
 		"icon": "inv_hand_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 11,
-			"healingPower": 94,
-			"spellDamage": 94,
-			"spirit": 10
+			"stamina": 6,
+			"healingPower": 98,
+			"spellDamage": 98,
+			"hitRating": 11
 		},
 		"versus": [
 			{
@@ -209755,7 +209807,7 @@
 					"Demon"
 				],
 				"stats": {
-					"spellDamage": 18
+					"spellDamage": 26
 				}
 			}
 		],
@@ -209768,9 +209820,9 @@
 			"type": "fist",
 			"hand": "oneHand",
 			"speed": 2.6,
-			"dps": 31.56,
-			"damageMin": 57,
-			"damageMax": 107
+			"dps": 34.43,
+			"damageMin": 62,
+			"damageMax": 116
 		},
 		"sources": [
 			{
@@ -209792,10 +209844,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
-			"intellect": 10,
 			"healingPower": 15,
 			"spellDamage": 15,
 			"spirit": 12,
+			"hitRating": 10,
 			"armor": 44
 		},
 		"sources": [
@@ -209817,8 +209869,9 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
+			"strength": 10,
 			"agility": 20,
+			"hitRating": 10,
 			"armor": 136
 		},
 		"fightTags": {
@@ -209852,10 +209905,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
+			"strength": 11,
 			"agility": 11,
 			"stamina": 24,
-			"spirit": 16,
-			"defenseRating": 7,
+			"defenseRating": 11,
 			"armor": 148
 		},
 		"sources": [
@@ -209878,9 +209931,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
+			"intellect": 7,
 			"healingPower": 21,
 			"spellDamage": 21,
-			"spirit": 10,
+			"spirit": 6,
 			"armor": 182,
 			"natureResistance": 7
 		},
@@ -209904,10 +209958,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 18,
-			"agility": 13,
+			"agility": 14,
 			"stamina": 14,
 			"armor": 507,
-			"natureResistance": 11
+			"natureResistance": 10
 		},
 		"versus": [
 			{
@@ -209944,9 +209998,9 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
-			"attackPower": 14,
-			"rangedAttackPower": 14,
+			"stamina": 14,
+			"attackPower": 28,
+			"rangedAttackPower": 28,
 			"critRating": 14,
 			"armor": 50
 		},
@@ -209965,12 +210019,13 @@
 		"icon": "inv_shield_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"defenseRating": 12,
-			"blockValue": 44,
-			"armor": 2468
+			"stamina": 13,
+			"defenseRating": 8,
+			"blockValue": 48,
+			"armor": 2645
 		},
 		"weapon": {
 			"type": "shield",
@@ -209997,11 +210052,11 @@
 		"icon": "inv_axe_2h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 27,
-			"stamina": 23
+			"strength": 29,
+			"stamina": 24
 		},
 		"versus": [
 			{
@@ -210026,10 +210081,10 @@
 		"weapon": {
 			"type": "axe",
 			"hand": "twoHand",
-			"speed": 3.4,
-			"dps": 61.54,
-			"damageMin": 167,
-			"damageMax": 251
+			"speed": 3.7,
+			"dps": 67.13,
+			"damageMin": 198,
+			"damageMax": 298
 		},
 		"effects": [
 			{
@@ -210053,19 +210108,19 @@
 		"icon": "inv_sword_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"attackPower": 20,
-			"rangedAttackPower": 20
+			"attackPower": 24,
+			"rangedAttackPower": 24
 		},
 		"weapon": {
 			"type": "sword",
 			"hand": "oneHand",
 			"speed": 2.5,
-			"dps": 47.34,
-			"damageMin": 82,
-			"damageMax": 154
+			"dps": 51.64,
+			"damageMin": 90,
+			"damageMax": 168
 		},
 		"effects": [
 			{
@@ -210089,13 +210144,13 @@
 		"slot": "ranged",
 		"rangedType": "bow",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"weapon": {
 			"speed": 2.9,
-			"dps": 36.93,
-			"damageMin": 74,
-			"damageMax": 139
+			"dps": 40.28,
+			"damageMin": 81,
+			"damageMax": 152
 		},
 		"effects": [
 			{
@@ -210118,20 +210173,21 @@
 		"name": "Stormwraith's Talon",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"agility": 6,
-			"stamina": 15,
-			"critRating": 7
+			"stamina": 11,
+			"critRating": 7,
+			"expertiseRating": 11
 		},
 		"weapon": {
 			"type": "fist",
 			"hand": "oneHand",
 			"speed": 2.1,
-			"dps": 47.34,
-			"damageMin": 69,
-			"damageMax": 129
+			"dps": 51.64,
+			"damageMin": 75,
+			"damageMax": 141
 		},
 		"sources": [
 			{
@@ -210148,12 +210204,11 @@
 		"icon": "inv_sword_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
-			"healingPower": 94,
-			"spellDamage": 94,
+			"healingPower": 98,
+			"spellDamage": 98,
 			"critRating": 14
 		},
 		"versus": [
@@ -210162,7 +210217,7 @@
 					"Undead"
 				],
 				"stats": {
-					"spellDamage": 12
+					"spellDamage": 26
 				}
 			}
 		],
@@ -210175,9 +210230,9 @@
 			"type": "sword",
 			"hand": "mainHand",
 			"speed": 2.2,
-			"dps": 31.56,
-			"damageMin": 48,
-			"damageMax": 90
+			"dps": 34.43,
+			"damageMin": 53,
+			"damageMax": 98
 		},
 		"sources": [
 			{
@@ -210194,7 +210249,7 @@
 		"icon": "inv_mace_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 7,
@@ -210207,8 +210262,8 @@
 					"Beast"
 				],
 				"stats": {
-					"attackPower": 15,
-					"rangedAttackPower": 15
+					"attackPower": 24,
+					"rangedAttackPower": 24
 				}
 			}
 		],
@@ -210221,9 +210276,9 @@
 			"type": "mace",
 			"hand": "oneHand",
 			"speed": 1.9,
-			"dps": 47.34,
-			"damageMin": 62,
-			"damageMax": 117
+			"dps": 51.64,
+			"damageMin": 68,
+			"damageMax": 128
 		},
 		"sources": [
 			{
@@ -210240,13 +210295,13 @@
 		"icon": "inv_weapon_shortblade_54",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 13,
-			"healingPower": 176,
-			"spellDamage": 58,
-			"spirit": 12
+			"stamina": 14,
+			"healingPower": 184,
+			"spellDamage": 61,
+			"spirit": 13
 		},
 		"inArea": [
 			{
@@ -210266,9 +210321,9 @@
 			"type": "dagger",
 			"hand": "mainHand",
 			"speed": 1.7,
-			"dps": 31.56,
-			"damageMin": 37,
-			"damageMax": 70
+			"dps": 34.43,
+			"damageMin": 40,
+			"damageMax": 76
 		}
 	},
 	{
@@ -210277,19 +210332,20 @@
 		"icon": "inv_sword_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 10,
-			"stamina": 8
+			"agility": 7,
+			"stamina": 6,
+			"hitRating": 11
 		},
 		"weapon": {
 			"type": "sword",
 			"hand": "oneHand",
 			"speed": 2.6,
-			"dps": 47.34,
-			"damageMin": 86,
-			"damageMax": 160
+			"dps": 51.64,
+			"damageMin": 93,
+			"damageMax": 175
 		},
 		"effects": [
 			{
@@ -210306,19 +210362,19 @@
 		"slot": "ranged",
 		"rangedType": "wand",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 5,
 			"intellect": 7,
-			"healingPower": 13,
-			"spellDamage": 13
+			"healingPower": 14,
+			"spellDamage": 14
 		},
 		"weapon": {
 			"speed": 2,
-			"dps": 76.72,
-			"damageMin": 107,
-			"damageMax": 199
+			"dps": 85.69,
+			"damageMin": 119,
+			"damageMax": 223
 		},
 		"sources": [
 			{
@@ -210335,11 +210391,11 @@
 		"icon": "inv_axe_1h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 11,
-			"stamina": 13
+			"strength": 12,
+			"stamina": 7
 		},
 		"versus": [
 			{
@@ -210347,8 +210403,8 @@
 					"Elemental"
 				],
 				"stats": {
-					"attackPower": 21,
-					"rangedAttackPower": 21
+					"attackPower": 42,
+					"rangedAttackPower": 42
 				}
 			}
 		],
@@ -210361,9 +210417,9 @@
 			"type": "axe",
 			"hand": "oneHand",
 			"speed": 2.7,
-			"dps": 47.34,
-			"damageMin": 89,
-			"damageMax": 166
+			"dps": 51.64,
+			"damageMin": 97,
+			"damageMax": 181
 		},
 		"sources": [
 			{
@@ -210380,22 +210436,22 @@
 		"icon": "inv_polearm_2h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
+			"strength": 17,
 			"agility": 10,
-			"stamina": 30,
-			"defenseRating": 10,
-			"shadowResistance": 12
+			"stamina": 31,
+			"defenseRating": 11,
+			"shadowResistance": 13
 		},
 		"weapon": {
 			"type": "polearm",
 			"hand": "twoHand",
 			"speed": 2.4,
-			"dps": 61.54,
-			"damageMin": 118,
-			"damageMax": 177
+			"dps": 67.13,
+			"damageMin": 128,
+			"damageMax": 193
 		}
 	},
 	{
@@ -210404,14 +210460,14 @@
 		"icon": "inv_staff_2h_raidhyjalc60_d_01",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 15,
-			"healingPower": 94,
-			"spellDamage": 94,
-			"spirit": 31
+			"stamina": 28,
+			"intellect": 19,
+			"healingPower": 98,
+			"spellDamage": 98,
+			"critRating": 28
 		},
 		"fightTags": {
 			"mobTypes": [
@@ -210422,9 +210478,9 @@
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 3.1,
-			"dps": 45.76,
-			"damageMin": 113,
-			"damageMax": 170
+			"dps": 49.92,
+			"damageMin": 123,
+			"damageMax": 186
 		},
 		"effects": [
 			{
@@ -210452,10 +210508,11 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
+			"stamina": 11,
+			"intellect": 12,
 			"healingPower": 30,
 			"spellDamage": 30,
+			"hitRating": 20,
 			"armor": 100
 		},
 		"effects": [
@@ -210484,7 +210541,9 @@
 		"reqLvl": 60,
 		"stats": {
 			"agility": 27,
-			"stamina": 22,
+			"stamina": 17,
+			"attackPower": 22,
+			"rangedAttackPower": 22,
 			"hitRating": 12,
 			"armor": 160,
 			"shadowResistance": 5
@@ -210514,11 +210573,11 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
+			"stamina": 8,
+			"intellect": 18,
 			"healingPower": 18,
 			"spellDamage": 6,
-			"armor": 286,
-			"bonusArmor": 80
+			"armor": 286
 		},
 		"effects": [
 			{
@@ -210595,8 +210654,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 21,
-			"spirit": 21,
+			"intellect": 22,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 16,
 			"critRating": 28,
 			"armor": 81
 		},
@@ -210619,7 +210680,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 37,
+			"strength": 24,
+			"stamina": 24,
 			"expertiseRating": 5,
 			"defenseRating": 14,
 			"armor": 173
@@ -210643,7 +210705,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 13,
+			"stamina": 10,
+			"intellect": 7,
 			"healingPower": 26,
 			"spellDamage": 9,
 			"armor": 86,
@@ -210680,10 +210743,12 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 24,
+			"stamina": 16,
+			"intellect": 14,
 			"healingPower": 27,
 			"spellDamage": 27,
-			"spirit": 21,
+			"spirit": 14,
+			"hitRating": 16,
 			"armor": 416
 		},
 		"versus": [
@@ -210720,7 +210785,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
+			"stamina": 16,
+			"intellect": 12,
 			"healingPower": 29,
 			"spellDamage": 10,
 			"spirit": 13,
@@ -210755,14 +210821,15 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
+			"stamina": 14,
+			"intellect": 14,
 			"healingPower": 19,
 			"spellDamage": 19,
-			"spirit": 14,
-			"armor": 69
+			"spirit": 12,
+			"armor": 72
 		},
 		"versus": [
 			{
@@ -210795,15 +210862,15 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 26,
-			"intellect": 20,
+			"stamina": 18,
+			"intellect": 27,
 			"healingPower": 37,
 			"spellDamage": 12,
-			"spirit": 18,
-			"armor": 197
+			"spirit": 20,
+			"armor": 205
 		},
 		"sources": [
 			{
@@ -210820,14 +210887,14 @@
 		"slot": "waist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 26,
-			"stamina": 15,
-			"intellect": 8,
+			"agility": 27,
+			"stamina": 8,
+			"intellect": 15,
 			"spirit": 8,
-			"armor": 234
+			"armor": 244
 		},
 		"sources": [
 			{
@@ -210845,14 +210912,15 @@
 		"slot": "wrist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
+			"intellect": 9,
 			"healingPower": 29,
 			"spellDamage": 10,
-			"spirit": 18,
-			"armor": 182
+			"spirit": 15,
+			"armor": 190
 		},
 		"sources": [
 			{
@@ -210870,13 +210938,13 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 32,
+			"strength": 33,
+			"stamina": 23,
 			"hitRating": 10,
-			"armor": 599,
-			"bonusArmor": 230
+			"armor": 626
 		},
 		"effects": [
 			{
@@ -210903,13 +210971,13 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 22,
+			"agility": 23,
 			"attackPower": 10,
 			"rangedAttackPower": 10,
-			"armor": 50
+			"armor": 52
 		},
 		"effects": [
 			{
@@ -210933,13 +211001,13 @@
 		"slot": "ranged",
 		"rangedType": "thrown",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 7,
 			"attackPower": 10,
 			"rangedAttackPower": 10,
-			"hitRating": 10
+			"hitRating": 11
 		},
 		"versus": [
 			{
@@ -210959,9 +211027,9 @@
 		},
 		"weapon": {
 			"speed": 1.8,
-			"dps": 42.61,
-			"damageMin": 53,
-			"damageMax": 100
+			"dps": 46.47,
+			"damageMin": 58,
+			"damageMax": 109
 		},
 		"sources": [
 			{
@@ -210979,15 +211047,15 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 25,
-			"intellect": 14,
-			"healingPower": 24,
-			"spellDamage": 8,
+			"stamina": 11,
+			"intellect": 26,
+			"healingPower": 31,
+			"spellDamage": 10,
 			"critRating": 14,
-			"armor": 75
+			"armor": 78
 		},
 		"sources": [
 			{
@@ -211005,12 +211073,13 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
+			"strength": 10,
 			"agility": 17,
-			"stamina": 16,
-			"armor": 123,
+			"stamina": 11,
+			"armor": 128,
 			"fireResistance": 10
 		},
 		"versus": [
@@ -211051,14 +211120,14 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 24,
-			"intellect": 10,
-			"attackPower": 32,
-			"rangedAttackPower": 32,
-			"armor": 286
+			"stamina": 11,
+			"intellect": 12,
+			"attackPower": 50,
+			"rangedAttackPower": 50,
+			"armor": 298
 		},
 		"versus": [
 			{
@@ -211066,8 +211135,8 @@
 					"Demon"
 				],
 				"stats": {
-					"attackPower": 18,
-					"rangedAttackPower": 18
+					"attackPower": 36,
+					"rangedAttackPower": 36
 				}
 			}
 		],
@@ -211092,16 +211161,16 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 31,
-			"intellect": 21,
-			"healingPower": 14,
-			"spellDamage": 14,
+			"stamina": 32,
+			"intellect": 12,
+			"healingPower": 25,
+			"spellDamage": 25,
 			"defenseRating": 10,
 			"blockRating": 5,
-			"armor": 646
+			"armor": 674
 		},
 		"sources": [
 			{
@@ -211118,14 +211187,14 @@
 		"slot": "waist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"intellect": 15,
-			"healingPower": 37,
-			"spellDamage": 12,
+			"healingPower": 40,
+			"spellDamage": 13,
 			"hasteRating": 20,
-			"armor": 415
+			"armor": 433
 		},
 		"inArea": [
 			{
@@ -211156,12 +211225,13 @@
 		"icon": "inv_jewelry_ring_37",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
+			"strength": 9,
+			"stamina": 15,
 			"defenseRating": 6,
-			"blockValue": 21
+			"blockValue": 23
 		},
 		"unique": true,
 		"sources": [
@@ -211183,7 +211253,9 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 8,
-			"spellPiercing": 7,
+			"healingPower": 16,
+			"spellDamage": 16,
+			"spellPiercing": 5,
 			"hitRating": 10,
 			"armor": 50
 		},
@@ -211205,7 +211277,7 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"spirit": 9,
+			"intellect": 9,
 			"attackPower": 36,
 			"rangedAttackPower": 36,
 			"critRating": 14
@@ -211225,14 +211297,14 @@
 		"slot": "waist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 14,
-			"healingPower": 57,
-			"spellDamage": 19,
-			"spirit": 14,
-			"armor": 56
+			"intellect": 15,
+			"healingPower": 59,
+			"spellDamage": 20,
+			"spirit": 15,
+			"armor": 60
 		},
 		"sources": [
 			{
@@ -211250,14 +211322,14 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 21,
-			"stamina": 31,
+			"strength": 22,
+			"stamina": 32,
 			"expertiseRating": 9,
-			"defenseRating": 10,
-			"armor": 160,
+			"defenseRating": 11,
+			"armor": 171,
 			"natureResistance": 10
 		},
 		"sources": [
@@ -211276,14 +211348,16 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 22,
-			"intellect": 14,
-			"spirit": 10,
-			"hitRating": 18,
-			"armor": 136
+			"stamina": 18,
+			"intellect": 15,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"spirit": 11,
+			"hitRating": 19,
+			"armor": 144
 		},
 		"sources": [
 			{
@@ -211301,14 +211375,14 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 26,
-			"stamina": 24,
-			"intellect": 16,
-			"critRating": 14,
-			"armor": 416
+			"agility": 27,
+			"stamina": 21,
+			"intellect": 18,
+			"critRating": 21,
+			"armor": 446
 		},
 		"sources": [
 			{
@@ -211326,16 +211400,16 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 22,
-			"agility": 10,
-			"stamina": 15,
-			"intellect": 11,
-			"healingPower": 12,
-			"spellDamage": 12,
-			"armor": 461
+			"strength": 23,
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"expertiseRating": 11,
+			"armor": 495
 		},
 		"sources": [
 			{
@@ -211353,7 +211427,7 @@
 		"slot": "ranged",
 		"rangedType": "libram",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"fightTags": {
 			"mobTypes": [
@@ -211382,15 +211456,16 @@
 		"slot": "head",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 27,
-			"healingPower": 9,
-			"spellDamage": 9,
+			"stamina": 15,
+			"intellect": 28,
+			"healingPower": 20,
+			"spellDamage": 20,
+			"spirit": 9,
 			"critRating": 21,
-			"armor": 81
+			"armor": 87
 		},
 		"sources": [
 			{
@@ -211408,14 +211483,15 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 26,
-			"stamina": 20,
+			"agility": 27,
+			"stamina": 21,
 			"critRating": 14,
-			"armor": 173,
-			"shadowResistance": 17
+			"expertiseRating": 11,
+			"armor": 184,
+			"shadowResistance": 15
 		},
 		"sources": [
 			{
@@ -211433,15 +211509,15 @@
 		"slot": "waist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
-			"intellect": 24,
-			"healingPower": 15,
-			"spellDamage": 5,
+			"stamina": 16,
+			"intellect": 21,
+			"healingPower": 37,
+			"spellDamage": 12,
 			"critRating": 14,
-			"armor": 234
+			"armor": 251
 		},
 		"sources": [
 			{
@@ -211459,15 +211535,15 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 22,
-			"intellect": 31,
-			"healingPower": 22,
-			"spellDamage": 7,
-			"spirit": 17,
-			"armor": 738
+			"stamina": 18,
+			"intellect": 32,
+			"healingPower": 51,
+			"spellDamage": 17,
+			"spirit": 10,
+			"armor": 792
 		},
 		"sources": [
 			{
@@ -211485,15 +211561,15 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 24,
-			"agility": 10,
-			"stamina": 16,
-			"hitRating": 10,
-			"defenseRating": 7,
-			"armor": 553
+			"strength": 25,
+			"agility": 11,
+			"stamina": 17,
+			"expertiseRating": 11,
+			"defenseRating": 8,
+			"armor": 594
 		},
 		"sources": [
 			{
@@ -211510,12 +211586,13 @@
 		"icon": "inv_jewelry_necklace_22",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"agility": 13,
-			"stamina": 10,
-			"hitRating": 10
+			"stamina": 6,
+			"hitRating": 10,
+			"critRating": 7
 		},
 		"effects": [
 			{
@@ -211573,9 +211650,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
+			"strength": 10,
 			"stamina": 18,
-			"attackPower": 20,
-			"rangedAttackPower": 20,
 			"expertiseRating": 9,
 			"defenseRating": 6,
 			"armor": 86
@@ -211627,7 +211703,7 @@
 			"agility": 32,
 			"stamina": 20,
 			"intellect": 14,
-			"spirit": 13,
+			"hitRating": 13,
 			"armor": 338
 		},
 		"sources": [
@@ -211698,18 +211774,18 @@
 		"slot": "ranged",
 		"rangedType": "wand",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
-			"healingPower": 22,
-			"spellDamage": 7
+			"stamina": 11,
+			"healingPower": 24,
+			"spellDamage": 8
 		},
 		"weapon": {
 			"speed": 1.7,
-			"dps": 76.72,
-			"damageMin": 91,
-			"damageMax": 170
+			"dps": 85.69,
+			"damageMin": 101,
+			"damageMax": 189
 		},
 		"sources": [
 			{
@@ -211730,7 +211806,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 24,
+			"stamina": 17,
+			"intellect": 14,
 			"healingPower": 31,
 			"spellDamage": 10,
 			"armor": 69,
@@ -211755,10 +211832,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 31,
-			"healingPower": 18,
-			"spellDamage": 18,
+			"stamina": 15,
+			"intellect": 21,
+			"healingPower": 36,
+			"spellDamage": 36,
 			"critRating": 14,
 			"armor": 197
 		},
@@ -211781,7 +211858,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"agility": 24,
-			"spellPiercing": 6,
+			"intellect": 13,
+			"hitRating": 10,
 			"critRating": 14,
 			"armor": 111
 		}
@@ -211796,7 +211874,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
+			"stamina": 15,
+			"intellect": 12,
 			"healingPower": 40,
 			"spellDamage": 13,
 			"spirit": 22,
@@ -211847,8 +211926,9 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
+			"strength": 12,
 			"stamina": 10,
+			"hitRating": 8,
 			"critRating": 14
 		},
 		"unique": true,
@@ -211868,14 +211948,14 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 17,
-			"intellect": 12,
-			"frostDamage": 26,
-			"armor": 75,
-			"frostResistance": 15
+			"intellect": 22,
+			"frostDamage": 27,
+			"armor": 78,
+			"frostResistance": 10
 		},
 		"sources": [
 			{
@@ -211893,16 +211973,16 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 23,
 			"intellect": 21,
-			"healingPower": 24,
-			"spellDamage": 8,
+			"healingPower": 35,
+			"spellDamage": 12,
 			"critRating": 14,
-			"armor": 160,
-			"frostResistance": 15
+			"armor": 167,
+			"frostResistance": 10
 		},
 		"sources": [
 			{
@@ -211920,15 +212000,15 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 27,
+			"strength": 28,
 			"agility": 19,
 			"intellect": 17,
 			"healingPower": 19,
 			"spellDamage": 19,
-			"armor": 416
+			"armor": 434
 		},
 		"sources": [
 			{
@@ -211946,14 +212026,14 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 18,
-			"stamina": 28,
+			"stamina": 29,
 			"expertiseRating": 15,
 			"defenseRating": 8,
-			"armor": 599,
+			"armor": 626,
 			"frostResistance": 10
 		},
 		"sources": [
@@ -211972,14 +212052,14 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 15,
+			"stamina": 15,
+			"intellect": 22,
 			"healingPower": 29,
 			"spellDamage": 10,
-			"armor": 507
+			"armor": 530
 		},
 		"fightTags": {
 			"areas": [
@@ -212000,15 +212080,15 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 8,
 			"intellect": 7,
-			"healingPower": 35,
+			"healingPower": 37,
 			"spellDamage": 12,
-			"spirit": 14,
-			"armor": 50
+			"spirit": 15,
+			"armor": 52
 		},
 		"sources": [
 			{
@@ -212026,15 +212106,15 @@
 		"slot": "head",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 22,
-			"intellect": 15,
+			"stamina": 15,
+			"intellect": 22,
 			"healingPower": 31,
 			"spellDamage": 10,
-			"spirit": 29,
-			"armor": 81
+			"spirit": 30,
+			"armor": 85
 		},
 		"sources": [
 			{
@@ -212051,14 +212131,15 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 22,
-			"stamina": 27,
+			"stamina": 28,
+			"hitRating": 13,
 			"critRating": 14,
-			"armor": 173,
-			"frostResistance": 17
+			"armor": 179,
+			"frostResistance": 10
 		},
 		"sources": [
 			{
@@ -212076,15 +212157,15 @@
 		"slot": "waist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
+			"stamina": 19,
 			"intellect": 14,
 			"healingPower": 20,
 			"spellDamage": 20,
 			"hitRating": 10,
-			"armor": 234
+			"armor": 244
 		},
 		"sources": [
 			{
@@ -212102,15 +212183,15 @@
 		"slot": "wrist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
-			"intellect": 12,
+			"stamina": 12,
+			"intellect": 19,
 			"healingPower": 18,
 			"spellDamage": 6,
 			"critRating": 7,
-			"armor": 182
+			"armor": 190
 		},
 		"sources": [
 			{
@@ -212127,13 +212208,13 @@
 		"slot": "wrist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 13,
-			"stamina": 14,
+			"strength": 14,
+			"stamina": 15,
 			"critRating": 14,
-			"armor": 323
+			"armor": 337
 		},
 		"sources": [
 			{
@@ -212150,11 +212231,11 @@
 		"icon": "inv_jewelry_necklace_04",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 12,
-			"stamina": 15,
+			"stamina": 16,
 			"expertiseRating": 10,
 			"defenseRating": 5
 		}
@@ -212166,15 +212247,15 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
-			"intellect": 23,
-			"healingPower": 26,
-			"spellDamage": 26,
-			"hitRating": 10,
-			"armor": 88,
+			"stamina": 19,
+			"intellect": 21,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"hitRating": 16,
+			"armor": 94,
 			"fireResistance": 10
 		},
 		"sources": [
@@ -212193,14 +212274,14 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 17,
-			"agility": 14,
-			"stamina": 18,
-			"intellect": 8,
-			"armor": 123
+			"strength": 18,
+			"agility": 19,
+			"stamina": 15,
+			"hitRating": 5,
+			"armor": 131
 		},
 		"versus": [
 			{
@@ -212208,8 +212289,8 @@
 					"Beast"
 				],
 				"stats": {
-					"attackPower": 15,
-					"rangedAttackPower": 15
+					"attackPower": 24,
+					"rangedAttackPower": 24
 				}
 			}
 		],
@@ -212234,15 +212315,15 @@
 		"slot": "waist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
-			"intellect": 18,
-			"healingPower": 40,
-			"spellDamage": 13,
+			"stamina": 11,
+			"intellect": 19,
+			"healingPower": 44,
+			"spellDamage": 15,
 			"critRating": 14,
-			"armor": 234
+			"armor": 251
 		}
 	},
 	{
@@ -212252,14 +212333,14 @@
 		"slot": "waist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 17,
-			"intellect": 10,
-			"holyDamage": 34,
-			"defenseRating": 7,
-			"armor": 415
+			"stamina": 18,
+			"intellect": 11,
+			"holyDamage": 36,
+			"defenseRating": 8,
+			"armor": 445
 		}
 	},
 	{
@@ -212269,14 +212350,29 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 18,
-			"agility": 15,
-			"stamina": 15,
-			"parryRating": 12,
-			"armor": 553
+			"strength": 19,
+			"agility": 16,
+			"stamina": 16,
+			"armor": 610
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Dragonkin"
+				],
+				"stats": {
+					"attackPower": 39,
+					"rangedAttackPower": 39
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Dragonkin"
+			]
 		},
 		"sources": [
 			{
@@ -212293,13 +212389,13 @@
 		"icon": "inv_jewelry_ring_41",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"hitRating": 12
+			"stamina": 8,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"hitRating": 13
 		},
 		"versus": [
 			{
@@ -212307,7 +212403,7 @@
 					"Demon"
 				],
 				"stats": {
-					"spellDamage": 12
+					"spellDamage": 28
 				}
 			}
 		],
@@ -212324,10 +212420,10 @@
 		"icon": "spell_nature_crystalball",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 14,
+			"stamina": 15,
 			"intellect": 13,
 			"healingPower": 33,
 			"spellDamage": 11
@@ -212352,15 +212448,15 @@
 		"slot": "hands",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 23,
-			"intellect": 13,
-			"healingPower": 26,
-			"spellDamage": 9,
+			"stamina": 24,
+			"intellect": 14,
+			"healingPower": 31,
+			"spellDamage": 10,
 			"critRating": 14,
-			"armor": 63
+			"armor": 67
 		},
 		"sources": [
 			{
@@ -212378,14 +212474,14 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 19,
-			"healingPower": 62,
-			"spellDamage": 21,
-			"armor": 173,
-			"mp5": 10
+			"intellect": 27,
+			"healingPower": 66,
+			"spellDamage": 22,
+			"armor": 188,
+			"mp5": 8
 		}
 	},
 	{
@@ -212395,14 +212491,14 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
-			"stamina": 25,
-			"hitRating": 11,
-			"defenseRating": 7,
-			"armor": 136
+			"strength": 16,
+			"stamina": 26,
+			"hitRating": 12,
+			"defenseRating": 8,
+			"armor": 144
 		},
 		"sources": [
 			{
@@ -212420,15 +212516,30 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 14,
-			"stamina": 18,
-			"intellect": 14,
-			"spirit": 9,
-			"hitRating": 10,
-			"armor": 312
+			"agility": 19,
+			"stamina": 15,
+			"intellect": 15,
+			"hitRating": 11,
+			"armor": 335
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"attackPower": 30,
+					"rangedAttackPower": 30
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
 		},
 		"sources": [
 			{
@@ -212446,16 +212557,16 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 23,
-			"stamina": 21,
-			"intellect": 15,
+			"strength": 24,
+			"stamina": 22,
+			"intellect": 16,
 			"healingPower": 13,
 			"spellDamage": 13,
-			"hitRating": 14,
-			"armor": 646
+			"hitRating": 15,
+			"armor": 693
 		}
 	},
 	{
@@ -212464,14 +212575,14 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
+			"strength": 16,
 			"agility": 7,
 			"stamina": 12,
 			"hitRating": 10,
-			"armor": 50
+			"armor": 54
 		},
 		"sources": [
 			{
@@ -212492,10 +212603,11 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
+			"stamina": 12,
 			"intellect": 12,
 			"shadowDamage": 26,
 			"spirit": 12,
+			"hitRating": 12,
 			"armor": 63
 		},
 		"sources": [
@@ -212517,10 +212629,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 26,
+			"intellect": 12,
 			"healingPower": 36,
 			"spellDamage": 36,
-			"critRating": 14,
+			"critRating": 28,
 			"armor": 173
 		},
 		"sources": [
@@ -212541,8 +212653,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 14,
-			"stamina": 18,
+			"strength": 18,
+			"stamina": 14,
 			"intellect": 14,
 			"critRating": 14,
 			"armor": 234
@@ -212570,8 +212682,8 @@
 			"intellect": 17,
 			"healingPower": 23,
 			"spellDamage": 23,
-			"spirit": 12,
-			"hitRating": 10,
+			"spirit": 10,
+			"hitRating": 12,
 			"armor": 338
 		},
 		"sources": [
@@ -212661,10 +212773,10 @@
 		"ilvl": 65,
 		"reqLvl": 55,
 		"stats": {
-			"stamina": 23,
+			"stamina": 18,
 			"intellect": 18,
-			"healingPower": 40,
-			"spellDamage": 13,
+			"healingPower": 51,
+			"spellDamage": 17,
 			"spirit": 19,
 			"armor": 100
 		},
@@ -212690,9 +212802,24 @@
 			"agility": 18,
 			"stamina": 16,
 			"hitRating": 10,
-			"dodgeRating": 12,
 			"armor": 148,
 			"natureResistance": 8
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 36,
+					"rangedAttackPower": 36
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
 		},
 		"sources": [
 			{
@@ -212713,10 +212840,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 15,
-			"healingPower": 46,
-			"spellDamage": 15,
-			"spirit": 31,
+			"intellect": 21,
+			"healingPower": 68,
+			"spellDamage": 23,
+			"spirit": 15,
 			"critRating": 14,
 			"armor": 416
 		},
@@ -212767,10 +212894,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 19,
-			"intellect": 14,
+			"intellect": 16,
 			"healingPower": 24,
 			"spellDamage": 8,
-			"spirit": 16,
+			"critRating": 14,
 			"armor": 553
 		},
 		"sources": [
@@ -212810,22 +212937,22 @@
 		"name": "Worldspine Maul",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 21,
-			"stamina": 31,
-			"healingPower": 17,
-			"spellDamage": 17,
+			"strength": 22,
+			"stamina": 32,
+			"healingPower": 20,
+			"spellDamage": 20,
 			"critRating": 14
 		},
 		"weapon": {
 			"type": "mace",
 			"hand": "twoHand",
 			"speed": 3.5,
-			"dps": 61.54,
-			"damageMin": 172,
-			"damageMax": 258
+			"dps": 67.13,
+			"damageMin": 187,
+			"damageMax": 282
 		},
 		"sources": [
 			{
@@ -212842,15 +212969,15 @@
 		"slot": "waist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 7,
-			"spellDamage": 7,
+			"stamina": 6,
+			"intellect": 16,
+			"healingPower": 15,
+			"spellDamage": 15,
 			"spellPiercing": 5,
-			"armor": 56
+			"armor": 59
 		}
 	},
 	{
@@ -212860,13 +212987,14 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 31,
-			"stamina": 25,
-			"defenseRating": 11,
-			"armor": 197
+			"strength": 33,
+			"agility": 13,
+			"stamina": 21,
+			"defenseRating": 12,
+			"armor": 215
 		},
 		"sources": [
 			{
@@ -212884,14 +213012,14 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
+			"stamina": 19,
 			"intellect": 14,
 			"healingPower": 37,
 			"spellDamage": 12,
-			"armor": 123,
+			"armor": 128,
 			"shadowResistance": 10
 		}
 	},
@@ -212902,15 +213030,15 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
-			"intellect": 21,
-			"healingPower": 12,
-			"spellDamage": 12,
+			"stamina": 10,
+			"intellect": 22,
+			"healingPower": 18,
+			"spellDamage": 18,
 			"hitRating": 15,
-			"armor": 312
+			"armor": 326
 		}
 	},
 	{
@@ -212920,16 +213048,16 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 20,
-			"agility": 12,
 			"stamina": 22,
 			"intellect": 18,
 			"healingPower": 14,
 			"spellDamage": 14,
-			"armor": 599
+			"expertiseRating": 12,
+			"armor": 626
 		}
 	},
 	{
@@ -212938,12 +213066,12 @@
 		"icon": "inv_jewelry_ring_39",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 8,
-			"attackPower": 36,
-			"rangedAttackPower": 36,
+			"intellect": 9,
+			"attackPower": 38,
+			"rangedAttackPower": 38,
 			"critRating": 14
 		},
 		"inArea": [
@@ -212968,14 +213096,15 @@
 		"slot": "wrist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
+			"intellect": 10,
 			"healingPower": 26,
 			"spellDamage": 9,
-			"spirit": 13,
-			"armor": 44,
+			"spirit": 6,
+			"armor": 46,
 			"shadowResistance": 10
 		}
 	},
@@ -212985,14 +213114,14 @@
 		"slot": "wrist",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 16,
-			"stamina": 13,
+			"agility": 17,
+			"stamina": 8,
 			"attackPower": 16,
 			"rangedAttackPower": 16,
-			"armor": 86
+			"armor": 90
 		},
 		"versus": [
 			{
@@ -213000,8 +213129,8 @@
 					"Undead"
 				],
 				"stats": {
-					"attackPower": 24,
-					"rangedAttackPower": 24
+					"attackPower": 39,
+					"rangedAttackPower": 39
 				}
 			}
 		],
@@ -213018,14 +213147,14 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 31,
+			"agility": 32,
 			"intellect": 21,
-			"spirit": 10,
+			"rangedAttackPower": 24,
 			"critRating": 14,
-			"armor": 364
+			"armor": 380
 		},
 		"effects": [
 			{
@@ -213041,15 +213170,16 @@
 		"slot": "hands",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
+			"stamina": 19,
+			"intellect": 9,
 			"healingPower": 24,
 			"spellDamage": 8,
-			"spirit": 18,
+			"spirit": 14,
 			"critRating": 14,
-			"armor": 260
+			"armor": 271
 		}
 	},
 	{
@@ -213059,13 +213189,14 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 21,
+			"strength": 17,
 			"stamina": 15,
+			"hitRating": 10,
 			"defenseRating": 10,
-			"armor": 507,
+			"armor": 530,
 			"shadowResistance": 10
 		}
 	},
@@ -213076,7 +213207,7 @@
 		"slot": "ranged",
 		"rangedType": "totem",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"fightTags": {
 			"mobTypes": [
@@ -213097,15 +213228,15 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 13,
-			"intellect": 18,
-			"healingPower": 20,
-			"spellDamage": 20,
-			"hitRating": 10,
-			"armor": 75
+			"stamina": 11,
+			"intellect": 19,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"hitRating": 14,
+			"armor": 83
 		}
 	},
 	{
@@ -213115,15 +213246,15 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 15,
+			"intellect": 22,
 			"healingPower": 24,
 			"spellDamage": 8,
-			"spirit": 21,
 			"critRating": 14,
-			"armor": 148
+			"armor": 154
 		}
 	},
 	{
@@ -213133,15 +213264,15 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 24,
-			"intellect": 14,
-			"healingPower": 23,
-			"spellDamage": 23,
+			"stamina": 19,
+			"intellect": 15,
+			"healingPower": 30,
+			"spellDamage": 30,
 			"critRating": 21,
-			"armor": 364
+			"armor": 390
 		},
 		"sources": [
 			{
@@ -213159,14 +213290,14 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 21,
-			"stamina": 15,
-			"intellect": 15,
-			"hitRating": 10,
-			"armor": 286
+			"agility": 22,
+			"stamina": 11,
+			"intellect": 19,
+			"hitRating": 12,
+			"armor": 315
 		}
 	},
 	{
@@ -213176,14 +213307,14 @@
 		"slot": "wrist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 9,
-			"stamina": 18,
+			"stamina": 19,
 			"defenseRating": 4,
 			"parryRating": 12,
-			"armor": 323
+			"armor": 346
 		},
 		"sources": [
 			{
@@ -213201,14 +213332,14 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 10,
-			"stamina": 15,
-			"expertiseRating": 10,
+			"stamina": 10,
+			"expertiseRating": 16,
 			"defenseRating": 7,
-			"armor": 50
+			"armor": 54
 		}
 	},
 	{
@@ -213217,10 +213348,10 @@
 		"icon": "inv_sword_37",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 8,
+			"strength": 10,
 			"agility": 9,
 			"stamina": 5
 		},
@@ -213228,9 +213359,9 @@
 			"type": "sword",
 			"hand": "oneHand",
 			"speed": 2.2,
-			"dps": 47.34,
-			"damageMin": 72,
-			"damageMax": 135
+			"dps": 51.64,
+			"damageMin": 79,
+			"damageMax": 148
 		},
 		"sources": [
 			{
@@ -213248,15 +213379,15 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 19,
-			"intellect": 17,
-			"healingPower": 35,
-			"spellDamage": 12,
-			"spirit": 27,
-			"armor": 88
+			"stamina": 17,
+			"intellect": 18,
+			"healingPower": 64,
+			"spellDamage": 21,
+			"spirit": 19,
+			"armor": 97
 		}
 	},
 	{
@@ -213266,14 +213397,14 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 30,
-			"stamina": 22,
-			"hitRating": 10,
-			"armor": 197,
-			"shadowResistance": 12
+			"agility": 31,
+			"stamina": 20,
+			"hitRating": 13,
+			"armor": 210,
+			"shadowResistance": 10
 		},
 		"versus": [
 			{
@@ -213281,8 +213412,8 @@
 					"Undead"
 				],
 				"stats": {
-					"attackPower": 21,
-					"rangedAttackPower": 21
+					"attackPower": 39,
+					"rangedAttackPower": 39
 				}
 			}
 		],
@@ -213307,15 +213438,16 @@
 		"slot": "head",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
-			"intellect": 23,
-			"healingPower": 31,
-			"spellDamage": 10,
-			"spirit": 21,
-			"armor": 338
+			"stamina": 19,
+			"intellect": 24,
+			"healingPower": 35,
+			"spellDamage": 12,
+			"spirit": 15,
+			"critRating": 14,
+			"armor": 362
 		},
 		"inArea": [
 			{
@@ -213347,15 +213479,15 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 19,
-			"intellect": 27,
-			"healingPower": 35,
-			"spellDamage": 12,
-			"spirit": 17,
-			"armor": 599
+			"stamina": 20,
+			"intellect": 30,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"critRating": 14,
+			"armor": 643
 		}
 	},
 	{
@@ -213365,14 +213497,13 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 30,
-			"agility": 20,
-			"spirit": 15,
+			"strength": 39,
+			"agility": 22,
 			"critRating": 14,
-			"armor": 738
+			"armor": 814
 		},
 		"effects": [
 			{
@@ -213387,14 +213518,14 @@
 		"icon": "inv_jewelry_necklace_04",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
-			"healingPower": 20,
-			"spellDamage": 7,
+			"stamina": 13,
+			"healingPower": 24,
+			"spellDamage": 8,
 			"critRating": 14,
-			"shadowResistance": 13
+			"shadowResistance": 10
 		},
 		"sources": [
 			{
@@ -213410,13 +213541,13 @@
 		"name": "Astralthorn Dagger",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 6,
-			"healingPower": 94,
-			"spellDamage": 94,
-			"spellPiercing": 5
+			"healingPower": 98,
+			"spellDamage": 98,
+			"spellPiercing": 3
 		},
 		"versus": [
 			{
@@ -213424,7 +213555,7 @@
 					"Elemental"
 				],
 				"stats": {
-					"spellDamage": 14
+					"spellDamage": 28
 				}
 			}
 		],
@@ -213437,9 +213568,9 @@
 			"type": "dagger",
 			"hand": "mainHand",
 			"speed": 1.7,
-			"dps": 31.56,
-			"damageMin": 37,
-			"damageMax": 70
+			"dps": 34.43,
+			"damageMin": 40,
+			"damageMax": 76
 		},
 		"sources": [
 			{
@@ -213457,15 +213588,16 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"healingPower": 20,
-			"spellDamage": 7,
-			"spirit": 17,
+			"stamina": 18,
+			"intellect": 11,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 18,
 			"critRating": 14,
-			"armor": 69
+			"armor": 74
 		}
 	},
 	{
@@ -213475,13 +213607,14 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 10,
-			"spirit": 10,
-			"armor": 136
+			"stamina": 21,
+			"intellect": 11,
+			"healingPower": 24,
+			"spellDamage": 8,
+			"armor": 144
 		},
 		"effects": [
 			{
@@ -213506,15 +213639,16 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 25,
-			"intellect": 16,
-			"healingPower": 28,
-			"spellDamage": 28,
+			"stamina": 21,
+			"intellect": 13,
+			"healingPower": 29,
+			"spellDamage": 29,
 			"spellPiercing": 5,
-			"armor": 160
+			"hitRating": 18,
+			"armor": 171
 		},
 		"sources": [
 			{
@@ -213532,14 +213666,15 @@
 		"slot": "wrist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
-			"agility": 8,
+			"strength": 16,
 			"stamina": 12,
 			"intellect": 11,
-			"armor": 182
+			"healingPower": 9,
+			"spellDamage": 9,
+			"armor": 195
 		}
 	},
 	{
@@ -213549,14 +213684,14 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 24,
+			"strength": 25,
 			"intellect": 8,
-			"holyDamage": 20,
+			"holyDamage": 23,
 			"critRating": 14,
-			"armor": 507
+			"armor": 544
 		}
 	},
 	{
@@ -213566,7 +213701,7 @@
 		"slot": "ranged",
 		"rangedType": "idol",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"fightTags": {
 			"mobTypes": [
@@ -213586,11 +213721,11 @@
 		"icon": "inv_weapon_shortblade_39",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 8,
-			"hitRating": 10
+			"hitRating": 13
 		},
 		"fightTags": {
 			"mobTypes": [
@@ -213601,9 +213736,9 @@
 			"type": "dagger",
 			"hand": "oneHand",
 			"speed": 1.6,
-			"dps": 47.34,
-			"damageMin": 53,
-			"damageMax": 98
+			"dps": 51.64,
+			"damageMin": 57,
+			"damageMax": 107
 		},
 		"effects": [
 			{
@@ -213620,13 +213755,13 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"shadowDamage": 34,
-			"spirit": 18,
-			"hitRating": 12,
-			"armor": 69
+			"intellect": 19,
+			"shadowDamage": 36,
+			"hitRating": 13,
+			"armor": 74
 		}
 	},
 	{
@@ -213636,15 +213771,15 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 18,
-			"stamina": 14,
-			"spirit": 8,
-			"hitRating": 10,
-			"defenseRating": 9,
-			"armor": 123
+			"strength": 19,
+			"stamina": 15,
+			"hitRating": 11,
+			"expertiseRating": 8,
+			"defenseRating": 10,
+			"armor": 134
 		},
 		"sources": [
 			{
@@ -213713,13 +213848,13 @@
 		"slot": "wrist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 14,
-			"stamina": 13,
-			"intellect": 12,
-			"armor": 182
+			"agility": 15,
+			"stamina": 5,
+			"intellect": 13,
+			"armor": 201
 		},
 		"versus": [
 			{
@@ -213727,8 +213862,8 @@
 					"Dragonkin"
 				],
 				"stats": {
-					"attackPower": 15,
-					"rangedAttackPower": 15
+					"attackPower": 39,
+					"rangedAttackPower": 39
 				}
 			}
 		],
@@ -213753,14 +213888,14 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 19,
-			"intellect": 25,
-			"healingPower": 31,
-			"spellDamage": 10,
-			"armor": 646,
+			"stamina": 15,
+			"intellect": 26,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"armor": 693,
 			"mp5": 8
 		},
 		"sources": [
@@ -213778,14 +213913,13 @@
 		"icon": "inv_jewelry_necklace_12",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"stamina": 13,
-			"spirit": 5,
+			"strength": 17,
+			"stamina": 14,
 			"hitRating": 5,
-			"expertiseRating": 5
+			"expertiseRating": 11
 		},
 		"sources": [
 			{
@@ -213802,12 +213936,21 @@
 		"icon": "inv_misc_herb_nightmareseed",
 		"slot": "trinket",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"natureResistance": 20,
-			"stat39": 15
+			"natureResistance": 15
 		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Dragonkin"
+				],
+				"stats": {
+					"spellDamage": 33
+				}
+			}
+		],
 		"fightTags": {
 			"mobTypes": [
 				"Dragonkin"
@@ -213829,21 +213972,21 @@
 		"name": "Sorlandris, Branch of a Thousand Shapes",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
-			"agility": 24,
-			"stamina": 18,
-			"intellect": 15
+			"strength": 17,
+			"agility": 25,
+			"stamina": 19,
+			"intellect": 16
 		},
 		"weapon": {
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 2.7,
-			"dps": 61.54,
-			"damageMin": 132,
-			"damageMax": 199
+			"dps": 67.13,
+			"damageMin": 145,
+			"damageMax": 218
 		}
 	},
 	{
@@ -213851,12 +213994,12 @@
 		"name": "Temerabor, Greatsword of Reckoning",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 30,
-			"agility": 19,
-			"stamina": 19
+			"strength": 31,
+			"agility": 9,
+			"stamina": 20
 		},
 		"versus": [
 			{
@@ -213864,8 +214007,8 @@
 					"Humanoid"
 				],
 				"stats": {
-					"attackPower": 27,
-					"rangedAttackPower": 27
+					"attackPower": 60,
+					"rangedAttackPower": 60
 				}
 			}
 		],
@@ -213877,10 +214020,10 @@
 		"weapon": {
 			"type": "sword",
 			"hand": "twoHand",
-			"speed": 3.3,
-			"dps": 61.54,
-			"damageMin": 162,
-			"damageMax": 244
+			"speed": 3.5,
+			"dps": 67.13,
+			"damageMin": 187,
+			"damageMax": 282
 		}
 	},
 	{
@@ -213890,13 +214033,13 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 18,
-			"stamina": 20,
+			"agility": 21,
+			"stamina": 19,
 			"critRating": 14,
-			"armor": 136
+			"armor": 141
 		},
 		"fightTags": {
 			"areas": [
@@ -213926,13 +214069,13 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 19,
-			"healingPower": 53,
+			"intellect": 20,
+			"healingPower": 55,
 			"spellDamage": 18,
-			"armor": 312,
+			"armor": 344,
 			"mp5": 4
 		},
 		"sources": [
@@ -213951,14 +214094,15 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 25,
-			"agility": 14,
-			"stamina": 24,
+			"strength": 26,
+			"agility": 16,
+			"stamina": 19,
 			"critRating": 14,
-			"armor": 646
+			"expertiseRating": 13,
+			"armor": 712
 		}
 	},
 	{
@@ -213967,7 +214111,7 @@
 		"icon": "icon_upgradestone_beast_legendary",
 		"slot": "trinket",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
 			"natureResistance": 20
@@ -213978,8 +214122,8 @@
 					"Beast"
 				],
 				"stats": {
-					"attackPower": 81,
-					"rangedAttackPower": 81
+					"attackPower": 90,
+					"rangedAttackPower": 90
 				}
 			}
 		],
@@ -214000,8 +214144,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 28,
-			"agility": 15,
-			"stamina": 20,
+			"agility": 20,
+			"stamina": 15,
 			"critRating": 21,
 			"expertiseRating": 10,
 			"armor": 180
@@ -214013,13 +214157,13 @@
 		"icon": "inv_jewelry_amulet_02",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 10,
-			"healingPower": 25,
-			"spellDamage": 25,
-			"hitRating": 6
+			"intellect": 6,
+			"healingPower": 27,
+			"spellDamage": 27,
+			"hitRating": 11
 		}
 	},
 	{
@@ -214033,7 +214177,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 23,
-			"stamina": 19,
+			"stamina": 10,
+			"intellect": 15,
 			"natureDamage": 19,
 			"critRating": 14,
 			"armor": 298
@@ -214057,8 +214202,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 7,
-			"agility": 15,
-			"stamina": 26,
+			"agility": 26,
+			"stamina": 15,
 			"defenseRating": 12,
 			"armor": 125
 		},
@@ -214081,9 +214226,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
+			"intellect": 11,
 			"healingPower": 40,
 			"spellDamage": 13,
-			"spirit": 19
+			"spirit": 14
 		},
 		"unique": true
 	},
@@ -214098,7 +214244,8 @@
 		"stats": {
 			"agility": 19,
 			"stamina": 12,
-			"intellect": 16,
+			"intellect": 11,
+			"hitRating": 10,
 			"armor": 208
 		}
 	},
@@ -214113,10 +214260,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 26,
-			"agility": 12,
 			"stamina": 23,
 			"intellect": 16,
 			"holyDamage": 24,
+			"expertiseRating": 12,
 			"armor": 846
 		}
 	},
@@ -214162,8 +214309,8 @@
 		"ilvl": 75,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 13,
-			"stamina": 14,
+			"agility": 15,
+			"stamina": 11,
 			"hitRating": 10,
 			"armor": 97
 		}
@@ -214178,8 +214325,8 @@
 		"ilvl": 75,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 20,
-			"stamina": 26,
+			"agility": 30,
+			"stamina": 12,
 			"armor": 153
 		},
 		"effects": [
@@ -214211,9 +214358,9 @@
 					"Undead"
 				],
 				"stats": {
-					"spellDamage": 23,
-					"attackPower": 42,
-					"rangedAttackPower": 42
+					"spellDamage": 30,
+					"attackPower": 51,
+					"rangedAttackPower": 51
 				}
 			}
 		],
@@ -214271,9 +214418,9 @@
 		"ilvl": 75,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 11,
-			"agility": 7,
+			"strength": 7,
 			"stamina": 15,
+			"expertiseRating": 11,
 			"defenseRating": 4
 		},
 		"unique": true,
@@ -214344,8 +214491,9 @@
 		"stats": {
 			"strength": 23,
 			"agility": 18,
-			"stamina": 23,
-			"critRating": 14,
+			"stamina": 15,
+			"hitRating": 10,
+			"critRating": 21,
 			"armor": 197
 		},
 		"sources": [
@@ -214368,10 +214516,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 18,
-			"intellect": 14,
+			"intellect": 10,
 			"healingPower": 20,
 			"spellDamage": 20,
-			"hitRating": 10,
+			"hitRating": 14,
 			"armor": 260
 		},
 		"sources": [
@@ -214394,8 +214542,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 23,
-			"agility": 12,
-			"stamina": 24,
+			"agility": 10,
+			"stamina": 22,
 			"intellect": 16,
 			"armor": 364
 		},
@@ -214405,8 +214553,8 @@
 					"Demon"
 				],
 				"stats": {
-					"attackPower": 30,
-					"rangedAttackPower": 30
+					"attackPower": 45,
+					"rangedAttackPower": 45
 				}
 			}
 		],
@@ -214505,15 +214653,15 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 17,
-			"intellect": 31,
+			"intellect": 32,
 			"healingPower": 26,
 			"spellDamage": 26,
-			"spirit": 10,
-			"armor": 88
+			"hitRating": 10,
+			"armor": 92
 		},
 		"sources": [
 			{
@@ -214531,15 +214679,15 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
-			"intellect": 11,
-			"healingPower": 33,
-			"spellDamage": 11,
-			"spirit": 21,
-			"armor": 136
+			"stamina": 16,
+			"intellect": 12,
+			"healingPower": 48,
+			"spellDamage": 16,
+			"spirit": 16,
+			"armor": 144
 		}
 	},
 	{
@@ -214555,7 +214703,7 @@
 			"stamina": 20,
 			"attackPower": 58,
 			"rangedAttackPower": 58,
-			"critRating": 21,
+			"critRating": 7,
 			"armor": 338
 		},
 		"versus": [
@@ -214564,8 +214712,8 @@
 					"Demon"
 				],
 				"stats": {
-					"attackPower": 21,
-					"rangedAttackPower": 21
+					"attackPower": 63,
+					"rangedAttackPower": 63
 				}
 			}
 		],
@@ -214590,15 +214738,16 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 21,
+			"strength": 17,
 			"stamina": 13,
 			"intellect": 13,
 			"healingPower": 18,
 			"spellDamage": 18,
-			"armor": 553
+			"expertiseRating": 10,
+			"armor": 578
 		},
 		"sources": [
 			{
@@ -214616,13 +214765,14 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 21,
-			"stamina": 21,
-			"hitRating": 10,
-			"armor": 461
+			"strength": 22,
+			"stamina": 15,
+			"hitRating": 11,
+			"critRating": 14,
+			"armor": 495
 		},
 		"versus": [
 			{
@@ -214630,8 +214780,8 @@
 					"Beast"
 				],
 				"stats": {
-					"attackPower": 21,
-					"rangedAttackPower": 21
+					"attackPower": 27,
+					"rangedAttackPower": 27
 				}
 			}
 		],
@@ -214678,15 +214828,15 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
 			"intellect": 10,
-			"healingPower": 18,
-			"spellDamage": 18,
+			"healingPower": 19,
+			"spellDamage": 19,
 			"hitRating": 11,
-			"armor": 50
+			"armor": 52
 		},
 		"sources": [
 			{
@@ -214704,17 +214854,17 @@
 		"slot": "ranged",
 		"rangedType": "thrown",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 9,
+			"strength": 10,
 			"defenseRating": 4
 		},
 		"weapon": {
 			"speed": 1.6,
-			"dps": 42.61,
-			"damageMin": 47,
-			"damageMax": 89
+			"dps": 46.47,
+			"damageMin": 52,
+			"damageMax": 97
 		},
 		"effects": [
 			{
@@ -214730,15 +214880,15 @@
 		"slot": "chest",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 23,
-			"intellect": 25,
-			"healingPower": 18,
-			"spellDamage": 18,
+			"stamina": 13,
+			"intellect": 23,
+			"healingPower": 30,
+			"spellDamage": 30,
 			"spellPiercing": 5,
-			"armor": 100
+			"armor": 105
 		},
 		"versus": [
 			{
@@ -214746,7 +214896,7 @@
 					"Humanoid"
 				],
 				"stats": {
-					"spellDamage": 11
+					"spellDamage": 21
 				}
 			}
 		],
@@ -214771,7 +214921,7 @@
 		"slot": "wrist",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 7,
@@ -214780,7 +214930,7 @@
 			"spellDamage": 12,
 			"spirit": 11,
 			"hitRating": 10,
-			"armor": 86
+			"armor": 90
 		},
 		"sources": [
 			{
@@ -214798,14 +214948,14 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"agility": 23,
-			"stamina": 20,
+			"stamina": 16,
 			"intellect": 22,
 			"hitRating": 10,
-			"armor": 416
+			"armor": 434
 		},
 		"versus": [
 			{
@@ -214813,8 +214963,8 @@
 					"Beast"
 				],
 				"stats": {
-					"attackPower": 21,
-					"rangedAttackPower": 21
+					"attackPower": 45,
+					"rangedAttackPower": 45
 				}
 			}
 		],
@@ -214839,14 +214989,14 @@
 		"slot": "wrist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 12,
-			"intellect": 16,
+			"intellect": 17,
 			"healingPower": 18,
 			"spellDamage": 6,
-			"armor": 323
+			"armor": 337
 		}
 	},
 	{
@@ -214855,11 +215005,12 @@
 		"icon": "inv_jewelry_necklace_16",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 13,
-			"intellect": 10,
+			"healingPower": 15,
+			"spellDamage": 15,
 			"spellPiercing": 3,
 			"critRating": 14
 		},
@@ -214878,16 +215029,15 @@
 		"icon": "inv_jewelry_ring_28",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 9,
 			"agility": 9,
 			"stamina": 10,
-			"intellect": 12,
-			"healingPower": 6,
-			"spellDamage": 6,
-			"spellPiercing": 2
+			"intellect": 8,
+			"healingPower": 14,
+			"spellDamage": 14
 		},
 		"unique": true,
 		"sources": [
@@ -214906,14 +215056,15 @@
 		"slot": "waist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"healingPower": 42,
-			"spellDamage": 14,
-			"spirit": 15,
-			"armor": 56,
+			"intellect": 10,
+			"healingPower": 44,
+			"spellDamage": 15,
+			"spirit": 10,
+			"armor": 59,
 			"fireResistance": 10
 		}
 	},
@@ -214924,13 +215075,13 @@
 		"slot": "wrist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 22,
+			"strength": 23,
 			"stamina": 10,
-			"spirit": 5,
-			"armor": 323
+			"hitRating": 5,
+			"armor": 337
 		}
 	},
 	{
@@ -214939,14 +215090,14 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 7,
-			"stamina": 20,
+			"stamina": 21,
+			"hitRating": 10,
 			"defenseRating": 4,
-			"armor": 50,
-			"stat39": 15
+			"armor": 52
 		}
 	},
 	{
@@ -214954,21 +215105,22 @@
 		"name": "Matron's Call",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 11,
-			"healingPower": 176,
-			"spellDamage": 58,
-			"spirit": 10
+			"stamina": 9,
+			"intellect": 5,
+			"healingPower": 184,
+			"spellDamage": 61,
+			"spirit": 11
 		},
 		"weapon": {
 			"type": "mace",
 			"hand": "mainHand",
 			"speed": 2.3,
-			"dps": 31.56,
-			"damageMin": 50,
-			"damageMax": 94
+			"dps": 34.43,
+			"damageMin": 55,
+			"damageMax": 103
 		},
 		"effects": [
 			{
@@ -214985,13 +215137,15 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 17,
+			"stamina": 8,
 			"intellect": 14,
+			"healingPower": 18,
+			"spellDamage": 18,
 			"spellPiercing": 8,
-			"armor": 123,
+			"armor": 128,
 			"shadowResistance": 5
 		}
 	},
@@ -215001,14 +215155,15 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 25,
+			"agility": 26,
 			"stamina": 20,
 			"intellect": 15,
-			"armor": 364,
-			"fireResistance": 15
+			"hitRating": 10,
+			"armor": 380,
+			"fireResistance": 10
 		},
 		"versus": [
 			{
@@ -215032,10 +215187,10 @@
 		"name": "Deepscar Knucklebreaker",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 13,
+			"stamina": 5,
 			"attackPower": 18,
 			"rangedAttackPower": 18,
 			"critRating": 7
@@ -215046,8 +215201,8 @@
 					"Humanoid"
 				],
 				"stats": {
-					"attackPower": 15,
-					"rangedAttackPower": 15
+					"attackPower": 42,
+					"rangedAttackPower": 42
 				}
 			}
 		],
@@ -215060,9 +215215,9 @@
 			"type": "mace",
 			"hand": "oneHand",
 			"speed": 2.7,
-			"dps": 47.34,
-			"damageMin": 89,
-			"damageMax": 166
+			"dps": 51.64,
+			"damageMin": 97,
+			"damageMax": 181
 		},
 		"unique": true,
 		"sources": [
@@ -215099,10 +215254,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 21,
+			"intellect": 10,
 			"healingPower": 26,
 			"spellDamage": 26,
-			"hitRating": 10,
+			"hitRating": 21,
 			"armor": 148
 		},
 		"sources": [
@@ -215154,21 +215309,21 @@
 		"name": "Strataspike",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 24,
-			"stamina": 16,
-			"intellect": 23,
+			"agility": 25,
+			"stamina": 14,
+			"intellect": 24,
 			"critRating": 14
 		},
 		"weapon": {
 			"type": "polearm",
 			"hand": "twoHand",
 			"speed": 3.6,
-			"dps": 61.54,
-			"damageMin": 177,
-			"damageMax": 266
+			"dps": 67.13,
+			"damageMin": 193,
+			"damageMax": 290
 		},
 		"sources": [
 			{
@@ -215189,11 +215344,12 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 23,
+			"stamina": 19,
 			"intellect": 18,
 			"healingPower": 29,
 			"spellDamage": 29,
 			"spellPiercing": 3,
+			"hitRating": 10,
 			"armor": 81
 		},
 		"sources": [
@@ -215215,10 +215371,10 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 14,
-			"agility": 13,
+			"strength": 13,
 			"stamina": 14,
 			"intellect": 13,
+			"critRating": 14,
 			"expertiseRating": 9,
 			"armor": 111
 		},
@@ -215284,8 +215440,8 @@
 			"intellect": 10,
 			"healingPower": 26,
 			"spellDamage": 9,
-			"armor": 323,
-			"mp5": 4
+			"hasteRating": 10,
+			"armor": 323
 		},
 		"sources": [
 			{
@@ -215301,16 +215457,16 @@
 		"name": "Crystalline Rampart",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 14,
+			"stamina": 11,
 			"intellect": 11,
-			"healingPower": 18,
-			"spellDamage": 18,
-			"hitRating": 5,
-			"blockValue": 44,
-			"armor": 2468
+			"healingPower": 19,
+			"spellDamage": 19,
+			"hitRating": 10,
+			"blockValue": 48,
+			"armor": 2645
 		},
 		"weapon": {
 			"type": "shield",
@@ -215332,15 +215488,15 @@
 		"slot": "waist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
+			"intellect": 16,
 			"healingPower": 13,
 			"spellDamage": 13,
-			"spirit": 24,
 			"hitRating": 10,
-			"armor": 56
+			"armor": 59
 		},
 		"sources": [
 			{
@@ -215358,15 +215514,15 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
+			"strength": 19,
 			"agility": 14,
-			"stamina": 18,
+			"stamina": 16,
 			"intellect": 11,
 			"hitRating": 5,
-			"armor": 148
+			"armor": 154
 		},
 		"sources": [
 			{
@@ -215382,20 +215538,21 @@
 		"name": "Hexcalibur",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 27,
-			"stamina": 19,
-			"intellect": 19
+			"strength": 28,
+			"stamina": 20,
+			"intellect": 16,
+			"holyDamage": 13
 		},
 		"weapon": {
 			"type": "sword",
 			"hand": "twoHand",
-			"speed": 3.2,
-			"dps": 61.54,
-			"damageMin": 157,
-			"damageMax": 236
+			"speed": 3.4,
+			"dps": 67.13,
+			"damageMin": 182,
+			"damageMax": 274
 		},
 		"effects": [
 			{
@@ -215429,12 +215586,12 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 26,
+			"intellect": 12,
 			"healingPower": 29,
 			"spellDamage": 10,
-			"spirit": 18,
 			"critRating": 14,
 			"armor": 100,
-			"arcaneResistance": 12
+			"arcaneResistance": 18
 		},
 		"sources": [
 			{
@@ -215456,9 +215613,9 @@
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 23,
-			"intellect": 24,
-			"healingPower": 15,
-			"spellDamage": 15,
+			"intellect": 13,
+			"healingPower": 28,
+			"spellDamage": 28,
 			"critRating": 14,
 			"armor": 173,
 			"arcaneResistance": 10
@@ -215477,22 +215634,22 @@
 		"name": "Gallowsbough",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 22,
-			"intellect": 31,
-			"healingPower": 176,
-			"spellDamage": 58,
-			"spirit": 21
+			"stamina": 24,
+			"intellect": 32,
+			"healingPower": 184,
+			"spellDamage": 61,
+			"critRating": 21
 		},
 		"weapon": {
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 3.3,
-			"dps": 45.76,
-			"damageMin": 120,
-			"damageMax": 181
+			"dps": 49.92,
+			"damageMin": 131,
+			"damageMax": 198
 		},
 		"sources": [
 			{
@@ -215509,19 +215666,19 @@
 		"slot": "ranged",
 		"rangedType": "bow",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 6,
 			"attackPower": 14,
 			"rangedAttackPower": 14,
-			"hitRating": 10
+			"hitRating": 11
 		},
 		"weapon": {
 			"speed": 2.7,
-			"dps": 36.93,
-			"damageMin": 69,
-			"damageMax": 130
+			"dps": 40.28,
+			"damageMin": 76,
+			"damageMax": 141
 		},
 		"sources": [
 			{
@@ -215538,19 +215695,19 @@
 		"slot": "ranged",
 		"rangedType": "wand",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 4,
-			"healingPower": 22,
-			"spellDamage": 7,
+			"healingPower": 24,
+			"spellDamage": 8,
 			"critRating": 7
 		},
 		"weapon": {
 			"speed": 1.8,
-			"dps": 76.72,
-			"damageMin": 96,
-			"damageMax": 180
+			"dps": 85.69,
+			"damageMin": 107,
+			"damageMax": 201
 		},
 		"sources": [
 			{
@@ -215567,22 +215724,22 @@
 		"icon": "inv_misc_monsterclaw_03",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
+			"stamina": 8,
 			"intellect": 8,
-			"healingPower": 94,
-			"spellDamage": 94,
+			"healingPower": 98,
+			"spellDamage": 98,
 			"spellPiercing": 3
 		},
 		"weapon": {
 			"type": "fist",
 			"hand": "mainHand",
 			"speed": 2.4,
-			"dps": 31.56,
-			"damageMin": 53,
-			"damageMax": 98
+			"dps": 34.43,
+			"damageMin": 57,
+			"damageMax": 107
 		},
 		"sources": [
 			{
@@ -215598,21 +215755,21 @@
 		"name": "Blackmaw Chopper",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 31,
-			"stamina": 22,
-			"intellect": 14,
-			"hitRating": 14
+			"agility": 32,
+			"stamina": 23,
+			"intellect": 15,
+			"hitRating": 15
 		},
 		"weapon": {
 			"type": "axe",
 			"hand": "twoHand",
-			"speed": 3.2,
-			"dps": 61.54,
-			"damageMin": 157,
-			"damageMax": 236
+			"speed": 3.3,
+			"dps": 67.13,
+			"damageMin": 177,
+			"damageMax": 266
 		},
 		"sources": [
 			{
@@ -215658,7 +215815,7 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 21,
-			"stamina": 14,
+			"stamina": 12,
 			"critRating": 14,
 			"armor": 260,
 			"arcaneResistance": 10
@@ -215669,8 +215826,8 @@
 					"Elemental"
 				],
 				"stats": {
-					"attackPower": 18,
-					"rangedAttackPower": 18
+					"attackPower": 33,
+					"rangedAttackPower": 33
 				}
 			}
 		],
@@ -215699,7 +215856,7 @@
 		"reqLvl": 60,
 		"stats": {
 			"agility": 24,
-			"stamina": 16,
+			"stamina": 12,
 			"critRating": 14,
 			"armor": 286
 		},
@@ -215709,8 +215866,8 @@
 					"Elemental"
 				],
 				"stats": {
-					"attackPower": 18,
-					"rangedAttackPower": 18
+					"attackPower": 39,
+					"rangedAttackPower": 39
 				}
 			}
 		],
@@ -215739,11 +215896,11 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 25,
-			"stamina": 27,
+			"stamina": 20,
 			"defenseRating": 9,
 			"blockRating": 5,
-			"armor": 646,
-			"bonusArmor": 80
+			"blockValue": 30,
+			"armor": 646
 		},
 		"inArea": [
 			{
@@ -215776,7 +215933,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
+			"strength": 11,
+			"intellect": 10,
 			"healingPower": 19,
 			"spellDamage": 19,
 			"expertiseRating": 10
@@ -215797,12 +215955,12 @@
 		"icon": "inv_jewelry_ring_29",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 13,
 			"intellect": 8,
-			"holyDamage": 21,
+			"holyDamage": 23,
 			"defenseRating": 6
 		},
 		"unique": true,
@@ -215822,14 +215980,14 @@
 		"slot": "wrist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 11,
+			"stamina": 8,
 			"intellect": 9,
-			"frostDamage": 17,
-			"armor": 44,
-			"mp5": 5
+			"frostDamage": 21,
+			"armor": 46,
+			"mp5": 4
 		},
 		"sources": [
 			{
@@ -215846,15 +216004,15 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 14,
-			"intellect": 19,
+			"intellect": 28,
 			"healingPower": 29,
 			"spellDamage": 10,
-			"spirit": 27,
-			"armor": 160
+			"spirit": 19,
+			"armor": 167
 		},
 		"effects": [
 			{
@@ -215878,13 +216036,13 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 24,
+			"agility": 26,
 			"stamina": 16,
 			"critRating": 14,
-			"armor": 136
+			"armor": 141
 		},
 		"sources": [
 			{
@@ -215902,15 +216060,15 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 23,
+			"stamina": 12,
 			"intellect": 23,
 			"healingPower": 27,
 			"spellDamage": 27,
-			"critRating": 7,
-			"armor": 416
+			"critRating": 21,
+			"armor": 434
 		},
 		"sources": [
 			{
@@ -215928,14 +216086,14 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 27,
+			"strength": 28,
 			"intellect": 12,
 			"holyDamage": 26,
 			"critRating": 21,
-			"armor": 646
+			"armor": 674
 		},
 		"sources": [
 			{
@@ -215952,13 +216110,13 @@
 		"icon": "inv_jewelry_necklace_29",
 		"slot": "neck",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 13,
+			"strength": 17,
 			"stamina": 10,
 			"critRating": 14,
-			"frostResistance": 10
+			"frostResistance": 7
 		},
 		"sources": [
 			{
@@ -215976,15 +216134,16 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 20,
+			"intellect": 10,
 			"healingPower": 21,
 			"spellDamage": 21,
-			"spirit": 20,
+			"hitRating": 15,
 			"critRating": 14,
-			"armor": 88,
+			"armor": 92,
 			"shadowResistance": 12
 		},
 		"sources": [
@@ -216002,13 +216161,13 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 33,
-			"spellPiercing": 6,
+			"agility": 38,
 			"hitRating": 20,
-			"armor": 197
+			"expertiseRating": 11,
+			"armor": 205
 		},
 		"sources": [
 			{
@@ -216026,14 +216185,14 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 19,
 			"agility": 14,
-			"stamina": 27,
+			"stamina": 28,
 			"defenseRating": 10,
-			"armor": 160
+			"armor": 167
 		},
 		"effects": [
 			{
@@ -216057,14 +216216,14 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 18,
-			"healingPower": 31,
-			"spellDamage": 10,
+			"stamina": 19,
+			"healingPower": 33,
+			"spellDamage": 11,
 			"critRating": 14,
-			"armor": 461
+			"armor": 482
 		},
 		"effects": [
 			{
@@ -216089,12 +216248,13 @@
 		"icon": "spell_nature_web",
 		"slot": "trinket",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
+			"stamina": 10,
 			"attackPower": 30,
 			"rangedAttackPower": 30,
-			"shadowResistance": 20
+			"shadowResistance": 15
 		},
 		"unique": true,
 		"effects": [
@@ -216120,14 +216280,14 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
+			"stamina": 21,
 			"intellect": 15,
 			"healingPower": 33,
 			"spellDamage": 11,
-			"armor": 312,
+			"armor": 326,
 			"mp5": 4
 		},
 		"sources": [
@@ -216200,10 +216360,11 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"intellect": 16,
+			"intellect": 11,
 			"healingPower": 28,
 			"spellDamage": 28,
 			"spellPiercing": 5,
+			"hitRating": 10,
 			"armor": 312
 		},
 		"sources": [
@@ -216228,7 +216389,6 @@
 			"strength": 21,
 			"stamina": 23,
 			"critRating": 14,
-			"parryRating": 15,
 			"armor": 599
 		},
 		"versus": [
@@ -216237,8 +216397,8 @@
 					"Beast"
 				],
 				"stats": {
-					"attackPower": 30,
-					"rangedAttackPower": 30
+					"attackPower": 60,
+					"rangedAttackPower": 60
 				}
 			}
 		],
@@ -216268,10 +216428,9 @@
 		"stats": {
 			"strength": 18,
 			"stamina": 19,
-			"expertiseRating": 10,
+			"expertiseRating": 13,
 			"armor": 507,
-			"fireResistance": 8,
-			"natureResistance": 9
+			"natureResistance": 10
 		},
 		"sources": [
 			{
@@ -216292,8 +216451,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"agility": 18,
-			"stamina": 16,
-			"hitRating": 5,
+			"stamina": 10,
+			"hitRating": 13,
 			"armor": 50
 		},
 		"sources": [
@@ -217200,15 +217359,15 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
-			"intellect": 11,
-			"healingPower": 25,
-			"spellDamage": 25,
+			"stamina": 12,
+			"intellect": 16,
+			"healingPower": 27,
+			"spellDamage": 27,
 			"critRating": 14,
-			"armor": 148
+			"armor": 161
 		},
 		"sources": [
 			{
@@ -217254,11 +217413,11 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 14,
-			"intellect": 26,
-			"healingPower": 12,
-			"spellDamage": 12,
-			"critRating": 7,
+			"stamina": 13,
+			"intellect": 20,
+			"healingPower": 18,
+			"spellDamage": 18,
+			"critRating": 14,
 			"armor": 123
 		},
 		"sources": [
@@ -217281,7 +217440,8 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 24,
-			"stamina": 27,
+			"stamina": 21,
+			"hitRating": 13,
 			"critRating": 21,
 			"armor": 738
 		},
@@ -217304,7 +217464,8 @@
 		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
+			"stamina": 11,
+			"intellect": 10,
 			"healingPower": 35,
 			"spellDamage": 12,
 			"spirit": 24,
@@ -217326,13 +217487,13 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 27,
-			"stamina": 28,
+			"agility": 28,
+			"stamina": 29,
 			"hitRating": 10,
-			"armor": 173
+			"armor": 184
 		},
 		"effects": [
 			{
@@ -217356,15 +217517,15 @@
 		"slot": "waist",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 17,
-			"intellect": 20,
-			"healingPower": 18,
-			"spellDamage": 18,
+			"intellect": 15,
+			"healingPower": 25,
+			"spellDamage": 25,
 			"spellPiercing": 3,
-			"armor": 234
+			"armor": 244
 		},
 		"sources": [
 			{
@@ -217382,15 +217543,15 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 32,
+			"stamina": 33,
 			"intellect": 10,
-			"healingPower": 28,
-			"spellDamage": 28,
+			"healingPower": 30,
+			"spellDamage": 30,
 			"defenseRating": 7,
-			"armor": 599
+			"armor": 643
 		}
 	},
 	{
@@ -217400,15 +217561,15 @@
 		"slot": "waist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 15,
 			"intellect": 12,
 			"healingPower": 29,
 			"spellDamage": 10,
-			"spirit": 21,
-			"armor": 56
+			"spirit": 22,
+			"armor": 59
 		}
 	},
 	{
@@ -217418,14 +217579,14 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 15,
 			"intellect": 16,
 			"healingPower": 33,
 			"spellDamage": 11,
-			"armor": 286,
+			"armor": 298,
 			"mp5": 6
 		}
 	},
@@ -217469,10 +217630,10 @@
 		"ilvl": 75,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 11,
-			"intellect": 12,
-			"healingPower": 16,
-			"spellDamage": 16,
+			"stamina": 8,
+			"intellect": 7,
+			"healingPower": 23,
+			"spellDamage": 23,
 			"critRating": 14,
 			"armor": 208
 		},
@@ -217495,9 +217656,10 @@
 		"ilvl": 75,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 15,
+			"stamina": 10,
 			"intellect": 18,
 			"shadowDamage": 54,
+			"hitRating": 10,
 			"armor": 100
 		},
 		"sources": [
@@ -217545,11 +217707,11 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 26,
-			"agility": 12,
 			"stamina": 18,
-			"intellect": 8,
+			"intellect": 12,
 			"healingPower": 9,
 			"spellDamage": 9,
+			"hitRating": 8,
 			"armor": 268
 		},
 		"sources": [
@@ -217731,9 +217893,10 @@
 		"reqLvl": 60,
 		"stats": {
 			"strength": 24,
-			"stamina": 10,
+			"stamina": 11,
+			"critRating": 14,
 			"armor": 415,
-			"frostResistance": 20
+			"frostResistance": 10
 		},
 		"sources": [
 			{
@@ -220659,15 +220822,16 @@
 		"slot": "back",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 12,
-			"healingPower": 31,
-			"spellDamage": 10,
-			"spirit": 10,
+			"stamina": 11,
+			"intellect": 11,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 6,
 			"hasteRating": 10,
-			"armor": 50
+			"armor": 55
 		}
 	},
 	{
@@ -220675,11 +220839,11 @@
 		"name": "Abysswalker Greathammer",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 26,
-			"stamina": 24
+			"strength": 27,
+			"stamina": 25
 		},
 		"versus": [
 			{
@@ -220687,8 +220851,8 @@
 					"Undead"
 				],
 				"stats": {
-					"attackPower": 33,
-					"rangedAttackPower": 33
+					"attackPower": 36,
+					"rangedAttackPower": 36
 				}
 			}
 		],
@@ -220702,9 +220866,9 @@
 			"type": "mace",
 			"hand": "twoHand",
 			"speed": 3.6,
-			"dps": 61.54,
-			"damageMin": 177,
-			"damageMax": 266
+			"dps": 67.13,
+			"damageMin": 193,
+			"damageMax": 290
 		},
 		"effects": [
 			{
@@ -220720,19 +220884,19 @@
 		"icon": "spell_fire_enchantweapon",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 13,
+			"agility": 14,
 			"stamina": 9
 		},
 		"weapon": {
 			"type": "axe",
 			"hand": "oneHand",
 			"speed": 2,
-			"dps": 47.34,
-			"damageMin": 66,
-			"damageMax": 123
+			"dps": 51.64,
+			"damageMin": 72,
+			"damageMax": 134
 		},
 		"effects": [
 			{
@@ -220757,15 +220921,15 @@
 		"slot": "wrist",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 14,
-			"intellect": 11,
-			"healingPower": 13,
-			"spellDamage": 13,
+			"stamina": 13,
+			"intellect": 12,
+			"healingPower": 18,
+			"spellDamage": 18,
 			"spellPiercing": 3,
-			"armor": 44
+			"armor": 48
 		}
 	},
 	{
@@ -220775,14 +220939,14 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 11,
-			"agility": 21,
-			"stamina": 11,
+			"strength": 13,
+			"agility": 22,
+			"stamina": 12,
 			"critRating": 14,
-			"armor": 123
+			"armor": 134
 		},
 		"effects": [
 			{
@@ -220798,15 +220962,16 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"agility": 19,
-			"stamina": 20,
-			"healingPower": 22,
-			"spellDamage": 22,
-			"armor": 416
+			"strength": 21,
+			"stamina": 21,
+			"intellect": 15,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"hitRating": 10,
+			"armor": 458
 		}
 	},
 	{
@@ -220815,15 +220980,15 @@
 		"slot": "wrist",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
-			"agility": 8,
-			"stamina": 11,
-			"intellect": 8,
-			"holyDamage": 11,
-			"armor": 323
+			"strength": 16,
+			"agility": 9,
+			"stamina": 12,
+			"intellect": 9,
+			"holyDamage": 13,
+			"armor": 356
 		}
 	},
 	{
@@ -220832,13 +220997,13 @@
 		"icon": "inv_jewelry_ring_45",
 		"slot": "finger",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 9,
-			"intellect": 8,
-			"healingPower": 37,
-			"spellDamage": 12
+			"stamina": 10,
+			"intellect": 9,
+			"healingPower": 40,
+			"spellDamage": 13
 		},
 		"unique": true,
 		"effects": [
@@ -221093,17 +221258,17 @@
 		"slot": "hands",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 13,
+			"stamina": 14,
 			"intellect": 16,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"spirit": 11,
-			"hitRating": 10,
-			"armor": 63,
-			"natureResistance": 7
+			"healingPower": 15,
+			"spellDamage": 15,
+			"spirit": 12,
+			"hitRating": 11,
+			"armor": 67,
+			"natureResistance": 8
 		},
 		"classes": [
 			8
@@ -221117,15 +221282,15 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 12,
-			"healingPower": 27,
-			"spellDamage": 27,
-			"armor": 69,
-			"natureResistance": 7
+			"intellect": 13,
+			"healingPower": 28,
+			"spellDamage": 28,
+			"armor": 74,
+			"natureResistance": 8
 		},
 		"classes": [
 			8
@@ -221139,16 +221304,16 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 17,
-			"intellect": 20,
-			"healingPower": 21,
-			"spellDamage": 21,
+			"stamina": 18,
+			"intellect": 22,
+			"healingPower": 23,
+			"spellDamage": 23,
 			"spellPiercing": 5,
-			"spirit": 10,
-			"armor": 88,
+			"spirit": 11,
+			"armor": 97,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221163,17 +221328,17 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 14,
-			"spellDamage": 14,
+			"intellect": 14,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"spellPiercing": 4,
 			"hitRating": 10,
-			"armor": 75,
-			"natureResistance": 7
+			"armor": 80,
+			"natureResistance": 8
 		},
 		"classes": [
 			8
@@ -221187,7 +221352,7 @@
 		"slot": "head",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 18,
@@ -221195,7 +221360,7 @@
 			"healingPower": 27,
 			"spellDamage": 27,
 			"critRating": 14,
-			"armor": 81,
+			"armor": 85,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221381,14 +221546,14 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 17,
-			"agility": 20,
-			"stamina": 21,
-			"hitRating": 16,
-			"armor": 173,
+			"strength": 19,
+			"agility": 22,
+			"stamina": 23,
+			"hitRating": 17,
+			"armor": 188,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221403,15 +221568,15 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 11,
+			"strength": 14,
 			"agility": 16,
-			"stamina": 16,
+			"stamina": 17,
 			"critRating": 14,
-			"armor": 123,
-			"natureResistance": 7
+			"armor": 131,
+			"natureResistance": 8
 		},
 		"classes": [
 			4
@@ -221425,15 +221590,15 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 10,
-			"agility": 18,
-			"stamina": 17,
+			"strength": 13,
+			"agility": 19,
+			"stamina": 18,
 			"critRating": 14,
-			"armor": 148,
-			"natureResistance": 7
+			"armor": 157,
+			"natureResistance": 8
 		},
 		"classes": [
 			4
@@ -221447,14 +221612,14 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 17,
-			"agility": 20,
-			"stamina": 21,
+			"strength": 18,
+			"agility": 21,
+			"stamina": 22,
 			"hitRating": 16,
-			"armor": 160,
+			"armor": 167,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221469,14 +221634,14 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 23,
+			"agility": 24,
 			"stamina": 16,
-			"hitRating": 12,
-			"armor": 136,
-			"natureResistance": 7
+			"hitRating": 13,
+			"armor": 144,
+			"natureResistance": 8
 		},
 		"classes": [
 			4
@@ -221490,14 +221655,14 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 27,
-			"stamina": 20,
-			"hitRating": 15,
+			"agility": 29,
+			"stamina": 22,
+			"hitRating": 16,
 			"critRating": 14,
-			"armor": 197,
+			"armor": 215,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221512,17 +221677,17 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 14,
-			"intellect": 13,
-			"healingPower": 14,
-			"spellDamage": 14,
+			"stamina": 15,
+			"intellect": 14,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"hitRating": 10,
 			"critRating": 14,
-			"armor": 75,
-			"natureResistance": 7
+			"armor": 80,
+			"natureResistance": 8
 		},
 		"classes": [
 			9
@@ -221559,16 +221724,16 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 17,
-			"intellect": 20,
-			"healingPower": 21,
-			"spellDamage": 21,
-			"spirit": 11,
-			"hitRating": 12,
-			"armor": 88,
+			"stamina": 18,
+			"intellect": 21,
+			"healingPower": 22,
+			"spellDamage": 22,
+			"spirit": 12,
+			"hitRating": 13,
+			"armor": 97,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221583,16 +221748,16 @@
 		"slot": "head",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
+			"stamina": 21,
+			"intellect": 18,
 			"healingPower": 21,
 			"spellDamage": 21,
 			"spellPiercing": 4,
 			"hitRating": 11,
-			"armor": 81,
+			"armor": 85,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221607,16 +221772,16 @@
 		"slot": "hands",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
-			"intellect": 15,
-			"healingPower": 14,
-			"spellDamage": 14,
+			"stamina": 17,
+			"intellect": 16,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"critRating": 14,
-			"armor": 63,
-			"natureResistance": 7
+			"armor": 67,
+			"natureResistance": 8
 		},
 		"classes": [
 			9
@@ -221630,15 +221795,15 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 16,
-			"healingPower": 18,
-			"spellDamage": 18,
-			"armor": 69,
-			"natureResistance": 7
+			"stamina": 22,
+			"intellect": 17,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"armor": 74,
+			"natureResistance": 8
 		},
 		"classes": [
 			9
@@ -221652,16 +221817,16 @@
 		"slot": "hands",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"agility": 16,
 			"stamina": 12,
-			"intellect": 13,
+			"intellect": 15,
 			"spirit": 8,
 			"critRating": 14,
-			"armor": 260,
-			"natureResistance": 7
+			"armor": 279,
+			"natureResistance": 8
 		},
 		"classes": [
 			3
@@ -221675,16 +221840,16 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 16,
-			"stamina": 12,
-			"intellect": 11,
-			"spirit": 13,
-			"hitRating": 10,
-			"armor": 286,
-			"natureResistance": 7
+			"agility": 17,
+			"stamina": 13,
+			"intellect": 12,
+			"hitRating": 11,
+			"critRating": 14,
+			"armor": 307,
+			"natureResistance": 8
 		},
 		"classes": [
 			3
@@ -221698,14 +221863,14 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 21,
-			"stamina": 19,
-			"intellect": 20,
+			"agility": 23,
+			"stamina": 21,
+			"intellect": 22,
 			"critRating": 14,
-			"armor": 364,
+			"armor": 401,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221720,14 +221885,14 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 27,
-			"stamina": 20,
-			"intellect": 15,
+			"agility": 29,
+			"stamina": 21,
+			"intellect": 17,
 			"critRating": 14,
-			"armor": 416,
+			"armor": 458,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221742,15 +221907,15 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"agility": 24,
-			"stamina": 11,
-			"intellect": 8,
+			"agility": 25,
+			"stamina": 12,
+			"intellect": 11,
 			"critRating": 14,
-			"armor": 312,
-			"natureResistance": 7
+			"armor": 335,
+			"natureResistance": 8
 		},
 		"classes": [
 			3
@@ -221764,14 +221929,14 @@
 		"slot": "head",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"agility": 21,
 			"stamina": 20,
 			"intellect": 19,
 			"critRating": 14,
-			"armor": 338,
+			"armor": 353,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221786,15 +221951,15 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"agility": 13,
+			"strength": 17,
+			"agility": 14,
 			"stamina": 16,
 			"expertiseRating": 12,
-			"armor": 461,
-			"natureResistance": 7
+			"armor": 495,
+			"natureResistance": 8
 		},
 		"classes": [
 			1
@@ -221808,14 +221973,14 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 23,
-			"stamina": 15,
+			"strength": 24,
+			"stamina": 17,
 			"critRating": 14,
-			"armor": 507,
-			"natureResistance": 7
+			"armor": 544,
+			"natureResistance": 8
 		},
 		"classes": [
 			1
@@ -221829,14 +221994,14 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 24,
-			"agility": 16,
-			"stamina": 25,
-			"hitRating": 10,
-			"armor": 646,
+			"strength": 26,
+			"agility": 17,
+			"stamina": 27,
+			"hitRating": 11,
+			"armor": 712,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221851,14 +222016,14 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"stamina": 21,
-			"hitRating": 17,
-			"expertiseRating": 16,
-			"armor": 738,
+			"strength": 22,
+			"stamina": 23,
+			"hitRating": 19,
+			"expertiseRating": 17,
+			"armor": 814,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221873,15 +222038,15 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 18,
-			"agility": 12,
-			"stamina": 18,
+			"strength": 19,
+			"agility": 13,
+			"stamina": 19,
 			"expertiseRating": 10,
-			"armor": 553,
-			"natureResistance": 7
+			"armor": 594,
+			"natureResistance": 8
 		},
 		"classes": [
 			1
@@ -221895,14 +222060,14 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 29,
+			"strength": 30,
 			"stamina": 20,
 			"critRating": 14,
 			"hasteRating": 10,
-			"armor": 599,
+			"armor": 626,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221917,15 +222082,15 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 16,
 			"agility": 7,
-			"stamina": 22,
-			"defenseRating": 9,
-			"armor": 461,
-			"natureResistance": 7
+			"stamina": 23,
+			"defenseRating": 10,
+			"armor": 495,
+			"natureResistance": 8
 		},
 		"classes": [
 			1
@@ -221939,15 +222104,15 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 14,
-			"stamina": 22,
+			"strength": 15,
+			"stamina": 23,
 			"expertiseRating": 8,
-			"defenseRating": 9,
-			"armor": 507,
-			"natureResistance": 7
+			"defenseRating": 10,
+			"armor": 544,
+			"natureResistance": 8
 		},
 		"classes": [
 			1
@@ -221961,14 +222126,14 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"stamina": 21,
+			"strength": 23,
+			"stamina": 24,
 			"defenseRating": 12,
-			"parryRating": 15,
-			"armor": 646,
+			"parryRating": 16,
+			"armor": 712,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -221983,15 +222148,15 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 19,
+			"strength": 20,
 			"agility": 7,
-			"stamina": 29,
-			"hitRating": 10,
-			"defenseRating": 9,
-			"armor": 738,
+			"stamina": 31,
+			"hitRating": 11,
+			"defenseRating": 10,
+			"armor": 814,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222006,15 +222171,15 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 14,
-			"stamina": 23,
-			"expertiseRating": 10,
+			"strength": 15,
+			"stamina": 24,
+			"expertiseRating": 12,
 			"defenseRating": 8,
-			"armor": 553,
-			"natureResistance": 7
+			"armor": 594,
+			"natureResistance": 8
 		},
 		"classes": [
 			1
@@ -222028,14 +222193,14 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 16,
-			"stamina": 31,
+			"stamina": 32,
 			"expertiseRating": 12,
 			"defenseRating": 11,
-			"armor": 599,
+			"armor": 626,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222074,17 +222239,17 @@
 		"slot": "hands",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 22,
-			"spellDamage": 7,
-			"spirit": 12,
-			"armor": 63,
+			"intellect": 14,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"spirit": 13,
+			"armor": 67,
 			"mp5": 5,
-			"natureResistance": 7
+			"natureResistance": 8
 		},
 		"classes": [
 			5
@@ -222098,15 +222263,15 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 23,
-			"healingPower": 26,
-			"spellDamage": 9,
-			"armor": 69,
-			"natureResistance": 7
+			"intellect": 24,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"armor": 74,
+			"natureResistance": 8
 		},
 		"classes": [
 			5
@@ -222120,15 +222285,15 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
-			"healingPower": 35,
+			"stamina": 21,
+			"intellect": 18,
+			"healingPower": 37,
 			"spellDamage": 12,
-			"spirit": 21,
-			"armor": 88,
+			"spirit": 22,
+			"armor": 97,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222143,16 +222308,16 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
-			"intellect": 12,
-			"healingPower": 35,
+			"stamina": 17,
+			"intellect": 13,
+			"healingPower": 37,
 			"spellDamage": 12,
-			"spirit": 14,
-			"armor": 75,
-			"natureResistance": 7
+			"spirit": 15,
+			"armor": 80,
+			"natureResistance": 8
 		},
 		"classes": [
 			5
@@ -222166,15 +222331,15 @@
 		"slot": "head",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
+			"stamina": 22,
+			"intellect": 21,
 			"healingPower": 40,
 			"spellDamage": 13,
 			"spirit": 14,
-			"armor": 81,
+			"armor": 85,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222212,16 +222377,16 @@
 		"slot": "hands",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
-			"intellect": 12,
-			"healingPower": 12,
-			"spellDamage": 12,
+			"stamina": 17,
+			"intellect": 13,
+			"healingPower": 15,
+			"spellDamage": 15,
 			"spellPiercing": 6,
-			"armor": 63,
-			"natureResistance": 7
+			"armor": 67,
+			"natureResistance": 8
 		},
 		"classes": [
 			5
@@ -222235,17 +222400,17 @@
 		"slot": "feet",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"spirit": 12,
+			"intellect": 14,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"spirit": 13,
 			"hitRating": 10,
-			"armor": 69,
-			"natureResistance": 7
+			"armor": 74,
+			"natureResistance": 8
 		},
 		"classes": [
 			5
@@ -222259,16 +222424,16 @@
 		"slot": "legs",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 16,
-			"spellDamage": 16,
-			"spirit": 11,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"spirit": 12,
 			"critRating": 14,
-			"armor": 88,
+			"armor": 97,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222283,16 +222448,16 @@
 		"slot": "shoulder",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 18,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"hitRating": 10,
-			"armor": 75,
-			"natureResistance": 7
+			"intellect": 19,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"hitRating": 11,
+			"armor": 80,
+			"natureResistance": 8
 		},
 		"classes": [
 			5
@@ -222306,15 +222471,15 @@
 		"slot": "head",
 		"armorType": "cloth",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
+			"stamina": 21,
 			"intellect": 17,
 			"healingPower": 27,
 			"spellDamage": 27,
 			"hitRating": 12,
-			"armor": 81,
+			"armor": 85,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222329,17 +222494,17 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 13,
+			"strength": 14,
 			"stamina": 16,
-			"intellect": 12,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"hitRating": 10,
-			"armor": 461,
-			"natureResistance": 7
+			"intellect": 13,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"hitRating": 11,
+			"armor": 495,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222353,17 +222518,17 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 16,
-			"stamina": 11,
-			"intellect": 10,
-			"healingPower": 13,
-			"spellDamage": 13,
+			"stamina": 12,
+			"intellect": 11,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"critRating": 14,
-			"armor": 507,
-			"natureResistance": 7
+			"armor": 544,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222377,16 +222542,16 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 19,
-			"stamina": 20,
-			"intellect": 19,
-			"healingPower": 9,
-			"spellDamage": 9,
+			"strength": 20,
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 13,
+			"spellDamage": 13,
 			"critRating": 14,
-			"armor": 646,
+			"armor": 712,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222401,16 +222566,16 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 17,
-			"stamina": 20,
-			"intellect": 16,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"expertiseRating": 15,
-			"armor": 738,
+			"strength": 19,
+			"stamina": 22,
+			"intellect": 17,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"expertiseRating": 16,
+			"armor": 814,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222425,17 +222590,17 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"stamina": 12,
-			"intellect": 12,
-			"healingPower": 11,
-			"spellDamage": 11,
-			"hitRating": 10,
-			"armor": 553,
-			"natureResistance": 7
+			"strength": 17,
+			"stamina": 13,
+			"intellect": 13,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"hitRating": 11,
+			"armor": 594,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222449,7 +222614,7 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 21,
@@ -222457,7 +222622,7 @@
 			"intellect": 20,
 			"healingPower": 19,
 			"spellDamage": 19,
-			"armor": 599,
+			"armor": 626,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222472,15 +222637,15 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 23,
-			"healingPower": 26,
-			"spellDamage": 9,
-			"armor": 461,
-			"natureResistance": 7
+			"intellect": 24,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"armor": 495,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222494,17 +222659,17 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 12,
-			"healingPower": 20,
-			"spellDamage": 7,
+			"intellect": 13,
+			"healingPower": 29,
+			"spellDamage": 10,
 			"critRating": 14,
-			"armor": 507,
+			"armor": 544,
 			"mp5": 5,
-			"natureResistance": 7
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222518,16 +222683,16 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
-			"healingPower": 33,
-			"spellDamage": 11,
-			"spirit": 15,
+			"stamina": 22,
+			"intellect": 19,
+			"healingPower": 37,
+			"spellDamage": 12,
+			"spirit": 16,
 			"critRating": 14,
-			"armor": 646,
+			"armor": 712,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222542,15 +222707,15 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 21,
-			"healingPower": 35,
+			"stamina": 21,
+			"intellect": 22,
+			"healingPower": 37,
 			"spellDamage": 12,
-			"critRating": 14,
-			"armor": 738,
+			"critRating": 15,
+			"armor": 814,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222565,17 +222730,17 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
-			"intellect": 11,
-			"healingPower": 22,
-			"spellDamage": 7,
-			"spirit": 10,
+			"stamina": 17,
+			"intellect": 12,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 11,
 			"critRating": 14,
-			"armor": 553,
-			"natureResistance": 7
+			"armor": 594,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222589,15 +222754,15 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 21,
-			"intellect": 20,
+			"intellect": 21,
 			"healingPower": 40,
 			"spellDamage": 13,
 			"spirit": 14,
-			"armor": 599,
+			"armor": 626,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222612,16 +222777,16 @@
 		"slot": "head",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 27,
+			"stamina": 28,
 			"intellect": 20,
 			"healingPower": 20,
 			"spellDamage": 20,
 			"defenseRating": 7,
 			"blockRating": 10,
-			"armor": 599,
+			"armor": 626,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222636,16 +222801,16 @@
 		"slot": "hands",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 19,
-			"intellect": 14,
-			"healingPower": 20,
-			"spellDamage": 20,
-			"defenseRating": 5,
-			"armor": 461,
-			"natureResistance": 7
+			"stamina": 20,
+			"intellect": 15,
+			"healingPower": 21,
+			"spellDamage": 21,
+			"defenseRating": 6,
+			"armor": 495,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222659,17 +222824,17 @@
 		"slot": "feet",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
+			"stamina": 22,
 			"intellect": 15,
-			"healingPower": 11,
-			"spellDamage": 11,
+			"healingPower": 12,
+			"spellDamage": 12,
 			"expertiseRating": 8,
 			"defenseRating": 5,
-			"armor": 507,
-			"natureResistance": 7
+			"armor": 544,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222683,16 +222848,16 @@
 		"slot": "legs",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 25,
-			"intellect": 22,
-			"healingPower": 12,
-			"spellDamage": 12,
-			"hitRating": 13,
-			"defenseRating": 7,
-			"armor": 646,
+			"stamina": 27,
+			"intellect": 23,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"hitRating": 14,
+			"defenseRating": 8,
+			"armor": 712,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222707,16 +222872,16 @@
 		"slot": "chest",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 27,
-			"intellect": 19,
-			"healingPower": 15,
-			"spellDamage": 15,
-			"defenseRating": 7,
-			"blockRating": 10,
-			"armor": 738,
+			"stamina": 29,
+			"intellect": 20,
+			"healingPower": 16,
+			"spellDamage": 16,
+			"defenseRating": 8,
+			"blockRating": 11,
+			"armor": 814,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222731,17 +222896,17 @@
 		"slot": "shoulder",
 		"armorType": "plate",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
+			"stamina": 22,
 			"intellect": 15,
-			"healingPower": 11,
-			"spellDamage": 11,
-			"defenseRating": 5,
+			"healingPower": 12,
+			"spellDamage": 12,
+			"defenseRating": 6,
 			"blockValue": 12,
-			"armor": 553,
-			"natureResistance": 7
+			"armor": 594,
+			"natureResistance": 8
 		},
 		"classes": [
 			2
@@ -222755,16 +222920,16 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
+			"stamina": 17,
 			"intellect": 16,
-			"healingPower": 26,
-			"spellDamage": 9,
-			"spirit": 13,
-			"armor": 312,
-			"natureResistance": 7
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 14,
+			"armor": 335,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -222778,16 +222943,16 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 37,
-			"spellDamage": 12,
-			"spirit": 12,
-			"armor": 286,
-			"natureResistance": 7
+			"intellect": 14,
+			"healingPower": 40,
+			"spellDamage": 13,
+			"spirit": 13,
+			"armor": 307,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -222801,16 +222966,16 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 24,
-			"spellDamage": 8,
-			"spirit": 14,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 15,
 			"critRating": 14,
-			"armor": 364,
+			"armor": 401,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222825,15 +222990,15 @@
 		"slot": "hands",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 23,
-			"healingPower": 26,
-			"spellDamage": 9,
-			"armor": 260,
-			"natureResistance": 7
+			"intellect": 24,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"armor": 279,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -222847,15 +223012,15 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 35,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 37,
 			"spellDamage": 12,
-			"spirit": 17,
-			"armor": 416,
+			"spirit": 19,
+			"armor": 458,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222870,15 +223035,15 @@
 		"slot": "head",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
+			"stamina": 21,
+			"intellect": 18,
 			"healingPower": 33,
-			"spellDamage": 44,
+			"spellDamage": 11,
 			"spirit": 16,
-			"armor": 338,
+			"armor": 353,
 			"mp5": 5,
 			"natureResistance": 10
 		},
@@ -222894,16 +223059,17 @@
 		"slot": "hands",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 16,
-			"stamina": 16,
-			"intellect": 14,
-			"healingPower": 13,
-			"spellDamage": 13,
-			"armor": 260,
-			"natureResistance": 7
+			"stamina": 15,
+			"intellect": 12,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hitRating": 10,
+			"armor": 279,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -222917,16 +223083,17 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"armor": 286,
-			"natureResistance": 7
+			"strength": 17,
+			"stamina": 11,
+			"intellect": 10,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"critRating": 14,
+			"armor": 307,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -222940,16 +223107,16 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 19,
-			"agility": 13,
-			"stamina": 20,
-			"intellect": 16,
-			"healingPower": 12,
-			"spellDamage": 12,
-			"armor": 364,
+			"strength": 20,
+			"stamina": 21,
+			"intellect": 17,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"critRating": 14,
+			"armor": 401,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222964,15 +223131,16 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"stamina": 25,
-			"intellect": 19,
-			"healingPower": 12,
-			"spellDamage": 12,
-			"armor": 416,
+			"strength": 22,
+			"stamina": 21,
+			"intellect": 20,
+			"healingPower": 13,
+			"spellDamage": 13,
+			"critRating": 14,
+			"armor": 458,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -222987,16 +223155,17 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 15,
-			"stamina": 21,
-			"intellect": 11,
-			"healingPower": 13,
-			"spellDamage": 13,
-			"armor": 312,
-			"natureResistance": 7
+			"strength": 16,
+			"stamina": 17,
+			"intellect": 12,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"expertiseRating": 11,
+			"armor": 335,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -223010,16 +223179,16 @@
 		"slot": "head",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"agility": 8,
-			"stamina": 21,
+			"strength": 21,
+			"stamina": 22,
 			"intellect": 12,
 			"healingPower": 20,
 			"spellDamage": 20,
-			"armor": 338,
+			"expertiseRating": 8,
+			"armor": 353,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223034,17 +223203,17 @@
 		"slot": "hands",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"spirit": 12,
+			"intellect": 14,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"spirit": 13,
 			"hitRating": 10,
-			"armor": 260,
-			"natureResistance": 7
+			"armor": 279,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -223058,15 +223227,15 @@
 		"slot": "feet",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 12,
-			"healingPower": 27,
-			"spellDamage": 27,
-			"armor": 286,
-			"natureResistance": 7
+			"intellect": 13,
+			"healingPower": 28,
+			"spellDamage": 28,
+			"armor": 307,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -223080,14 +223249,14 @@
 		"slot": "legs",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 29,
-			"spellDamage": 29,
-			"armor": 364,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 32,
+			"spellDamage": 32,
+			"armor": 401,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223102,15 +223271,16 @@
 		"slot": "chest",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
-			"natureDamage": 23,
-			"spirit": 12,
+			"stamina": 22,
+			"intellect": 19,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"spirit": 10,
 			"critRating": 14,
-			"armor": 416,
+			"armor": 458,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223125,16 +223295,16 @@
 		"slot": "shoulder",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
+			"stamina": 17,
 			"intellect": 16,
-			"healingPower": 13,
-			"spellDamage": 13,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"critRating": 14,
-			"armor": 312,
-			"natureResistance": 7
+			"armor": 335,
+			"natureResistance": 8
 		},
 		"classes": [
 			7
@@ -223148,16 +223318,16 @@
 		"slot": "head",
 		"armorType": "mail",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
+			"stamina": 22,
 			"intellect": 12,
 			"healingPower": 23,
 			"spellDamage": 23,
 			"spellPiercing": 5,
 			"hitRating": 10,
-			"armor": 338,
+			"armor": 353,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223172,17 +223342,17 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
+			"stamina": 17,
 			"intellect": 16,
-			"healingPower": 15,
-			"spellDamage": 5,
+			"healingPower": 20,
+			"spellDamage": 7,
 			"spirit": 8,
 			"critRating": 14,
-			"armor": 123,
-			"natureResistance": 7
+			"armor": 131,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223196,15 +223366,15 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 23,
-			"healingPower": 26,
-			"spellDamage": 9,
-			"armor": 136,
-			"natureResistance": 7
+			"intellect": 24,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"armor": 144,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223218,15 +223388,15 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 35,
-			"spellDamage": 12,
-			"spirit": 17,
-			"armor": 173,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 37,
+			"spellDamage": 13,
+			"spirit": 19,
+			"armor": 188,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223241,15 +223411,15 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 35,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 37,
 			"spellDamage": 12,
-			"spirit": 17,
-			"armor": 197,
+			"spirit": 19,
+			"armor": 215,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223264,17 +223434,17 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 26,
-			"spellDamage": 9,
-			"spirit": 12,
-			"armor": 148,
+			"intellect": 14,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"spirit": 13,
+			"armor": 157,
 			"mp5": 4,
-			"natureResistance": 7
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223288,15 +223458,15 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
+			"stamina": 21,
+			"intellect": 18,
 			"healingPower": 33,
 			"spellDamage": 11,
 			"spirit": 16,
-			"armor": 160,
+			"armor": 167,
 			"mp5": 5,
 			"natureResistance": 10
 		},
@@ -223312,14 +223482,14 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 18,
-			"stamina": 24,
+			"stamina": 25,
 			"defenseRating": 11,
 			"dodgeRating": 12,
-			"armor": 160,
+			"armor": 167,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223334,15 +223504,15 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 14,
-			"agility": 9,
-			"stamina": 24,
+			"strength": 15,
+			"agility": 11,
+			"stamina": 25,
 			"defenseRating": 8,
-			"armor": 148,
-			"natureResistance": 7
+			"armor": 157,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223356,14 +223526,14 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 17,
-			"agility": 11,
-			"stamina": 27,
+			"strength": 18,
+			"agility": 13,
+			"stamina": 29,
 			"defenseRating": 8,
-			"armor": 197,
+			"armor": 215,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223378,14 +223548,14 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"agility": 16,
-			"stamina": 24,
+			"strength": 22,
+			"agility": 18,
+			"stamina": 26,
 			"defenseRating": 8,
-			"armor": 173,
+			"armor": 188,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223400,15 +223570,15 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"stamina": 20,
+			"strength": 17,
+			"stamina": 21,
 			"hitRating": 8,
 			"defenseRating": 8,
-			"armor": 136,
-			"natureResistance": 7
+			"armor": 144,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223422,15 +223592,15 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"stamina": 20,
-			"expertiseRating": 10,
-			"defenseRating": 8,
-			"armor": 123,
-			"natureResistance": 7
+			"strength": 17,
+			"stamina": 21,
+			"expertiseRating": 11,
+			"defenseRating": 9,
+			"armor": 131,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223444,14 +223614,14 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"strength": 21,
 			"agility": 14,
 			"stamina": 20,
 			"intellect": 19,
-			"armor": 160,
+			"armor": 167,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223466,15 +223636,15 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 16,
-			"agility": 9,
-			"stamina": 20,
-			"intellect": 13,
-			"armor": 148,
-			"natureResistance": 7
+			"strength": 17,
+			"agility": 10,
+			"stamina": 21,
+			"intellect": 14,
+			"armor": 157,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223488,14 +223658,14 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 19,
-			"agility": 20,
-			"stamina": 21,
-			"intellect": 14,
-			"armor": 197,
+			"strength": 20,
+			"agility": 22,
+			"stamina": 23,
+			"intellect": 15,
+			"armor": 215,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223510,14 +223680,14 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 20,
-			"agility": 15,
-			"stamina": 22,
-			"intellect": 17,
-			"armor": 173,
+			"strength": 21,
+			"agility": 16,
+			"stamina": 23,
+			"intellect": 18,
+			"armor": 188,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223532,15 +223702,15 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 12,
-			"agility": 20,
+			"strength": 13,
+			"agility": 21,
 			"stamina": 16,
 			"intellect": 8,
-			"armor": 136,
-			"natureResistance": 7
+			"armor": 144,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223554,15 +223724,15 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"strength": 13,
+			"strength": 14,
 			"agility": 16,
-			"stamina": 16,
-			"intellect": 12,
-			"armor": 123,
-			"natureResistance": 7
+			"stamina": 17,
+			"intellect": 13,
+			"armor": 131,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223576,16 +223746,16 @@
 		"slot": "head",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 68,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 23,
-			"intellect": 20,
+			"intellect": 21,
 			"healingPower": 18,
 			"spellDamage": 18,
 			"spirit": 13,
 			"hitRating": 10,
-			"armor": 160,
+			"armor": 167,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223600,16 +223770,16 @@
 		"slot": "shoulder",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 17,
-			"healingPower": 14,
-			"spellDamage": 14,
+			"intellect": 18,
+			"healingPower": 16,
+			"spellDamage": 16,
 			"spellPiercing": 5,
-			"armor": 148,
-			"natureResistance": 7
+			"armor": 157,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223623,16 +223793,16 @@
 		"slot": "chest",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 20,
-			"intellect": 17,
-			"healingPower": 18,
-			"spellDamage": 18,
-			"spirit": 16,
-			"hitRating": 12,
-			"armor": 197,
+			"stamina": 22,
+			"intellect": 19,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"spirit": 17,
+			"hitRating": 13,
+			"armor": 215,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223647,15 +223817,15 @@
 		"slot": "legs",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 21,
-			"intellect": 20,
-			"healingPower": 22,
-			"spellDamage": 22,
-			"spirit": 14,
-			"armor": 173,
+			"stamina": 23,
+			"intellect": 22,
+			"healingPower": 23,
+			"spellDamage": 23,
+			"spirit": 15,
+			"armor": 188,
 			"natureResistance": 10
 		},
 		"classes": [
@@ -223670,17 +223840,17 @@
 		"slot": "feet",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 16,
-			"intellect": 13,
-			"healingPower": 14,
-			"spellDamage": 14,
-			"spirit": 12,
+			"intellect": 14,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"spirit": 13,
 			"hitRating": 10,
-			"armor": 136,
-			"natureResistance": 7
+			"armor": 144,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -223694,15 +223864,15 @@
 		"slot": "hands",
 		"armorType": "leather",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 16,
+			"stamina": 17,
 			"intellect": 16,
-			"healingPower": 22,
-			"spellDamage": 22,
-			"armor": 123,
-			"natureResistance": 7
+			"healingPower": 23,
+			"spellDamage": 23,
+			"armor": 131,
+			"natureResistance": 8
 		},
 		"classes": [
 			11
@@ -231775,7 +231945,7 @@
 		"icon": "icon_upgradestone_beast_epic",
 		"slot": "trinket",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
 			"natureResistance": 20

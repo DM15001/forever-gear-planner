@@ -2,6 +2,136 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-14: WoWSims 18192025ab
+
+355 stats changed, 287 other changes
+
+**Stats changed (355)**
+- Shard of the Scale (17064, epic 68, trinket): mp5 10 → 8
+- Ancient Cornerstone Grimoire (17067, epic 70, weapon): healingPower 20 → 21, spellDamage 20 → 21
+- Deathbringer (17068, epic 70, weapon): dps 47.34 → 51.64, damageMin 96 → 104, damageMax 178 → 195
+- Vis'kag the Bloodletter (17075, epic 70, weapon): dps 47.34 → 51.64, damageMin 86 → 93, damageMax 160 → 175
+- Sapphiron Drape (17078, epic 68, back): healingPower 16 → 18, spellDamage 16 → 18, armor 50 → 52
+- Eskhandar's Left Claw (18202, epic 70, weapon): agility 8 → 9, dps 47.34 → 51.64, damageMin 49 → 54, damageMax 92 → 101
+- Eskhandar's Right Claw (18203, epic 70, weapon): dps 47.34 → 51.64, damageMin 49 → 54, damageMax 92 → 101
+- Eskhandar's Pelt (18204, epic 65, back): stamina 15 → 10, attackPower 0 → 16, rangedAttackPower 0 → 16
+- Eskhandar's Collar (18205, epic 68, neck): stamina 14 → 12, dodgeRating 12 → 0, attackPower 0 → 22, rangedAttackPower 0 → 22
+- Quel'Serrar (18348, epic 70, weapon): stamina 11 → 13, dps 47.34 → 51.64, damageMin 75 → 82, damageMax 114 → 124
+- Ring of Binding (18813, epic 68, finger): defenseRating 4 → 6, bonusArmor 50 → 40, expertiseRating 0 → 5
+- Deceit (228162, epic 70, weapon): stamina 7 → 9, dps 47.34 → 51.64, damageMin 53 → 57, damageMax 98 → 107
+- Dragonslayer's Javelin (228165, epic 70, ranged): stamina 8 → 4, dps 42.61 → 46.47, damageMin 77 → 84, damageMax 144 → 157
+- Key to the Kingdom (228166, epic 70, weapon): stamina 27 → 22, intellect 20 → 23, healingPower 94 → 98, spellDamage 94 → 98, spirit 17 → 18, critRating 0 → 14, dps 45.76 → 49.92, damageMin 120 → 131, damageMax 181 → 198
+- Wildstalker's Spaulders (273902, epic 60, shoulder): agility 17 → 22, stamina 17 → 10, intellect 11 → 6, spirit 9 → 0, critRating 0 → 14
+- Spiritcaller Leggings (273932, epic 60, legs): agility 12 → 0, intellect 14 → 12, critRating 0 → 14
+- Spiritcaller Grips (273933, epic 60, hands): stamina 15 → 13, intellect 13 → 10, hitRating 0 → 9
+- Spiritcaller Spaulders (273934, epic 60, shoulder): stamina 19 → 15, healingPower 11 → 12, spellDamage 11 → 12, expertiseRating 0 → 10
+- Spiritcaller Treads (273935, epic 60, feet): strength 14 → 13, stamina 15 → 10, intellect 12 → 9, critRating 0 → 14
+- Dreampiercer (278202, epic 70, weapon): strength 21 → 22, stamina 18 → 19, spirit 14 → 15, speed 3 → 3.2, dps 61.54 → 67.13, damageMin 147 → 171, damageMax 222 → 258
+- Wildkeeper's Cord (278204, epic 65, waist): stamina 18 → 13, intellect 14 → 11, healingPower 0 → 16, spellDamage 0 → 16
+- Ironoak Breastplate (278207, epic 65, chest): stamina 32 → 37, bonusArmor 200 → 0
+- Bandalar's Grasp (278209, epic 70, weapon): stamina 11 → 6, healingPower 94 → 98, spellDamage 94 → 98, spirit 10 → 0, hitRating 0 → 11, dps 31.56 → 34.43, damageMin 57 → 62, damageMax 107 → 116
+- Moonwake Bands (278210, epic 65, wrist): intellect 10 → 0, hitRating 0 → 10
+- Grovewalker Treads (278211, epic 65, feet): strength 15 → 10, hitRating 0 → 10
+- Mantle of the Greatstag (278212, epic 65, shoulder): spirit 16 → 0, defenseRating 7 → 11, strength 0 → 11
+- Stormroot Bindings (278213, epic 65, wrist): spirit 10 → 6, intellect 0 → 7
+- Rootbreaker Boots (278214, epic 65, feet): agility 13 → 14, natureResistance 11 → 10
+- Drape of the Black Thorn (278215, epic 65, back): stamina 18 → 14, attackPower 14 → 28, rangedAttackPower 14 → 28
+- Bulwark of Lost Seasons (278216, epic 70, weapon): defenseRating 12 → 8, blockValue 44 → 48, armor 2468 → 2645, stamina 0 → 13
+- Wyr'raendor, the Rotcleaver (278217, epic 70, weapon): strength 27 → 29, stamina 23 → 24, speed 3.4 → 3.7, dps 61.54 → 67.13, damageMin 167 → 198, damageMax 251 → 298
+- Rumination (278218, epic 70, weapon): attackPower 20 → 24, rangedAttackPower 20 → 24, dps 47.34 → 51.64, damageMin 82 → 90, damageMax 154 → 168
+- Featherstorm Longbow (278219, epic 70, ranged): dps 36.93 → 40.28, damageMin 74 → 81, damageMax 139 → 152
+- Stormwraith's Talon (278220, epic 70, weapon): stamina 15 → 11, expertiseRating 0 → 11, dps 47.34 → 51.64, damageMin 69 → 75, damageMax 129 → 141
+- Eventide Blade (278221, epic 70, weapon): stamina 10 → 0, healingPower 94 → 98, spellDamage 94 → 98, dps 31.56 → 34.43, damageMin 48 → 53, damageMax 90 → 98
+- Beastbreaker (278222, epic 70, weapon): dps 47.34 → 51.64, damageMin 62 → 68, damageMax 117 → 128
+- Fang of the Forlorn (278223, epic 70, weapon): stamina 13 → 14, healingPower 176 → 184, spellDamage 58 → 61, spirit 12 → 13, dps 31.56 → 34.43, damageMin 37 → 40, damageMax 70 → 76
+- Yjn'raathma, Sword of the Still Wind (278224, epic 70, weapon): agility 10 → 7, stamina 8 → 6, hitRating 0 → 11, dps 47.34 → 51.64, damageMin 86 → 93, damageMax 160 → 175
+- Wand of Forgotten Wails (278226, epic 70, ranged): healingPower 13 → 14, spellDamage 13 → 14, dps 76.72 → 85.69, damageMin 107 → 119, damageMax 199 → 223
+- Dreadmire Hatchet (278227, epic 70, weapon): strength 11 → 12, stamina 13 → 7, dps 47.34 → 51.64, damageMin 89 → 97, damageMax 166 → 181
+- Halberd of Regret (278228, epic 70, weapon): strength 16 → 17, stamina 30 → 31, defenseRating 10 → 11, shadowResistance 12 → 13, dps 61.54 → 67.13, damageMin 118 → 128, damageMax 177 → 193
+- Soulrip Staff (278229, epic 70, weapon): stamina 21 → 28, intellect 15 → 19, healingPower 94 → 98, spellDamage 94 → 98, spirit 31 → 0, critRating 0 → 28, dps 45.76 → 49.92, damageMin 113 → 123, damageMax 170 → 186
+- Robe of Withered Boughs (278236, epic 65, chest): stamina 20 → 11, intellect 17 → 12, hitRating 0 → 20
+- Mask of Festering Madness (278237, epic 65, head): stamina 22 → 17, attackPower 0 → 22, rangedAttackPower 0 → 22
+- Thornrot Treads (278238, epic 65, feet): stamina 18 → 8, bonusArmor 80 → 0, intellect 0 → 18
+- Hood of Twisted Renewal (278247, epic 65, head): intellect 21 → 22, spirit 21 → 16, healingPower 0 → 29, spellDamage 0 → 10
+- Leggings of Forgotten Duty (278248, epic 65, legs): stamina 37 → 24, strength 0 → 24
+- Sporebloom Bracers (278250, epic 65, wrist): stamina 13 → 10, intellect 0 → 7
+- Blightbark Hauberk (278251, epic 65, chest): stamina 24 → 16, spirit 21 → 14, intellect 0 → 14, hitRating 0 → 16
+- Fallen Grove Sabatons (278253, epic 65, feet): stamina 21 → 16, intellect 0 → 12
+- Footwraps of the Fallen Watch (278254, epic 68, feet): stamina 20 → 14, spirit 14 → 12, armor 69 → 72, intellect 0 → 14
+- Echoesworn Brigandine (278255, epic 68, chest): stamina 26 → 18, intellect 20 → 27, spirit 18 → 20, armor 197 → 205
+- Belt of Endless Marches (278256, epic 68, waist): agility 26 → 27, stamina 15 → 8, intellect 8 → 15, armor 234 → 244
+- Spiritbound Wristguards (278257, epic 68, wrist): spirit 18 → 15, armor 182 → 190, intellect 0 → 9
+- Greathelm of the Colossus (278258, epic 68, head): strength 32 → 33, armor 599 → 626, bonusArmor 230 → 0, stamina 0 → 23
+- Phantom Commander Cloak (278259, epic 68, back): agility 22 → 23, armor 50 → 52
+- Wraithfang Knives (278260, epic 70, ranged): hitRating 10 → 11, dps 42.61 → 46.47, damageMin 53 → 58, damageMax 100 → 109
+- Spritewing Mantle (278263, epic 68, shoulder): stamina 25 → 11, intellect 14 → 26, healingPower 24 → 31, spellDamage 8 → 10, armor 75 → 78
+- Vaelorian's Clutches (278264, epic 68, hands): stamina 16 → 11, armor 123 → 128, strength 0 → 10
+- Legionstriders (278266, epic 68, feet): stamina 24 → 11, intellect 10 → 12, attackPower 32 → 50, rangedAttackPower 32 → 50, armor 286 → 298
+- … and 295 more
+
+**Other changes (287)**
+- Shard of the Scale (17064, epic 68, trinket): ilvl 65 → 68
+- Ancient Cornerstone Grimoire (17067, epic 70, weapon): ilvl 65 → 70
+- Deathbringer (17068, epic 70, weapon): ilvl 65 → 70
+- Vis'kag the Bloodletter (17075, epic 70, weapon): ilvl 65 → 70
+- Sapphiron Drape (17078, epic 68, back): ilvl 65 → 68
+- Eskhandar's Left Claw (18202, epic 70, weapon): ilvl 65 → 70
+- Eskhandar's Right Claw (18203, epic 70, weapon): ilvl 65 → 70
+- Eskhandar's Collar (18205, epic 68, neck): ilvl 65 → 68
+- Quel'Serrar (18348, epic 70, weapon): ilvl 65 → 70
+- Ring of Binding (18813, epic 68, finger): ilvl 65 → 68
+- Deceit (228162, epic 70, weapon): ilvl 65 → 70
+- Dragonslayer's Javelin (228165, epic 70, ranged): ilvl 65 → 70
+- Key to the Kingdom (228166, epic 70, weapon): ilvl 65 → 70
+- Dreampiercer (278202, epic 70, weapon): ilvl 65 → 70
+- Bandalar's Grasp (278209, epic 70, weapon): ilvl 65 → 70
+- Bulwark of Lost Seasons (278216, epic 70, weapon): ilvl 65 → 70
+- Wyr'raendor, the Rotcleaver (278217, epic 70, weapon): ilvl 65 → 70
+- Rumination (278218, epic 70, weapon): ilvl 65 → 70
+- Featherstorm Longbow (278219, epic 70, ranged): ilvl 65 → 70
+- Stormwraith's Talon (278220, epic 70, weapon): ilvl 65 → 70
+- Eventide Blade (278221, epic 70, weapon): ilvl 65 → 70
+- Beastbreaker (278222, epic 70, weapon): ilvl 65 → 70
+- Fang of the Forlorn (278223, epic 70, weapon): ilvl 65 → 70
+- Yjn'raathma, Sword of the Still Wind (278224, epic 70, weapon): ilvl 65 → 70
+- Wand of Forgotten Wails (278226, epic 70, ranged): ilvl 65 → 70
+- Dreadmire Hatchet (278227, epic 70, weapon): ilvl 65 → 70
+- Halberd of Regret (278228, epic 70, weapon): ilvl 65 → 70
+- Soulrip Staff (278229, epic 70, weapon): ilvl 65 → 70
+- Footwraps of the Fallen Watch (278254, epic 68, feet): ilvl 65 → 68
+- Echoesworn Brigandine (278255, epic 68, chest): ilvl 65 → 68
+- Belt of Endless Marches (278256, epic 68, waist): ilvl 65 → 68
+- Spiritbound Wristguards (278257, epic 68, wrist): ilvl 65 → 68
+- Greathelm of the Colossus (278258, epic 68, head): ilvl 65 → 68
+- Phantom Commander Cloak (278259, epic 68, back): ilvl 65 → 68
+- Wraithfang Knives (278260, epic 70, ranged): ilvl 65 → 70
+- Spritewing Mantle (278263, epic 68, shoulder): ilvl 65 → 68
+- Vaelorian's Clutches (278264, epic 68, hands): ilvl 65 → 68
+- Legionstriders (278266, epic 68, feet): ilvl 65 → 68
+- Legguards of the Last Stand (278267, epic 68, legs): ilvl 65 → 68
+- Girdle of Living Granite (278268, epic 68, waist): ilvl 65 → 68
+- Basaltus' Seal (278269, epic 68, finger): ilvl 65 → 68
+- Belt of Restorative Gales (278272, epic 70, waist): ilvl 65 → 70
+- Roostkeeper's Visage (278273, epic 70, head): ilvl 65 → 70
+- Summitrider Footpads (278274, epic 70, feet): ilvl 65 → 70
+- Cuirass of the Broken Oath (278275, epic 70, chest): ilvl 65 → 70
+- Huntmaster's Gauntlets (278277, epic 70, hands): ilvl 65 → 70
+- Libram of the Wild Sky (278278, epic 70, ranged): ilvl 65 → 70
+- Tempestwing Circlet (278280, epic 70, head): ilvl 65 → 70
+- Dusksong Dungarees (278294, epic 70, legs): ilvl 65 → 70
+- Girdle of Soothing Winds (278295, epic 70, waist): ilvl 65 → 70
+- Aerieguard Breastplate (278296, epic 70, chest): ilvl 65 → 70
+- Thundercrest Pauldrons (278297, epic 70, shoulder): ilvl 65 → 70
+- Skywarden Pendant (278298, epic 70, neck): ilvl 65 → 70
+- Wand of Pale Light (278305, epic 70, ranged): ilvl 65 → 70
+- Frozen Shoulderpads (278312, epic 68, shoulder): ilvl 65 → 68
+- Cowl of Winter's Grace (278313, epic 68, head): ilvl 65 → 68
+- Chain of the Dark Elder (278314, epic 68, chest): ilvl 65 → 68
+- Helm of the Unbreakable (278315, epic 68, head): ilvl 65 → 68
+- Froststride Sabatons (278316, epic 68, feet): ilvl 65 → 68
+- Shroud of Vitality (278317, epic 68, back): ilvl 65 → 68
+- … and 227 more
+
 ## 2026-12-14: WoWSims 3e9640d89e
 
 10 source lost, 1 source changed, 10 other changes
