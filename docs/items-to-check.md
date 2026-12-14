@@ -1,7 +1,7 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-962 such items are in the data; this page lists the ones worth checking first. Written by
+963 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
@@ -52,7 +52,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (451)
+## Other rare and epic items (452)
 
 - [Aerieguard Breastplate](https://www.wowhead.com/forever/item=278296) (278296, epic 65, chest): guessed world drop
 - [Amalgamation Splitter](https://www.wowhead.com/forever/item=280207) (280207, epic 65, weapon): guessed world drop
@@ -67,6 +67,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Boots of Emerald Lightning](https://www.wowhead.com/forever/item=278444) (278444, epic 65, feet): guessed world drop
 - [Bracers of Borrowed Power](https://www.wowhead.com/forever/item=280211) (280211, epic 65, wrist): guessed world drop
 - [Bracers of Natural Order](https://www.wowhead.com/forever/item=278458) (278458, epic 65, wrist): guessed world drop
+- [Bracers of the Unmade King](https://www.wowhead.com/forever/item=280208) (280208, epic 65, wrist): guessed world drop
 - [Breastplate of Glory](https://www.wowhead.com/forever/item=280902) (280902, epic 65, chest): guessed world drop
 - [Bulwark of Lost Seasons](https://www.wowhead.com/forever/item=278216) (278216, epic 65, weapon): guessed world drop
 - [Cabochon-Stitched Leggings](https://www.wowhead.com/forever/item=278663) (278663, epic 65, legs): guessed world drop
@@ -353,4 +354,3 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Boots of Avoidance](https://www.wowhead.com/forever/item=14549) (14549, epic 45, feet): no source
 - [Curve-bladed Ripper](https://www.wowhead.com/forever/item=2815) (2815, rare 45, weapon): no source
 - [Fermented Restoration Potion](https://www.wowhead.com/forever/item=277259) (277259, rare 45, weapon): no source
-- [Heaven's Light](https://www.wowhead.com/forever/item=13026) (13026, rare 45, weapon): no source

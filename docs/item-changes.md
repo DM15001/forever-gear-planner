@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-14: WoWSims 7d4feebe8b
+
+1 new items
+
+**New items (1)**
+- Bracers of the Unmade King (280208, epic 65, wrist): no source
+
 ## 2026-12-13: WoWSims 5bb3c7237b
 
 1 other changes
