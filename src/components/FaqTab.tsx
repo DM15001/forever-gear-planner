@@ -171,6 +171,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 				q: 'What can the site not do?',
 				a: (
 					<ul>
+						<li><strong>Some icons are stand-ins.</strong> WoWSims has no icon yet for a few hundred new items. They show the icon of an item of the same name, or a common one of their slot, until the real one arrives.</li>
 						<li><strong>Raid data is still filling up.</strong> Onyxia's Lair, Barrow Deeps and Hyjal Summit can be switched on under {NEW_LAYOUT ? '"Content Selection"' : '"What content do you do?"'}; they are off by default. The rings of The Watchers count only with Barrow Deeps switched on, because that reputation is gained inside the raid. Every boss has one rare piece of item level 75 that drops a few percent of the time; "Rare boss drops" under Raids plans without them. Bosses come from the AtlasLoot addon. About half of the loot of the two new raids has no known boss yet: it sits under its own switch, "New raid loot, not placed yet", and the farm list cannot tell you where to go for it. The later raids are listed greyed out.</li>
 						<li><strong>No tanks.</strong> There is no number for survival.</li>
 						<li><strong>One target, one standard fight</strong> unless you change it with "Sim setup" in the simulator card on "Build plan". Movement, mistakes and your group's real buffs are not in it.</li>

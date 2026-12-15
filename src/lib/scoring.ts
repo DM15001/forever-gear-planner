@@ -389,7 +389,7 @@ export interface SourceFilter {
 	tierSlots: string[];
 	/** False = no piece of the Tier 0.5 set at all, for someone who will not do its questline. */
 	tier05: boolean;
-	/** Sets whose bonuses are left out of the scores, by set id: the planner will not aim for them. Their pieces stay as single items. */
+	/** Sets left out of the plan, by set id: their bonuses are not scored and their pieces are not offered. A piece that is worn still counts, as the item alone. */
 	ignoredSets: number[];
 	/** How many pieces of one dungeon set the plan must hold at least (0 = whatever is best), to reach a bonus the score does not value enough. */
 	tierMinimum: number;
@@ -566,6 +566,8 @@ export function isObtainable(item: Item, character: Character, faction: Faction 
 		if (!filter.unknownProcs) return false;
 	} else if (!filter.notYetAvailable && notYetAvailable(item)) return false;
 	if (filter.hiddenItems.includes(item.id)) return false;
+	// A set switched off in Content Selection is left out whole: no bonus and none of its pieces. What is worn still counts, as the item alone.
+	if (item.setId !== undefined && filter.ignoredSets.includes(item.setId)) return false;
 	if (item.faction && faction && item.faction !== faction) return false;
 	if (item.requiredProfession && !character.professions.includes(item.requiredProfession)) return false;
 	if (!item.sources?.length) return filter.unknown;

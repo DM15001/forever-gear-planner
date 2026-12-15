@@ -71,6 +71,7 @@ export async function loadGameData(spec: SpecConfig = DEFAULT_SPEC): Promise<Gam
 	const itemById = new Map((items.default as unknown as Item[]).filter(item => usableBy(item, spec)).map(item => [item.id, { ...item, sources: item.sources?.map(source => ({ ...source })) }]));
 	const zoneById = byId<Zone>([...(zones.default as Zone[]), ...(notAvailable.ownRaidZones as Zone[])]);
 	const npcById = byId<Npc>(npcs.default);
+	standInIcons(itemById);
 	// Raids WoWSims lists under another zone id than the planner's switches use.
 	const aliases = notAvailable.raidZoneAliases as Record<string, number | string>;
 	for (const item of itemById.values()) {
@@ -135,6 +136,27 @@ function fileNewRaidLoot(itemById: Map<number, Item>) {
 		const byRule = item.quality === 'epic' && item.id >= rule.firstItemId && (item.ilvl ?? 0) >= rule.minItemLevel ? rule.zoneId : undefined;
 		const zoneId = byIcon ?? byRule;
 		if (zoneId !== undefined) item.sources = [{ kind: 'drop', zoneId, zoneKind: 'raid', otherName: 'Boss not known yet', assumed: true }];
+	}
+}
+
+/**
+ * WoWSims has no icon yet for some hundred items, most of them new raid and crafted pieces. Until it does, such an
+ * item borrows one: from an item of the same name (the crafted and the token version of a class set piece share
+ * their artwork), else the commonest icon of its slot and armor or weapon type. A stand-in, not the item's own picture.
+ */
+function standInIcons(itemById: Map<number, Item>) {
+	const kindOf = (item: Item) => `${item.slot}|${item.armorType ?? item.weapon?.type ?? item.rangedType ?? ''}`;
+	const byName = new Map<string, string>();
+	const counts = new Map<string, Map<string, number>>();
+	for (const item of itemById.values()) {
+		if (!item.icon) continue;
+		if (!byName.has(item.name)) byName.set(item.name, item.icon);
+		const tally = counts.get(kindOf(item)) ?? counts.set(kindOf(item), new Map()).get(kindOf(item))!;
+		tally.set(item.icon, (tally.get(item.icon) ?? 0) + 1);
+	}
+	const commonest = new Map([...counts].map(([kind, tally]) => [kind, [...tally].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0]]));
+	for (const item of itemById.values()) {
+		if (!item.icon) item.icon = byName.get(item.name) ?? commonest.get(kindOf(item));
 	}
 }
 

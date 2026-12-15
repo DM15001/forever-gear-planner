@@ -5,7 +5,7 @@ import simExport from './__fixtures__/sim-export.json';
 import { GEAR_SLOTS } from './constants';
 import { dataFor, type GameData, loadGameData } from './gameData';
 import { importCharacter } from './importCharacter';
-import { clash, DEFAULT_FILTER, EVERYTHING, isRareRaidDrop, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, untangledPlan, usableSources } from './scoring';
+import { clash, DEFAULT_FILTER, EVERYTHING, isObtainable, isRareRaidDrop, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, untangledPlan, usableSources } from './scoring';
 import { vendorReputation } from './stats';
 import type { Character, Item, SpecConfig } from './types';
 
@@ -314,6 +314,24 @@ describe('raid quest rewards', () => {
 		expect(slotCandidates(1, dwarf.gear, options).some(c => c.item.id === ONYXIA_TOOTH_PENDANT)).toBe(false);
 		expect(Object.values(suggestPlan(options))).not.toContain(ONYXIA_TOOTH_PENDANT);
 		expect(slotCandidates(1, dwarf.gear, { ...options, filter: { ...DEFAULT_FILTER, raids: OPEN_RAIDS } }).some(c => c.item.id === ONYXIA_TOOTH_PENDANT)).toBe(true);
+	});
+});
+
+describe('items WoWSims has no icon for', () => {
+	it('borrow one, so no slot shows an empty frame', () => {
+		expect([...data.itemById.values()].filter(item => !item.icon).map(item => item.name)).toEqual([]);
+		// The token version of a set piece takes the artwork of the crafted piece of the same name.
+		expect(data.itemById.get(280954)!.icon).toBe(data.itemById.get(273932)!.icon);
+	});
+});
+
+describe('a set switched off in Content Selection', () => {
+	it('is left out whole: its pieces are not offered either', () => {
+		const piece = data.itemById.get(280954)!; // Spiritcaller Leggings, The Spiritcaller's Rage
+		const open = { ...EVERYTHING, unknown: true };
+		const character = { race: 'RaceDwarf', level: 60, talents: '', professions: [], gear: [] } as unknown as Parameters<typeof isObtainable>[1];
+		expect(isObtainable(piece, character, 'alliance', open, spec)).toBe(true);
+		expect(isObtainable(piece, character, 'alliance', { ...open, ignoredSets: [piece.setId!] }, spec)).toBe(false);
 	});
 });
 
