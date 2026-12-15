@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T18:50:52.653Z",
-	"inputs": "67b28014dfe5e0b9",
+	"generatedAt": "2026-12-15T21:14:16.293Z",
+	"inputs": "a9fe53a7510d33d6",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.28,
-			"mainHand": -25.39
+			"mainHand": -25.39,
+			"offHand": -9.28
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.48,
 			"offHand": -16.45,
+			"mainHand": -39.48,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.73,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -322,8 +322,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -24.24,
-			"mainHand": -36.94
+			"mainHand": -36.94,
+			"offHand": -24.24
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -493,13 +493,13 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -15.01,
-			"offHand": -10.34
+			"offHand": -10.34,
+			"mainHand": -15.01
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -10.34,
-			"mainHand": -15.01
+			"mainHand": -15.01,
+			"offHand": -10.34
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -511,8 +511,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -13.85,
-			"mainHand": -14.31
+			"mainHand": -14.31,
+			"offHand": -13.85
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -715,8 +715,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -18.91,
-			"mainHand": -36.71
+			"mainHand": -36.71,
+			"offHand": -18.91
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -902,8 +902,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"offHand": -8.31,
 			"mainHand": -20.36,
+			"offHand": -8.31,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -15.57,

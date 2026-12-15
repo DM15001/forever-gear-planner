@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T18:58:43.462Z",
-	"inputs": "3eaa9a487cc29f04",
+	"generatedAt": "2026-12-15T21:19:46.529Z",
+	"inputs": "e5a5def46280383a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -19.33,
-			"mainHand": -59.34
+			"mainHand": -59.34,
+			"offHand": -19.33
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -76.2,
-			"offHand": -23.48
+			"offHand": -23.48,
+			"mainHand": -76.2
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -44.74,
-			"offHand": -29.09
+			"offHand": -29.09,
+			"mainHand": -44.74
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -360,8 +360,8 @@
 		},
 		"13246": {
 			"name": "Argent Avenger",
-			"mainHand": -26.74,
 			"offHand": -30.09,
+			"mainHand": -26.74,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -18.75,
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -48.98,
-			"offHand": -44.87
+			"offHand": -44.87,
+			"mainHand": -48.98
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -45.88,
-			"offHand": -50.29
+			"offHand": -50.29,
+			"mainHand": -45.88
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -567,8 +567,8 @@
 			"offHand": -22.14,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -67.67,
-					"offHand": -18.72
+					"offHand": -18.72,
+					"mainHand": -67.67
 				}
 			}
 		},
@@ -637,8 +637,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -15.73,
-			"offHand": -44.49
+			"offHand": -44.49,
+			"mainHand": -15.73
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -679,8 +679,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -29.77,
 			"offHand": -36.48,
+			"mainHand": -29.77,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -25.66,
@@ -857,8 +857,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -49.2,
-			"mainHand": -30.69
+			"mainHand": -30.69,
+			"offHand": -49.2
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -1096,8 +1096,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -19.91,
-			"mainHand": -69.91
+			"mainHand": -69.91,
+			"offHand": -19.91
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1197,8 +1197,8 @@
 			"mainHand": -20.99,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"offHand": 0.2,
-					"mainHand": -20.99
+					"mainHand": -20.99,
+					"offHand": 0.2
 				}
 			}
 		},
@@ -1245,13 +1245,13 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"offHand": -32.71,
-			"mainHand": -32.12
+			"mainHand": -32.12,
+			"offHand": -32.71
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -34.58,
-			"mainHand": -23.52
+			"mainHand": -23.52,
+			"offHand": -34.58
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
