@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T02:18:17.888Z",
-	"inputs": "c6a663399c3da1fc",
+	"generatedAt": "2026-12-15T07:36:04.701Z",
+	"inputs": "4bad04f3225f1e6e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"offHand": -14.46,
-			"mainHand": -38.97
+			"mainHand": -38.97,
+			"offHand": -14.46
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -405,8 +405,8 @@
 		},
 		"17752": {
 			"name": "Satyr's Lash",
-			"offHand": -23.42,
-			"mainHand": -39.78
+			"mainHand": -39.78,
+			"offHand": -23.42
 		},
 		"17780": {
 			"name": "Blade of Eternal Darkness",
@@ -486,8 +486,8 @@
 			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.91,
-					"mainHand": -12.12
+					"mainHand": -12.12,
+					"offHand": -4.91
 				}
 			}
 		},
@@ -531,8 +531,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -38.07,
-			"offHand": -20.66
+			"offHand": -20.66,
+			"mainHand": -38.07
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",

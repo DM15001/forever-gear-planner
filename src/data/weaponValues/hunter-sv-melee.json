@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T02:07:04.421Z",
-	"inputs": "81a9174af237e99b",
+	"generatedAt": "2026-12-15T07:15:39.781Z",
+	"inputs": "e99e79482f67a920",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.7,
-			"offHand": -11.58
+			"offHand": -11.58,
+			"mainHand": -82.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -77.24,
-			"offHand": -13.34
+			"offHand": -13.34,
+			"mainHand": -77.24
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -223,8 +223,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -72.98,
-			"offHand": -28.51
+			"offHand": -28.51,
+			"mainHand": -72.98
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -238,8 +238,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -10.6,
-			"mainHand": -34.1
+			"mainHand": -34.1,
+			"offHand": -10.6
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -428,8 +428,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"mainHand": -60.03,
-			"offHand": -4.15
+			"offHand": -4.15,
+			"mainHand": -60.03
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -50.29,
-			"mainHand": -45.88
+			"mainHand": -45.88,
+			"offHand": -50.29
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -51.4,
-			"offHand": -38.67
+			"offHand": -38.67,
+			"mainHand": -51.4
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -637,8 +637,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -15.73,
-			"offHand": -44.49
+			"offHand": -44.49,
+			"mainHand": -15.73
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -783,8 +783,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -59.12,
 			"offHand": -20.95,
+			"mainHand": -59.12,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -54.66,
@@ -817,8 +817,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -24.5,
-			"mainHand": -55.93
+			"mainHand": -55.93,
+			"offHand": -24.5
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -842,8 +842,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -45.13,
-			"mainHand": -15.77
+			"mainHand": -15.77,
+			"offHand": -45.13
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -852,13 +852,13 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"mainHand": -15.77,
-			"offHand": -45.13
+			"offHand": -45.13,
+			"mainHand": -15.77
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"mainHand": -30.69,
-			"offHand": -49.2
+			"offHand": -49.2,
+			"mainHand": -30.69
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -902,8 +902,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"mainHand": -47.15,
-			"offHand": -8.87
+			"offHand": -8.87,
+			"mainHand": -47.15
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1069,13 +1069,13 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -8.56,
-			"mainHand": -21.07
+			"mainHand": -21.07,
+			"offHand": -8.56
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -53.04,
 			"mainHand": -27.72,
+			"offHand": -53.04,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -15.9,
@@ -1165,8 +1165,8 @@
 		},
 		"278220": {
 			"name": "Stormwraith's Talon",
-			"offHand": -9.48,
-			"mainHand": 1.71
+			"mainHand": 1.71,
+			"offHand": -9.48
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -1197,8 +1197,8 @@
 			"mainHand": -20.99,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -20.99,
-					"offHand": 0.2
+					"offHand": 0.2,
+					"mainHand": -20.99
 				}
 			}
 		},
@@ -1250,13 +1250,13 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -23.52,
-			"offHand": -34.58
+			"offHand": -34.58,
+			"mainHand": -23.52
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"offHand": -38.55,
-			"mainHand": -19.76
+			"mainHand": -19.76,
+			"offHand": -38.55
 		},
 		"280077": {
 			"name": "Fist of Revelation",
