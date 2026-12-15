@@ -1,3 +1,4 @@
+import { TankMinimums } from './TankMinimums';
 import type { ReactNode } from 'react';
 import { sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { reportSource } from './ReportSource';
@@ -125,7 +126,8 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 		}
 	};
 	// The hit the plan aims for.
-	const hitChoices = spec.hitCapPercent > 0 ? [...new Set([spec.hitCapPercent, ...Array.from({ length: Math.ceil(spec.hitCapPercent) - 1 }, (_, n) => Math.ceil(spec.hitCapPercent) - 1 - n), 0])] : [];
+	// A tank's hit is one of its minimums, not something to trade down.
+	const hitChoices = spec.hitCapPercent > 0 && !spec.tank ? [...new Set([spec.hitCapPercent, ...Array.from({ length: Math.ceil(spec.hitCapPercent) - 1 }, (_, n) => Math.ceil(spec.hitCapPercent) - 1 - n), 0])] : [];
 	const setHitTarget = (value: number) => {
 		const next = { ...character, hitTarget: value >= spec.hitCapPercent ? undefined : value };
 		onChange({ ...next, ...buildPlan({ character: next, data, spec, filter }) });
@@ -235,12 +237,16 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	const staleLocked = stale.filter(row => lockedSlots(character).includes(row.index)).length;
 
 	// The parts of the plan's head: the same ones on both copies, laid out differently on the Dev copy.
+	// A tank's plan may deal less damage than the worn gear and still be right: it holds requirements the gear misses.
+	const nowHeld = planned.tank?.filter((standing, index) => standing.met && equipped.tank?.[index] && !equipped.tank[index].met).map(standing => standing.label.toLowerCase()) ?? [];
+	const tankTradeOff = nowHeld.length ? `your gear misses ${nowHeld.join(', ')}, the plan does not` : undefined;
 	const scores = (
 		<>
 			<div className="summary-scores">
 				<div>
-					<span className="field-label">The plan, estimated</span>
-					<span className="score num delta-up">{hasPlan ? formatGain(planned.score - equipped.score) : 'Nothing to change'}</span>
+					<span className="field-label">{spec.tank ? 'The plan, estimated damage' : 'The plan, estimated'}</span>
+					{/* A tank's number is the offense alone: what the requirements are worth is shown in their own lines below. */}
+					<span className={`score num ${(planned.offense ?? planned.score) < (equipped.offense ?? equipped.score) ? 'delta-down' : 'delta-up'}`}>{hasPlan ? formatGain((planned.offense ?? planned.score) - (equipped.offense ?? equipped.score)) : 'Nothing to change'}</span>
 					{spec.hitCapPercent > 0 && (
 						<span className="summary-hit">
 							From gear: {equipped.hit.total.toFixed(1)}% hit now, {planned.hit.total.toFixed(1)}% of {planned.hit.cap}% planned
@@ -251,6 +257,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 							)}
 						</span>
 					)}
+					{equipped.tank && <TankMinimums spec={spec} now={equipped.tank} planned={hasPlan ? planned.tank : undefined} />}
 					{hitChoices.length > 0 && (
 						<label className="hit-target" title="How much hit the plan aims for. WoWSims and the guides plan to the cap; a lower target makes the planner stop paying for hit earlier and spend those slots on other stats. Changing it rebuilds the plan.">
 							Hit target
@@ -295,7 +302,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	);
 	const simSummary = (
 		<>
-			<SimSummary equipped={character.gear} planned={gear} hasPlan={hasPlan} auto estimated={hasPlan ? planned.score - equipped.score : undefined} caveats={caveats} onStandardTalents={talentsDiffer ? standardTalents : undefined} />
+			<SimSummary equipped={character.gear} planned={gear} hasPlan={hasPlan} auto estimated={hasPlan ? (planned.offense ?? planned.score) - (equipped.offense ?? equipped.score) : undefined} tradeOff={tankTradeOff} caveats={caveats} onStandardTalents={talentsDiffer ? standardTalents : undefined} />
 		</>
 	);
 	const callout = !import.meta.env.VITE_NO_SIM && hasPlan && !refining && checkedPlan !== planKey && (

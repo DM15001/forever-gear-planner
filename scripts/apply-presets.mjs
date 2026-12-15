@@ -28,7 +28,7 @@ const canon = value => JSON.stringify(value, (_key, part) => (part && typeof par
 function changes(before, after) {
 	if (!before) return ['new'];
 	const out = [];
-	for (const key of ['raidBuffs', 'partyBuffs', 'debuffs', 'encounter']) if (canon(before[key] ?? {}) !== canon(after[key] ?? {})) out.push(key);
+	for (const key of ['raidBuffs', 'partyBuffs', 'debuffs', 'tanks', 'encounter']) if (canon(before[key] ?? {}) !== canon(after[key] ?? {})) out.push(key);
 	const [a, b] = [before.player ?? {}, after.player ?? {}];
 	for (const key of new Set([...Object.keys(a), ...Object.keys(b)])) {
 		if (canon(a[key] ?? null) === canon(b[key] ?? null)) continue;
@@ -45,6 +45,14 @@ function changes(before, after) {
 	return out;
 }
 
+/** A WoWSims export as a build file: the form of a wowsims.com JSON export. */
+function buildOf(request) {
+	const party = request.raid.parties[0];
+	const { database: _database, ...player } = party.players[0];
+	// `tanks`: who the target hits. Only a tank build has it; without it the boss attacks nobody and a tank gets no rage from being hit.
+	return { raidBuffs: request.raid.buffs ?? {}, partyBuffs: party.buffs ?? {}, debuffs: request.raid.debuffs ?? {}, ...(request.raid.tanks?.length ? { tanks: request.raid.tanks } : {}), player: { name: 'Player', ...player }, encounter: request.encounter };
+}
+
 let failed = false;
 for (const file of readdirSync(join(root, 'src/specs')).filter(name => name.endsWith('.json')).sort()) {
 	const spec = read(join(root, 'src/specs', file));
@@ -55,17 +63,30 @@ for (const file of readdirSync(join(root, 'src/specs')).filter(name => name.ends
 		failed = true;
 		continue;
 	}
-	const request = read(source);
-	const party = request.raid.parties[0];
-	const { database: _database, ...player } = party.players[0];
-	const build = { raidBuffs: request.raid.buffs ?? {}, partyBuffs: party.buffs ?? {}, debuffs: request.raid.debuffs ?? {}, player: { name: 'Player', ...player }, encounter: request.encounter };
+	const build = buildOf(read(source));
+	const player = build.player;
+	// Further preset sets of the same build (a tank's "Balanced" next to "Offensive"): shown as guide sets, never simulated as the template.
+	for (const extra of (spec.simBuilds ?? []).filter(entry => entry.wowsims && entry.local)) {
+		const extraSource = join(from, `${extra.wowsims}.request.json`);
+		if (!existsSync(extraSource)) {
+			console.error(`${spec.id}: WoWSims has no preset "${extra.wowsims}" any more (simBuilds in src/specs/${file}).`);
+			failed = true;
+			continue;
+		}
+		const extraBuild = buildOf(read(extraSource));
+		const extraFile = join(root, extra.local);
+		const extraChanged = changes(existsSync(extraFile) ? read(extraFile) : undefined, extraBuild);
+		if (!extraChanged.length) continue;
+		writeFileSync(extraFile, JSON.stringify(extraBuild));
+		console.log(`${spec.id} (${extra.label}): ${extraChanged.join('; ')}`);
+	}
 	const buildFile = join(root, 'scripts/builds', `${spec.id}.build.json`);
 	const changed = changes(existsSync(buildFile) ? read(buildFile) : undefined, build);
 	if (!changed.length) continue;
 	writeFileSync(buildFile, JSON.stringify(build));
 	writeFileSync(
 		join(root, 'public/sim', `template.${spec.id}.json`),
-		JSON.stringify({ raid: { parties: [{ players: [build.player], buffs: build.partyBuffs }], numActiveParties: 1, buffs: build.raidBuffs, debuffs: build.debuffs }, encounter: build.encounter, type: 'SimTypeIndividual' }),
+		JSON.stringify({ raid: { parties: [{ players: [build.player], buffs: build.partyBuffs }], numActiveParties: 1, buffs: build.raidBuffs, debuffs: build.debuffs, ...(build.tanks ? { tanks: build.tanks } : {}) }, encounter: build.encounter, type: 'SimTypeIndividual' }),
 	);
 	// The build's talents are also the spec's default talents in the app.
 	if (player.talentsString && spec.talents !== player.talentsString) {

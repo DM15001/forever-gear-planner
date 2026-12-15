@@ -48,7 +48,7 @@ jobs:
           if [ -n "$ONLY" ]; then
             specs=$(printf '%s\n' $ONLY | jq -R . | jq -sc .)
           else
-            specs=$(for f in src/specs/*.json; do jq -r 'select(.role != "healer" and ((.weights.mainHandDps // 0) > 0 or (.weights.rangedDps // 0) > 0)) | .id' "$f"; done | jq -R . | jq -sc .)
+            specs=$(for f in src/specs/*.json; do jq -r 'select(.role != "healer" and .role != "tank" and ((.weights.mainHandDps // 0) > 0 or (.weights.rangedDps // 0) > 0)) | .id' "$f"; done | jq -R . | jq -sc .)
           fi
           echo "specs=$specs" >> "$GITHUB_OUTPUT"
           # Where the queue stood when this run began: builds queued later stay queued (scripts/measure-queue.mjs).

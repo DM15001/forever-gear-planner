@@ -171,6 +171,8 @@ export interface Character {
 	simFight?: SimFight;
 	/** Enchants the plan aims for: slot index -> enchant effectId. They apply to the planned gear only. */
 	planEnchants?: Record<number, number>;
+	/** A tank's survival profile and what the character changed on single requirements (src/lib/tank.ts). */
+	tank?: { profile?: string; rules?: Record<string, { on?: boolean; min?: number; hard?: boolean }> };
 }
 
 export interface SpecConfig {
@@ -180,8 +182,27 @@ export interface SpecConfig {
 	className: string;
 	/** The key of this spec's options in a sim export ("enhancementShaman", "warlock" ...). */
 	simKey: string;
-	/** Healers are scored in healing per second over a fight, not in DPS. */
-	role?: 'healer';
+	/** Healers are scored in healing per second over a fight, not in DPS. A tank is scored in the damage it deals while tanking, with survival minimums it has to hold (`tank`). */
+	role?: 'healer' | 'tank';
+	/**
+	 * A tank build's survival requirements. `profiles` and `requirements` are kept by hand, from logs (`source`);
+	 * `values` is measured with the simulator on the preset (scripts/presets/tank-calibrate.ts): per value what
+	 * talents and base stats give before gear (`constant`, with per-race differences in `byRace`) and what one point
+	 * of a gear stat adds. A requirement with `when` applies only while `useHpFloor` says so: the health floor and
+	 * the gear-stamina floor never apply together.
+	 */
+	tank?: {
+		source: string;
+		caution: string;
+		defaultProfile: string;
+		profiles: { id: string; label: string; note: string }[];
+		useHpFloor: boolean;
+		/** What the check of the health formula against the simulator found, and when. */
+		hpCheck?: string;
+		measuredOn?: string;
+		values: Record<string, { constant: number; perPoint: Record<string, number>; byRace?: Record<string, number> }>;
+		requirements: { key: string; label: string; unit?: string; when?: 'hpFloor' | 'noHpFloor'; floors: Record<string, number>; fallback: number; penaltyPerPoint: number; why: string }[];
+	};
 	/** A healer's stat weights for each scenario ("tank.balanced"), measured with the simulator on the preset gear. */
 	healing?: { scenarios: Record<string, { hps: number; oomSeconds: number; weights: Record<string, number> }> };
 	/** The name of the WoWSims preset configuration this build is. */

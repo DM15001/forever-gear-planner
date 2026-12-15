@@ -230,6 +230,93 @@ Lessons from the first test run against a real character:
      what is best, not what is quick.
 9. **GitHub Pages** — public repo or paid plan needed for Pages; add the WoWSims attribution.
 
+## Protection Warrior (tank builds)
+
+The first tank build, `src/specs/warrior-prot.json`, "Warrior: Protection (Pre-BiS, Beta)". Goal of the build:
+the most offense (damage or threat) while the set stays survivable, without spending item budget on defensive
+stats it does not need.
+
+### Milestone 1: build, survival floors, optional requirements, initial weights. DONE (15 Dec 2026)
+
+- **Build.** `role: "tank"`, one-hander plus shield always (`canDualWield: false`, off hand = shields only, no
+  two-handers). Both WoWSims presets, "Pre-BiS - Offensive" (the simulated template) and "Pre-BiS - Balanced",
+  come in through `presets.yml` and `scripts/apply-presets.mjs` and are listed under `simBuilds`. A tank's request
+  carries `raid.tanks`, so the target hits the player.
+- **Requirements** (`tank` in the spec config, logic in `src/lib/tank.ts`, pure and tested). Three profiles from
+  Warcraft Logs (139 main-tank kills, 15 Dec 2026): Lean / Standard / Safe = 10th percentile / 25th / median of
+  what those tanks wore. Per requirement a floor per profile, a penalty and a fallback value for when the user
+  switches on one the profile leaves off:
+
+  | Requirement | Lean | Standard | Safe |
+  |---|---|---|---|
+  | Stamina on gear (items + enchants) | 170 | 190 | 225 |
+  | Armor on gear (items with shield, bonus armor, enchants) | 5,600 | 5,800 | 6,000 |
+  | Block value on gear | 45 | 60 | 80 |
+  | Total Defense (300 + talents + gear rating) | off | off | 331 |
+  | Hit | off (8% when switched on) | | |
+  | Expertise | off (6% when switched on) | | |
+
+  A character keeps its own profile and its changes to single requirements in `character.tank`
+  (`{ profile, rules: { <key>: { on, min, hard } } }`), saved and shared like the rest of the character.
+- **Hard and soft.** A soft requirement costs `penalty x deficit` (taken off `score`; `offense` is the score
+  before it). A hard one makes the set infeasible: `fitOf(totals)` puts every infeasible set below every feasible
+  one, and the search (`planWithCost`, `slotCandidates`) compares by it. With no feasible set the closest one is
+  returned and `tankDeficits` names what is missing.
+- **Cost of a requirement.** `requirementCosts` (`src/lib/plan.ts`) plans once with all requirements and once
+  without each, and gives the difference in offense. Quick score, not simulated.
+- **Health.** `tank.values` is measured with the simulator by `scripts/presets/tank-calibrate.ts`: per value what
+  base stats and talents give before gear (with per-race differences) and what one point of a gear stat adds.
+  The health formula first written for the floors (10 Health per Stamina) failed its check: the simulator has
+  **15 Health per Stamina** (`HealthPerStamina` in WoWSims `sim/core/character.go`). The unbuffed health floors of
+  the logs (4,400 / 4,600 / 4,950) were worked out with 10, so they cannot be used as they are; `useHpFloor` is
+  false and the gear-stamina floor is in force. Health is shown for information, unbuffed and with the build's
+  raid buffs and consumables. To switch to a health floor: recompute the floors from the logs with 15 per Stamina
+  (or read `maxHitPoints` from damage-taken events), set them in `floors` of the `health` requirement, and set
+  `useHpFloor: true`.
+- **Weights.** WoWSims "Pre-BiS - Offensive" EP with the survival stats taken out (that preset mixes
+  0.6 x threat + 1.15 x TMI, so this only approximates threat). `dpsPerPoint` 0.704, from 0.19 DPS per attack
+  power measured on the preset. Stamina, dodge and parry keep a 0.05 tie-breaker. One weight is measured already:
+  hit below the 8% cap, 1.16 points (0.82 DPS per rating). The stand-in taken from the Fury weight, 0.48, made
+  plans drop to 4% hit and lose damage in the simulator. Measured on the preset for comparison, in DPS per point:
+  expertise 0.88 (1.48 for the last 2% it has), strength 0.43, crit 0.36, block value 0.32, haste 0.25,
+  agility 0.22, attack power 0.19, stamina and armor 0. Against those the table overrates expertise, agility and
+  block value for damage; whether it does for threat is Milestone 2's question.
+- **Simulator check.** `refinePlan` never takes a set that holds the requirements less well than the one it would
+  replace. A plan that deals less damage than the worn gear because it holds requirements the gear misses is
+  reported as that trade, not as a bad plan.
+- **Not measured yet.** The build is left out of the weight, effect and weapon measurements
+  (`scripts/measure-queue.mjs`, the three workflows): procs, on-use effects and set bonuses count as unmeasured.
+- **UI.** `TankRequirements` (Content Selection: profile, every value, hard switch, worn and planned standing, the
+  cost on request), `TankMinimums` (Character and Plan: one line per requirement, red when missed), a "breaks ..."
+  warning on alternatives that would break a requirement.
+
+### Milestone 2: separate DPS / TPS optimization, sim weights, better search. PLANNED, not started
+
+- Objectives: **Maximum DPS**, **Maximum TPS**, **Balanced** (a slider between normalized DPS and TPS), and a TPS
+  floor ("at least X TPS"). The simulator already reports threat per second for the build
+  (`raidMetrics.parties[0].players[0].threat`).
+- Measure separate DPS and TPS weights with the simulator on the preset (`scripts/build-weights.mjs`): hit below
+  and above 8%, expertise at several levels (boss dodge and parry from the front), weapon speed and damage,
+  Shield Slam and block value, rage, rotation, talents, racials, set bonuses, enchants and procs
+  (`scripts/build-sim-values.mjs`). No value past a cap is assumed to be zero: measure it.
+- Search: replace greedy plus two-slot swaps with a beam search over slots (or multi-slot swaps with restarts),
+  with caps, set bonuses, enchants and requirements in the evaluation of the whole set.
+- Upgrades ranked by their effect on the re-optimized complete set, with DPS, TPS and health change against the
+  equipped gear.
+- Requirement costs in simulated DPS and TPS, not only the quick score.
+- Defense and hit from the character's own talents, not the preset's.
+
+### Milestone 3: survivability trade-off, raid gear, soft reserve. PLANNED, not started
+
+- **Pareto curve of DPS against survivability.** For a range of health floors, the best set at each floor, plotted
+  as DPS (or TPS) against health: one point per floor with health, armor, defense, hit, expertise, DPS, TPS, and
+  damage taken or TMI where the simulator reports them. Mark the knee where each further step costs clearly more
+  damage than the one before, and show the cost per step. The range has to fit the data, with health at 15 per
+  Stamina, not round numbers.
+- A survival measure next to health: simulated damage taken or TMI against the WoWSims raid-target healing model.
+- Raid gear is already a content switch (Content Selection, Raids). Still to do: a **soft-reserve list**, raid
+  items ranked by their gain to the re-optimized set, per boss.
+
 ## Generated data (`src/data/`, never hand-edited)
 
 - `items.json` — `{ id, name, icon, slot, armorType?, rangedType?, quality, ilvl, reqLvl?,

@@ -1,3 +1,4 @@
+import { TankRequirements } from './TankRequirements';
 import { useEffect, useRef } from 'react';
 import { buildPlan } from '../lib/plan';
 import type { GameData } from '../lib/gameData';
@@ -42,6 +43,7 @@ export function ContentStep({ spec, character, data, filter, onFilterChange, onC
 				<h2>What content do you do?</h2>
 				<p className="hint">Go through the list from top to bottom and switch on what you play. Only items from switched-on content go into your plan.</p>
 			</header>
+			{spec.tank && <TankRequirements spec={spec} character={character} data={data} filter={filter} onChange={onChange} />}
 			<ContentPicker
 				panels
 				spec={spec}

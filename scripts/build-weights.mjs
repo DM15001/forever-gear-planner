@@ -71,6 +71,10 @@ if (spec.role === 'healer') {
 	console.log(`${specId}: a healing build; its weights come from scripts/presets/healer-weights.ts.`);
 	process.exit(0);
 }
+if (spec.role === 'tank') {
+	console.log(`${specId}: a tank build; its weights are WoWSims' offensive preset until they are measured for damage and threat (SPEC.md, Protection Warrior, Milestone 2).`);
+	process.exit(0);
+}
 const templateFile = join(SIM_DIR, `template.${specId}.json`);
 const hash = createHash('sha256');
 for (const file of [join(SIM_DIR, 'lib.wasm.gz'), join(SIM_DIR, 'db.json'), templateFile, fileURLToPath(import.meta.url)]) hash.update(readFileSync(file));

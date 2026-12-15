@@ -1,7 +1,7 @@
 import { GEAR_SLOTS } from '../constants';
 import { bestEnchants, enchantOverview } from '../enchants';
 import { guidePlan } from '../guides';
-import { plannableEnchants, type CandidateOptions, EMPTY_SLOT, type Gear, isObtainable, lockedSlots, plannedGear, slotCandidates, slotInUse, withItem } from '../scoring';
+import { plannableEnchants, type CandidateOptions, EMPTY_SLOT, fitOf, type Gear, isObtainable, lockedSlots, plannedGear, scoreSet, slotCandidates, slotInUse, withItem } from '../scoring';
 import type { Character, SpecConfig } from '../types';
 import type { BonusStats, SimOutcome } from './request';
 
@@ -195,6 +195,14 @@ export async function refinePlan(
 	if (locked.length > 0) for (const start of starts) start.gear = start.gear.map((piece, slot) => (locked.includes(slot) ? planned[slot] : piece));
 	const distinct = starts.filter((start, index) => starts.findIndex(other => keyOf(other.gear) === keyOf(start.gear)) === index);
 
+	// A tank's requirements come before damage: a set that holds them less well than the one it would replace is
+	// never taken, however much more damage the simulator measures for it.
+	const shortfall = (set: Gear): number => {
+		const totals = scoreSet(set, character, data, spec);
+		return totals.tank ? (totals.offense ?? totals.score) - fitOf(totals) : 0;
+	};
+	const holdsLess = (variant: Gear, than: Gear) => shortfall(variant) > shortfall(than) + 1e-6;
+
 	const before = await run(planned, REFINE_ITERATIONS);
 	const total = 1 + slots.length * 2 + allSlots.length + 3 + REFINE_HIT_PAIRS + 1;
 	let done = 0;
@@ -216,7 +224,7 @@ export async function refinePlan(
 		const plannedRough = rough[0]?.dps ?? 0;
 		// Every start that is not clearly behind the plan gets the deciding run.
 		for (const start of rough.slice(1)) {
-			if (cancelled() || start.dps < plannedRough - ROUGH_MARGIN) continue;
+			if (cancelled() || start.dps < plannedRough - ROUGH_MARGIN || holdsLess(start.gear, gear)) continue;
 			const dps = await run(start.gear, REFINE_ITERATIONS);
 			measured.set(keyOf(start.gear), { label: start.label, gear: start.gear, dps });
 			if (dps > best + REFINE_MARGIN) {
@@ -234,7 +242,7 @@ export async function refinePlan(
 	let sure: number | undefined;
 	/** A short run first; the deciding run only when the short one does not rule the change out. */
 	const attempt = async (variant: Gear) => {
-		if (keyOf(variant) === keyOf(gear)) return false;
+		if (keyOf(variant) === keyOf(gear) || holdsLess(variant, gear)) return false;
 		const rough = await run(variant, ROUGH_ITERATIONS);
 		if (rough < roughBest + ROUGH_MARGIN) return false;
 		const dps = await run(variant, REFINE_ITERATIONS);

@@ -14,6 +14,7 @@ import priestShadow from '../specs/priest-shadow.json';
 import priestSmite from '../specs/priest-smite.json';
 import warriorArms from '../specs/warrior-arms.json';
 import warriorFury from '../specs/warrior-fury.json';
+import warriorProtection from '../specs/warrior-prot.json';
 import rogueAsnMuti from '../specs/rogue-asn-muti.json';
 import rogueCombatBs from '../specs/rogue-combat-bs.json';
 import rogueCombatSs from '../specs/rogue-combat-ss.json';
@@ -86,7 +87,7 @@ function withMeasured(spec: SpecConfig): SpecConfig {
 	};
 }
 
-export const SPECS = ([enhancementShaman, elementalShaman, warlockSmRuin, warlockDestruction, warlockAffliction, warlockDemoFire, warlockDemoShadow, priestShadow, priestSmite, priestHoly, priestDisc, mageFire, mageFrost, mageFrostIncin, mageArcane, mageArcaneFire, mageFfb, warriorFury, warriorArms, rogueCombatSs, rogueCombatBs, rogueCombatVenom, rogueAsnMuti, rogueSubHemo, rogueHemoSf, druidBalance, druidCat, hunterMm, hunterBm, hunterSv, hunterSvWeave, hunterSvMelee, paladinRet, paladinRetHolyShock] as unknown as SpecConfig[]).map(withMeasured).map(inDps);
+export const SPECS = ([enhancementShaman, elementalShaman, warlockSmRuin, warlockDestruction, warlockAffliction, warlockDemoFire, warlockDemoShadow, priestShadow, priestSmite, priestHoly, priestDisc, mageFire, mageFrost, mageFrostIncin, mageArcane, mageArcaneFire, mageFfb, warriorFury, warriorArms, warriorProtection, rogueCombatSs, rogueCombatBs, rogueCombatVenom, rogueAsnMuti, rogueSubHemo, rogueHemoSf, druidBalance, druidCat, hunterMm, hunterBm, hunterSv, hunterSvWeave, hunterSvMelee, paladinRet, paladinRetHolyShock] as unknown as SpecConfig[]).map(withMeasured).map(inDps);
 
 export const DEFAULT_SPEC = SPECS[0];
 

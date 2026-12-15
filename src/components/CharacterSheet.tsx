@@ -1,3 +1,5 @@
+import { TankMinimums } from './TankMinimums';
+import { tankStandings } from '../lib/tank';
 import talentPresets from '../config/talentPresets.json';
 import { hitKind, sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { type ReactNode, useContext, useState } from 'react';
@@ -332,6 +334,8 @@ function StatsPanel({ stats, character, spec }: { stats: Stats; character: Chara
 					</p>
 				)}
 			</div>
+
+			{spec.tank && <TankMinimums spec={spec} now={tankStandings(stats, hit, spec, character)} />}
 
 			{statGroups(spec).map(group => (
 				<dl key={group.title} className="stat-group">

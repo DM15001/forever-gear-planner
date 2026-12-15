@@ -107,7 +107,7 @@ export function ItemPicker({ slotIndex, gear, character, data, spec, filter, sta
 						</button>
 					</li>
 				)}
-				{shown.map(({ item, delta, incomplete }) => {
+				{shown.map(({ item, delta, incomplete, breaks }) => {
 					const source = usableSources(item, faction, all ? ALL_ITEMS : filter, character.professions)[0] ?? usableSources(item, faction, EVERYTHING)[0];
 					const stats = statLine(pieceStats(item, { id: item.id, ...(item.bestSuffix ? { randomSuffix: item.bestSuffix } : {}) }, data));
 					const effort = effortLine(source);
@@ -140,6 +140,11 @@ export function ItemPicker({ slotIndex, gear, character, data, spec, filter, sta
 										<span className="picker-note" title="Part of this item's worth is not in the score.">
 											{' '}
 											?
+										</span>
+									)}
+									{breaks && (
+										<span className="picker-note candidate-breaks" title={`With this piece the set no longer holds: ${breaks.join(', ')}.`}>
+											breaks {breaks.join(', ')}
 										</span>
 									)}
 								</span>

@@ -177,6 +177,7 @@ const SPEC_DIRS = {
 	rogue: 'rogue/dps',
 	warlock: 'warlock/dps',
 	dpsWarrior: 'warrior/dps',
+	protectionWarrior: 'warrior/protection',
 	hunter: 'hunter/dps',
 	retributionPaladin: 'paladin/retribution',
 };
@@ -416,7 +417,7 @@ for (const spec of specs) {
 		const timing = await playerTiming(spec.simKey);
 		for (const [key, value] of Object.entries(timing)) if (value && json.player[key] === undefined) json.player[key] = value;
 		simTemplates.set(spec.id, {
-			raid: { parties: [{ players: [json.player], buffs: json.partyBuffs ?? {} }], numActiveParties: 1, buffs: json.raidBuffs ?? {}, debuffs: json.debuffs ?? {} },
+			raid: { parties: [{ players: [json.player], buffs: json.partyBuffs ?? {} }], numActiveParties: 1, buffs: json.raidBuffs ?? {}, debuffs: json.debuffs ?? {}, ...(json.tanks?.length ? { tanks: json.tanks } : {}) },
 			encounter: json.encounter,
 			type: 'SimTypeIndividual',
 		});

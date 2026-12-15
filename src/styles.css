@@ -473,6 +473,94 @@ h3 {
 .summary .hint {
 	max-width: 44rem;
 }
+.tank-minimums {
+	margin: 0.75rem 0 0;
+	max-width: 40rem;
+}
+.tank-minimums ul {
+	margin: 0.25rem 0 0.4rem;
+}
+.tank-minimums li {
+	display: flex;
+	align-items: baseline;
+	gap: 0.75rem;
+	padding: 0.15rem 0;
+	border-bottom: 1px solid var(--ridge);
+	font-size: 0.875rem;
+}
+.tank-minimums .tank-label {
+	flex: 1;
+}
+.tank-kind {
+	color: var(--haze);
+	font-size: 0.8125rem;
+	margin-left: 0.4rem;
+}
+.tank-missed .num,
+.tank-miss,
+.tank-missed-note {
+	color: var(--ember);
+}
+.tank-requirements {
+	margin: 0 0 1.5rem;
+	padding: 0 0 1rem;
+	border-bottom: 1px solid var(--ridge);
+}
+.tank-profiles {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.5rem;
+	margin: 0.5rem 0;
+}
+.tank-profiles button[aria-pressed='true'] {
+	border-color: var(--brass);
+	color: var(--brass);
+}
+.tank-table {
+	border-collapse: collapse;
+	margin: 0.5rem 0;
+	font-size: 0.875rem;
+}
+.tank-table th,
+.tank-table td {
+	text-align: left;
+	padding: 0.3rem 0.9rem 0.3rem 0;
+	border-bottom: 1px solid var(--ridge);
+	font-weight: normal;
+	white-space: nowrap;
+}
+.tank-table thead th {
+	color: var(--haze);
+	font-size: 0.8125rem;
+}
+.tank-table .tank-off th,
+.tank-table .tank-off td {
+	color: var(--haze);
+}
+.tank-number {
+	width: 5.5rem;
+	margin-right: 0.2rem;
+}
+.tank-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0.5rem 0;
+}
+.tank-source {
+	margin-top: 0.5rem;
+	font-size: 0.875rem;
+}
+.badge-breaks {
+	color: var(--ember);
+	border-color: var(--ember);
+}
+.candidate-breaks {
+	display: block;
+	color: var(--ember);
+	font-size: 0.8125rem;
+}
 .delta-up {
 	color: var(--q-uncommon);
 }

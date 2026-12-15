@@ -180,6 +180,7 @@ export const ROTATION_SOURCES: Record<string, string> = {
 	'druid-cat': 'ui/specs/druid/feralcat/apls/adaptive.apl.json',
 	'warrior-fury': 'ui/specs/warrior/dps/apls/fury.apl.json',
 	'warrior-arms': 'ui/specs/warrior/dps/apls/arms.apl.json',
+	'warrior-prot': 'ui/specs/warrior/protection/apls/default.apl.json',
 	'mage-frost': 'ui/specs/mage/dps/apls/frost.apl.json',
 	'mage-arcane': 'ui/specs/mage/dps/apls/arcane.apl.json',
 	'mage-arcane-fire': 'ui/specs/mage/dps/apls/arcaneFireFill.apl.json',

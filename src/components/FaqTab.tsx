@@ -25,7 +25,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 			},
 			{
 				q: 'Who is it for?',
-				a: <p>Level 60 characters gearing up for raids, and in the first raids: dungeons, quests, crafting, reputation and world drops, plus the loot of the open raids once you switch them on. Every class has at least one damage build, and priests have healing builds too. Tanks and the other healers are not covered yet.</p>,
+				a: <p>Level 60 characters gearing up for raids, and in the first raids: dungeons, quests, crafting, reputation and world drops, plus the loot of the open raids once you switch them on. Every class has at least one damage build, priests have healing builds too, and warriors have a first tank build as a Beta. The other tanks and healers are not covered yet.</p>,
 			},
 			{
 				q: 'Does it cost anything, and do I need an account?',
@@ -136,6 +136,23 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 			{
 				q: 'How are healers handled?',
 				a: <p>Healers get healing per second instead of DPS, for the healing situation you pick. Prayer of Mending is worked out by hand, because the simulator cannot cast it yet; its row is marked as an estimate.</p>,
+			},
+			{
+				q: 'How are tanks handled?',
+				a: (
+					<>
+						<p>
+							One tank build so far, as a Beta: Warrior, Protection. The plan goes for the most damage (which is where a warrior's threat comes from) that still holds a set of survival requirements, and does not pay for defensive stats past them. A one-hander and a shield are always planned.
+						</p>
+						<ul>
+							<li><strong>The requirements</strong> are under "Content Selection": Stamina, armor and block value on gear, and if you want them Defense, hit and expertise. Three profiles (Lean, Standard, Safe) set the numbers; every single one can be changed, switched off, or made hard.</li>
+							<li><strong>Where the numbers come from:</strong> what the top Protection Warriors wore on 139 main-tank kills on Warcraft Logs (15 December 2026). They come from well-geared raids with good healers: a lower bound that worked for them, not a safe value for progression.</li>
+							<li><strong>Hard or not:</strong> a hard requirement is never traded away. A requirement that is not hard costs a heavy penalty when missed, so the plan still fills it in nearly every case.</li>
+							<li><strong>What it costs:</strong> a button plans once with and once without each requirement and shows the damage given up, for example what 331 Defense costs.</li>
+							<li><strong>What the Beta leaves out:</strong> the stat weights are WoWSims' offensive preset, not measured yet, and procs, on-use effects and set bonuses are not valued for this build. Threat is not ranked separately from damage yet. The simulator under "Build plan" does run the real tank fight.</li>
+						</ul>
+					</>
+				),
 			},
 		],
 	},

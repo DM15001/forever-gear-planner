@@ -53,7 +53,7 @@ for (const id of ids) {
 	const file = join(OUT, `${id}.json`);
 	if (existsSync(file)) continue;
 	const spec = readJson(join(ROOT, 'src/specs', `${id}.json`));
-	if (spec.role === 'healer') continue;
+	if (spec.role === 'healer' || spec.role === 'tank') continue;
 	const template = readJson(join(ROOT, 'public/sim', `template.${id}.json`));
 	const usable = item => {
 		if (item.classes && !item.classes.includes(spec.classId)) return false;

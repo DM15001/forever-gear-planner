@@ -605,7 +605,7 @@ export function BreakdownDialog({ equipped, planned, hasPlan, initial = 'equippe
 }
 
 /** Simulated DPS of the equipped and the planned gear, side by side. */
-export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated, caveats, onStandardTalents }: { /** Sets the talents back to the build's standard ones; given only when they differ. */ onStandardTalents?: () => void; /** What makes the estimate less exact for this character, in words. */ caveats?: string[]; equipped: Gear; planned: Gear; hasPlan: boolean; auto?: boolean; /** The plan's gain as the lists estimate it, to warn when the simulator disagrees. */ estimated?: number }) {
+export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated, caveats, onStandardTalents, tradeOff }: { /** Why a plan with less damage can still be the right one (a tank's plan that holds requirements the worn gear misses); replaces the "worse than what you wear" warning. */ tradeOff?: string; /** Sets the talents back to the build's standard ones; given only when they differ. */ onStandardTalents?: () => void; /** What makes the estimate less exact for this character, in words. */ caveats?: string[]; equipped: Gear; planned: Gear; hasPlan: boolean; auto?: boolean; /** The plan's gain as the lists estimate it, to warn when the simulator disagrees. */ estimated?: number }) {
 	const sim = useSim();
 	const a = sim.result(equipped, SET_ITERATIONS);
 	const b = hasPlan ? sim.result(planned, SET_ITERATIONS) : undefined;
@@ -698,7 +698,12 @@ export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated
 				)}
 			</div>
 			<SimProgress />
-			{hasPlan && a && b && b.dps < a.dps - 1 && (
+			{hasPlan && a && b && b.dps < a.dps - 1 && tradeOff && (
+				<p className="notice sim-verdict" role="status">
+					<strong>The plan deals less damage than what you wear</strong> ({signed(b.dps - a.dps, 0)} {unit()}), and that is the price of what it holds: {tradeOff}. To see what each requirement costs, or to loosen one, go to "Content Selection".
+				</p>
+			)}
+			{hasPlan && a && b && b.dps < a.dps - 1 && !tradeOff && (
 				<p className="notice notice-error sim-verdict" role="alert">
 					<strong>The simulator says this plan is worse than what you wear</strong> ({signed(b.dps - a.dps, 0)} {unit()}). Do not farm for it as it stands. Press "Check the plan with the simulator" below: it tries the closest alternatives with real simulations and keeps what is better.
 				</p>

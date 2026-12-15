@@ -126,7 +126,7 @@ if (isMainThread) {
 
 	const spec = readJson(join(ROOT, 'src', 'specs', `${specId}.json`));
 	const outFile = join(ROOT, 'src', 'data', 'weaponValues', `${specId}.json`);
-	const hands = (spec.weights.mainHandDps ?? 0) > 0 && spec.role !== 'healer';
+	const hands = (spec.weights.mainHandDps ?? 0) > 0 && spec.role !== 'healer' && spec.role !== 'tank';
 	const ranged = (spec.weights.rangedDps ?? 0) > 0;
 	if (!hands && !ranged) {
 		console.log(`${specId}: holds weapons for their stats only; nothing to measure.`);

@@ -21,7 +21,7 @@ export interface SimDb {
 
 /** A sim request with one player; everything except the player's gear and identity comes from the sim's defaults. */
 export interface SimTemplate {
-	raid: { parties: { players: Record<string, any>[]; buffs: unknown }[]; numActiveParties: number; buffs: unknown; debuffs: unknown };
+	raid: { parties: { players: Record<string, any>[]; buffs: unknown }[]; numActiveParties: number; buffs: unknown; debuffs: unknown; /** Who the target hits: set for a tank build. */ tanks?: unknown[] };
 	encounter: unknown;
 	type: string;
 }
@@ -141,7 +141,7 @@ export function wowsimsSettings(character: Character, gear: Gear, template: SimT
 	const party = request.raid.parties[0];
 	const player = party.players[0];
 	player.equipment = { items: gear.map(piece => piece ?? {}) };
-	return { apiVersion: 2, raidBuffs: request.raid.buffs, partyBuffs: party.buffs, debuffs: request.raid.debuffs, player, encounter: request.encounter };
+	return { apiVersion: 2, raidBuffs: request.raid.buffs, partyBuffs: party.buffs, debuffs: request.raid.debuffs, ...(request.raid.tanks?.length ? { tanks: request.raid.tanks } : {}), player, encounter: request.encounter };
 }
 
 /**

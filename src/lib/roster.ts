@@ -1,5 +1,6 @@
 import { GEAR_SLOTS } from './constants';
 import { normalFilter } from './storage';
+import { tankChoice } from './tank';
 import type { Character, SpecConfig } from './types';
 
 /** All saved characters and which one is shown. */
@@ -158,6 +159,10 @@ function cleanCharacter(value: unknown): Character | null {
 		})(),
 		...(Array.isArray(c.planLocks) ? { planLocks: [...new Set(c.planLocks.filter(slot => Number.isInteger(slot) && slot >= 0 && slot < GEAR_SLOTS.length))] } : {}),
 		...(typeof c.hitTarget === 'number' && c.hitTarget >= 0 && c.hitTarget <= 100 ? { hitTarget: c.hitTarget } : {}),
+		...(() => {
+			const tank = tankChoice(c.tank);
+			return tank ? { tank } : {};
+		})(),
 		...Object.fromEntries((['fight', 'healing', 'simFight', 'consumables', 'buffs'] as const).flatMap(key => { const kept = settings(c[key]); return kept ? [[key, kept]] : []; })),
 		// Which spell books are learned: it changes what the simulation casts, so a shared character keeps it.
 		...(c.bookRanks && typeof c.bookRanks === 'object' ? { bookRanks: Object.fromEntries(Object.entries(c.bookRanks).filter(([id, learned]) => /^\d{1,9}$/.test(id) && typeof learned === 'boolean').slice(0, 20)) } : {}),

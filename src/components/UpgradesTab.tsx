@@ -883,6 +883,11 @@ function CandidateRow({ candidate, note, current, healWeights, marks, base, vari
 							sim it
 						</span>
 					)}
+					{candidate.breaks && (
+						<span className="badge badge-breaks" title={`With this piece the set no longer holds: ${candidate.breaks.join(', ')}. Its number already has that taken off; without the warning a higher number could still mislead.`}>
+							breaks {candidate.breaks.join(', ')}
+						</span>
+					)}
 				</span>
 				<span className={current ? 'slot-stats slot-stats-compared' : 'slot-stats'} title={stats || undefined}>
 					{item.weapon?.dps ? `${item.weapon.dps.toFixed(1)} DPS, ${item.weapon.speed?.toFixed(2)} speed${stats ? ', ' : ''}` : ''}

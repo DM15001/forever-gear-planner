@@ -1,3 +1,4 @@
+import { tankFeasible, tankPenalty, tankStandings, type TankStanding } from './tank';
 import { GEAR_SLOTS } from './constants';
 import type { GameData } from './gameData';
 import notAvailable from '../config/not-available.json';
@@ -165,7 +166,18 @@ export interface SetTotals {
 	score: number;
 	/** The part of the score that comes from measured effects and set bonuses. */
 	effectScore: number;
+	/** A tank build's requirements and where this set stands on each. What is missed is already taken off `score`. */
+	tank?: TankStanding[];
+	/** The score before the requirements' penalties: what the set is worth as offense alone. */
+	offense?: number;
+	/** What the search compares: the score, far below every feasible set when a hard requirement is missed. Unset = the score. */
+	fit?: number;
 }
+
+/** Taken off the fit of a set that misses a hard requirement, so every feasible set ranks above it whatever its score. */
+const INFEASIBLE = 1_000_000;
+/** What the search compares two sets by: `(feasible, score)` as one number. */
+export const fitOf = (totals: SetTotals): number => totals.fit ?? totals.score;
 
 /**
  * Whole-weapon values are DPS against the preset's weapon in that hand. Weapons nobody measured are
@@ -267,6 +279,12 @@ export function scoreSet(gear: Gear, character: Character, data: GameData, spec:
 		const value = total - (unscored[key] ?? 0);
 		if (key === 'hitRating') score += (value - over) * (weights.stats.hitRating ?? 0) + over * weights.hitRatingOverCap;
 		else score += value * (weights.stats[key] ?? 0) * (1 + (raceStats?.[key] ?? 0) / 100);
+	}
+	// A tank's requirements: what is missed comes off the score, and a set that misses a hard one is infeasible.
+	if (spec.tank) {
+		const tank = tankStandings(stats, hit, spec, character);
+		const held = score - tankPenalty(tank);
+		return { stats, hit, score: held, offense: score, fit: tankFeasible(tank) ? held : held - INFEASIBLE, effectScore: effectScore + weaponScore, tank };
 	}
 	return { stats, hit, score, effectScore: effectScore + weaponScore };
 }
@@ -699,6 +717,10 @@ export interface Candidate {
 	delta: number;
 	/** The score leaves something out: an effect or set bonus nobody measured, or an unpicked random suffix. */
 	incomplete: boolean;
+	/** Tank builds: the change the search goes by, where a set missing a hard requirement ranks below all others. The list is sorted by it. */
+	fitDelta?: number;
+	/** Tank builds: the requirements this item would break, by label. */
+	breaks?: string[];
 }
 
 /** The required levels a slot's random-suffix section lists: endgame items only. */
@@ -748,7 +770,8 @@ export function lockedSlots(character: Pick<Character, 'planLocks'>): number[] {
 /** All items that could go into a slot of `gear`, best first. */
 export function slotCandidates(slotIndex: number, gear: Gear, { character, data, spec, filter }: CandidateOptions): Candidate[] {
 	const faction = spec.races.find(r => r.id === character.race)?.faction;
-	const base = scoreSet(gear, character, data, spec).score;
+	const worn = scoreSet(gear, character, data, spec);
+	const base = worn.score;
 	const current = gear[slotIndex];
 	const pairedId = PAIRED[slotIndex] !== undefined ? gear[PAIRED[slotIndex]]?.id : undefined;
 	const paired = pairedId !== undefined ? data.itemById.get(pairedId) : undefined;
@@ -758,13 +781,19 @@ export function slotCandidates(slotIndex: number, gear: Gear, { character, data,
 		if (clash(item, paired)) continue;
 		if (!isObtainable(item, character, faction, filter, spec)) continue;
 		const swapped = withItem(gear, slotIndex, item.id, data, { character, spec });
+		const totals = scoreSet(swapped, character, data, spec);
+		// A tank's requirements this piece would break: held with what is in the slot now, missed with it.
+		const breaks = totals.tank?.filter((standing, index) => !standing.met && worn.tank?.[index]?.met).map(standing => standing.label);
 		result.push({
 			item,
-			delta: scoreSet(swapped, character, data, spec).score - base,
+			delta: totals.score - base,
 			incomplete: isUnmeasured(item, data),
+			...(totals.fit !== undefined ? { fitDelta: totals.fit - fitOf(worn) } : {}),
+			...(breaks?.length ? { breaks } : {}),
 		});
 	}
-	return result.sort((a, b) => b.delta - a.delta || a.item.name.localeCompare(b.item.name));
+	const order = (candidate: Candidate) => candidate.fitDelta ?? candidate.delta;
+	return result.sort((a, b) => order(b) - order(a) || a.item.name.localeCompare(b.item.name));
 }
 
 /** How many of a slot's best candidates the pair search looks at. */
@@ -799,7 +828,8 @@ export function planWithCost(options: CandidateOptions): PlanResult {
 	const locked = new Set(options.locked ?? []);
 	const slots = GEAR_SLOTS.map((_, slot) => slot).filter(slot => slotInUse(slot, spec) && !locked.has(slot));
 	const put = (set: Gear, slot: number, id: number): Gear => withItem(set, slot, id, data, { character, spec });
-	const scoreOf = (set: Gear) => scoreSet(set, character, data, spec).score;
+	// A tank compares `(feasible, score)`: a set that misses a hard requirement ranks below every set that holds them all.
+	const scoreOf = (set: Gear) => fitOf(scoreSet(set, character, data, spec));
 
 	/** Improves a set until no single swap helps, and with `pairs` until no swap of two slots helps either. */
 	const climb = (start: Gear, pairs: boolean): Gear => {
@@ -808,7 +838,8 @@ export function planWithCost(options: CandidateOptions): PlanResult {
 			let best: { slot: number; candidate: Candidate } | null = null;
 			for (const slot of slots) {
 				const top = slotCandidates(slot, gear, options)[0];
-				if (top && top.delta > 0.01 && (!best || top.delta > best.candidate.delta)) best = { slot, candidate: top };
+				const gain = top ? (top.fitDelta ?? top.delta) : 0;
+				if (top && gain > 0.01 && (!best || gain > (best.candidate.fitDelta ?? best.candidate.delta))) best = { slot, candidate: top };
 			}
 			if (!best) break;
 			gear = put(gear, best.slot, best.candidate.item.id);

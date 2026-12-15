@@ -1,0 +1,308 @@
+{
+	"id": "warrior-prot",
+	"wowsims": "warrior.protection.offensive-pre-bis",
+	"name": "Warrior: Protection (Pre-BiS, Beta)",
+	"preset": "Pre-BiS - Offensive",
+	"talents": "3-0505000501-050032120331021351",
+	"classId": 1,
+	"className": "warrior",
+	"simKey": "protectionWarrior",
+	"role": "tank",
+	"races": [
+		{
+			"id": "RaceHuman",
+			"name": "Human",
+			"faction": "alliance"
+		},
+		{
+			"id": "RaceDwarf",
+			"name": "Dwarf",
+			"faction": "alliance"
+		},
+		{
+			"id": "RaceNightElf",
+			"name": "Night Elf",
+			"faction": "alliance"
+		},
+		{
+			"id": "RaceGnome",
+			"name": "Gnome",
+			"faction": "alliance"
+		},
+		{
+			"id": "RaceHighOrderSkyborne",
+			"name": "High Order Skyborne",
+			"faction": "alliance"
+		},
+		{
+			"id": "RaceOrc",
+			"name": "Orc",
+			"faction": "horde"
+		},
+		{
+			"id": "RaceUndead",
+			"name": "Undead",
+			"faction": "horde"
+		},
+		{
+			"id": "RaceTauren",
+			"name": "Tauren",
+			"faction": "horde"
+		},
+		{
+			"id": "RaceTroll",
+			"name": "Troll",
+			"faction": "horde"
+		},
+		{
+			"id": "RaceWindshaperSkyborne",
+			"name": "Windshaper Skyborne",
+			"faction": "horde"
+		}
+	],
+	"armorTypes": [
+		"cloth",
+		"leather",
+		"mail",
+		"plate"
+	],
+	"weaponTypes": {
+		"oneHand": [
+			"axe",
+			"dagger",
+			"fist",
+			"mace",
+			"sword"
+		],
+		"twoHand": [],
+		"offHand": [
+			"shield"
+		]
+	},
+	"rangedTypes": [
+		"bow",
+		"crossbow",
+		"gun",
+		"thrown"
+	],
+	"canDualWield": false,
+	"weaponSetup": "oneHand",
+	"simBuilds": [
+		{
+			"id": "wowsims",
+			"label": "WoWSims Offensive",
+			"title": "WoWSims preset set \"Pre-BiS - Offensive\": built for threat at the cost of more damage taken",
+			"local": "scripts/builds/warrior-prot.build.json"
+		},
+		{
+			"id": "wowsims-balanced",
+			"label": "WoWSims Balanced",
+			"title": "WoWSims preset set \"Pre-BiS - Balanced\": takes less damage at a small cost in threat",
+			"local": "scripts/builds/warrior-prot-balanced.build.json",
+			"wowsims": "warrior.protection.balanced-pre-bis"
+		}
+	],
+	"hitCapPercent": 8,
+	"ratingPerPercent": {
+		"hitRating": 10,
+		"critRating": 14,
+		"hasteRating": 10,
+		"expertiseRating": 10
+	},
+	"raceBonuses": {
+		"RaceDwarf": {
+			"hitPercent": 1
+		}
+	},
+	"weights": {
+		"source": "WoWSims Forever, Protection 'Pre-BiS - Offensive' EP preset (ui/specs/warrior/protection/presets.ts) with the survival stats taken out; those are held as requirements instead (`tank`). WoWSims mixes 0.6 x threat + 1.15 x TMI in that preset, so these weights only approximate threat until they are measured. Hit below the 8% cap is the one weight measured already (0.82 DPS per rating on the preset, 1.16 points): the stand-in from the Fury weight, 0.48, made plans drop to 4% hit and lose damage in the simulator. 1 point is about 0.7 DPS (measured on the preset: 0.19 DPS per attack power).",
+		"mainHandDps": 1.41,
+		"stats": {
+			"expertiseRating": 3.55,
+			"blockValue": 0.78,
+			"strength": 0.62,
+			"agility": 0.6,
+			"critRating": 0.44,
+			"attackPower": 0.27,
+			"hasteRating": 0.27,
+			"armorPenetration": 0.11,
+			"hitRating": 1.16,
+			"stamina": 0.05,
+			"dodgeRating": 0.05,
+			"parryRating": 0.05
+		},
+		"hitRatingOverCap": 0.07,
+		"dpsPerPoint": 0.704
+	},
+	"tank": {
+		"source": "Warcraft Logs (forever.warcraftlogs.com), 15 December 2026: the 139 main-tank kills among the top 12 Protection Warriors per boss of Onyxia's Lair, Hyjal Summit and Barrow Deeps. Lean is the 10th percentile of what they wore, Standard the 25th, Safe the median.",
+		"caution": "These numbers come from successful, well-geared raids with good healers: a lower bound that worked for them, not a safe value for progression.",
+		"defaultProfile": "standard",
+		"profiles": [
+			{
+				"id": "lean",
+				"label": "Lean",
+				"note": "What the leanest tenth of the top tanks wore"
+			},
+			{
+				"id": "standard",
+				"label": "Standard",
+				"note": "What three in four of the top tanks reached"
+			},
+			{
+				"id": "safe",
+				"label": "Safe",
+				"note": "The median top tank, plus 331 Defense"
+			}
+		],
+		"useHpFloor": false,
+		"measuredOn": "2026-12-15",
+		"hpCheck": "2026-12-15, unbuffed health of the preset sets. WoWSims Offensive: simulator 4979, planner 4979, the 10-per-Stamina formula 3889; WoWSims Balanced: simulator 6299, planner 6299, the 10-per-Stamina formula 4869. The simulator gives 15 Health per Stamina, not 10 (WoWSims sim/core/character.go, HealthPerStamina = 15). The formula the health floors were worked out with does not hold, so the gear-stamina floors stay in force (useHpFloor: false).",
+		"values": {
+			"stamina": {
+				"constant": 0,
+				"perPoint": {
+					"stamina": 1
+				}
+			},
+			"armor": {
+				"constant": 0,
+				"perPoint": {
+					"armor": 1,
+					"bonusArmor": 1
+				}
+			},
+			"blockValue": {
+				"constant": 0,
+				"perPoint": {
+					"blockValue": 1
+				}
+			},
+			"defense": {
+				"constant": 300,
+				"perPoint": {
+					"defenseRating": 1
+				}
+			},
+			"expertise": {
+				"constant": 0,
+				"perPoint": {
+					"expertiseRating": 0.1
+				}
+			},
+			"health": {
+				"constant": 3089,
+				"perPoint": {
+					"stamina": 15,
+					"health": 1
+				},
+				"byRace": {
+					"RaceHuman": -30,
+					"RaceDwarf": 15,
+					"RaceNightElf": -45,
+					"RaceGnome": -45,
+					"RaceHighOrderSkyborne": -45,
+					"RaceUndead": -15,
+					"RaceTauren": 248.9,
+					"RaceTroll": -15,
+					"RaceWindshaperSkyborne": -30
+				}
+			},
+			"healthBuffed": {
+				"constant": 5730,
+				"perPoint": {
+					"stamina": 16.5,
+					"health": 1
+				}
+			},
+			"armorBuffed": {
+				"constant": 1262.4,
+				"perPoint": {
+					"armor": 1,
+					"bonusArmor": 1,
+					"agility": 2.2
+				}
+			}
+		},
+		"requirements": [
+			{
+				"key": "health",
+				"label": "Health, unbuffed",
+				"when": "hpFloor",
+				"floors": {
+					"lean": 4400,
+					"standard": 4600,
+					"safe": 4950
+				},
+				"fallback": 4600,
+				"penaltyPerPoint": 0.6,
+				"why": "Base, race, gear, enchants and flat health, without raid buffs: those differ per group."
+			},
+			{
+				"key": "stamina",
+				"label": "Stamina on gear",
+				"when": "noHpFloor",
+				"floors": {
+					"lean": 170,
+					"standard": 190,
+					"safe": 225
+				},
+				"fallback": 190,
+				"penaltyPerPoint": 9,
+				"why": "Stamina from items and enchants. It stands in for the health floor: the floors were worked out with 10 Health per Stamina, and the simulator has 15, so the health numbers of the logs cannot be used as they are."
+			},
+			{
+				"key": "armor",
+				"label": "Armor on gear",
+				"floors": {
+					"lean": 5600,
+					"standard": 5800,
+					"safe": 6000
+				},
+				"fallback": 5800,
+				"penaltyPerPoint": 0.15,
+				"why": "Items with the shield, bonus armor and enchants. Agility, buffs and consumables come on top."
+			},
+			{
+				"key": "blockValue",
+				"label": "Block value on gear",
+				"floors": {
+					"lean": 45,
+					"standard": 60,
+					"safe": 80
+				},
+				"fallback": 60,
+				"penaltyPerPoint": 2,
+				"why": "Also damage: Shield Slam hits harder with it, so it keeps its weight past the floor."
+			},
+			{
+				"key": "defense",
+				"label": "Defense",
+				"floors": {
+					"safe": 331
+				},
+				"fallback": 331,
+				"penaltyPerPoint": 8,
+				"why": "300 at level 60 plus the build's talents plus defense rating on gear, one for one. Each point is 0.04% less chance to be hit or crit and more to dodge, parry and block. A level 63 boss cannot crit you from 440."
+			},
+			{
+				"key": "hit",
+				"label": "Hit",
+				"unit": "%",
+				"floors": {},
+				"fallback": 8,
+				"penaltyPerPoint": 40,
+				"why": "From gear and race, 10 rating per 1%. 8% is the cap against a level 63 boss with a one-hander."
+			},
+			{
+				"key": "expertise",
+				"label": "Expertise",
+				"unit": "%",
+				"floors": {},
+				"fallback": 6,
+				"penaltyPerPoint": 40,
+				"why": "From gear, 10 rating per 1%, without the flask. None of the 139 top tanks reached 6%."
+			}
+		]
+	}
+}

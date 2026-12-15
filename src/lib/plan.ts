@@ -3,6 +3,7 @@ import { applicableEnchants, bestEnchants } from './enchants';
 import type { GameData } from './gameData';
 import { type Candidate, type CandidateOptions, EMPTY_SLOT, EVERYTHING, lockedSlots, filterKey, plannedGear, reputationOf, scoreSet, planWithCost, slotCandidates, tierSets, usableSources } from './scoring';
 import { effortLine } from './loot';
+import { tankRules, withTankRule } from './tank';
 import { sourceLine, vendorCurrency } from './stats';
 import type { Character, Enchant, Item, ItemSource } from './types';
 
@@ -24,6 +25,38 @@ export function buildPlan(options: CandidateOptions): Pick<Character, 'plan' | '
 		if (kept !== undefined) planEnchants[slot] = kept;
 	}
 	return { plan, planEnchants, planTier: tierCount !== undefined ? { asked: options.filter.tierMinimum, count: tierCount, cost: tierCost ?? 0 } : undefined };
+}
+
+/** What one requirement of a tank build costs: the offense of the plan made without it against the plan made with all of them. */
+export interface RequirementCost {
+	key: string;
+	label: string;
+	/** Offense given up to hold it, in the planner's unit (DPS); 0 when the plan holds it for free. */
+	cost: number;
+	/** The same as a share of the plan's offense without it, in percent. */
+	percent: number;
+}
+
+/**
+ * For every requirement that is switched on: plans once more without it and compares the offense of the two plans
+ * ("331 Defense: 14 DPS, 2.1%"). The score here is the quick one, from the stat weights. One plan per requirement,
+ * so this takes a few seconds.
+ */
+export function requirementCosts(options: CandidateOptions): RequirementCost[] {
+	const { character, data, spec } = options;
+	const offenseOf = (who: Character) => {
+		const planned = { ...who, ...buildPlan({ ...options, character: who }) };
+		const totals = scoreSet(plannedGear(planned, data), who, data, spec);
+		return totals.offense ?? totals.score;
+	};
+	const rules = tankRules(spec, character).filter(rule => rule.on);
+	if (rules.length === 0) return [];
+	const held = offenseOf(character);
+	return rules.map(rule => {
+		const free = offenseOf(withTankRule(character, rule.key, { on: false }));
+		const cost = Math.max(0, free - held);
+		return { key: rule.key, label: rule.label, cost, percent: free > 0 ? (cost / free) * 100 : 0 };
+	});
 }
 
 /** The best other items for a slot of the planned gear, for when the goal is out of reach. */

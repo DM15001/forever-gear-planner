@@ -32,9 +32,10 @@ const specs = readdirSync(root + 'src/specs')
 	.map(name => JSON.parse(readFileSync(root + 'src/specs/' + name, 'utf8')));
 /** Which builds a kind of measurement covers: the same rule as the "list" job of its workflow. */
 const covers = {
-	effects: () => true,
-	weights: spec => spec.role !== 'healer',
-	weapons: spec => spec.role !== 'healer' && ((spec.weights?.mainHandDps ?? 0) > 0 || (spec.weights?.rangedDps ?? 0) > 0),
+	// A tank build is not measured yet (SPEC.md, Protection Warrior, Milestone 2).
+	effects: spec => spec.role !== 'tank',
+	weights: spec => spec.role !== 'healer' && spec.role !== 'tank',
+	weapons: spec => spec.role !== 'healer' && spec.role !== 'tank' && ((spec.weights?.mainHandDps ?? 0) > 0 || (spec.weights?.rangedDps ?? 0) > 0),
 };
 const idsOf = kind => specs.filter(covers[kind]).map(spec => spec.id);
 

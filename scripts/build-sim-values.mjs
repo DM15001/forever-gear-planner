@@ -217,6 +217,10 @@ if (isMainThread) {
 	const outFile = join(ROOT, 'src', 'data', 'simValues', `${specId}.json`);
 	// A healer is measured in healing per second, on its preset with the default healing fight set up
 	// (scripts/presets/healer-measure-template.ts writes that file).
+	if (spec.role === 'tank') {
+		console.log(`${specId}: a tank build; its effects are not measured yet (SPEC.md, Protection Warrior, Milestone 2).`);
+		process.exit(0);
+	}
 	const healing = spec.role === 'healer';
 	const templateFile = healing ? join(ROOT, 'scripts', 'builds', `${specId}.healing.json`) : join(SIM_DIR, `template.${specId}.json`);
 	// Everything a measurement depends on. Unchanged inputs mean the stored values still hold.
