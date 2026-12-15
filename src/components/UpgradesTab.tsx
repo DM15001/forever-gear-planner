@@ -799,7 +799,7 @@ function setOutlook(setId: number | undefined, base: Gear, variant: Gear, data: 
 	const standing = setId ? setStandings(variant, data).get(setId) : undefined;
 	if (!standing) return null;
 	const worn = `${standing.name}: ${standing.count} piece${standing.count === 1 ? '' : 's'} with this item`;
-	if (standing.ignored) return `${worn}. You switched this set off in Content Selection, so the number is the item alone.`;
+	if (standing.ignored) return `${worn}. You switched its set bonuses off, so the number is the item alone.`;
 	if (!standing.measured) return `${worn}. Its set bonuses are not measured for this build, so the number is the item alone.`;
 	if (standing.steps.length === 0) return `${worn}. Its set bonuses do nothing for this build, so the number is the item alone.`;
 	const byCount = data.simValues.sets.get(standing.setId)!;

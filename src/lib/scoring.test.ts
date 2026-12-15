@@ -325,13 +325,12 @@ describe('items WoWSims has no icon for', () => {
 	});
 });
 
-describe('a set switched off in Content Selection', () => {
-	it('is left out whole: its pieces are not offered either', () => {
+describe('a set whose bonus is switched off in Content Selection', () => {
+	it('keeps its pieces as single items', () => {
 		const piece = data.itemById.get(280954)!; // Spiritcaller Leggings, The Spiritcaller's Rage
 		const open = { ...EVERYTHING, unknown: true };
 		const character = { race: 'RaceDwarf', level: 60, talents: '', professions: [], gear: [] } as unknown as Parameters<typeof isObtainable>[1];
-		expect(isObtainable(piece, character, 'alliance', open, spec)).toBe(true);
-		expect(isObtainable(piece, character, 'alliance', { ...open, ignoredSets: [piece.setId!] }, spec)).toBe(false);
+		expect(isObtainable(piece, character, 'alliance', { ...open, ignoredSets: [piece.setId!] }, spec)).toBe(true);
 	});
 });
 

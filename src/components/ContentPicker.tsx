@@ -84,7 +84,7 @@ const PANEL_ICONS: Record<string, string[]> = {
 	special: ['inv_misc_questionmark', 'inv_misc_pocketwatch_01', 'spell_nature_lightning'],
 };
 /** Short names for the panels, where the row's own title is a sentence. */
-const PANEL_NAMES: Record<string, string> = { raids: 'Raids', tier: 'Dungeon sets', sets: 'Sets', enchants: 'Enchants' };
+const PANEL_NAMES: Record<string, string> = { raids: 'Raids', tier: 'Dungeon sets', sets: 'Set bonuses', enchants: 'Enchants' };
 /** The picture of each slot that can hold a dungeon set piece. */
 const TIER_ICONS: Record<string, string> = { head: 'inv_helmet_03', shoulder: 'inv_shoulder_02', chest: 'inv_chest_chain', wrist: 'inv_bracer_02', hands: 'inv_gauntlets_04', waist: 'inv_belt_03', legs: 'inv_pants_02', feet: 'inv_boots_05' };
 interface PanelDef {
@@ -444,14 +444,14 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 			{setChoices.length > 0 &&
 				group(
 					'sets',
-					'Sets to count',
+					'Set bonuses to count',
 					setChoices.filter(choice => choice.setIds.some(id => !filter.ignoredSets.includes(id))).length,
 					setChoices.length,
 					() => set({ ignoredSets: [] }),
 					() => set({ ignoredSets: [...new Set([...filter.ignoredSets, ...setChoices.flatMap(choice => choice.setIds)])] }),
 					<>
 					<p className="hint tier-hint">
-						The sets you can complete with the content switched on above and whose bonus is worth something for your build, best first. Switch one off and the planner leaves the whole set out: no bonus and none of its pieces. A piece you already wear still counts, as the item alone.
+						The sets you can complete with the content switched on above and whose bonus is worth something for your build, best first. Switch one off and the planner stops aiming for its bonus. Its pieces can still come up as single items when they are the best for a slot even without the bonus; to get rid of a piece, hide it in its slot.
 					</p>
 					{setChoices.map(choice => (
 						<div key={choice.name} className="set-tile">
