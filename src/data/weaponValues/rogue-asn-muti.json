@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T15:16:25.612Z",
-	"inputs": "d3bc77a009af4a03",
+	"generatedAt": "2026-12-15T18:55:29.809Z",
+	"inputs": "c409a6f4c21434a4",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -36.98,
-			"offHand": -14.6
+			"offHand": -14.6,
+			"mainHand": -36.98
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -11.17,
 			"mainHand": -40.25,
+			"offHand": -11.17,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -204,8 +204,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"offHand": -10.88,
-			"mainHand": -27.44
+			"mainHand": -27.44,
+			"offHand": -10.88
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -314,8 +314,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -12.5,
-			"mainHand": -40.63
+			"mainHand": -40.63,
+			"offHand": -12.5
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
