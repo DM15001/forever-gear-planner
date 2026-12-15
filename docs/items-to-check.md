@@ -5,7 +5,7 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (57)
+## In a build's top 10 for a slot (55)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
@@ -42,17 +42,17 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Widowmaker](https://www.wowhead.com/forever/item=4091) (4091, rare 47, weapon): no source; 2 builds, best #5 (Rogue: Combat BS, Hunter: Survival (melee))
 - [Taran Icebreaker](https://www.wowhead.com/forever/item=2915) (2915, epic 52, weapon): no source; 2 builds, best #6 (Enhancement Shaman, Paladin: Retribution (Unsealed Wrath))
 - [Skull Splitting Crossbow](https://www.wowhead.com/forever/item=13039) (13039, rare 48, ranged): no source; 2 builds, best #7 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS))
-- [Necklace of the Dawn](https://www.wowhead.com/forever/item=13811) (13811, uncommon 60, neck): guessed world drop; 1 build, best #2 (Warrior: Protection (Pre-BiS, Beta))
+- [Necklace of the Dawn](https://www.wowhead.com/forever/item=13811) (13811, uncommon 60, neck): guessed world drop; 1 build, best #1 (Warrior: Protection (Pre-BiS, Beta))
 - [Heartseeking Crossbow](https://www.wowhead.com/forever/item=13040) (13040, rare 56, ranged): no source; 1 build, best #2 (Hunter: Survival (melee weave))
 - [Lapidis Tankard of Tidesippe](https://www.wowhead.com/forever/item=4696) (4696, rare 59, weapon): no source; 1 build, best #3 (Warlock: SM/Ruin)
 - [Burrow Barricade](https://www.wowhead.com/forever/item=274418) (274418, rare 58, weapon): no source; 1 build, best #3 (Warrior: Protection (Pre-BiS, Beta))
 - [Wall of the Dead](https://www.wowhead.com/forever/item=1979) (1979, epic 50, weapon): no source; 1 build, best #5 (Warrior: Protection (Pre-BiS, Beta))
+- [Warleader's Bracers](https://www.wowhead.com/forever/item=14869) (14869, uncommon 58, wrist): guessed world drop; 1 build, best #6 (Warrior: Protection (Pre-BiS, Beta))
 - [Arena Master](https://www.wowhead.com/forever/item=18706) (18706, uncommon 40, trinket): guessed world drop; 1 build, best #6 (Warrior: Protection (Pre-BiS, Beta))
 - [Warleader's Breastplate](https://www.wowhead.com/forever/item=14862) (14862, uncommon 63, chest): guessed world drop; 1 build, best #7 (Warrior: Protection (Pre-BiS, Beta))
-- [Warleader's Shield](https://www.wowhead.com/forever/item=15991) (15991, uncommon 63, weapon): guessed world drop; 1 build, best #7 (Warrior: Protection (Pre-BiS, Beta))
-- [Warleader's Bracers](https://www.wowhead.com/forever/item=14869) (14869, uncommon 58, wrist): guessed world drop; 1 build, best #7 (Warrior: Protection (Pre-BiS, Beta))
+- [Warleader's Shoulders](https://www.wowhead.com/forever/item=14868) (14868, uncommon 61, shoulder): guessed world drop; 1 build, best #7 (Warrior: Protection (Pre-BiS, Beta))
 - [Scarlet Forgemaster's Bindings](https://www.wowhead.com/forever/item=284091) (284091, rare 64, wrist): no source; 1 build, best #8 (Warrior: Protection (Pre-BiS, Beta))
-- [Warleader's Shoulders](https://www.wowhead.com/forever/item=14868) (14868, uncommon 61, shoulder): guessed world drop; 1 build, best #8 (Warrior: Protection (Pre-BiS, Beta))
+- [Warleader's Shield](https://www.wowhead.com/forever/item=15991) (15991, uncommon 63, weapon): guessed world drop; 1 build, best #8 (Warrior: Protection (Pre-BiS, Beta))
 - [Orphic Bracers](https://www.wowhead.com/forever/item=18337) (18337, uncommon 59, wrist): guessed world drop; 1 build, best #8 (Mage: Arcane)
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #9 (Warrior: Fury (Pre-BiS))
 - [Warleader's Greaves](https://www.wowhead.com/forever/item=14865) (14865, uncommon 60, feet): guessed world drop; 1 build, best #9 (Warrior: Protection (Pre-BiS, Beta))
@@ -60,14 +60,12 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Vanguard Headdress](https://www.wowhead.com/forever/item=14858) (14858, uncommon 58, head): guessed world drop; 1 build, best #9 (Warrior: Protection (Pre-BiS, Beta))
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Aegis of Stormwind](https://www.wowhead.com/forever/item=1203) (1203, rare 54, weapon): no source; 1 build, best #9 (Warrior: Protection (Pre-BiS, Beta))
-- [Vanguard Breastplate](https://www.wowhead.com/forever/item=14854) (14854, uncommon 59, chest): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
-- [Sapphiron's Scale Boots](https://www.wowhead.com/forever/item=13070) (13070, rare 58, feet): no source; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
+- [Imbued Plate Vambraces](https://www.wowhead.com/forever/item=10375) (10375, uncommon 57, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
 - [Elder Wizard's Mantle](https://www.wowhead.com/forever/item=13013) (13013, rare 56, shoulder): no source; 1 build, best #10 (Mage: Arcane)
-- [Alabaster Plate Vambraces](https://www.wowhead.com/forever/item=8311) (8311, uncommon 53, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
 - [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (404)
+## Other rare and epic items (405)
 
 - [Astraea's Promise](https://www.wowhead.com/forever/item=278498) (278498, epic 75, finger): guessed world drop
 - [Convergence Plate](https://www.wowhead.com/forever/item=278500) (278500, epic 75, chest): guessed world drop
@@ -243,6 +241,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Hammer of the Fallen Thane](https://www.wowhead.com/forever/item=227935) (227935, rare 59, weapon): no source
 - [Helm of Narv](https://www.wowhead.com/forever/item=2245) (2245, epic 59, head): no source
 - [Skullflame Shield](https://www.wowhead.com/forever/item=1168) (1168, epic 59, weapon): no source
+- [Sapphiron's Scale Boots](https://www.wowhead.com/forever/item=13070) (13070, rare 58, feet): no source
 - [Torch of Austen](https://www.wowhead.com/forever/item=13004) (13004, rare 58, ranged): no source
 - [Twig of the World Tree](https://www.wowhead.com/forever/item=13047) (13047, rare 58, weapon): no source
 - [Wisepaw Totem](https://www.wowhead.com/forever/item=274420) (274420, rare 58, weapon): no source
@@ -368,4 +367,3 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Dark Hooded Cape](https://www.wowhead.com/forever/item=5257) (5257, rare 39, back): no source
 - [Enchanted Kodo Bracers](https://www.wowhead.com/forever/item=13119) (13119, rare 39, wrist): no source
 - [Firemane Leggings](https://www.wowhead.com/forever/item=13129) (13129, rare 39, legs): no source
-- [Scorpion Sting](https://www.wowhead.com/forever/item=1265) (1265, rare 39, weapon): no source
