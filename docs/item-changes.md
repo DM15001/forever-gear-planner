@@ -2,6 +2,13 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-15: WoWSims f8f6c85153
+
+1 new items
+
+**New items (1)**
+- Gloves of the Greatfather (17721, uncommon 38, hands): crafted (Leatherworking)
+
 ## 2026-12-15: WoWSims 5ac2e59307
 
 17 source gained
