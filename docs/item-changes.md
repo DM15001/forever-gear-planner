@@ -2,6 +2,29 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-15: WoWSims 5ac2e59307
+
+17 source gained
+
+**Source gained (17)**
+- Halberd of Regret (278228, epic 70, weapon): drop npc 250075 zone 16597
+- Cincture of Possession (278428, epic 68, waist): drop npc 250075 zone 16597
+- Rothide Handguards (278430, epic 68, hands): drop npc 250075 zone 16597
+- Pauldrons of the Hollow God (278431, epic 68, shoulder): drop npc 250075 zone 16597
+- Helm of the Empty Vessel (278432, epic 68, head): drop npc 250075 zone 16597
+- Loop of Lingering Echoes (278433, epic 68, finger): drop npc 250075 zone 16597
+- Specterskin Bracers (278434, epic 68, wrist): drop npc 250075 zone 16597
+- Bands of the Abyss (278435, epic 68, wrist): drop npc 250075 zone 16597
+- Leggings of Borrowed Flesh (278436, epic 68, legs): drop npc 250075 zone 16597
+- Soulwake Gauntlets (278438, epic 68, hands): drop npc 250075 zone 16597
+- Monolith Sabatons (278439, epic 68, feet): drop npc 250075 zone 16597
+- Totem of The Undergrove (278440, epic 68, ranged): drop npc 250075 zone 16597
+- Sunken Spaulders (278442, epic 68, shoulder): drop npc 250075 zone 16597
+- Dawnbloom Bracers (278545, epic 68, wrist): drop npc 250075 zone 16597
+- Stagspeaker Sash (279491, epic 68, waist): drop npc 250075 zone 16597
+- Boots of Gentle Rain (279492, epic 68, feet): drop npc 250075 zone 16597
+- Abysswalker Greathammer (280206, epic 70, weapon): drop npc 250075 zone 16597
+
 ## 2026-12-14: WoWSims 18192025ab
 
 355 stats changed, 287 other changes
