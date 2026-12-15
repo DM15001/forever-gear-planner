@@ -2,6 +2,113 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-15",
+			"summary": "Blizzard's hotfix notes for 14 December bring the raid loot rework: most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair are a bit stronger, and Mages get a fairer Winter's Chill. WoWSims already has the new raid items, with higher item levels and about 9% more weapon damage. Whether the class buffs announced for 15 December are live is not confirmed yet.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Raid loot rework is live",
+							"text": "Most gear from the bosses of Barrow Deeps, Hyjal Summit and Onyxia's Lair got modestly better. Blizzard says it kept the gains small on purpose, because power is meant to grow slowly in WoW Forever, so raid pieces move ahead of good pre-raid gear but not by much.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items",
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Mage: Winter's Chill no longer punishes fast Frostbolts",
+							"text": "The chance for Frostbolt to apply Winter's Chill now depends on how long the cast is compared with the longest Frostbolt cast. A 1 second Frostbolt has a 40% chance with Improved Frostbolt, a 1.5 second one 50% without the talent, so reaching five stacks takes about as long as five full Frostbolts whichever rank you cast.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+							"source": "Blizzard forums",
+							"tags": [
+								"Mage"
+							]
+						},
+						{
+							"title": "Raid fixes: Well of Sorrow and Underdusk Frenzies",
+							"text": "In Barrow Deeps, spells can be cast again at the Well of Sorrow while Power Overwhelming and Clearcasting are both active, and Power Overwhelming can no longer be carried out of a raid. In Hyjal Summit the Underdusk Frenzies hit much less hard in melee.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Quest and world fixes",
+							"text": "Lady Katrana Prestor and Highlord Bolvar Fordragon stay available longer for \"The True Masters\" while \"The Great Masquerade\" is running. Argent Dawn Quartermaster Miranda Breechlock speaks properly to Horde players who ask for a new commission, and the flight point at the Summit of Eternity in Mount Hyjal has more guards.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests",
+								"World"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "The reworked raid items are in the simulator",
+							"text": "287 raid items moved up from item level 65 to 68, 70 or 72, and about 355 items got new stats. Raid weapons deal roughly 9% more damage (one-handers such as Deathbringer and Quel'Serrar go from 47.3 to 51.6 DPS, two-handers such as Dreampiercer from 61.5 to 67.1), and many armor pieces swap stamina or spirit for hit, crit, attack power or spell power.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Dungeons",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Bonuses against creature types raised",
+							"text": "Several raid weapons give clearly more against their enemy type, for example Dreadmire Hatchet 42 attack power against elementals (was 21), Dragonslayer's Javelin 27 against dragonkin (was 12) and Eventide Blade 26 spell damage against undead (was 12). Shard of the Scale, Eskhandar's Pelt and Eskhandar's Collar gained such a bonus, and Draconic Infused Emblem is now marked as unique, so it can no longer be planned twice.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Sources: Molten Core removed, more Hyjal bosses known",
+							"text": "Ten classic Molten Core items, among them Band of Sulfuras, Choker of the Fire Lord, Quick Strike Ring and Talisman of Ephemeral Power, no longer list Molten Core as their source, and Eskhandar's Right Claw now drops in Hyjal Summit. Another 17 Hyjal Summit items, such as Halberd of Regret and Abysswalker Greathammer, now name their boss. Gloves of the Greatfather, a Leatherworking item, was added.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Dungeons",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Proc rates of ten older weapons adjusted",
+							"text": "Windreaper now has a trigger rate of about twice a minute, where none was known before, and Treant's Bane rose from 1.8 to about 2 per minute. Destiny, Hand of Edward the Odd, Blight, Hedgecutter, Hexcalibur and three others moved only slightly.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Presets: raid gear for Elemental and Arcane, new Arms talents",
+							"text": "The Elemental Shaman preset now wears the reworked raid gear and uses different talents, and both Arcane Mage presets switched to Soulrip Staff and other raid pieces. The Arms Warrior preset changed its talents, and all Hunter presets now assume that one in ten melee weaves is missed.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Shaman",
+								"Mage",
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-14",
 			"summary": "Blizzard's forum posts could not be read for today's entry, so game news since 13 December is missing here and will follow; whether the raid loot rework expected for today is live is not confirmed. WoWSims now knows which boss drops each item in Hyjal Summit and Barrow Deeps, but its raid item stats are unchanged so far.",
 			"sections": [
