@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T21:03:21.948Z",
-	"inputs": "66e0587687e1f720",
+	"generatedAt": "2026-12-14T23:18:32.825Z",
+	"inputs": "ef594c67f38cece9",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.31,
-			"mainHand": -29.09
+			"mainHand": -29.09,
+			"offHand": -3.31
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -11.17,
 			"mainHand": -40.25,
+			"offHand": -11.17,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -14.84,
-			"mainHand": -36.99
+			"mainHand": -36.99,
+			"offHand": -14.84
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -26.48,
-			"offHand": -6.36
+			"offHand": -6.36,
+			"mainHand": -26.48
 		},
 		"19543": {
 			"name": "Scout's Blade",

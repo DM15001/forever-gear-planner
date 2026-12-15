@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T21:52:06.886Z",
-	"inputs": "3963ce574364b0f9",
+	"generatedAt": "2026-12-15T00:16:04.714Z",
+	"inputs": "aff16e07831d8a4c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -75,11 +75,11 @@
 				"family:EarthElemental": {
 					"mainHand": -30.25
 				},
-				"family:MountainGiant": {
-					"mainHand": -30.18
-				},
 				"family:FireElemental": {
 					"mainHand": -30.25
+				},
+				"family:MountainGiant": {
+					"mainHand": -30.18
 				}
 			}
 		},
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -21.99,
-			"mainHand": -99.38
+			"mainHand": -99.38,
+			"offHand": -21.99
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -209,8 +209,8 @@
 		},
 		"11744": {
 			"name": "Bloodfist",
-			"mainHand": -52.59,
-			"offHand": -14.35
+			"offHand": -14.35,
+			"mainHand": -52.59
 		},
 		"11784": {
 			"name": "Arbiter's Blade",
@@ -317,23 +317,23 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -71.63,
-			"offHand": -22.2
+			"offHand": -22.2,
+			"mainHand": -71.63
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"mainHand": -54.73,
-			"offHand": -16.52
+			"offHand": -16.52,
+			"mainHand": -54.73
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -47.69,
-			"offHand": -20.93
+			"offHand": -20.93,
+			"mainHand": -47.69
 		},
 		"12781": {
 			"name": "Serenity",
-			"mainHand": -48.42,
-			"offHand": -27.37
+			"offHand": -27.37,
+			"mainHand": -48.42
 		},
 		"12783": {
 			"name": "Heartseeker",
@@ -382,8 +382,8 @@
 		},
 		"13014": {
 			"name": "Axe of Rin'ji",
-			"offHand": -20.28,
-			"mainHand": -66.47
+			"mainHand": -66.47,
+			"offHand": -20.28
 		},
 		"13015": {
 			"name": "Serathil",
@@ -434,8 +434,8 @@
 			"offHand": -6.2,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": 5.55,
-					"mainHand": -14.66
+					"mainHand": -14.66,
+					"offHand": 5.55
 				}
 			}
 		},
@@ -489,8 +489,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"offHand": -9.66,
-			"mainHand": -76.91
+			"mainHand": -76.91,
+			"offHand": -9.66
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -547,8 +547,8 @@
 		},
 		"15229": {
 			"name": "Blesswind Hammer",
-			"offHand": -30.32,
-			"mainHand": -72.79
+			"mainHand": -72.79,
+			"offHand": -30.32
 		},
 		"15236": {
 			"name": "Moon Cleaver",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -32.68,
-			"mainHand": -61.29
+			"mainHand": -61.29,
+			"offHand": -32.68
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -567,8 +567,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -63.63,
-			"offHand": -23.15
+			"offHand": -23.15,
+			"mainHand": -63.63
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -582,8 +582,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -21.69,
-			"mainHand": -94.89
+			"mainHand": -94.89,
+			"offHand": -21.69
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -16.77,
 			"mainHand": -94.09,
+			"offHand": -16.77,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -11.43,
@@ -675,8 +675,8 @@
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"offHand": -5.6,
-			"mainHand": -2.24
+			"mainHand": -2.24,
+			"offHand": -5.6
 		},
 		"17705": {
 			"name": "Thrash Blade",
@@ -746,8 +746,8 @@
 		},
 		"18347": {
 			"name": "Well Balanced Axe",
-			"mainHand": -49.45,
-			"offHand": -9.86
+			"offHand": -9.86,
+			"mainHand": -49.45
 		},
 		"18372": {
 			"name": "Blade of the New Moon",
@@ -782,8 +782,8 @@
 			"mainHand": -36.95,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -26.28,
-					"offHand": -2.73
+					"offHand": -2.73,
+					"mainHand": -26.28
 				}
 			}
 		},
@@ -808,8 +808,8 @@
 		},
 		"18683": {
 			"name": "Hammer of the Vesper",
-			"mainHand": -37.35,
-			"offHand": -20.78
+			"offHand": -20.78,
+			"mainHand": -37.35
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
@@ -824,8 +824,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"mainHand": -77.15,
 			"offHand": -8.21,
+			"mainHand": -77.15,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -0.72,
@@ -840,8 +840,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -74.36,
-			"offHand": -7.64
+			"offHand": -7.64,
+			"mainHand": -74.36
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -865,8 +865,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -95.15,
-			"offHand": -16.9
+			"offHand": -16.9,
+			"mainHand": -95.15
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -960,8 +960,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -14.56,
-			"mainHand": -87.63
+			"mainHand": -87.63,
+			"offHand": -14.56
 		},
 		"227935": {
 			"name": "Hammer of the Fallen Thane",
@@ -993,8 +993,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -104.78,
-			"offHand": -23.42
+			"offHand": -23.42,
+			"mainHand": -104.78
 		},
 		"260209": {
 			"name": "Truesong's Hammer",
@@ -1062,8 +1062,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": -0.39,
-			"mainHand": 11.71
+			"mainHand": 11.71,
+			"offHand": -0.39
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1080,13 +1080,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 11.14,
-			"offHand": 3.05
+			"offHand": 3.05,
+			"mainHand": 11.14
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 11.14,
-			"offHand": 3.05
+			"offHand": 3.05,
+			"mainHand": 11.14
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1125,8 +1125,8 @@
 			"mainHand": -44.24,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -30.36,
-					"offHand": -22.19
+					"offHand": -22.19,
+					"mainHand": -30.36
 				}
 			}
 		},
@@ -1148,8 +1148,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -45.44,
-			"offHand": -24.13
+			"offHand": -24.13,
+			"mainHand": -45.44
 		},
 		"275293": {
 			"name": "Barkskin Scepter",
@@ -1169,8 +1169,8 @@
 			"offHand": -24.3,
 			"inFight": {
 				"mobType:Mechanical": {
-					"offHand": -18.96,
-					"mainHand": -64.34
+					"mainHand": -64.34,
+					"offHand": -18.96
 				}
 			}
 		},
@@ -1180,19 +1180,19 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -54.34,
 			"offHand": -26.91,
+			"mainHand": -54.34,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -18.33,
-					"mainHand": -45.77
+					"mainHand": -45.77,
+					"offHand": -18.33
 				}
 			}
 		},
 		"276398": {
 			"name": "Scarlet Malice",
-			"mainHand": -43.78,
 			"offHand": -18.13,
+			"mainHand": -43.78,
 			"inFight": {
 				"mobType:Undead": {
 					"offHand": -12.78,
@@ -1217,8 +1217,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -96.28,
 			"offHand": -19.05,
+			"mainHand": -96.28,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": -11.55,
@@ -1314,8 +1314,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -5.59,
-			"mainHand": -76.1
+			"mainHand": -76.1,
+			"offHand": -5.59
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -1324,8 +1324,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -10.16,
-			"mainHand": -31.71
+			"mainHand": -31.71,
+			"offHand": -10.16
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1339,8 +1339,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -14.87,
-			"mainHand": -89.03
+			"mainHand": -89.03,
+			"offHand": -14.87
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
@@ -1363,8 +1363,8 @@
 		},
 		"282023": {
 			"name": "Clack's Claw",
-			"offHand": -28.85,
-			"mainHand": -58.34
+			"mainHand": -58.34,
+			"offHand": -28.85
 		},
 		"284042": {
 			"name": "Eluvi'tor",
