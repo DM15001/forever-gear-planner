@@ -3,7 +3,7 @@ let current = 'DPS';
 /** What the numbers on the page are: damage per second, or healing per second for a healer. */
 export const unit = () => current;
 /** Set by the app whenever the planned spec changes. */
-export const setUnit = (next: 'DPS' | 'HPS') => {
+export const setUnit = (next: 'DPS' | 'HPS' | 'TPS') => {
 	current = next;
 };
 

@@ -98,7 +98,8 @@ if (!isMainThread) {
 		const result = JSON.parse(out);
 		const failure = result.error ?? result.errorResult;
 		if (failure && (typeof failure !== 'object' || Object.keys(failure).length)) throw new Error(JSON.stringify(failure).slice(0, 300));
-		return result.raidMetrics.dps.avg;
+		// A tank is measured in the threat it makes per second (the request names who the target hits).
+		return request.raid.tanks?.length ? result.raidMetrics.parties[0].players[0].threat.avg : result.raidMetrics.dps.avg;
 	};
 
 	parentPort.on('message', task => {
@@ -126,7 +127,7 @@ if (isMainThread) {
 
 	const spec = readJson(join(ROOT, 'src', 'specs', `${specId}.json`));
 	const outFile = join(ROOT, 'src', 'data', 'weaponValues', `${specId}.json`);
-	const hands = (spec.weights.mainHandDps ?? 0) > 0 && spec.role !== 'healer' && spec.role !== 'tank';
+	const hands = (spec.weights.mainHandDps ?? 0) > 0 && spec.role !== 'healer';
 	const ranged = (spec.weights.rangedDps ?? 0) > 0;
 	if (!hands && !ranged) {
 		console.log(`${specId}: holds weapons for their stats only; nothing to measure.`);

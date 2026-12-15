@@ -284,27 +284,59 @@ stats it does not need.
 - **Simulator check.** `refinePlan` never takes a set that holds the requirements less well than the one it would
   replace. A plan that deals less damage than the worn gear because it holds requirements the gear misses is
   reported as that trade, not as a bad plan.
-- **Not measured yet.** The build is left out of the weight, effect and weapon measurements
-  (`scripts/measure-queue.mjs`, the three workflows): procs, on-use effects and set bonuses count as unmeasured.
 - **UI.** `TankRequirements` (Content Selection: profile, every value, hard switch, worn and planned standing, the
   cost on request), `TankMinimums` (Character and Plan: one line per requirement, red when missed), a "breaks ..."
   warning on alternatives that would break a requirement.
 
-### Milestone 2: separate DPS / TPS optimization, sim weights, better search. PLANNED, not started
+### Milestone 2: threat as the measure, sim weights, better search. PARTLY DONE (15 Dec 2026)
 
-- Objectives: **Maximum DPS**, **Maximum TPS**, **Balanced** (a slider between normalized DPS and TPS), and a TPS
-  floor ("at least X TPS"). The simulator already reports threat per second for the build
-  (`raidMetrics.parties[0].players[0].threat`).
-- Measure separate DPS and TPS weights with the simulator on the preset (`scripts/build-weights.mjs`): hit below
-  and above 8%, expertise at several levels (boss dodge and parry from the front), weapon speed and damage,
-  Shield Slam and block value, rage, rotation, talents, racials, set bonuses, enchants and procs
-  (`scripts/build-sim-values.mjs`). No value past a cap is assumed to be zero: measure it.
+Done:
+
+- **Threat per second is the build's measure**, not damage. The simulator reports it
+  (`raidMetrics.parties[0].players[0].threat`); a request with `raid.tanks` is read as threat everywhere: the
+  page (`readSimResult(..., threat)`, unit "TPS", damage shown beside it), `scripts/presets/sim.mjs`, and the
+  three measurements. The build is back in the nightly pipeline: stat weights (`build-weights.mjs`, with block
+  value added to the stats it measures, and the hit cap found by measurement), item effects, proc enchants and
+  set bonuses (`build-sim-values.mjs`, `build-set-values.mjs`) and whole weapons (`build-weapon-values.mjs`), all
+  in TPS. Stamina, dodge and parry are not measured; they keep a hand-set tie-breaker weight.
+- **Penalties** are on the threat scale (the first values times 4.3: damage to threat is about 3.25, a point is
+  0.53 TPS).
+- **A fourth profile, Raid gear**, and an optional requirement "Health with raid buffs" (off, 10,000 when
+  switched on), both from a second look at the logs (`scripts/wcl/tanks.mjs`, 88 main-tank kills, top 6 per boss):
+  - Health at the pull, read from the logs (`maxHitPoints`), with raid buffs and consumables: 9,174 / 9,549 /
+    9,894 / 10,614 / 11,169 (10th to 90th percentile). That confirms 15 Health per Stamina: the logs sit a median
+    1,600 above `1709 + 15 x (stamina - 20)`, which is a Flask of the Titans and smaller buffs, and 3,600 above
+    the 10-per-Stamina formula.
+  - Gear totals of all 88: Stamina 166 / 196 / 225 / 248 / 265, armor 5,848 / 6,058 / 6,220 / 6,344 / 6,408,
+    block value 48 / 66 / 87 / 96 / 108, defense rating 6 / 14 / 28 / 38 / 48. Only 8 of 88 wore six or more
+    raid pieces (Stamina median 234, armor 6,430), too few for floors of their own, so Raid gear is the 75th
+    percentile of all: 250 / 6,350 / 95, plus 331 Defense.
+  - Boss melee on the main tanks, 9,559 swings. **Shield Block up** (median uptime 64%): blocked 64.6%, dodged
+    12.7%, missed 9.0%, parried 8.5%, plain hit 4.9%, crit 0.2%, crushing 0.1%. **Shield Block down**: plain hit
+    48.6%, dodged 12.6%, blocked 10.0%, parried 9.0%, missed 8.7%, crushing 7.2%, crit 3.9%. So with Shield
+    Block up a tank is close to, but not at, the point where every swing is avoided or blocked; crushing blows and
+    crits all but vanish. Without it nobody is near it.
+  - Defense: crits on unblocked swings fall from 5.0% (under 321) and 4.6% (321 to 330) to 1.9% (331 and more).
+    WoWSims has no threshold at 330: every point is 0.04% up to 440. The drop in the logs is what more defense
+    rating does (the 331+ tanks carry 31 to 100), not a step.
+  - 9 of 88 died. Their health at the pull: one at 6,894, the other eight at 9,114 to 11,169, the same range as
+    the survivors. Health alone does not tell who dies.
+
+Still to do:
+
+- Objectives to choose from: **Maximum TPS** (now), **Maximum DPS**, **Balanced** (a slider between the two),
+  and a TPS floor ("at least X TPS"). Needs a second set of weights, in damage.
+- Expertise at several levels (boss dodge and parry from the front) and weapon speed as their own curves. No
+  value past a cap is assumed to be zero: measure it.
 - Search: replace greedy plus two-slot swaps with a beam search over slots (or multi-slot swaps with restarts),
   with caps, set bonuses, enchants and requirements in the evaluation of the whole set.
-- Upgrades ranked by their effect on the re-optimized complete set, with DPS, TPS and health change against the
+- Upgrades ranked by their effect on the re-optimized complete set, with TPS, DPS and health change against the
   equipped gear.
-- Requirement costs in simulated DPS and TPS, not only the quick score.
+- Requirement costs in simulated TPS, not only the quick score.
 - Defense and hit from the character's own talents, not the preset's.
+- A health floor from the logs in place of the Stamina floor (the real health numbers are above).
+- Avoidance as one number (miss + dodge + parry + block against the boss, with and without Shield Block) shown
+  on the character, from the simulator's stats.
 
 ### Milestone 3: survivability trade-off, raid gear, soft reserve. PLANNED, not started
 

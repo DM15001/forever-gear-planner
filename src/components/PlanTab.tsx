@@ -244,7 +244,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 		<>
 			<div className="summary-scores">
 				<div>
-					<span className="field-label">{spec.tank ? 'The plan, estimated damage' : 'The plan, estimated'}</span>
+					<span className="field-label">{spec.tank ? 'The plan, estimated threat' : 'The plan, estimated'}</span>
 					{/* A tank's number is the offense alone: what the requirements are worth is shown in their own lines below. */}
 					<span className={`score num ${(planned.offense ?? planned.score) < (equipped.offense ?? equipped.score) ? 'delta-down' : 'delta-up'}`}>{hasPlan ? formatGain((planned.offense ?? planned.score) - (equipped.offense ?? equipped.score)) : 'Nothing to change'}</span>
 					{spec.hitCapPercent > 0 && (

@@ -182,7 +182,7 @@ export class SimClient {
 						this.worker!.postMessage({ id, ...message });
 					});
 				const healer = isHealer(index.template);
-				const simulated = ask({ request: JSON.stringify(request) }).then(json => readSimResult(json, iterations, healer));
+				const simulated = ask({ request: JSON.stringify(request) }).then(json => readSimResult(json, iterations, healer, Boolean(index.template.raid.tanks?.length)));
 				if (!healer || !countsMending(character, index.template.raid.parties[0].players[0].talentsString)) return simulated;
 				// The engine cannot cast Prayer of Mending yet: its healing is worked out from the character's stats and added.
 				const stats = ask({ stats: true, request: JSON.stringify({ raid: request.raid, encounter: request.encounter }) }).catch(() => null);

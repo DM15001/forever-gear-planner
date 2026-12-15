@@ -142,14 +142,17 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 				a: (
 					<>
 						<p>
-							One tank build so far, as a Beta: Warrior, Protection. The plan goes for the most damage (which is where a warrior's threat comes from) that still holds a set of survival requirements, and does not pay for defensive stats past them. A one-hander and a shield are always planned.
+							One tank build so far, as a Beta: Warrior, Protection. It is planned and simulated in threat per second (TPS), not damage; the simulator shows the damage beside it. The plan goes for the most threat that still holds a set of survival requirements, and does not pay for defensive stats
+							past them. A one-hander and a shield are always planned.
 						</p>
 						<ul>
-							<li><strong>The requirements</strong> are under "Content Selection": Stamina, armor and block value on gear, and if you want them Defense, hit and expertise. Three profiles (Lean, Standard, Safe) set the numbers; every single one can be changed, switched off, or made hard.</li>
-							<li><strong>Where the numbers come from:</strong> what the top Protection Warriors wore on 139 main-tank kills on Warcraft Logs (15 December 2026). They come from well-geared raids with good healers: a lower bound that worked for them, not a safe value for progression.</li>
+							<li><strong>The requirements</strong> are under "Content Selection": Stamina, armor and block value on gear, and if you want them Defense, hit, expertise and health with raid buffs. Four profiles (Lean, Standard, Safe, Raid gear) set the numbers; every single one can be changed, switched off, or made hard.</li>
+							<li><strong>Where the numbers come from:</strong> what the top Protection Warriors wore on main-tank kills on Warcraft Logs (15 December 2026). Their health at the pull, with raid buffs, was 9,200 to 11,200. They come from well-geared raids with good healers: a lower bound that worked for them, not a safe value for progression.</li>
+							<li><strong>Raid gear</strong> asks for more than most of those tanks have (the upper quarter, plus 331 Defense). Most of them still wear pre-raid sets; raid drops carry more stats, so a plan from raid drops can keep more health in reserve.</li>
 							<li><strong>Hard or not:</strong> a hard requirement is never traded away. A requirement that is not hard costs a heavy penalty when missed, so the plan still fills it in nearly every case.</li>
-							<li><strong>What it costs:</strong> a button plans once with and once without each requirement and shows the damage given up, for example what 331 Defense costs.</li>
-							<li><strong>What the Beta leaves out:</strong> the stat weights are WoWSims' offensive preset, not measured yet, and procs, on-use effects and set bonuses are not valued for this build. Threat is not ranked separately from damage yet. The simulator under "Build plan" does run the real tank fight.</li>
+							<li><strong>What it costs:</strong> a button plans once with and once without each requirement and shows the threat given up, for example what 331 Defense costs.</li>
+							<li><strong>Shield Block and "being uncrushable":</strong> in those logs, with Shield Block up the boss's swings were blocked 65%, dodged, parried or missed 30%, and landed as a plain hit 5%; crushing blows and crits all but vanished. Without it, 49% were plain hits, 7% crushing and 4% crits. Shield Block was up 64% of the time in the middle.</li>
+							<li><strong>What the Beta leaves out:</strong> a choice between most threat and most damage, and a number for avoidance on the character. Item effects, set bonuses and weapons are measured in threat with the nightly runs; until a piece has been measured it carries the "sim it" mark.</li>
 						</ul>
 					</>
 				),

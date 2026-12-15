@@ -125,27 +125,27 @@
 		}
 	},
 	"weights": {
-		"source": "WoWSims Forever, Protection 'Pre-BiS - Offensive' EP preset (ui/specs/warrior/protection/presets.ts) with the survival stats taken out; those are held as requirements instead (`tank`). WoWSims mixes 0.6 x threat + 1.15 x TMI in that preset, so these weights only approximate threat until they are measured. Hit below the 8% cap is the one weight measured already (0.82 DPS per rating on the preset, 1.16 points): the stand-in from the Fury weight, 0.48, made plans drop to 4% hit and lose damage in the simulator. 1 point is about 0.7 DPS (measured on the preset: 0.19 DPS per attack power).",
-		"mainHandDps": 1.41,
+		"source": "Measured in threat per second with the simulator on the WoWSims 'Pre-BiS - Offensive' preset (scripts/build-weights.mjs); the numbers here are the starting values, from WoWSims' offensive EP preset with the survival stats taken out. Survival is held as requirements instead (`tank`). 1 point = 1 attack power. Stamina, dodge and parry keep a small hand-set weight as a tie-breaker; they make no threat.",
+		"mainHandDps": 5.22,
 		"stats": {
-			"expertiseRating": 3.55,
-			"blockValue": 0.78,
-			"strength": 0.62,
-			"agility": 0.6,
-			"critRating": 0.44,
-			"attackPower": 0.27,
-			"hasteRating": 0.27,
-			"armorPenetration": 0.11,
-			"hitRating": 1.16,
-			"stamina": 0.05,
-			"dodgeRating": 0.05,
-			"parryRating": 0.05
+			"expertiseRating": 13.1,
+			"hitRating": 4.2,
+			"blockValue": 2.89,
+			"strength": 2.3,
+			"agility": 2.22,
+			"critRating": 1.63,
+			"attackPower": 1,
+			"hasteRating": 1,
+			"armorPenetration": 0.41,
+			"stamina": 0.19,
+			"dodgeRating": 0.19,
+			"parryRating": 0.19
 		},
-		"hitRatingOverCap": 0.07,
-		"dpsPerPoint": 0.704
+		"hitRatingOverCap": 0.26,
+		"dpsPerPoint": 0.531
 	},
 	"tank": {
-		"source": "Warcraft Logs (forever.warcraftlogs.com), 15 December 2026: the 139 main-tank kills among the top 12 Protection Warriors per boss of Onyxia's Lair, Hyjal Summit and Barrow Deeps. Lean is the 10th percentile of what they wore, Standard the 25th, Safe the median.",
+		"source": "Warcraft Logs (forever.warcraftlogs.com), 15 December 2026, Protection Warriors who took the most damage in their raid on a boss kill of Onyxia's Lair, Hyjal Summit or Barrow Deeps. Lean, Standard and Safe are the 10th percentile, the 25th and the median of what 139 of them wore (top 12 per boss). Raid gear is the upper quarter of 88 of them (top 6 per boss): most still wear pre-raid sets, and raid drops carry more stats, so a plan from raid drops can hold more health in reserve. Their health at the pull, with raid buffs and consumables, was 9,200 to 11,200 (10th to 90th percentile), 9,900 in the middle.",
 		"caution": "These numbers come from successful, well-geared raids with good healers: a lower bound that worked for them, not a safe value for progression.",
 		"defaultProfile": "standard",
 		"profiles": [
@@ -163,6 +163,11 @@
 				"id": "safe",
 				"label": "Safe",
 				"note": "The median top tank, plus 331 Defense"
+			},
+			{
+				"id": "raid",
+				"label": "Raid gear",
+				"note": "The upper quarter of the top tanks, plus 331 Defense: more health in reserve, for a plan from raid drops"
 			}
 		],
 		"useHpFloor": false,
@@ -245,10 +250,11 @@
 				"floors": {
 					"lean": 4400,
 					"standard": 4600,
-					"safe": 4950
+					"safe": 4950,
+					"raid": 5450
 				},
 				"fallback": 4600,
-				"penaltyPerPoint": 0.6,
+				"penaltyPerPoint": 2.6,
 				"why": "Base, race, gear, enchants and flat health, without raid buffs: those differ per group."
 			},
 			{
@@ -258,11 +264,20 @@
 				"floors": {
 					"lean": 170,
 					"standard": 190,
-					"safe": 225
+					"safe": 225,
+					"raid": 250
 				},
 				"fallback": 190,
-				"penaltyPerPoint": 9,
+				"penaltyPerPoint": 39,
 				"why": "Stamina from items and enchants. It stands in for the health floor: the floors were worked out with 10 Health per Stamina, and the simulator has 15, so the health numbers of the logs cannot be used as they are."
+			},
+			{
+				"key": "healthBuffed",
+				"label": "Health with raid buffs",
+				"floors": {},
+				"fallback": 10000,
+				"penaltyPerPoint": 2.4,
+				"why": "With the build's raid buffs and consumables (Fortitude, Mark of the Wild, Kings), no Flask of the Titans and no world buffs. The top tanks stood at 9,200 to 11,200 at the pull, most of them with a flask on top."
 			},
 			{
 				"key": "armor",
@@ -270,10 +285,11 @@
 				"floors": {
 					"lean": 5600,
 					"standard": 5800,
-					"safe": 6000
+					"safe": 6000,
+					"raid": 6350
 				},
 				"fallback": 5800,
-				"penaltyPerPoint": 0.15,
+				"penaltyPerPoint": 0.65,
 				"why": "Items with the shield, bonus armor and enchants. Agility, buffs and consumables come on top."
 			},
 			{
@@ -282,21 +298,23 @@
 				"floors": {
 					"lean": 45,
 					"standard": 60,
-					"safe": 80
+					"safe": 80,
+					"raid": 95
 				},
 				"fallback": 60,
-				"penaltyPerPoint": 2,
+				"penaltyPerPoint": 8.6,
 				"why": "Also damage: Shield Slam hits harder with it, so it keeps its weight past the floor."
 			},
 			{
 				"key": "defense",
 				"label": "Defense",
 				"floors": {
-					"safe": 331
+					"safe": 331,
+					"raid": 331
 				},
 				"fallback": 331,
-				"penaltyPerPoint": 8,
-				"why": "300 at level 60 plus the build's talents plus defense rating on gear, one for one. Each point is 0.04% less chance to be hit or crit and more to dodge, parry and block. A level 63 boss cannot crit you from 440."
+				"penaltyPerPoint": 34,
+				"why": "300 at level 60 plus the build's talents plus defense rating on gear, one for one. Each point is 0.04% less chance to be hit or crit and more to dodge, parry and block, the same for every point up to 440, where a level 63 boss cannot crit you any more. In the logs the boss crit tanks under 321 Defense on 5.0% of unblocked swings and tanks from 331 on 1.9%."
 			},
 			{
 				"key": "hit",
@@ -304,7 +322,7 @@
 				"unit": "%",
 				"floors": {},
 				"fallback": 8,
-				"penaltyPerPoint": 40,
+				"penaltyPerPoint": 172,
 				"why": "From gear and race, 10 rating per 1%. 8% is the cap against a level 63 boss with a one-hander."
 			},
 			{
@@ -313,7 +331,7 @@
 				"unit": "%",
 				"floors": {},
 				"fallback": 6,
-				"penaltyPerPoint": 40,
+				"penaltyPerPoint": 172,
 				"why": "From gear, 10 rating per 1%, without the flask. None of the 139 top tanks reached 6%."
 			}
 		]

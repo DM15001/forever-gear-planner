@@ -454,9 +454,19 @@
 			}
 		},
 		"warrior-prot": {
-			"effects": null,
-			"weapons": null,
-			"weights": null
+			"effects": {
+				"at": null,
+				"current": false
+			},
+			"weapons": {
+				"at": null,
+				"current": false
+			},
+			"weights": {
+				"at": "2026-12-15",
+				"current": true,
+				"held": false
+			}
 		}
 	}
 }

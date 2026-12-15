@@ -16,7 +16,7 @@ interface Props {
 
 /**
  * A tank build's survival requirements: the profile, every floor with its switch, its number and whether it is
- * hard, and on request what each one costs the plan in damage. Changing anything rebuilds the plan.
+ * hard, and on request what each one costs the plan in threat. Changing anything rebuilds the plan.
  */
 export function TankRequirements({ spec, character, data, filter, onChange }: Props) {
 	const tank = spec.tank;
@@ -55,7 +55,7 @@ export function TankRequirements({ spec, character, data, filter, onChange }: Pr
 		<section className="tank-requirements">
 			<h3>Survival requirements</h3>
 			<p className="hint">
-				The plan is made for the most offense that still holds these floors, without paying for defensive stats past them. Pick a profile, then change or switch off any single one. {tank.caution}
+				The plan is made for the most threat that still holds these floors, without paying for defensive stats past them. Pick a profile, then change or switch off any single one. {tank.caution}
 			</p>
 			<div className="tank-profiles" role="group" aria-label="Survival profile">
 				{tank.profiles.map(option => (
@@ -83,7 +83,7 @@ export function TankRequirements({ spec, character, data, filter, onChange }: Pr
 						</th>
 						<th scope="col">Worn</th>
 						<th scope="col">Plan</th>
-						<th scope="col" title="The damage the plan gives up to hold this requirement: the plan made without it against the plan made with all of them.">
+						<th scope="col" title="The threat the plan gives up to hold this requirement: the plan made without it against the plan made with all of them.">
 							Costs
 						</th>
 					</tr>
@@ -149,7 +149,7 @@ export function TankRequirements({ spec, character, data, filter, onChange }: Pr
 				<summary>Where the numbers come from, and what this Beta leaves out</summary>
 				<p className="hint">{tank.source}</p>
 				<p className="hint">
-					Costs are from the quick score (stat weights), not from the simulator. The weights are WoWSims' offensive preset with the survival stats taken out, an approximation of threat until they are measured. Procs, on-use effects and set bonuses are not valued for this build yet. Defense
+					Costs are from the quick score (stat weights measured in threat per second), not from a simulation of each plan. Defense
 					counts the preset's talents; the health formula was checked against the simulator ({tank.hpCheck ? '15 Health per Stamina' : 'not checked yet'}).
 				</p>
 			</details>

@@ -307,6 +307,9 @@ export interface SimOutcome {
 	dps: number;
 	/** True when `dps` and the breakdown are healing. */
 	healing?: boolean;
+	/** True when `dps` is the threat a tank makes per second; `damage` is then its damage per second. The breakdown stays damage. */
+	threat?: boolean;
+	damage?: number;
 	/** Standard error of the average: about two thirds of runs land within this of the true value. */
 	error: number;
 	iterations: number;
@@ -501,16 +504,25 @@ export function readTimeline(json: string | null | undefined, healing = false, s
 }
 
 /** Reads the sim's JSON answer. Throws with the sim's message when it reports an error. */
-export function readSimResult(json: string | null | undefined, iterations: number, healing = false): SimOutcome {
+export function readSimResult(json: string | null | undefined, iterations: number, healing = false, threat = false): SimOutcome {
 	if (!json) throw new Error('The simulator rejected the request.');
 	const result = JSON.parse(json);
 	const failure = result.error ?? result.errorResult;
 	if (failure && (typeof failure !== 'object' || Object.keys(failure).length > 0)) {
 		throw new Error(typeof failure === 'string' ? failure : (failure.message ?? JSON.stringify(failure)));
 	}
-	const dps = healing ? result.raidMetrics?.hps : result.raidMetrics?.dps;
-	if (typeof dps?.avg !== 'number') throw new Error(healing ? 'The simulator returned no healing.' : 'The simulator returned no DPS.');
-	return { dps: dps.avg, error: (dps.stdev ?? 0) / Math.sqrt(iterations), iterations, ...(healing ? { healing: true } : {}), breakdown: readBreakdown(result, iterations, healing) };
+	// A tank's number is the threat it makes per second; its damage rides along so both can be shown.
+	const damage = result.raidMetrics?.dps;
+	const dps = healing ? result.raidMetrics?.hps : threat ? result.raidMetrics?.parties?.[0]?.players?.[0]?.threat : damage;
+	if (typeof dps?.avg !== 'number') throw new Error(healing ? 'The simulator returned no healing.' : threat ? 'The simulator returned no threat.' : 'The simulator returned no DPS.');
+	return {
+		dps: dps.avg,
+		error: (dps.stdev ?? 0) / Math.sqrt(iterations),
+		iterations,
+		...(healing ? { healing: true } : {}),
+		...(threat && typeof damage?.avg === 'number' ? { threat: true, damage: damage.avg } : {}),
+		breakdown: readBreakdown(result, iterations, healing),
+	};
 }
 
 /** The simulator's remarks per rotation step, in the order of the rotation file (hidden steps included). */

@@ -44,8 +44,9 @@ export async function loadSim(wasmPath, dbPath) {
 		if (!out) return { error: 'sim returned nothing (request rejected)', missing };
 		const result = JSON.parse(out);
 		if (result.error || result.errorResult) return { error: JSON.stringify(result.error ?? result.errorResult).slice(0, 400), missing };
-		const dps = result.raidMetrics?.dps;
-		return { dps: dps?.avg, stdev: dps?.stdev, missing, result };
+		// A tank's request names who the target hits; such a build is measured in the threat it makes per second.
+		const dps = req.raid?.tanks?.length ? result.raidMetrics?.parties?.[0]?.players?.[0]?.threat : result.raidMetrics?.dps;
+		return { dps: dps?.avg, stdev: dps?.stdev, damage: result.raidMetrics?.dps?.avg, missing, result };
 	}
 	/** Final character stats for the request's player (no fight simulated). */
 	function stats(request) {

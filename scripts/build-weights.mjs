@@ -55,6 +55,8 @@ const STATS = {
 	hasteRating: [19, 30],
 	armorPenetration: [20, 100],
 	expertiseRating: [21, -20],
+	// Tanks: Shield Slam hits harder with block value.
+	blockValue: [24, 50],
 };
 const UNITS = ['attackPower', 'spellDamage', 'agility'];
 
@@ -71,10 +73,8 @@ if (spec.role === 'healer') {
 	console.log(`${specId}: a healing build; its weights come from scripts/presets/healer-weights.ts.`);
 	process.exit(0);
 }
-if (spec.role === 'tank') {
-	console.log(`${specId}: a tank build; its weights are WoWSims' offensive preset until they are measured for damage and threat (SPEC.md, Protection Warrior, Milestone 2).`);
-	process.exit(0);
-}
+// A tank is measured in the threat it makes per second, not in damage: that is what it is planned for.
+const threat = spec.role === 'tank';
 const templateFile = join(SIM_DIR, `template.${specId}.json`);
 const hash = createHash('sha256');
 for (const file of [join(SIM_DIR, 'lib.wasm.gz'), join(SIM_DIR, 'db.json'), templateFile, fileURLToPath(import.meta.url)]) hash.update(readFileSync(file));
@@ -136,7 +136,7 @@ function dps(index, delta) {
 	const out = JSON.parse(globalThis.raidSimJson(JSON.stringify(request)));
 	const failure = out.error ?? out.errorResult;
 	if (failure && (typeof failure !== 'object' || Object.keys(failure).length)) throw new Error(JSON.stringify(failure).slice(0, 300));
-	const value = out.raidMetrics?.dps?.avg;
+	const value = threat ? out.raidMetrics?.parties?.[0]?.players?.[0]?.threat?.avg : out.raidMetrics?.dps?.avg;
 	if (typeof value !== 'number') throw new Error('the simulator returned no DPS');
 	return value;
 }

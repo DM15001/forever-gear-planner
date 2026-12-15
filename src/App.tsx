@@ -953,7 +953,8 @@ export function App() {
 	const customWeights = useMemo(() => loadWeights(weightsKey), [weightsKey, weightsVersion]);
 	const spec = useMemo(() => (customWeights ? { ...scenarioSpec, weights: customWeights } : scenarioSpec), [scenarioSpec, customWeights]);
 	// Every number on the page is damage per second, or healing per second for a healer.
-	setUnit(baseSpec.role === 'healer' ? 'HPS' : 'DPS');
+	// A tank is planned and simulated in threat per second.
+	setUnit(baseSpec.role === 'healer' ? 'HPS' : baseSpec.role === 'tank' ? 'TPS' : 'DPS');
 	const changeWeights = (weights: SpecConfig['weights'] | null) => {
 		if (refineJob.get().running) return;
 		saveWeights(weightsKey, weights);

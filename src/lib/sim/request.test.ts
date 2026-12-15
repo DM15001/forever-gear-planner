@@ -66,6 +66,14 @@ describe('readSimResult', () => {
 		expect(outcome).toEqual({ dps: 700, error: 1, iterations: 4900, breakdown: undefined });
 	});
 
+	it("reads a tank's result as threat per second and keeps its damage beside it", () => {
+		const json = JSON.stringify({ raidMetrics: { dps: { avg: 640, stdev: 30 }, parties: [{ players: [{ threat: { avg: 2085, stdev: 92 } }] }] } });
+		expect(readSimResult(json, 400, false, true)).toMatchObject({ dps: 2085, error: 92 / 20, threat: true, damage: 640 });
+		// The same answer read for a damage build is its damage.
+		expect(readSimResult(json, 400)).toMatchObject({ dps: 640 });
+		expect(readSimResult(json, 400).threat).toBeUndefined();
+	});
+
 	it('throws on a rejected request or a sim error', () => {
 		expect(() => readSimResult(null, 100)).toThrow(/rejected/);
 		expect(() => readSimResult(JSON.stringify({ error: { message: 'bad talents' } }), 100)).toThrow(/bad talents/);

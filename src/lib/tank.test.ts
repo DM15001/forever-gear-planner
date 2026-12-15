@@ -82,6 +82,25 @@ describe('the WoWSims presets against the profiles', () => {
 	});
 });
 
+describe('the Raid gear profile', () => {
+	it('asks for more than Safe on Stamina, armor and block value, and for 331 Defense', () => {
+		const floors = (profile: string) => Object.fromEntries(tankRules(spec, withTankProfile(empty(), profile)).filter(rule => rule.on).map(rule => [rule.key, rule.min]));
+		const [safe, raid] = [floors('safe'), floors('raid')];
+		for (const key of ['stamina', 'armor', 'blockValue']) expect(raid[key], key).toBeGreaterThan(safe[key]);
+		expect(raid.defense).toBe(331);
+	});
+
+	it('health with raid buffs is a requirement of its own, off until switched on, then 10,000', () => {
+		const rule = (character: Character) => tankRules(spec, character).find(candidate => candidate.key === 'healthBuffed')!;
+		expect(rule(empty())).toMatchObject({ on: false, min: 10000 });
+		const on = withTankRule(empty(), 'healthBuffed', { on: true });
+		const standing = standingsOf(balanced, on).tank!.find(candidate => candidate.key === 'healthBuffed')!;
+		// The Balanced preset reaches 9,234 in the simulator.
+		expect(Math.abs(standing.value - 9234)).toBeLessThanOrEqual(5);
+		expect(standing.met).toBe(false);
+	});
+});
+
 describe('scoring a tank set', () => {
 	it('ranks a set below a hard floor under any set that holds it, whatever the scores', () => {
 		const hard = withTankRule(empty(), 'stamina', { hard: true });
@@ -109,7 +128,8 @@ describe('scoring a tank set', () => {
 	it('block value keeps its offensive weight past its floor', () => {
 		const totals = standingsOf(balanced);
 		expect(totals.tank!.find(standing => standing.key === 'blockValue')!.met).toBe(true);
-		expect(spec.weights.stats.blockValue).toBeGreaterThan(spec.weights.stats.stamina * 10);
+		// Shield Slam hits harder with it: it stays worth more than the tie-breaker stats.
+		expect(spec.weights.stats.blockValue).toBeGreaterThan(spec.weights.stats.stamina);
 	});
 
 	it('warns on a piece that would break a requirement', () => {

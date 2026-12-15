@@ -139,7 +139,9 @@ async function startSim() {
 		const result = JSON.parse(out);
 		const failure = result.error ?? result.errorResult;
 		if (failure && (typeof failure !== 'object' || Object.keys(failure).length)) throw new Error(JSON.stringify(failure).slice(0, 300));
-		return { avg: result.raidMetrics[metric].avg, se: result.raidMetrics[metric].stdev / Math.sqrt(iterations) };
+		// A tank is measured in the threat it makes per second.
+		const measured = workerData.threat ? result.raidMetrics.parties[0].players[0].threat : result.raidMetrics[metric];
+		return { avg: measured.avg, se: measured.stdev / Math.sqrt(iterations) };
 	};
 }
 
@@ -217,10 +219,6 @@ if (isMainThread) {
 	const outFile = join(ROOT, 'src', 'data', 'simValues', `${specId}.json`);
 	// A healer is measured in healing per second, on its preset with the default healing fight set up
 	// (scripts/presets/healer-measure-template.ts writes that file).
-	if (spec.role === 'tank') {
-		console.log(`${specId}: a tank build; its effects are not measured yet (SPEC.md, Protection Warrior, Milestone 2).`);
-		process.exit(0);
-	}
 	const healing = spec.role === 'healer';
 	const templateFile = healing ? join(ROOT, 'scripts', 'builds', `${specId}.healing.json`) : join(SIM_DIR, `template.${specId}.json`);
 	// Everything a measurement depends on. Unchanged inputs mean the stored values still hold.
@@ -354,7 +352,7 @@ if (isMainThread) {
 	await new Promise(finish => {
 		let running = threads;
 		for (let t = 0; t < threads; t++) {
-			const worker = new Worker(fileURLToPath(import.meta.url), { workerData: { reference, templateFile, healing } });
+			const worker = new Worker(fileURLToPath(import.meta.url), { workerData: { reference, templateFile, healing, threat: spec.role === 'tank' } });
 			const feed = () => {
 				if (next < tasks.length) worker.postMessage(tasks[next++]);
 				else {
@@ -388,7 +386,7 @@ if (isMainThread) {
 		generatedAt: new Date().toISOString(),
 		spec: spec.id,
 		inputs: inputsHash,
-		unit: healing ? 'HPS' : 'DPS',
+		unit: healing ? 'HPS' : spec.role === 'tank' ? 'TPS' : 'DPS',
 		note: "Worth of item effects, proc enchants and set bonuses for this build, in DPS (HPS for a healer, in its default healing fight), measured with the WoWSims simulator in the build's preset gear. Values within the noise of the measurement are left out.",
 		reference: { dps: round(ap.referenceDps), iterations: FINAL_ITERATIONS },
 		items: {},

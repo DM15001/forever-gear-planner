@@ -678,11 +678,18 @@ export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated
 			<div className="sim-numbers">
 				<span className="sim-was">
 					<span className="sim-word">Equipped</span> <strong className="num">{show(a)}</strong>
+					{a?.damage !== undefined && <span className="sim-damage num"> ({a.damage.toFixed(0)} DPS)</span>}
 				</span>
 				{hasPlan && (
 					<span className="sim-will">
 						<span className="sim-word">Planned</span> <strong className="num">{show(b)}</strong>
 						{a && b && <span className={`sim-gain num ${b.dps >= a.dps ? 'delta-up' : 'delta-down'}`}> {signed(b.dps - a.dps, 0)}</span>}
+						{b?.damage !== undefined && (
+							<span className="sim-damage num">
+								{' '}
+								({b.damage.toFixed(0)} DPS{a?.damage !== undefined ? `, ${signed(b.damage - a.damage, 0)}` : ''})
+							</span>
+						)}
 					</span>
 				)}
 				{!complete && (
@@ -700,7 +707,7 @@ export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated
 			<SimProgress />
 			{hasPlan && a && b && b.dps < a.dps - 1 && tradeOff && (
 				<p className="notice sim-verdict" role="status">
-					<strong>The plan deals less damage than what you wear</strong> ({signed(b.dps - a.dps, 0)} {unit()}), and that is the price of what it holds: {tradeOff}. To see what each requirement costs, or to loosen one, go to "Content Selection".
+					<strong>The plan makes less threat than what you wear</strong> ({signed(b.dps - a.dps, 0)} {unit()}), and that is the price of what it holds: {tradeOff}. To see what each requirement costs, or to loosen one, go to "Content Selection".
 				</p>
 			)}
 			{hasPlan && a && b && b.dps < a.dps - 1 && !tradeOff && (
