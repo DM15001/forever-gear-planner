@@ -71,6 +71,14 @@ export async function loadGameData(spec: SpecConfig = DEFAULT_SPEC): Promise<Gam
 	const itemById = new Map((items.default as unknown as Item[]).filter(item => usableBy(item, spec)).map(item => [item.id, { ...item, sources: item.sources?.map(source => ({ ...source })) }]));
 	const zoneById = byId<Zone>([...(zones.default as Zone[]), ...(notAvailable.ownRaidZones as Zone[])]);
 	const npcById = byId<Npc>(npcs.default);
+	// Raids WoWSims lists under another zone id than the planner's switches use.
+	const aliases = notAvailable.raidZoneAliases as Record<string, number | string>;
+	for (const item of itemById.values()) {
+		for (const source of item.sources ?? []) {
+			const alias = source.zoneId !== undefined ? aliases[String(source.zoneId)] : undefined;
+			if (typeof alias === 'number') source.zoneId = alias;
+		}
+	}
 	// An item with a random suffix is planned with the suffix that is worth most to this spec.
 	const suffixById = byId<RandomSuffix>(suffixes.default);
 	for (const item of itemById.values()) {

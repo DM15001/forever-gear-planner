@@ -62,6 +62,7 @@ export function normalFilter(saved: Partial<SourceFilter>): SourceFilter | null 
 	if (merged.raids.includes(9000001)) merged.raids = [...new Set([...merged.raids.filter(id => id !== 9000001), 9900002, 9900003, 9000004])];
 	merged.excludedReputations = [...new Set([...merged.excludedReputations, ...CLOSED_REPUTATIONS])];
 	if (![0, 2, 3, 4, 6, 8].includes(merged.tierMinimum)) merged.tierMinimum = 0;
+	if (typeof merged.rareRaidDrops !== 'boolean') merged.rareRaidDrops = true;
 	if (!Number.isInteger(merged.pvpMaxRank) || merged.pvpMaxRank < 0 || merged.pvpMaxRank > 14) merged.pvpMaxRank = 14;
 	return merged;
 }

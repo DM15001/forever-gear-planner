@@ -8,6 +8,7 @@ import { enchantLine } from '../lib/enchants';
 import { pieceStats, statLine } from '../lib/stats';
 import type { Character, Enchant, Item, SpecConfig } from '../lib/types';
 import DUNGEON_ICONS from '../config/dungeonIcons.json';
+import notAvailable from '../config/not-available.json';
 import { DungeonIcon, ItemIcon } from './ItemIcon';
 
 const SLOT_NAMES: Record<string, string> = { head: 'Head', neck: 'Neck', shoulder: 'Shoulders', back: 'Back', chest: 'Chest', wrist: 'Wrists', hands: 'Hands', waist: 'Waist', legs: 'Legs', feet: 'Feet', finger: 'Ring', trinket: 'Trinket', weapon: 'Weapon', ranged: 'Ranged' };
@@ -26,6 +27,8 @@ const RAIDS: { name: string; icon: string; zoneId?: number; note?: string }[] = 
 	{ name: "Temple of Ahn'Qiraj", icon: 'achievement_boss_cthun' },
 	{ name: 'Naxxramas', icon: 'achievement_boss_kelthuzad_01' },
 ];
+/** The item level of the raids' rare chase pieces (src/config/not-available.json). */
+const RARE_ITEM_LEVEL = (notAvailable.rareRaidDrops as { minItemLevel: number }).minItemLevel;
 const OPEN_RAID_IDS = RAIDS.flatMap(raid => (raid.zoneId ? [raid.zoneId] : []));
 
 /** The ordinary sources under "Everything else": the ones All on and All off switch. */
@@ -336,7 +339,7 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 		<>
 			{!panels && <div className="presets" role="group" aria-label="Presets">
 				{options.map(preset => (
-					<button key={preset.id} className="button content-preset" aria-pressed={sameFilter({ ...filter, hiddenItems: [], hiddenEnchants: [], randomSuffix: true, notYetAvailable: false, unknownProcs: false }, preset.filter)} title={preset.hint} onClick={() => onChange({ ...preset.filter, hiddenItems: filter.hiddenItems, randomSuffix: filter.randomSuffix, notYetAvailable: filter.notYetAvailable, unknownProcs: filter.unknownProcs })}>
+					<button key={preset.id} className="button content-preset" aria-pressed={sameFilter({ ...filter, hiddenItems: [], hiddenEnchants: [], randomSuffix: true, notYetAvailable: false, unknownProcs: false, rareRaidDrops: true }, preset.filter)} title={preset.hint} onClick={() => onChange({ ...preset.filter, hiddenItems: filter.hiddenItems, randomSuffix: filter.randomSuffix, notYetAvailable: filter.notYetAvailable, unknownProcs: filter.unknownProcs })}>
 						{preset.label}
 					</button>
 				))}
@@ -367,9 +370,17 @@ export function ContentPicker({ spec, character, data, filter, onChange, panels 
 				() => set({ raids: filter.raids.filter(id => !OPEN_RAID_IDS.includes(id)) }),
 				<>
 				<p className="hint tier-hint">
-					Raid loot is off until you switch a raid on, so a plan stays the way into the raids. Switched on, it counts everywhere: the plan, the single slots, the farm list and the group. Bosses come from the AtlasLoot addon. About half of the new raids' loot is not placed by anyone yet: it has a switch of its own.
+					Raid loot is off until you switch a raid on, so a plan stays the way into the raids. Switched on, it counts everywhere: the plan, the single slots, the farm list and the group. Bosses come from the AtlasLoot addon. About half of the new raids' loot is not placed by anyone yet: it has a switch of its own. Every boss also has one rare piece of item level {RARE_ITEM_LEVEL} that drops a few percent of the time: switch "Rare boss drops" off to plan without counting on them.
 				</p>
 				{RAIDS.map(raid => (raid.zoneId ? tile(raid.name, [raid.icon], filter.raids.includes(raid.zoneId), on => set({ raids: on ? [...filter.raids, raid.zoneId!] : filter.raids.filter(id => id !== raid.zoneId) }), false, raid.note) : tile(raid.name, [raid.icon], false, () => undefined, true, 'Coming soon')))}
+				{tile(
+					'Rare boss drops',
+					['inv_misc_gem_pearl_05'],
+					filter.rareRaidDrops !== false && OPEN_RAID_IDS.some(id => filter.raids.includes(id)),
+					on => set({ rareRaidDrops: on }),
+					!OPEN_RAID_IDS.some(id => filter.raids.includes(id)),
+					OPEN_RAID_IDS.some(id => filter.raids.includes(id)) ? `Item level ${RARE_ITEM_LEVEL}, a few percent each` : 'Switch a raid on first',
+				)}
 				</>,
 			)}
 

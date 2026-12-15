@@ -6,6 +6,16 @@
 		"Crafted": 9900002
 	},
 	"openRaids": [2159, 9900003, 9900002, 9000004],
+	"rareRaidDrops": {
+		"_comment": "The rare chase pieces of the first raids: every boss has one with a low drop chance (developer interviews), and they are the item level 75 epics. Content Selection has a switch to plan without them. Zone ids as the planner's raid switches use them.",
+		"minItemLevel": 75,
+		"raids": [9900002, 9900003, 9000004]
+	},
+	"raidZoneAliases": {
+		"_comment": "The planner filed the two new raids under its own zone ids before WoWSims listed them (14 December 2026). WoWSims' zone id -> the planner's, so every switch, saved choice and share link keeps working.",
+		"16597": 9900002,
+		"16871": 9900003
+	},
 	"openRaidIcons": {
 		"_comment": "Artwork of raids that are open since 9 December 2026. Such an icon no longer marks an item as out of reach. The number is the raid's zone id (9900002 Hyjal Summit, 9900003 Barrow Deeps: the ids scripts/import-atlasloot.mjs gives them).",
 		"raid[a-z]*hyjal": 9900002,

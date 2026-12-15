@@ -40,6 +40,27 @@
 							]
 						}
 					]
+				},
+				{
+					"title": "Gear Planner",
+					"items": [
+						{
+							"title": "Raid boss drops count again",
+							"text": "Since WoWSims began to list the raid drops by boss on 14 December, the drops of Hyjal Summit and Barrow Deeps that it placed no longer followed the raid switches and were left out of every plan. They follow the switches again.",
+							"source": "Gear Planner",
+							"tags": [
+								"Fix"
+							]
+						},
+						{
+							"title": "Plan without the rare boss drops",
+							"text": "Every raid boss has one rare piece of item level 75 that drops a few percent of the time. A new switch under Raids in Content Selection, \"Rare boss drops\", leaves these 19 pieces out, so the plan does not count on luck.",
+							"source": "Gear Planner",
+							"tags": [
+								"Content"
+							]
+						}
+					]
 				}
 			]
 		},

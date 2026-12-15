@@ -401,6 +401,8 @@ export interface SourceFilter {
 	unknownProcs: boolean;
 	/** Raids whose loot counts, by zone id. Raid loot is off unless its raid is listed here: most plans are made for the way into the raids. */
 	raids: number[];
+	/** The rare chase pieces of the open raids (item level 75, a few percent drop chance). False = plan without them. */
+	rareRaidDrops: boolean;
 	/** Items the user has hidden by hand, by id. */
 	hiddenItems: number[];
 	/** Enchants to leave out of the plan, by the id of the enchant's formula item: too dear, or simply not wanted. What is worn still counts. */
@@ -431,6 +433,7 @@ export const DEFAULT_FILTER: SourceFilter = {
 	notYetAvailable: false,
 	unknownProcs: false,
 	raids: [],
+	rareRaidDrops: true,
 	hiddenItems: [],
 	hiddenEnchants: [],
 	ownCraftsOnly: false,
@@ -439,7 +442,7 @@ export const DEFAULT_FILTER: SourceFilter = {
 	excludedReputations: [...CLOSED_REPUTATIONS],
 };
 
-export type SourceKindKey = Exclude<keyof SourceFilter, 'tierSlots' | 'tier05' | 'ignoredSets' | 'tierMinimum' | 'randomSuffix' | 'notYetAvailable' | 'unknownProcs' | 'hiddenItems' | 'ownCraftsOnly' | 'excludedDungeons' | 'excludedReputations'>;
+export type SourceKindKey = Exclude<keyof SourceFilter, 'tierSlots' | 'tier05' | 'ignoredSets' | 'tierMinimum' | 'randomSuffix' | 'notYetAvailable' | 'unknownProcs' | 'rareRaidDrops' | 'hiddenItems' | 'ownCraftsOnly' | 'excludedDungeons' | 'excludedReputations'>;
 
 /** The reputation a source needs, if any: a reputation reward or a quartermaster's goods. */
 export const reputationOf = (source: ItemSource): string | undefined => (source.kind === 'rep' ? source.repFaction : vendorReputation(source));
@@ -502,6 +505,11 @@ export function raidOf(source: ItemSource): number | undefined {
 	return RAID_ZONES.find(zone => named.startsWith(zone.name))?.id ?? -1;
 }
 
+const RARE_RAID_DROPS = notAvailable.rareRaidDrops as { minItemLevel: number; raids: number[] };
+/** A rare chase piece of the open raids: an item level 75 epic that drops there. Each boss has one, at a few percent. */
+export const isRareRaidDrop = (item: Item): boolean =>
+	(item.ilvl ?? 0) >= RARE_RAID_DROPS.minItemLevel && (item.sources ?? []).some(source => source.zoneKind === 'raid' && RARE_RAID_DROPS.raids.includes(source.zoneId ?? -1));
+
 /**
  * Sources this character can actually use, given faction and the filter. Raid drops and raid
  * quest rewards count only for the raids the filter names. Pass `professions` to apply the "own crafts only" switch.
@@ -514,6 +522,8 @@ export function usableSources(item: Item, faction: Faction | undefined, filter: 
 	// A battleground's quartermaster sells it: with that battleground switched off the item is out, also by its plain "PvP" entry.
 	const grounds = (item.sources ?? []).map(battlegroundOf).filter((name): name is string => name !== undefined);
 	if (grounds.length > 0 && grounds.every(name => filter.excludedReputations.includes(name))) return [];
+	// The rare chase pieces of the raids, for a plan that does not count on luck.
+	if (filter.rareRaidDrops === false && isRareRaidDrop(item)) return [];
 	// Made from a pattern that drops in a raid: out with that raid switched off, whoever makes it.
 	const patternRaid = raidPatternOf(item);
 	if (patternRaid !== undefined && !filter.raids.includes(patternRaid)) return [];

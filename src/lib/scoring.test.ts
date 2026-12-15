@@ -5,7 +5,7 @@ import simExport from './__fixtures__/sim-export.json';
 import { GEAR_SLOTS } from './constants';
 import { dataFor, type GameData, loadGameData } from './gameData';
 import { importCharacter } from './importCharacter';
-import { clash, DEFAULT_FILTER, EVERYTHING, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, untangledPlan, usableSources } from './scoring';
+import { clash, DEFAULT_FILTER, EVERYTHING, isRareRaidDrop, notYetAvailable, OPEN_RAIDS, raidPatternOf, type Gear, oneRandomRoll, plannableEnchants, plannedGear, planWithCost, scoreSet, setChanges, setStandings, slotCandidates, type SourceFilter, suggestPlan, tierSets, untangledPlan, usableSources } from './scoring';
 import { vendorReputation } from './stats';
 import type { Character, Item, SpecConfig } from './types';
 
@@ -314,6 +314,29 @@ describe('raid quest rewards', () => {
 		expect(slotCandidates(1, dwarf.gear, options).some(c => c.item.id === ONYXIA_TOOTH_PENDANT)).toBe(false);
 		expect(Object.values(suggestPlan(options))).not.toContain(ONYXIA_TOOTH_PENDANT);
 		expect(slotCandidates(1, dwarf.gear, { ...options, filter: { ...DEFAULT_FILTER, raids: OPEN_RAIDS } }).some(c => c.item.id === ONYXIA_TOOTH_PENDANT)).toBe(true);
+	});
+});
+
+describe('raid drops and the raid switches', () => {
+	it('a boss drop WoWSims files under its own zone id follows the planner switch of that raid', () => {
+		const hatchet = data.itemById.get(278227)!; // Dreadmire Hatchet, Old Gloomlurker, Hyjal Summit
+		expect(usableSources(hatchet, undefined, DEFAULT_FILTER)).toHaveLength(0);
+		expect(usableSources(hatchet, undefined, { ...DEFAULT_FILTER, raids: [9900002] }).length).toBeGreaterThan(0);
+		expect(usableSources(hatchet, undefined, { ...DEFAULT_FILTER, raids: [9900003] })).toHaveLength(0);
+	});
+	it('the rare chase pieces can be left out with one switch', () => {
+		const rare = data.itemById.get(278504)!; // Gharalis' Nightmare, item level 75
+		const hyjal = { ...DEFAULT_FILTER, raids: [9900002] };
+		expect(isRareRaidDrop(rare)).toBe(true);
+		expect(isRareRaidDrop(data.itemById.get(278227)!)).toBe(false);
+		expect(usableSources(rare, undefined, hyjal).length).toBeGreaterThan(0);
+		expect(usableSources(rare, undefined, { ...hyjal, rareRaidDrops: false })).toHaveLength(0);
+		// Ordinary drops of the same raid stay.
+		expect(usableSources(data.itemById.get(278227)!, undefined, { ...hyjal, rareRaidDrops: false }).length).toBeGreaterThan(0);
+	});
+	it('no raid drop is left under a zone id that no switch names', () => {
+		const stranded = [...data.itemById.values()].filter(item => item.sources?.some(source => [16597, 16871].includes(source.zoneId ?? -1)));
+		expect(stranded.map(item => item.name)).toEqual([]);
 	});
 });
 
