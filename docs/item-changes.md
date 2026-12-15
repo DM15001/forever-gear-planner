@@ -2,6 +2,31 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-15: WoWSims 9d9650fa29
+
+19 new items
+
+**New items (19)**
+- Sonya's Darkened Glaive (269027, epic 70, weapon): no source
+- Riftbite (278665, epic 70, weapon): no source
+- Edge of Obsession (278670, epic 70, weapon): no source
+- Parallax (278671, epic 70, weapon): no source
+- Flickerstep Treads (278937, epic 70, feet): no source
+- Songwood Grasps (278941, epic 70, hands): no source
+- Bracers of Elsewhere (278943, epic 70, wrist): no source
+- The Uncertain Circle (278945, epic 70, finger): no source
+- Buriza-Do Kyanon (278957, epic 70, ranged): no source
+- Footpads of Secret Trysts (278966, epic 70, feet): no source
+- Idol of Primal Attraction (278969, epic 70, ranged): no source
+- Gloves of Distant Self (278971, epic 70, hands): no source
+- Inverted Stopwatch (278975, epic 70, trinket): no source
+- Bracers of Unending Watch (278978, epic 72, wrist): no source
+- Hunter's Trophy (278980, epic 72, neck): no source
+- Signet of Darkhallow (278981, epic 72, finger): no source
+- Locket of Forbidden Love (279498, epic 75, neck): no source
+- Paradox Band (279499, epic 75, finger): no source
+- Talons of the Iron Raven (279503, epic 75, hands): no source
+
 ## 2026-12-15: WoWSims f8f6c85153
 
 1 new items

@@ -174553,6 +174553,22 @@
 		]
 	},
 	{
+		"id": 269027,
+		"name": "Sonya's Darkened Glaive",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"weapon": {
+			"type": "sword",
+			"hand": "oneHand",
+			"speed": 2.5,
+			"dps": 51.64,
+			"damageMin": 90,
+			"damageMax": 168
+		}
+	},
+	{
 		"id": 269501,
 		"name": "Elven Chain Wristguards",
 		"icon": "inv_bracer_03",
@@ -215796,6 +215812,28 @@
 		]
 	},
 	{
+		"id": 278665,
+		"name": "Riftbite",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"weapon": {
+			"type": "axe",
+			"hand": "oneHand",
+			"speed": 1.8,
+			"dps": 51.64,
+			"damageMin": 65,
+			"damageMax": 121
+		},
+		"effects": [
+			{
+				"name": "Riftbite (1309191)",
+				"kind": "proc"
+			}
+		]
+	},
+	{
 		"id": 278666,
 		"name": "Crystalstring Hornbow",
 		"slot": "ranged",
@@ -215914,6 +215952,67 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278670,
+		"name": "Edge of Obsession",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 14,
+			"stamina": 6
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"weapon": {
+			"type": "dagger",
+			"hand": "oneHand",
+			"speed": 1.8,
+			"dps": 51.64,
+			"damageMin": 65,
+			"damageMax": 121
+		}
+	},
+	{
+		"id": 278671,
+		"name": "Parallax",
+		"icon": "inv_staff_04",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 27,
+			"intellect": 25,
+			"healingPower": 98,
+			"spellDamage": 98,
+			"hasteRating": 20,
+			"mp5": 4
+		},
+		"weapon": {
+			"type": "staff",
+			"hand": "twoHand",
+			"speed": 3.2,
+			"dps": 49.92,
+			"damageMin": 127,
+			"damageMax": 192
+		}
 	},
 	{
 		"id": 278914,
@@ -216345,6 +216444,38 @@
 		]
 	},
 	{
+		"id": 278937,
+		"name": "Flickerstep Treads",
+		"icon": "inv_boots_chain_10",
+		"slot": "feet",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 22,
+			"stamina": 14,
+			"intellect": 18,
+			"armor": 307
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Elemental"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Elemental"
+			]
+		}
+	},
+	{
 		"id": 278938,
 		"name": "Venomclasp Gauntlets",
 		"icon": "inv_gauntlets_10",
@@ -216409,6 +216540,25 @@
 		]
 	},
 	{
+		"id": 278941,
+		"name": "Songwood Grasps",
+		"icon": "inv_gauntlets_14",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 12,
+			"intellect": 12,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"hitRating": 19,
+			"hasteRating": 10,
+			"armor": 131
+		}
+	},
+	{
 		"id": 278942,
 		"name": "Gravesilk Mantle",
 		"icon": "inv_misc_bone_taurenskull_01",
@@ -216435,6 +216585,39 @@
 		]
 	},
 	{
+		"id": 278943,
+		"name": "Bracers of Elsewhere",
+		"icon": "inv_bracer_05",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"intellect": 8,
+			"healingPower": 15,
+			"spellDamage": 15,
+			"spellPiercing": 5,
+			"armor": 195
+		}
+	},
+	{
+		"id": 278945,
+		"name": "The Uncertain Circle",
+		"icon": "inv_jewelry_ring_21",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 20,
+			"stamina": 12,
+			"expertiseRating": 9
+		},
+		"unique": true
+	},
+	{
 		"id": 278947,
 		"name": "Hands of the Ancestors",
 		"icon": "inv_gauntlets_07",
@@ -216456,6 +216639,31 @@
 				"zoneId": 16871,
 				"npcId": 259904,
 				"zoneKind": "raid"
+			}
+		]
+	},
+	{
+		"id": 278957,
+		"name": "Buriza-Do Kyanon",
+		"slot": "ranged",
+		"rangedType": "crossbow",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 8
+		},
+		"weapon": {
+			"speed": 3.1,
+			"dps": 40.28,
+			"damageMin": 99,
+			"damageMax": 150
+		},
+		"effects": [
+			{
+				"name": "Buriza-Do Spike (1309005)",
+				"kind": "proc",
+				"durationMs": 5000
 			}
 		]
 	},
@@ -216627,6 +216835,149 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278966,
+		"name": "Footpads of Secret Trysts",
+		"icon": "inv_boots_03",
+		"slot": "feet",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"intellect": 10,
+			"healingPower": 19,
+			"spellDamage": 19,
+			"spirit": 20,
+			"critRating": 14,
+			"armor": 144
+		}
+	},
+	{
+		"id": 278969,
+		"name": "Idol of Primal Attraction",
+		"icon": "inv_relics_idolofferocity",
+		"slot": "ranged",
+		"rangedType": "idol",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"effects": [
+			{
+				"name": "Idol of Primal Attraction (1309062)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
+		"id": 278971,
+		"name": "Gloves of Distant Self",
+		"icon": "inv_gauntlets_20",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"intellect": 16,
+			"healingPower": 25,
+			"spellDamage": 25,
+			"critRating": 21,
+			"armor": 67
+		}
+	},
+	{
+		"id": 278975,
+		"name": "Inverted Stopwatch",
+		"icon": "inv_misc_pocketwatch_02",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"hasteRating": 15
+		},
+		"unique": true,
+		"effects": [
+			{
+				"name": "!deepS (1309283)",
+				"kind": "onUse",
+				"durationMs": 12000
+			}
+		]
+	},
+	{
+		"id": 278978,
+		"name": "Bracers of Unending Watch",
+		"icon": "inv_bracer_10",
+		"slot": "wrist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 12,
+			"intellect": 10,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"hasteRating": 13,
+			"armor": 201
+		}
+	},
+	{
+		"id": 278980,
+		"name": "Hunter's Trophy",
+		"icon": "inv_jewelry_necklace_06",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 12,
+			"stamina": 11,
+			"hitRating": 16
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		}
+	},
+	{
+		"id": 278981,
+		"name": "Signet of Darkhallow",
+		"icon": "inv_jewelry_ring_16",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 9,
+			"intellect": 9,
+			"healingPower": 16,
+			"spellDamage": 16,
+			"spellPiercing": 3,
+			"hitRating": 12
+		},
+		"unique": true
 	},
 	{
 		"id": 278991,
@@ -217873,6 +218224,53 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 279498,
+		"name": "Locket of Forbidden Love",
+		"icon": "inv_jewelry_necklace_05",
+		"slot": "neck",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 10,
+			"stamina": 10,
+			"critRating": 21,
+			"expertiseRating": 10
+		}
+	},
+	{
+		"id": 279499,
+		"name": "Paradox Band",
+		"icon": "inv_jewelry_ring_10",
+		"slot": "finger",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 10,
+			"arcaneDamage": 37
+		},
+		"unique": true
+	},
+	{
+		"id": 279503,
+		"name": "Talons of the Iron Raven",
+		"icon": "inv_gauntlets_13",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 75,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 20,
+			"agility": 10,
+			"stamina": 12,
+			"expertiseRating": 20,
+			"defenseRating": 7,
+			"armor": 139
+		}
 	},
 	{
 		"id": 279511,
