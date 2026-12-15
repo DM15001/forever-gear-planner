@@ -49,12 +49,14 @@ for (const zone of world.worldData.expansions.flatMap(e => e.zones ?? []).filter
 				const blocking = time => bands.some(band => time >= band.startTime && time <= band.endTime);
 				// Boss melee on this player by how it landed (Warcraft Logs' hitType numbers), with Shield Block up and without.
 				const landed = { up: {}, down: {} };
-				let [biggest, health] = [0, 0];
+				let [biggest, health, healthAtPull] = [0, 0, 0];
 				for (const swing of r.swings?.data ?? []) {
 					const side = blocking(swing.timestamp) ? landed.up : landed.down;
 					side[swing.hitType] = (side[swing.hitType] ?? 0) + 1;
 					biggest = Math.max(biggest, swing.amount ?? 0);
 					health = Math.max(health, swing.maxHitPoints ?? swing.targetResources?.maxHitPoints ?? 0);
+					// The first swing is before Last Stand and the like: the health the tank walked in with.
+					if (!healthAtPull) healthAtPull = swing.maxHitPoints ?? swing.targetResources?.maxHitPoints ?? 0;
 				}
 				const info = r.info?.data?.[0] ?? {};
 				const plain = Object.fromEntries(Object.entries(info).filter(([key, value]) => typeof value === 'number' && !['timestamp', 'sourceID', 'fight', 'specID', 'faction', 'sourceInstance'].includes(key)));
@@ -72,6 +74,7 @@ for (const zone of world.worldData.expansions.flatMap(e => e.zones ?? []).filter
 						meleeDtps: Math.round(((r.taken?.data?.entries ?? []).find(e => e.guid === 1)?.total ?? 0) / seconds),
 						died: (report.deaths?.data?.entries ?? []).some(e => e.name === row.name),
 						health,
+						healthAtPull,
 						biggest,
 						landed,
 						shieldBlock: uptime('Shield Block'),
