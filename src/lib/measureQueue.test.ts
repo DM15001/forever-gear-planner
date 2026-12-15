@@ -103,6 +103,11 @@ describe('which builds a WoWSims update touches', () => {
 	it('reads the item database entry by entry', () => {
 		expect(touches('assets/database/db.json')).toBe('db');
 		expect(touches('assets/database/db.bin')).toBe('db-twin');
+		// The interface's tooltip texts are not in the simulator; the loader that embeds the database still is.
+		expect(touches('assets/database/tooltips.json')).toBe('none');
+		expect(touches('assets/database/tooltips_extra.json')).toBe('none');
+		expect(touches('assets/database/tooltips_old.json')).toBe('all');
+		expect(touches('assets/database/loader.go')).toBe('all');
 		const shaman = { id: 'sham', classId: 7, armorTypes: ['cloth', 'leather', 'mail'], weaponTypes: { oneHand: ['axe'], twoHand: ['axe'], offHand: ['shield'] }, rangedTypes: ['totem'], canDualWield: false };
 		const mage = { id: 'mage', classId: 8, armorTypes: ['cloth'], weaponTypes: { oneHand: ['dagger'], twoHand: ['staff'], offHand: ['offHand'] }, rangedTypes: ['wand'], canDualWield: false };
 		const wears = { sham: [10], mage: [20] } as Record<string, number[]>;

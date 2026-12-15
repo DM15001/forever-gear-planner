@@ -68,6 +68,10 @@ export function touches(path) {
 	if (top === 'ui') return second === 'specs' && CLASSES.includes(third) ? third : 'none'; // a class's presets; the rest is interface
 	// The item database is read entry by entry (dbTouches below); its binary twin and the leftovers say nothing more.
 	if (path === DB_FILE) return 'db';
+	// The interface's tooltip texts: written by tools/database/gen_db, read by the interface (ui/sim/proto/tooltips.ts) and
+	// tools/icons. No Go file under sim/ or assets/ reads or embeds them (the only embeds there are db.bin and
+	// leftover_db.bin, checked 2026-12-15), so they are not in lib.wasm.
+	if (path === 'assets/database/tooltips.json' || path === 'assets/database/tooltips_extra.json') return 'none';
 	if (top === 'assets' && second === 'database') return /^(db\.bin|leftover_db\.(json|bin)|item_first_seen\.json)$/.test(third) ? 'db-twin' : 'all';
 	// What the generated files are made from. Quests, loot tables and raw spell records only count through those files,
 	// which are judged themselves; base stats and the like count as everybody.
