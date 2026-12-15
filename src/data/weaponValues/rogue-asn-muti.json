@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T23:18:32.825Z",
-	"inputs": "ef594c67f38cece9",
+	"generatedAt": "2026-12-15T01:51:41.367Z",
+	"inputs": "c56c7e4d0c0f89be",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.6,
-			"mainHand": -36.98
+			"mainHand": -36.98,
+			"offHand": -14.6
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -61,13 +61,13 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -11.26,
-			"mainHand": -36.83
+			"mainHand": -36.83,
+			"offHand": -11.26
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -47.12,
-			"offHand": -17.86
+			"offHand": -17.86,
+			"mainHand": -47.12
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"mainHand": -25.76,
-			"offHand": -4.78
+			"offHand": -4.78,
+			"mainHand": -25.76
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -6.36,
-			"mainHand": -26.48
+			"mainHand": -26.48,
+			"offHand": -6.36
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -250,7 +250,7 @@
 		},
 		"228162": {
 			"name": "Deceit",
-			"mainHand": -22.31
+			"mainHand": -13.53
 		},
 		"250616": {
 			"name": "Bold Dirk",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -46.09,
 			"offHand": -15.91,
+			"mainHand": -46.09,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -342,30 +342,30 @@
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
-			"mainHand": -52.92,
+			"mainHand": -46.85,
 			"inFight": {
 				"area:Snowy": {
-					"mainHand": -52.54
+					"mainHand": -46.48
 				}
 			}
 		},
 		"278454": {
 			"name": "Astralthorn Dagger",
-			"mainHand": -50.68,
+			"mainHand": -44.55,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -49.85
+					"mainHand": -42.85
 				}
 			}
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -8.67,
-			"offHand": 3.69,
+			"mainHand": -0.61,
+			"offHand": 10.05,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 5.97,
-					"offHand": 14.93
+					"mainHand": 14.09,
+					"offHand": 21.31
 				}
 			}
 		},
@@ -404,8 +404,8 @@
 			"offHand": -4,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -21.35,
-					"offHand": 0.57
+					"offHand": 0.57,
+					"mainHand": -21.35
 				}
 			}
 		},

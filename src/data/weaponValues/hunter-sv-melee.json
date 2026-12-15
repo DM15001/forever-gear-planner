@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T23:34:19.424Z",
-	"inputs": "e6e3ff8e7c5f9408",
+	"generatedAt": "2026-12-15T02:07:04.421Z",
+	"inputs": "81a9174af237e99b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -37,8 +37,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -65.33,
-			"offHand": -11.06
+			"offHand": -11.06,
+			"mainHand": -65.33
 		},
 		"6622": {
 			"name": "Sword of Zeal",
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -76.2,
-			"offHand": -23.48
+			"offHand": -23.48,
+			"mainHand": -76.2
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -38.09,
-			"mainHand": -41.11
+			"mainHand": -41.11,
+			"offHand": -38.09
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -428,8 +428,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"offHand": -4.15,
-			"mainHand": -60.03
+			"mainHand": -60.03,
+			"offHand": -4.15
 		},
 		"14576": {
 			"name": "Ebon Hilt of Marduk",
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"mainHand": -45.88,
-			"offHand": -50.29
+			"offHand": -50.29,
+			"mainHand": -45.88
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -627,18 +627,18 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"mainHand": 12.87,
-			"offHand": -44.44
+			"mainHand": 23.1,
+			"offHand": -41.91
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"mainHand": -3.72,
-			"offHand": -39.74
+			"mainHand": 5.74,
+			"offHand": -37.27
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -44.49,
-			"mainHand": -15.73
+			"mainHand": -15.73,
+			"offHand": -44.49
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -671,11 +671,11 @@
 		},
 		"18202": {
 			"name": "Eskhandar's Left Claw",
-			"offHand": -5.26
+			"offHand": -2.03
 		},
 		"18203": {
 			"name": "Eskhandar's Right Claw",
-			"mainHand": -31.41
+			"mainHand": -22.81
 		},
 		"18310": {
 			"name": "Fiendish Machete",
@@ -783,8 +783,8 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -20.95,
 			"mainHand": -59.12,
+			"offHand": -20.95,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -54.66,
@@ -817,8 +817,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -55.93,
-			"offHand": -24.5
+			"offHand": -24.5,
+			"mainHand": -55.93
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -852,13 +852,13 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -45.13,
-			"mainHand": -15.77
+			"mainHand": -15.77,
+			"offHand": -45.13
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -49.2,
-			"mainHand": -30.69
+			"mainHand": -30.69,
+			"offHand": -49.2
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -902,8 +902,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.87,
-			"mainHand": -47.15
+			"mainHand": -47.15,
+			"offHand": -8.87
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -928,7 +928,7 @@
 		},
 		"228162": {
 			"name": "Deceit",
-			"mainHand": -55.44
+			"mainHand": -47.8
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -1074,8 +1074,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -27.72,
 			"offHand": -53.04,
+			"mainHand": -27.72,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -15.9,
@@ -1165,50 +1165,50 @@
 		},
 		"278220": {
 			"name": "Stormwraith's Talon",
-			"offHand": -23.66,
-			"mainHand": -18.16
+			"offHand": -9.48,
+			"mainHand": 1.71
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
-			"mainHand": -79.83,
+			"mainHand": -74.59,
 			"inFight": {
 				"area:Snowy": {
-					"mainHand": -79.49
+					"mainHand": -74.25
 				}
 			}
 		},
 		"278447": {
 			"name": "Sacred Glade Talwar",
-			"mainHand": -15.31,
-			"offHand": -21.79
+			"mainHand": -5.15,
+			"offHand": -18.49
 		},
 		"278454": {
 			"name": "Astralthorn Dagger",
-			"mainHand": -77.81,
+			"mainHand": -72.51,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -77.17
+					"mainHand": -71.1
 				}
 			}
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"offHand": -3.89,
-			"mainHand": -29.75,
+			"offHand": 0.2,
+			"mainHand": -20.99,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -29.75,
-					"offHand": -3.89
+					"mainHand": -20.99,
+					"offHand": 0.2
 				}
 			}
 		},
 		"278666": {
 			"name": "Crystalstring Hornbow",
-			"ranged": 4.06
+			"ranged": 4.83
 		},
 		"278668": {
 			"name": "The Tangleclaw",
-			"mainHand": -45.12
+			"mainHand": -39.04
 		},
 		"279259": {
 			"name": "Ironwood Blade",
@@ -1250,8 +1250,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -34.58,
-			"mainHand": -23.52
+			"mainHand": -23.52,
+			"offHand": -34.58
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1274,8 +1274,8 @@
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
-			"mainHand": -18.93,
-			"offHand": -20.22
+			"mainHand": -9.9,
+			"offHand": -17.25
 		},
 		"281587": {
 			"name": "Greatflank Flayer",

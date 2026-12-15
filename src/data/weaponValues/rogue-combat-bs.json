@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-14T23:40:26.272Z",
-	"inputs": "daddae48340eb5dc",
+	"generatedAt": "2026-12-15T02:18:17.888Z",
+	"inputs": "c6a663399c3da1fc",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"offHand": -9.28,
-			"mainHand": -25.39
+			"mainHand": -25.39,
+			"offHand": -9.28
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"offHand": -27.72,
-			"mainHand": -51.46
+			"mainHand": -51.46,
+			"offHand": -27.72
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.45,
 			"mainHand": -39.48,
+			"offHand": -16.45,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.73,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -39.64,
-			"offHand": -25.25
+			"offHand": -25.25,
+			"mainHand": -39.64
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -317,8 +317,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"offHand": -32.62,
-			"mainHand": -58.73
+			"mainHand": -58.73,
+			"offHand": -32.62
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -336,8 +336,8 @@
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
-			"offHand": -19.97,
-			"mainHand": -45.4
+			"mainHand": -45.4,
+			"offHand": -19.97
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
@@ -385,11 +385,11 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"offHand": -13.19
+			"offHand": -7.5
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
-			"offHand": -13.37
+			"offHand": -7.87
 		},
 		"17705": {
 			"name": "Thrash Blade",
@@ -414,7 +414,7 @@
 		},
 		"18202": {
 			"name": "Eskhandar's Left Claw",
-			"offHand": 4.71
+			"offHand": 11.12
 		},
 		"18310": {
 			"name": "Fiendish Machete",
@@ -486,8 +486,8 @@
 			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.12,
-					"offHand": -4.91
+					"offHand": -4.91,
+					"mainHand": -12.12
 				}
 			}
 		},
@@ -590,7 +590,7 @@
 		},
 		"228162": {
 			"name": "Deceit",
-			"mainHand": -14.18
+			"mainHand": -3.84
 		},
 		"250614": {
 			"name": "Thorium Cestus",
@@ -783,47 +783,47 @@
 		},
 		"278220": {
 			"name": "Stormwraith's Talon",
-			"offHand": -9.27
+			"offHand": 3.65
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
-			"mainHand": -50.13,
+			"mainHand": -43.03,
 			"inFight": {
 				"area:Snowy": {
-					"mainHand": -49.76
+					"mainHand": -42.66
 				}
 			}
 		},
 		"278447": {
 			"name": "Sacred Glade Talwar",
-			"offHand": -3.72
+			"offHand": 2.81
 		},
 		"278454": {
 			"name": "Astralthorn Dagger",
-			"mainHand": -47.94,
+			"mainHand": -40.78,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -47.12
+					"mainHand": -39.1
 				}
 			}
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -2.52,
-			"offHand": 2.24,
+			"mainHand": 9.49,
+			"offHand": 8.65,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 11.78,
-					"offHand": 12.03
+					"mainHand": 23.95,
+					"offHand": 18.48
 				}
 			}
 		},
 		"278555": {
 			"name": "Deepscar Knucklebreaker",
-			"offHand": -6.31,
+			"offHand": -0.65,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -1.49
+					"offHand": 12.87
 				}
 			}
 		},
@@ -850,8 +850,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"offHand": -9.78,
-			"mainHand": -18.2
+			"mainHand": -18.2,
+			"offHand": -9.78
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -876,7 +876,7 @@
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
-			"offHand": -2.87
+			"offHand": 3.05
 		},
 		"281587": {
 			"name": "Greatflank Flayer",
