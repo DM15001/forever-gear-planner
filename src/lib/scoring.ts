@@ -1,4 +1,4 @@
-import { tankFeasible, tankPenalty, tankStandings, type TankStanding } from './tank';
+import { tankArmorFits, tankFeasible, tankPenalty, tankStandings, type TankStanding } from './tank';
 import { GEAR_SLOTS } from './constants';
 import type { GameData } from './gameData';
 import notAvailable from '../config/not-available.json';
@@ -576,6 +576,10 @@ export const EVERYTHING: SourceFilter = { ...DEFAULT_FILTER, pvp: true, randomSu
 
 /** Can this character get and use the item at all, given faction, professions and the filter? */
 export function isObtainable(item: Item, character: Character, faction: Faction | undefined, filter: SourceFilter, spec: SpecConfig): boolean {
+	// A tank's armor rule: a Protection Warrior plans plate only, unless the character lifted it.
+	if (!tankArmorFits(item, spec, character)) return false;
+	// Stats the build has no use for at all: a caster's ring is not planned for a Warrior for the strength on it.
+	if (spec.unwantedStats?.some(stat => (item.stats?.[stat] ?? 0) > 0)) return false;
 	if (isTierPiece(item, spec) && !filter.tierSlots.includes(item.slot)) return false;
 	if (!filter.tier05 && item.setId !== undefined && item.setId === tierSets(spec)?.tier05) return false;
 	if (!filter.randomSuffix && item.randomSuffixOptions?.length) return false;

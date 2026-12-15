@@ -4,9 +4,9 @@ import { GEAR_SLOTS } from './constants';
 import { loadGameData } from './gameData';
 import { buildPlan, requirementCosts } from './plan';
 import { decodeShare, encodeShare } from './roster';
-import { DEFAULT_FILTER, fitOf, type Gear, plannedGear, scoreSet, slotCandidates } from './scoring';
+import { DEFAULT_FILTER, EVERYTHING, fitOf, type Gear, plannedGear, scoreSet, slotCandidates } from './scoring';
 import { SPECS } from './specs';
-import { tankChoice, tankDeficits, tankRules, tankValue, withTankProfile, withTankRule } from './tank';
+import { tankChoice, tankDeficits, tankRules, tankValue, withTankAnyArmor, withTankProfile, withTankRule } from './tank';
 import type { Character } from './types';
 
 const spec = SPECS.find(candidate => candidate.id === 'warrior-prot')!;
@@ -135,6 +135,20 @@ describe('planning a tank', () => {
 		expect(tankDeficits(totals.tank!)).toEqual([]);
 		expect(data.itemById.get(gear[OFF_HAND]!.id)!.weapon?.type).toBe('shield');
 	}, 60_000);
+
+	const ARMOR = ['head', 'shoulder', 'chest', 'wrist', 'hands', 'waist', 'legs', 'feet'];
+	const lighter = (gear: Gear) => gear.map(piece => (piece ? data.itemById.get(piece.id)! : null)).filter(item => item && ARMOR.includes(item.slot) && item.armorType && item.armorType !== 'plate');
+
+	it('plans plate only, with raids and everything else switched on, and lighter armor once the rule is lifted', () => {
+		const made = (character: Character) => plannedGear({ ...character, ...buildPlan({ character, data, spec, filter: EVERYTHING }) }, data);
+		expect(lighter(made(empty())).map(item => item!.name)).toEqual([]);
+		// Nor anything with spell power on it, such as Ring of Violet Diamonds.
+		expect(made(empty()).map(piece => (piece ? data.itemById.get(piece.id)! : null)).filter(item => item && ((item.stats?.spellDamage ?? 0) > 0 || (item.stats?.healingPower ?? 0) > 0)).map(item => item!.name)).toEqual([]);
+		// Without the rule the offense weights do reach for leather: that is what the rule is for.
+		expect(lighter(made(withTankAnyArmor(empty(), true))).length).toBeGreaterThan(0);
+		expect(decodeShare(encodeShare(withTankAnyArmor(empty({ name: 'Tank' }), true)))!.tank).toEqual({ anyArmor: true });
+		expect(withTankAnyArmor(withTankAnyArmor(empty(), true), false).tank).toEqual({});
+	}, 120_000);
 
 	it('when nothing can hold a floor, returns the closest set and names what is missing', () => {
 		const { gear, totals } = plan(withTankRule(empty(), 'stamina', { min: 2000, hard: true }));

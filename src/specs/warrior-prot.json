@@ -66,6 +66,16 @@
 		"mail",
 		"plate"
 	],
+	"unwantedStats": [
+		"spellDamage",
+		"healingPower",
+		"arcaneDamage",
+		"fireDamage",
+		"frostDamage",
+		"holyDamage",
+		"natureDamage",
+		"shadowDamage"
+	],
 	"weaponTypes": {
 		"oneHand": [
 			"axe",
@@ -156,6 +166,9 @@
 			}
 		],
 		"useHpFloor": false,
+		"armorTypes": [
+			"plate"
+		],
 		"measuredOn": "2026-12-15",
 		"hpCheck": "2026-12-15, unbuffed health of the preset sets. WoWSims Offensive: simulator 4979, planner 4979, the 10-per-Stamina formula 3889; WoWSims Balanced: simulator 6299, planner 6299, the 10-per-Stamina formula 4869. The simulator gives 15 Health per Stamina, not 10 (WoWSims sim/core/character.go, HealthPerStamina = 15). The formula the health floors were worked out with does not hold, so the gear-stamina floors stay in force (useHpFloor: false).",
 		"values": {

@@ -3,7 +3,7 @@ import { formatDps } from '../lib/format';
 import type { GameData } from '../lib/gameData';
 import { buildPlan, requirementCosts, type RequirementCost } from '../lib/plan';
 import { plannedGear, scoreSet, type SourceFilter } from '../lib/scoring';
-import { tankProfile, tankRules, tankShown, tankValue, withTankProfile, withTankRule } from '../lib/tank';
+import { tankArmorRule, tankProfile, tankRules, tankShown, tankValue, withTankAnyArmor, withTankProfile, withTankRule } from '../lib/tank';
 import type { Character, SpecConfig } from '../lib/types';
 
 interface Props {
@@ -33,6 +33,7 @@ export function TankRequirements({ spec, character, data, filter, onChange }: Pr
 	const rules = tankRules(spec, character);
 	// The costs belong to one set of requirements and one content choice; anything else makes them stale.
 	const costKey = JSON.stringify([character.tank ?? null, character.gear, filter]);
+	// (The armor rule is part of `character.tank`, so lifting it makes the costs stale too.)
 	const shownCosts = costs?.key === costKey ? new Map(costs.list.map(cost => [cost.key, cost])) : null;
 	const apply = (next: Character) => onChange({ ...next, ...buildPlan({ character: next, data, spec, filter }) });
 	const standingOf = (which: 'now' | 'planned', key: string) => totals[which].tank?.find(standing => standing.key === key);
@@ -64,6 +65,14 @@ export function TankRequirements({ spec, character, data, filter, onChange }: Pr
 				))}
 				<span className="hint">{tank.profiles.find(option => option.id === profile)?.note}</span>
 			</div>
+			{tank.armorTypes?.length ? (
+				<p className="tank-armor">
+					<label title="A tank wears its heaviest armor. Switched off, lighter pieces are planned too wherever they score better and the floors still hold.">
+						<input type="checkbox" checked={tankArmorRule(spec, character)} onChange={event => apply(withTankAnyArmor(character, !event.target.checked))} /> {tank.armorTypes.map(type => type[0].toUpperCase() + type.slice(1)).join(' or ')} only: no lighter armor in the plan, even where
+						the armor floor would hold without it
+					</label>
+				</p>
+			) : null}
 			<table className="tank-table">
 				<thead>
 					<tr>

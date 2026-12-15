@@ -172,7 +172,7 @@ export interface Character {
 	/** Enchants the plan aims for: slot index -> enchant effectId. They apply to the planned gear only. */
 	planEnchants?: Record<number, number>;
 	/** A tank's survival profile and what the character changed on single requirements (src/lib/tank.ts). */
-	tank?: { profile?: string; rules?: Record<string, { on?: boolean; min?: number; hard?: boolean }> };
+	tank?: { profile?: string; rules?: Record<string, { on?: boolean; min?: number; hard?: boolean }>; /** True lifts the build's armor rule (`armorTypes`): leather and mail may be planned too. */ anyArmor?: boolean };
 }
 
 export interface SpecConfig {
@@ -197,6 +197,8 @@ export interface SpecConfig {
 		defaultProfile: string;
 		profiles: { id: string; label: string; note: string }[];
 		useHpFloor: boolean;
+		/** The armor a tank of this build plans with ("plate"), unless the character lifts it. Cloaks are not armor in this sense. */
+		armorTypes?: string[];
 		/** What the check of the health formula against the simulator found, and when. */
 		hpCheck?: string;
 		measuredOn?: string;
@@ -211,6 +213,8 @@ export interface SpecConfig {
 	talents?: string;
 	races: { id: string; name: string; faction: Faction }[];
 	armorTypes: string[];
+	/** Stats this build never plans an item for, however the rest of the item scores: spell power on a Warrior. What is worn is never touched. */
+	unwantedStats?: string[];
 	weaponTypes: { oneHand: string[]; twoHand: string[]; offHand: string[] };
 	rangedTypes: string[];
 	canDualWield: boolean;
