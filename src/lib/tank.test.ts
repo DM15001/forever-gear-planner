@@ -204,3 +204,24 @@ describe("a character's tank choice", () => {
 		expect(tankRules(spec, withTankProfile(changed, 'standard')).find(rule => rule.key === 'armor')).toMatchObject({ min: 5800, changed: false });
 	});
 });
+
+describe("the Protection raid set's bonuses", () => {
+	// Battleplate of Glory: head, shoulder, legs, feet.
+	const PIECES: [slot: string, id: number][] = [['head', 280910], ['shoulder', 280909], ['legs', 280907], ['feet', 280906]];
+	const wearing = (count: number): Gear => GEAR_SLOTS.map(slot => { const piece = PIECES.slice(0, count).find(([key]) => key === slot.key); return piece ? { id: piece[1] } : null; }) as Gear;
+	const withRules = withTankRule(withTankRule(empty(), 'defense', { on: true }), 'expertise', { on: true });
+	const value = (gear: Gear, key: string) => standingsOf(gear, withRules).tank!.find(standing => standing.key === key)!.value;
+	const rating = (gear: Gear, stat: string) => gear.reduce((sum, piece) => sum + (piece ? (data.itemById.get(piece.id)!.stats?.[stat] ?? 0) : 0), 0);
+
+	it('two pieces count their Defense for the requirement, four their expertise', () => {
+		expect(value(wearing(1), 'defense')).toBe(300 + rating(wearing(1), 'defenseRating'));
+		expect(value(wearing(2), 'defense')).toBe(300 + rating(wearing(2), 'defenseRating') + 7);
+		expect(value(wearing(3), 'expertise')).toBeCloseTo(rating(wearing(3), 'expertiseRating') / 10);
+		expect(value(wearing(4), 'expertise')).toBeCloseTo((rating(wearing(4), 'expertiseRating') + 12) / 10);
+	});
+
+	it('leaves the stats and the threat score alone: the bonus is worth what the simulator measured for the set', () => {
+		const two = standingsOf(wearing(2), withRules);
+		expect(two.stats.defenseRating).toBe(rating(wearing(2), 'defenseRating'));
+	});
+});

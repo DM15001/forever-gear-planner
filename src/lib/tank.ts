@@ -42,6 +42,34 @@ export const tankArmorRule = (spec: SpecConfig, character: Pick<Character, 'tank
 export const tankArmorFits = (item: Item, spec: SpecConfig, character: Pick<Character, 'tank'> | null | undefined): boolean =>
 	!tankArmorRule(spec, character) || !ARMOR_SLOTS.has(item.slot) || !item.armorType || spec.tank!.armorTypes!.includes(item.armorType);
 
+/**
+ * The gear's stats with what its set bonuses add (`tank.setStats`): two pieces of the Protection raid set give
+ * Defense, four give expertise. For the requirements only; the score never counts these stats.
+ */
+export function withTankSetStats(stats: Stats, setCounts: ReadonlyMap<number, number>, spec: SpecConfig): Stats {
+	const bonuses = spec.tank?.setStats;
+	if (!bonuses) return stats;
+	let result = stats;
+	for (const [setId, count] of setCounts) {
+		for (const [pieces, added] of Object.entries(bonuses[String(setId)] ?? {})) {
+			if (Number(pieces) > count) continue;
+			if (result === stats) result = { ...stats };
+			for (const [stat, value] of Object.entries(added)) result[stat] = (result[stat] ?? 0) + value;
+		}
+	}
+	return result;
+}
+
+/** How many pieces of each item set a gear list holds. */
+export function setCountsOf(gear: readonly ({ id: number } | null | undefined)[], itemById: ReadonlyMap<number, Item>): Map<number, number> {
+	const counts = new Map<number, number>();
+	for (const piece of gear) {
+		const setId = piece ? itemById.get(piece.id)?.setId : undefined;
+		if (setId) counts.set(setId, (counts.get(setId) ?? 0) + 1);
+	}
+	return counts;
+}
+
 /** The requirements that keep a tank alive, as against those that make threat (hit, expertise). */
 const SURVIVAL_KEYS = new Set(['health', 'stamina', 'armor', 'blockValue', 'defense']);
 

@@ -1,4 +1,4 @@
-import { tankArmorFits, tankFeasible, tankPenalty, tankStandings, type TankStanding } from './tank';
+import { tankArmorFits, tankFeasible, tankPenalty, tankStandings, withTankSetStats, type TankStanding } from './tank';
 import { GEAR_SLOTS } from './constants';
 import type { GameData } from './gameData';
 import notAvailable from '../config/not-available.json';
@@ -282,7 +282,7 @@ export function scoreSet(gear: Gear, character: Character, data: GameData, spec:
 	}
 	// A tank's requirements: what is missed comes off the score, and a set that misses a hard one is infeasible.
 	if (spec.tank) {
-		const tank = tankStandings(stats, hit, spec, character);
+		const tank = tankStandings(withTankSetStats(stats, setCounts, spec), hit, spec, character);
 		const held = score - tankPenalty(tank);
 		return { stats, hit, score: held, offense: score, fit: tankFeasible(tank) ? held : held - INFEASIBLE, effectScore: effectScore + weaponScore, tank };
 	}

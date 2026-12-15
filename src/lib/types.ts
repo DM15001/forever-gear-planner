@@ -199,6 +199,11 @@ export interface SpecConfig {
 		useHpFloor: boolean;
 		/** The armor a tank of this build plans with ("plate"), unless the character lifts it. Cloaks are not armor in this sense. */
 		armorTypes?: string[];
+		/**
+		 * Plain stats a set bonus adds, by set id and pieces worn ("2103": { "2": { "defenseRating": 7 } }). They count
+		 * for the requirements only: what a bonus is worth in threat is the simulator's measured set value.
+		 */
+		setStats?: Record<string, Record<string, Record<string, number>>>;
 		/** What the check of the health formula against the simulator found, and when. */
 		hpCheck?: string;
 		measuredOn?: string;

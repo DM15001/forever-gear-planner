@@ -1,5 +1,5 @@
 import { TankMinimums } from './TankMinimums';
-import { tankStandings } from '../lib/tank';
+import { setCountsOf, tankStandings, withTankSetStats } from '../lib/tank';
 import talentPresets from '../config/talentPresets.json';
 import { hitKind, sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { type ReactNode, useContext, useState } from 'react';
@@ -227,7 +227,7 @@ export function CharacterSheet({ spec, character, data, onChange, names, builds,
 
 				<div className="card identity">
 					<h3>Stats from gear</h3>
-					{stats && <StatsPanel stats={stats} character={character} spec={spec} />}
+					{stats && <StatsPanel stats={stats} tankStats={data ? withTankSetStats(stats, setCountsOf(character.gear, data.itemById), spec) : stats} character={character} spec={spec} />}
 				</div>
 			</div>
 
@@ -301,7 +301,7 @@ const LONG_LABEL = new Map(STAT_LABELS.map(([key, , long]) => [key, long]));
 
 /** The layout of 26 Nov (first tried on Dev). */
 const NEW_LAYOUT = true;
-function StatsPanel({ stats, character, spec }: { stats: Stats; character: Character; spec: SpecConfig }) {
+function StatsPanel({ stats, tankStats, character, spec }: { stats: Stats; /** The stats with what set bonuses add, for a tank's requirements. */ tankStats: Stats; character: Character; spec: SpecConfig }) {
 	const hit = hitSummary(stats, character, spec);
 	const sheet = useSheetHit(character, character.gear, spec.hitCapPercent > 0);
 	const percent = (value: number) => `${value.toFixed(1)}%`;
@@ -335,7 +335,7 @@ function StatsPanel({ stats, character, spec }: { stats: Stats; character: Chara
 				)}
 			</div>
 
-			{spec.tank && <TankMinimums spec={spec} now={tankStandings(stats, hit, spec, character)} />}
+			{spec.tank && <TankMinimums spec={spec} now={tankStandings(tankStats, hit, spec, character)} />}
 
 			{statGroups(spec).map(group => (
 				<dl key={group.title} className="stat-group">

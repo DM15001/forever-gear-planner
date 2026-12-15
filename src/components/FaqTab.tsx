@@ -152,6 +152,7 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 							<li><strong>Hard or not:</strong> a hard requirement is never traded away. A requirement that is not hard costs a heavy penalty when missed, so the plan still fills it in nearly every case.</li>
 							<li><strong>What it costs:</strong> a button plans once with and once without each requirement and shows the threat given up, for example what 331 Defense costs.</li>
 							<li><strong>Shield Block and "being uncrushable":</strong> in those logs, with Shield Block up the boss's swings were blocked 65%, dodged, parried or missed 30%, and landed as a plain hit 5%; crushing blows and crits all but vanished. Without it, 49% were plain hits, 7% crushing and 4% crits. Shield Block was up 64% of the time in the middle.</li>
+							<li><strong>Set bonuses:</strong> the plain stats of a set bonus count for the requirements: two pieces of Battleplate of Glory add 7 Defense, four add 12 expertise rating. What a bonus is worth in threat is measured by the simulator, like an item effect.</li>
 							<li><strong>What the Beta leaves out:</strong> a choice between most threat and most damage, and a number for avoidance on the character. Item effects, set bonuses and weapons are measured in threat with the nightly runs; until a piece has been measured it carries the "sim it" mark.</li>
 						</ul>
 					</>
