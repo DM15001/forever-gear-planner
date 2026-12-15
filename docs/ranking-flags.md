@@ -9,4 +9,4 @@ truly special or valued wrongly by the simulator: look at how its effect works b
 - Flurry Axe (871, epic 47, weapon): top 3 for 6 builds (Warrior: Fury (Pre-BiS) #2, Rogue: Combat SS #1, Rogue: Combat Venom #2, …); its effect is measured at up to 31.2
 - Gloves of Holy Might (867, epic 42, hands): top 3 for 3 builds (Rogue: Combat BS #2, Rogue: Combat Venom #3, Rogue: Asn Muti #2); its effect is measured at up to 8.2
 - Gut Ripper (2164, epic 45, weapon): top 3 for 2 builds (Rogue: Combat BS #3, Hunter: Survival (melee) #2); its effect is measured at up to 8.5
-- Precisely Calibrated Boomstick (2100, epic 48, ranged): top 3 for 2 builds (Warrior: Fury (Pre-BiS) #1, Hunter: Survival (melee weave) #3)
+- Precisely Calibrated Boomstick (2100, epic 48, ranged): top 3 for 1 build (Warrior: Fury (Pre-BiS) #1)

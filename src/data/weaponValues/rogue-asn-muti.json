@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T11:31:51.859Z",
-	"inputs": "32f790afb8ca47fc",
+	"generatedAt": "2026-12-15T15:16:25.612Z",
+	"inputs": "d3bc77a009af4a03",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.6,
-			"mainHand": -36.98
+			"mainHand": -36.98,
+			"offHand": -14.6
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -40.25,
 			"offHand": -11.17,
+			"mainHand": -40.25,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -36.99,
-			"offHand": -14.84
+			"offHand": -14.84,
+			"mainHand": -36.99
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -199,13 +199,13 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -6.18,
-			"mainHand": -26.18
+			"mainHand": -26.18,
+			"offHand": -6.18
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -27.44,
-			"offHand": -10.88
+			"offHand": -10.88,
+			"mainHand": -27.44
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -224,8 +224,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"offHand": -14.4,
-			"mainHand": -42.03
+			"mainHand": -42.03,
+			"offHand": -14.4
 		},
 		"20070": {
 			"name": "Sageclaw",
@@ -314,8 +314,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -40.63,
-			"offHand": -12.5
+			"offHand": -12.5,
+			"mainHand": -40.63
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
