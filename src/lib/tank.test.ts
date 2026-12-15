@@ -143,6 +143,8 @@ describe('planning a tank', () => {
 	it('plans plate only, with raids and everything else switched on, and lighter armor once the rule is lifted', () => {
 		const made = (character: Character) => plannedGear({ ...character, ...buildPlan({ character, data, spec, filter: EVERYTHING }) }, data);
 		expect(lighter(made(empty())).map(item => item!.name)).toEqual([]);
+		// Nor anything with spell power on it, such as Ring of Violet Diamonds.
+		expect(made(empty()).map(piece => (piece ? data.itemById.get(piece.id)! : null)).filter(item => item && ((item.stats?.spellDamage ?? 0) > 0 || (item.stats?.healingPower ?? 0) > 0)).map(item => item!.name)).toEqual([]);
 		// Without the rule the offense weights do reach for leather: that is what the rule is for.
 		expect(lighter(made(withTankAnyArmor(empty(), true))).length).toBeGreaterThan(0);
 		expect(decodeShare(encodeShare(withTankAnyArmor(empty({ name: 'Tank' }), true)))!.tank).toEqual({ anyArmor: true });

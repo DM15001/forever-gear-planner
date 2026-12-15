@@ -213,6 +213,8 @@ export interface SpecConfig {
 	talents?: string;
 	races: { id: string; name: string; faction: Faction }[];
 	armorTypes: string[];
+	/** Stats this build never plans an item for, however the rest of the item scores: spell power on a Warrior. What is worn is never touched. */
+	unwantedStats?: string[];
 	weaponTypes: { oneHand: string[]; twoHand: string[]; offHand: string[] };
 	rangedTypes: string[];
 	canDualWield: boolean;
