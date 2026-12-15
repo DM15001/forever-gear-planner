@@ -2,6 +2,7 @@ import { GEAR_SLOTS } from '../constants';
 import { bestEnchants, enchantOverview } from '../enchants';
 import { guidePlan } from '../guides';
 import { plannableEnchants, type CandidateOptions, EMPTY_SLOT, fitOf, type Gear, isObtainable, lockedSlots, plannedGear, scoreSet, slotCandidates, slotInUse, withItem } from '../scoring';
+import { tankSurvival } from '../tank';
 import type { Character, SpecConfig } from '../types';
 import type { BonusStats, SimOutcome } from './request';
 
@@ -201,7 +202,15 @@ export async function refinePlan(
 		const totals = scoreSet(set, character, data, spec);
 		return totals.tank ? (totals.offense ?? totals.score) - fitOf(totals) : 0;
 	};
-	const holdsLess = (variant: Gear, than: Gear) => shortfall(variant) > shortfall(than) + 1e-6;
+	// Nor does the check trade survival for damage past the floors: the simulator measures damage only, so left to
+	// itself it would strip every point of stamina, armor, block value and defense the floors do not ask for. A set
+	// has to be at least as sturdy as the one it replaces (tankSurvival), and may then deal more damage.
+	const sturdiness = (set: Gear): number => {
+		if (!spec.tank) return 0;
+		const totals = scoreSet(set, character, data, spec);
+		return tankSurvival(totals.stats, totals.hit, spec, character.race);
+	};
+	const holdsLess = (variant: Gear, than: Gear) => shortfall(variant) > shortfall(than) + 1e-6 || sturdiness(variant) < sturdiness(than) - 1e-6;
 
 	const before = await run(planned, REFINE_ITERATIONS);
 	const total = 1 + slots.length * 2 + allSlots.length + 3 + REFINE_HIT_PAIRS + 1;
@@ -342,7 +351,8 @@ export async function refinePlan(
 		step('Winner and runner-up, long run');
 		// With locked slots the worn gear as it is is no answer: the locked pieces would be gone from it.
 		if (locked.length === 0 && !measured.has(keyOf(character.gear)) && keyOf(character.gear) !== keyOf(gear)) measured.set(keyOf(character.gear), { label: 'what you wear', gear: character.gear, dps: await run(character.gear, REFINE_ITERATIONS) });
-		const second = [...measured.entries()].filter(([key]) => key !== keyOf(gear)).sort((x, y) => y[1].dps - x[1].dps)[0]?.[1];
+		// For a tank only sets that are as sturdy as the winner: a less sturdy one is no answer, whatever its damage.
+		const second = [...measured.entries()].filter(([key, entry]) => key !== keyOf(gear) && !holdsLess(entry.gear, gear)).sort((x, y) => y[1].dps - x[1].dps)[0]?.[1];
 		if (second) {
 			const winner = await run(gear, FINAL_ITERATIONS);
 			const other = await run(second.gear, FINAL_ITERATIONS);

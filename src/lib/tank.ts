@@ -1,5 +1,5 @@
 import type { HitSummary } from './stats';
-import type { Character, SpecConfig, Stats } from './types';
+import type { Character, Item, SpecConfig, Stats } from './types';
 
 /** One requirement of a tank build as it applies to a character: the profile's floor, or what the character set instead. */
 export interface TankRule {
@@ -29,6 +29,34 @@ export interface TankStanding extends TankRule {
 }
 
 export type TankChoice = NonNullable<Character['tank']>;
+
+const ARMOR_SLOTS = new Set(['head', 'shoulder', 'chest', 'wrist', 'hands', 'waist', 'legs', 'feet']);
+
+/** True while the build's armor rule is in force for this character: a Protection Warrior plans plate only. */
+export const tankArmorRule = (spec: SpecConfig, character: Pick<Character, 'tank'> | null | undefined): boolean => !!spec.tank?.armorTypes?.length && !character?.tank?.anyArmor;
+
+/**
+ * May a tank of this build plan the item? With the armor rule in force, armor pieces of a lighter kind are out,
+ * however well they score and whether or not the armor floor is held without them. What is worn is never touched.
+ */
+export const tankArmorFits = (item: Item, spec: SpecConfig, character: Pick<Character, 'tank'> | null | undefined): boolean =>
+	!tankArmorRule(spec, character) || !ARMOR_SLOTS.has(item.slot) || !item.armorType || spec.tank!.armorTypes!.includes(item.armorType);
+
+/** The requirements that keep a tank alive, as against those that make threat (hit, expertise). */
+const SURVIVAL_KEYS = new Set(['health', 'stamina', 'armor', 'blockValue', 'defense']);
+
+/**
+ * How sturdy a gear set is, as one number: every survival value times what the build pays for a point of it
+ * (`penaltyPerPoint`), whether or not its floor is switched on or reached. Only good for comparing two sets of one
+ * build: the simulator check uses it so that it never trades survival for damage.
+ */
+export function tankSurvival(stats: Stats, hit: HitSummary, spec: SpecConfig, race?: string | null): number {
+	const tank = spec.tank;
+	if (!tank) return 0;
+	return tank.requirements
+		.filter(rule => SURVIVAL_KEYS.has(rule.key) && (!rule.when || (rule.when === 'hpFloor') === tank.useHpFloor))
+		.reduce((sum, rule) => sum + tankValue(rule.key, stats, hit, spec, race) * rule.penaltyPerPoint, 0);
+}
 
 /** The profile a character plans with: its own choice, else the build's default. */
 export const tankProfile = (spec: SpecConfig, character: Pick<Character, 'tank'> | null | undefined): string => {
@@ -117,12 +145,18 @@ export function withTankRule(character: Character, key: string, change: { on?: b
 }
 
 /** A character on another profile; its own changes to single requirements are dropped, since they were made against the old one. */
-export const withTankProfile = (character: Character, profile: string): Character => ({ ...character, tank: { profile } });
+export const withTankProfile = (character: Character, profile: string): Character => ({ ...character, tank: { profile, ...(character.tank?.anyArmor ? { anyArmor: true } : {}) } });
+
+/** A character with the build's armor rule lifted or back in force. */
+export function withTankAnyArmor(character: Character, anyArmor: boolean): Character {
+	const { anyArmor: _dropped, ...rest } = character.tank ?? {};
+	return { ...character, tank: { ...rest, ...(anyArmor ? { anyArmor: true } : {}) } };
+}
 
 /** A tank choice read from a share link or a saved file: only its known fields, in their plain types. */
 export function tankChoice(raw: unknown): TankChoice | undefined {
 	if (!raw || typeof raw !== 'object') return undefined;
-	const source = raw as { profile?: unknown; rules?: unknown };
+	const source = raw as { profile?: unknown; rules?: unknown; anyArmor?: unknown };
 	const rules: NonNullable<TankChoice['rules']> = {};
 	if (source.rules && typeof source.rules === 'object') {
 		for (const [key, value] of Object.entries(source.rules as Record<string, unknown>).slice(0, 20)) {
@@ -137,6 +171,7 @@ export function tankChoice(raw: unknown): TankChoice | undefined {
 		}
 	}
 	const profile = typeof source.profile === 'string' && /^[a-z]{1,16}$/.test(source.profile) ? source.profile : undefined;
-	if (!profile && Object.keys(rules).length === 0) return undefined;
-	return { ...(profile ? { profile } : {}), ...(Object.keys(rules).length ? { rules } : {}) };
+	const anyArmor = source.anyArmor === true;
+	if (!profile && Object.keys(rules).length === 0 && !anyArmor) return undefined;
+	return { ...(profile ? { profile } : {}), ...(Object.keys(rules).length ? { rules } : {}), ...(anyArmor ? { anyArmor } : {}) };
 }

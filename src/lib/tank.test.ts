@@ -4,9 +4,10 @@ import { GEAR_SLOTS } from './constants';
 import { loadGameData } from './gameData';
 import { buildPlan, requirementCosts } from './plan';
 import { decodeShare, encodeShare } from './roster';
-import { DEFAULT_FILTER, fitOf, type Gear, plannedGear, scoreSet, slotCandidates } from './scoring';
+import { DEFAULT_FILTER, EVERYTHING, fitOf, type Gear, plannedGear, scoreSet, slotCandidates } from './scoring';
+import { refinePlan, type SimRunner } from './sim/live';
 import { SPECS } from './specs';
-import { tankChoice, tankDeficits, tankRules, tankValue, withTankProfile, withTankRule } from './tank';
+import { tankChoice, tankDeficits, tankRules, tankSurvival, tankValue, withTankAnyArmor, withTankProfile, withTankRule } from './tank';
 import type { Character } from './types';
 
 const spec = SPECS.find(candidate => candidate.id === 'warrior-prot')!;
@@ -135,6 +136,36 @@ describe('planning a tank', () => {
 		expect(tankDeficits(totals.tank!)).toEqual([]);
 		expect(data.itemById.get(gear[OFF_HAND]!.id)!.weapon?.type).toBe('shield');
 	}, 60_000);
+
+	const ARMOR = ['head', 'shoulder', 'chest', 'wrist', 'hands', 'waist', 'legs', 'feet'];
+	const lighter = (gear: Gear) => gear.map(piece => (piece ? data.itemById.get(piece.id)! : null)).filter(item => item && ARMOR.includes(item.slot) && item.armorType && item.armorType !== 'plate');
+
+	it('plans plate only, with raids and everything else switched on, and lighter armor once the rule is lifted', () => {
+		const made = (character: Character) => plannedGear({ ...character, ...buildPlan({ character, data, spec, filter: EVERYTHING }) }, data);
+		expect(lighter(made(empty())).map(item => item!.name)).toEqual([]);
+		// Without the rule the offense weights do reach for leather: that is what the rule is for.
+		expect(lighter(made(withTankAnyArmor(empty(), true))).length).toBeGreaterThan(0);
+		expect(decodeShare(encodeShare(withTankAnyArmor(empty({ name: 'Tank' }), true)))!.tank).toEqual({ anyArmor: true });
+		expect(withTankAnyArmor(withTankAnyArmor(empty(), true), false).tank).toEqual({});
+	}, 120_000);
+
+	it('the simulator check never trades survival for damage', async () => {
+		const character = empty();
+		const planned = { ...character, ...buildPlan({ character, data, spec, filter: EVERYTHING }) };
+		const sturdy = (c: Character) => {
+			const totals = scoreSet(plannedGear(c, data), c, data, spec);
+			return tankSurvival(totals.stats, totals.hit, spec, c.race);
+		};
+		// A stand-in simulator that only sees offense, and sees it differently from the quick score, as the real one does.
+		const offense = { ...spec, tank: undefined, weights: { ...spec.weights, stats: { ...spec.weights.stats, expertiseRating: 0.5, critRating: 2, agility: 1.5, stamina: 0 } } };
+		const runner: SimRunner = { run: async (_c, gear) => ({ dps: scoreSet(gear, character, data, offense).score, error: 0.1, iterations: 1 }) };
+		const result = await refinePlan({ character: planned, data, spec, filter: EVERYTHING }, runner, () => {});
+		const after = { ...planned, plan: result.plan, planEnchants: result.planEnchants };
+		expect(result.after).toBeGreaterThanOrEqual(result.before);
+		expect(sturdy(after)).toBeGreaterThanOrEqual(sturdy(planned) - 1e-6);
+		expect(tankDeficits(scoreSet(plannedGear(after, data), after, data, spec).tank!)).toEqual([]);
+		expect(lighter(plannedGear(after, data))).toEqual([]);
+	}, 240_000);
 
 	it('when nothing can hold a floor, returns the closest set and names what is missing', () => {
 		const { gear, totals } = plan(withTankRule(empty(), 'stamina', { min: 2000, hard: true }));
