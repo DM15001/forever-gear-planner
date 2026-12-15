@@ -1,7 +1,7 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-923 such items are in the data; this page lists the ones worth checking first. Written by
+919 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
@@ -52,7 +52,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Kang the Decapitator](https://www.wowhead.com/forever/item=2291) (2291, epic 49, weapon): no source; 1 build, best #10 (Hunter: Survival (melee weave))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (413)
+## Other rare and epic items (409)
 
 - [Astraea's Promise](https://www.wowhead.com/forever/item=278498) (278498, epic 75, finger): guessed world drop
 - [Convergence Plate](https://www.wowhead.com/forever/item=278500) (278500, epic 75, chest): guessed world drop
@@ -194,14 +194,10 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Justice Crown](https://www.wowhead.com/forever/item=280930) (280930, epic 68, head): guessed world drop
 - [Justice Greathelm](https://www.wowhead.com/forever/item=280937) (280937, epic 68, head): guessed world drop
 - [Justice Headpiece](https://www.wowhead.com/forever/item=280936) (280936, epic 68, head): guessed world drop
-- [Loop of Lingering Echoes](https://www.wowhead.com/forever/item=278433) (278433, epic 68, finger): guessed world drop
 - [Manaflare Crown](https://www.wowhead.com/forever/item=280455) (280455, epic 68, head): guessed world drop
-- [Rothide Handguards](https://www.wowhead.com/forever/item=278430) (278430, epic 68, hands): guessed world drop
-- [Soulwake Gauntlets](https://www.wowhead.com/forever/item=278438) (278438, epic 68, hands): guessed world drop
 - [Spiritcaller Crown](https://www.wowhead.com/forever/item=280957) (280957, epic 68, head): guessed world drop
 - [Spiritcaller Headdress](https://www.wowhead.com/forever/item=280963) (280963, epic 68, head): guessed world drop
 - [Spiritcaller Helmet](https://www.wowhead.com/forever/item=280951) (280951, epic 68, head): guessed world drop
-- [Totem of The Undergrove](https://www.wowhead.com/forever/item=278440) (278440, epic 68, ranged): guessed world drop
 - [Wildstalker's Helm](https://www.wowhead.com/forever/item=280898) (280898, epic 68, head): guessed world drop
 - [Demonheart Robes](https://www.wowhead.com/forever/item=280883) (280883, epic 65, chest): guessed world drop
 - [Garb of Conviction](https://www.wowhead.com/forever/item=280919) (280919, epic 65, chest): guessed world drop
@@ -354,3 +350,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Enormous Ogre Belt](https://www.wowhead.com/forever/item=13145) (13145, rare 40, waist): no source
 - [Expert Goldminer's Helmet](https://www.wowhead.com/forever/item=9375) (9375, rare 40, head): no source
 - [Flamestarter's Signet](https://www.wowhead.com/forever/item=286651) (286651, rare 40, finger): no source
+- [Hellslayer Battle Axe](https://www.wowhead.com/forever/item=13017) (13017, rare 40, weapon): no source
+- [Pyromancer's Baton](https://www.wowhead.com/forever/item=286650) (286650, rare 40, weapon): no source
+- [Robe of the Magi](https://www.wowhead.com/forever/item=1716) (1716, rare 40, chest): no source
+- [Shovelphlange's Mining Axe](https://www.wowhead.com/forever/item=9378) (9378, rare 40, weapon): no source
