@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T08:21:44.122Z",
-	"inputs": "8e692381b10dfb07",
+	"generatedAt": "2026-12-16T10:58:13.826Z",
+	"inputs": "f6d6c1eac4bd457a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -885,7 +885,12 @@
 		},
 		"278614": {
 			"name": "Strataspike",
-			"mainHand": 29.29
+			"mainHand": 29.29,
+			"inFight": {
+				"mobType:Giant": {
+					"mainHand": 41.63
+				}
+			}
 		},
 		"278661": {
 			"name": "Hexcalibur",
@@ -906,6 +911,15 @@
 		"278671": {
 			"name": "Parallax",
 			"mainHand": -47.44
+		},
+		"278678": {
+			"name": "Drazhuul, Harvester of Empires",
+			"mainHand": 11.56,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": 33.65
+				}
+			}
 		},
 		"278957": {
 			"name": "Buriza-Do Kyanon",

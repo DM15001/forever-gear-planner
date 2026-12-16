@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T09:39:31.386Z",
-	"inputs": "3712689a89502ebc",
+	"generatedAt": "2026-12-16T12:25:35.708Z",
+	"inputs": "9c4612edde6d16c0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -134,8 +134,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -22.91,
-			"mainHand": -71.15
+			"mainHand": -71.15,
+			"offHand": -22.91
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -299,8 +299,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"mainHand": -11.64,
-			"offHand": -3.65
+			"offHand": -3.65,
+			"mainHand": -11.64
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,13 +322,13 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -23.25,
-			"mainHand": -66.37
+			"mainHand": -66.37,
+			"offHand": -23.25
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"mainHand": -59.32,
-			"offHand": -32.42
+			"offHand": -32.42,
+			"mainHand": -59.32
 		},
 		"12781": {
 			"name": "Serenity",
@@ -410,8 +410,8 @@
 		},
 		"13183": {
 			"name": "Venomspitter",
-			"mainHand": -68.3,
-			"offHand": -20.96
+			"offHand": -20.96,
+			"mainHand": -68.3
 		},
 		"13198": {
 			"name": "Hurd Smasher",
@@ -425,8 +425,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -19.49,
-			"mainHand": -56.35
+			"mainHand": -56.35,
+			"offHand": -19.49
 		},
 		"13246": {
 			"name": "Argent Avenger",
@@ -434,8 +434,8 @@
 			"mainHand": -41.13,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.81,
-					"mainHand": -23.75
+					"mainHand": -23.75,
+					"offHand": -4.81
 				}
 			}
 		},
@@ -562,8 +562,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"offHand": -37.88,
-			"mainHand": -74.09
+			"mainHand": -74.09,
+			"offHand": -37.88
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -587,8 +587,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -23.14,
-			"mainHand": -61.02
+			"mainHand": -61.02,
+			"offHand": -23.14
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -613,8 +613,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"offHand": -17.9,
 			"mainHand": -62.51,
+			"offHand": -17.9,
 			"inFight": {
 				"mobType:Beast": {
 					"offHand": -11.94,
@@ -680,8 +680,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"mainHand": -36.55,
-			"offHand": -30.2
+			"offHand": -30.2,
+			"mainHand": -36.55
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -813,12 +813,12 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -11.97,
 			"mainHand": -67.55,
+			"offHand": -11.97,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -8.39,
-					"mainHand": -63.99
+					"mainHand": -63.99,
+					"offHand": -8.39
 				}
 			}
 		},
@@ -850,8 +850,8 @@
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
-			"offHand": -29.5,
-			"mainHand": -23.92
+			"mainHand": -23.92,
+			"offHand": -29.5
 		},
 		"19324": {
 			"name": "The Lobotomizer",
@@ -937,8 +937,8 @@
 			"offHand": -8.7,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -6.3,
-					"mainHand": -66.84
+					"mainHand": -66.84,
+					"offHand": -6.3
 				}
 			}
 		},
@@ -1054,8 +1054,8 @@
 		},
 		"272596": {
 			"name": "Premier High Warlord's Razor",
-			"mainHand": 6.81,
-			"offHand": -6.79
+			"offHand": -6.79,
+			"mainHand": 6.81
 		},
 		"272597": {
 			"name": "Premier High Warlord's Right Claw",
@@ -1080,8 +1080,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"offHand": -5.11,
-			"mainHand": -34.19
+			"mainHand": -34.19,
+			"offHand": -5.11
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1090,8 +1090,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 16.35,
-			"offHand": -20.52
+			"offHand": -20.52,
+			"mainHand": 16.35
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1130,8 +1130,8 @@
 			"mainHand": -52.74,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -39.87,
-					"offHand": -33.71
+					"offHand": -33.71,
+					"mainHand": -39.87
 				}
 			}
 		},
@@ -1148,8 +1148,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -14.99,
-			"mainHand": -61.97
+			"mainHand": -61.97,
+			"offHand": -14.99
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1185,12 +1185,12 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"offHand": -34.07,
 			"mainHand": -65.05,
+			"offHand": -34.07,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -24.58,
-					"mainHand": -55.37
+					"mainHand": -55.37,
+					"offHand": -24.58
 				}
 			}
 		},
@@ -1265,8 +1265,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"offHand": -0.3,
 			"mainHand": -8.08,
+			"offHand": -0.3,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"offHand": 8.76,
@@ -1284,8 +1284,8 @@
 			"offHand": -17.8,
 			"inFight": {
 				"mobType:Humanoid": {
-					"offHand": -1.26,
-					"mainHand": 28.98
+					"mainHand": 28.98,
+					"offHand": -1.26
 				}
 			}
 		},
@@ -1296,7 +1296,12 @@
 		},
 		"278668": {
 			"name": "The Tangleclaw",
-			"mainHand": -67.28
+			"mainHand": -67.28,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -66.23
+				}
+			}
 		},
 		"278670": {
 			"name": "Edge of Obsession",
@@ -1304,8 +1309,8 @@
 			"offHand": -6.2,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": 6.87,
-					"mainHand": 10.84
+					"mainHand": 10.84,
+					"offHand": 6.87
 				}
 			}
 		},
@@ -1345,8 +1350,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -22.79,
-			"mainHand": -39.18
+			"mainHand": -39.18,
+			"offHand": -22.79
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1360,8 +1365,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -58.16,
-			"offHand": -13.2
+			"offHand": -13.2,
+			"mainHand": -58.16
 		},
 		"280207": {
 			"name": "Amalgamation Splitter",
@@ -1415,8 +1420,8 @@
 			"offHand": -5.99,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -0.02,
-					"mainHand": -37.43
+					"mainHand": -37.43,
+					"offHand": -0.02
 				}
 			}
 		},

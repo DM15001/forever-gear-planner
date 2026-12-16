@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T08:38:39.344Z",
-	"inputs": "260bc2275fd456ee",
+	"generatedAt": "2026-12-16T11:25:07.948Z",
+	"inputs": "701b63f4dcef4987",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1214,7 +1214,12 @@
 		},
 		"278614": {
 			"name": "Strataspike",
-			"mainHand": 18.44
+			"mainHand": 18.44,
+			"inFight": {
+				"mobType:Giant": {
+					"mainHand": 27.47
+				}
+			}
 		},
 		"278664": {
 			"name": "Gallowsbough",
@@ -1222,7 +1227,12 @@
 		},
 		"278668": {
 			"name": "The Tangleclaw",
-			"mainHand": -59.38
+			"mainHand": -59.38,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -58.65
+				}
+			}
 		},
 		"278670": {
 			"name": "Edge of Obsession",
@@ -1236,6 +1246,15 @@
 		"278671": {
 			"name": "Parallax",
 			"mainHand": -26.17
+		},
+		"278678": {
+			"name": "Drazhuul, Harvester of Empires",
+			"mainHand": 17.59,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": 33.59
+				}
+			}
 		},
 		"278991": {
 			"name": "Ancient Verdict",
@@ -1294,11 +1313,11 @@
 			"name": "Abysswalker Greathammer",
 			"mainHand": 16.54,
 			"inFight": {
-				"mobType:Demon": {
-					"mainHand": 28.1
-				},
 				"mobType:Undead": {
 					"mainHand": 35.69
+				},
+				"mobType:Demon": {
+					"mainHand": 28.1
 				}
 			}
 		},

@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T09:42:55.345Z",
-	"inputs": "3d370b448797c787",
+	"generatedAt": "2026-12-16T12:38:04.838Z",
+	"inputs": "6fd6bbc9a75f9a6b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1445,7 +1445,12 @@
 		},
 		"278668": {
 			"name": "The Tangleclaw",
-			"mainHand": -69.75
+			"mainHand": -69.75,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -68.69
+				}
+			}
 		},
 		"278670": {
 			"name": "Edge of Obsession",

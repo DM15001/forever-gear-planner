@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T08:23:03.147Z",
-	"inputs": "862d2a66dfb40acd",
+	"generatedAt": "2026-12-16T11:14:55.163Z",
+	"inputs": "7315c9ff54f5c61a",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -591,7 +591,12 @@
 		},
 		"278614": {
 			"name": "Strataspike",
-			"mainHand": 7.09
+			"mainHand": 7.09,
+			"inFight": {
+				"mobType:Giant": {
+					"mainHand": 15.51
+				}
+			}
 		},
 		"278661": {
 			"name": "Hexcalibur",
@@ -600,6 +605,15 @@
 		"278669": {
 			"name": "Blackmaw Chopper",
 			"mainHand": -17.46
+		},
+		"278678": {
+			"name": "Drazhuul, Harvester of Empires",
+			"mainHand": 13.35,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": 30.13
+				}
+			}
 		},
 		"278991": {
 			"name": "Ancient Verdict",
