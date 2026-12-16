@@ -1,7 +1,7 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-925 such items are in the data; this page lists the ones worth checking first. Written by
+927 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
@@ -62,7 +62,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Imbued Plate Vambraces](https://www.wowhead.com/forever/item=10375) (10375, uncommon 57, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (418)
+## Other rare and epic items (420)
 
 - [Dream Prison Shackles](https://www.wowhead.com/forever/item=278507) (278507, epic 75, wrist): guessed world drop
 - [Locket of Forbidden Love](https://www.wowhead.com/forever/item=279498) (279498, epic 75, neck): guessed world drop
@@ -83,6 +83,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Deepburn Mantle](https://www.wowhead.com/forever/item=278946) (278946, epic 72, shoulder): guessed world drop
 - [Demonheart Leggings](https://www.wowhead.com/forever/item=280886) (280886, epic 72, legs): guessed world drop
 - [Demonheart Robes](https://www.wowhead.com/forever/item=280883) (280883, epic 72, chest): guessed world drop
+- [Demonhide Harness](https://www.wowhead.com/forever/item=278608) (278608, epic 72, chest): guessed world drop
 - [Dreamless Sky Epaulets](https://www.wowhead.com/forever/item=278441) (278441, epic 72, shoulder): guessed world drop
 - [Footpads of Final Judgment](https://www.wowhead.com/forever/item=278976) (278976, epic 72, feet): guessed world drop
 - [Garb of Conviction](https://www.wowhead.com/forever/item=280919) (280919, epic 72, chest): guessed world drop
@@ -97,6 +98,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Grovekeeper Legguards](https://www.wowhead.com/forever/item=280971) (280971, epic 72, legs): guessed world drop
 - [Grovekeeper Trousers](https://www.wowhead.com/forever/item=281001) (281001, epic 72, legs): guessed world drop
 - [Grovekeeper Vest](https://www.wowhead.com/forever/item=281000) (281000, epic 72, chest): guessed world drop
+- [Hood of Fractured Halls](https://www.wowhead.com/forever/item=278972) (278972, epic 72, head): guessed world drop
 - [Hunter's Trophy](https://www.wowhead.com/forever/item=278980) (278980, epic 72, neck): guessed world drop
 - [Justice Breastplate](https://www.wowhead.com/forever/item=280928) (280928, epic 72, chest): guessed world drop
 - [Justice Chestguard](https://www.wowhead.com/forever/item=280941) (280941, epic 72, chest): guessed world drop
@@ -362,5 +364,3 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Dazzling Longsword](https://www.wowhead.com/forever/item=869) (869, epic 41, weapon): no source
 - [Elemental Raiment](https://www.wowhead.com/forever/item=9434) (9434, rare 41, chest): no source
 - [Gazlowe's Charm](https://www.wowhead.com/forever/item=13088) (13088, rare 41, neck): no source
-- [Speedsteel Rapier](https://www.wowhead.com/forever/item=13034) (13034, rare 41, weapon): no source
-- [Sword of the Magistrate](https://www.wowhead.com/forever/item=13042) (13042, rare 41, weapon): no source

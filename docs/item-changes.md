@@ -2,6 +2,14 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-16: WoWSims f160304ac5
+
+2 new items
+
+**New items (2)**
+- Demonhide Harness (278608, epic 72, chest): no source
+- Hood of Fractured Halls (278972, epic 72, head): no source
+
 ## 2026-12-16: WoWSims 7f10bcf381
 
 57 source gained, 20 source changed, 2 other changes
@@ -1248,16 +1256,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 
 **New items (1)**
 - Vilerend Slicer (11603, rare 51, weapon): no source
-
-## 2026-11-26: WoWSims 08af2bab2a
-
-7 other changes
-
-**Other changes (7)**
-- Shadowblade (2163, epic 53, weapon): effects
-- The Judge's Gavel (12528, rare 52, weapon): effects
-- Felstriker (12590, epic 63, weapon): effects
-- The Cruel Hand of Timmy (13401, rare 60, weapon): effects
-- Alcor's Sunrazor (14555, epic 63, weapon): effects
-- Shimmering Platinum Warhammer (15418, rare 63, weapon): effects
-- Electrified Dagger (19100, rare 65, weapon): effects
