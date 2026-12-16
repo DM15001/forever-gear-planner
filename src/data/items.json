@@ -38,15 +38,15 @@
 			},
 			{
 				"kind": "drop",
-				"zoneId": 16,
+				"zoneId": 16554,
 				"npcId": 250023,
-				"zoneKind": "world"
+				"zoneKind": "dungeon"
 			},
 			{
 				"kind": "drop",
-				"zoneId": 16,
+				"zoneId": 16554,
 				"npcId": 250027,
-				"zoneKind": "world"
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -3962,9 +3962,9 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
+				"zoneId": 16554,
 				"npcId": 250023,
-				"zoneKind": "world"
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -122072,7 +122072,7 @@
 			{
 				"kind": "quest",
 				"questId": 7861,
-				"name": "Wanted: Vile Priestess Hexx and Her Minions",
+				"name": "WANTED: Vile Priestess Hexx and Her Minions",
 				"faction": "horde"
 			}
 		]
@@ -122406,7 +122406,7 @@
 			{
 				"kind": "quest",
 				"questId": 7861,
-				"name": "Wanted: Vile Priestess Hexx and Her Minions",
+				"name": "WANTED: Vile Priestess Hexx and Her Minions",
 				"faction": "horde"
 			}
 		]
@@ -134902,7 +134902,6 @@
 			"armor": 42,
 			"mp5": 6
 		},
-		"unreleased": true,
 		"sources": [
 			{
 				"kind": "quest",
@@ -134925,7 +134924,6 @@
 			"armor": 42,
 			"stat39": 12
 		},
-		"unreleased": true,
 		"sources": [
 			{
 				"kind": "quest",
@@ -136701,7 +136699,7 @@
 			{
 				"kind": "quest",
 				"questId": 8283,
-				"name": "Wanted - Deathclasp, Terror of the Sands"
+				"name": "WANTED: Deathclasp, Terror of the Sands"
 			}
 		]
 	},
@@ -136731,7 +136729,7 @@
 			{
 				"kind": "quest",
 				"questId": 8283,
-				"name": "Wanted - Deathclasp, Terror of the Sands"
+				"name": "WANTED: Deathclasp, Terror of the Sands"
 			}
 		]
 	},
@@ -162501,6 +162499,14 @@
 				"kind": "onUse",
 				"durationMs": 15000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -162539,7 +162545,15 @@
 			"dps": 46.47,
 			"damageMin": 84,
 			"damageMax": 157
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 228166,
@@ -162565,7 +162579,15 @@
 			"dps": 49.92,
 			"damageMin": 131,
 			"damageMax": 198
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 228175,
@@ -177306,8 +177328,7 @@
 			{
 				"kind": "quest",
 				"questId": 93196,
-				"name": "Khan Jehn",
-				"faction": "horde"
+				"name": "Khan Jehn"
 			}
 		]
 	},
@@ -177396,8 +177417,7 @@
 			{
 				"kind": "quest",
 				"questId": 93196,
-				"name": "Khan Jehn",
-				"faction": "horde"
+				"name": "Khan Jehn"
 			}
 		]
 	},
@@ -177428,8 +177448,7 @@
 			{
 				"kind": "quest",
 				"questId": 93196,
-				"name": "Khan Jehn",
-				"faction": "horde"
+				"name": "Khan Jehn"
 			}
 		]
 	},
@@ -198198,8 +198217,7 @@
 			{
 				"kind": "quest",
 				"questId": 95611,
-				"name": "Rites of Respect",
-				"faction": "alliance"
+				"name": "Rites of Respect"
 			}
 		]
 	},
@@ -201871,7 +201889,15 @@
 			"dps": 27.19,
 			"damageMin": 71,
 			"damageMax": 108
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"npcId": 260202,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 274607,
@@ -201887,7 +201913,15 @@
 			"stamina": 10,
 			"armor": 193,
 			"bonusArmor": 70
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"npcId": 260202,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 274608,
@@ -202072,7 +202106,15 @@
 			"stamina": 7,
 			"physicalDamage": 2
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"npcId": 260202,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 274615,
@@ -202191,6 +202233,12 @@
 				"kind": "drop",
 				"zoneId": 1176,
 				"npcId": 7271,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 1176,
+				"npcId": 220076,
 				"zoneKind": "dungeon"
 			}
 		]
@@ -203952,7 +204000,15 @@
 			"dps": 31.69,
 			"damageMin": 57,
 			"damageMax": 107
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"npcId": 258968,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 275008,
@@ -203989,7 +204045,15 @@
 			"dps": 31.69,
 			"damageMin": 57,
 			"damageMax": 107
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"npcId": 258968,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 275009,
@@ -204010,6 +204074,14 @@
 				"kind": "onUse",
 				"durationMs": 3000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"npcId": 258968,
+				"zoneKind": "dungeon"
+			}
 		]
 	},
 	{
@@ -204026,7 +204098,15 @@
 			"spellDamage": 15,
 			"spirit": 21,
 			"armor": 55
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"npcId": 258968,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 275011,
@@ -208486,8 +208566,7 @@
 			{
 				"kind": "quest",
 				"questId": 84394,
-				"name": "Greater Friend of the Library",
-				"faction": "alliance"
+				"name": "Greater Friend of the Library"
 			}
 		]
 	},
@@ -215385,7 +215464,15 @@
 			"spirit": 10,
 			"armor": 59,
 			"fireResistance": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278549,
@@ -215401,7 +215488,15 @@
 			"stamina": 10,
 			"hitRating": 5,
 			"armor": 337
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278550,
@@ -215417,7 +215512,15 @@
 			"hitRating": 10,
 			"defenseRating": 4,
 			"armor": 52
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278551,
@@ -215448,6 +215551,14 @@
 				"durationMs": 15000,
 				"icdMs": 45000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -215466,7 +215577,15 @@
 			"spellPiercing": 8,
 			"armor": 128,
 			"shadowResistance": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278553,
@@ -215499,7 +215618,15 @@
 			"mobTypes": [
 				"Humanoid"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 2159,
+				"npcId": 10184,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278555,
@@ -215580,7 +215707,15 @@
 			"intellect": 10,
 			"holyDamage": 15,
 			"armor": 39
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1838,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 278607,
@@ -221784,7 +221919,15 @@
 			"dps": 25.14,
 			"damageMin": 38,
 			"damageMax": 72
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 269111,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280078,
@@ -221800,7 +221943,15 @@
 			"stamina": 12,
 			"critRating": 14,
 			"armor": 112
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 269111,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280079,
@@ -221816,7 +221967,15 @@
 			"spellPiercing": 6,
 			"spirit": 14,
 			"armor": 163
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 269104,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280080,
@@ -221841,6 +222000,14 @@
 				"name": "Claymore of Two Moons (1309550)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 269104,
+				"zoneKind": "dungeon"
+			}
 		]
 	},
 	{
@@ -221861,6 +222028,14 @@
 			{
 				"name": "Resist Fear 08 (1301126)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 247412,
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -221886,7 +222061,15 @@
 			"dps": 36.45,
 			"damageMin": 104,
 			"damageMax": 157
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 247412,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280083,
@@ -221907,7 +222090,15 @@
 			"dps": 29.41,
 			"damageMin": 57,
 			"damageMax": 107
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 269151,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280084,
@@ -221923,7 +222114,15 @@
 			"stamina": 15,
 			"hitRating": 15,
 			"armor": 338
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 269151,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280085,
@@ -221945,7 +222144,15 @@
 			"dps": 37.71,
 			"damageMin": 42,
 			"damageMax": 78
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 250034,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280086,
@@ -221960,7 +222167,15 @@
 			"hitRating": 8,
 			"dodgeRating": 12,
 			"armor": 373
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16554,
+				"npcId": 250034,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 280205,
@@ -226012,8 +226227,7 @@
 			{
 				"kind": "quest",
 				"questId": 84394,
-				"name": "Greater Friend of the Library",
-				"faction": "alliance"
+				"name": "Greater Friend of the Library"
 			}
 		]
 	},
@@ -226038,8 +226252,7 @@
 			{
 				"kind": "quest",
 				"questId": 84394,
-				"name": "Greater Friend of the Library",
-				"faction": "alliance"
+				"name": "Greater Friend of the Library"
 			}
 		]
 	},
@@ -227785,7 +227998,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1851,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284067,
@@ -227903,7 +228124,15 @@
 			"mobTypes": [
 				"Undead"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 28,
+				"npcId": 1843,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284097,
@@ -228123,7 +228352,15 @@
 			"intellect": 14,
 			"armor": 52,
 			"natureResistance": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 139,
+				"npcId": 10821,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 284162,
@@ -228823,6 +229060,26 @@
 				"name": "Sliced Ankle (1316346)",
 				"kind": "proc",
 				"durationMs": 6000
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1583,
+				"npcId": 10366,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 2017,
+				"npcId": 10417,
+				"zoneKind": "dungeon"
+			},
+			{
+				"kind": "drop",
+				"zoneId": 2057,
+				"npcId": 10500,
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -230395,7 +230652,15 @@
 		"weapon": {
 			"type": "shield",
 			"hand": "offHand"
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1377,
+				"npcId": 14476,
+				"zoneKind": "world"
+			}
+		]
 	},
 	{
 		"id": 286612,
@@ -230415,6 +230680,14 @@
 				"name": "Immune Root (9774)",
 				"kind": "onUse",
 				"durationMs": 5000
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 1377,
+				"npcId": 14472,
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -231245,7 +231518,15 @@
 			"strength": 12,
 			"stamina": 4,
 			"armor": 142
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16544,
+				"npcId": 246664,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 286993,
@@ -231417,7 +231698,15 @@
 			"stamina": 12,
 			"defenseRating": 5,
 			"armor": 121
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287000,
@@ -231498,7 +231787,15 @@
 			"stamina": 15,
 			"defenseRating": 8,
 			"armor": 222
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16550,
+				"npcId": 258792,
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287003,
@@ -231640,7 +231937,15 @@
 			"spellDamage": 5,
 			"armor": 44,
 			"mp5": 4
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287008,
@@ -231714,6 +232019,12 @@
 		],
 		"sources": [
 			{
+				"kind": "drop",
+				"zoneId": 16842,
+				"npcId": 258102,
+				"zoneKind": "dungeon"
+			},
+			{
 				"kind": "pvp"
 			}
 		]
@@ -231765,9 +232076,8 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16842,
-				"otherName": "Multiple NPCs",
-				"zoneKind": "dungeon"
+				"otherName": "World Drop",
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -231795,9 +232105,8 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16842,
-				"otherName": "Multiple NPCs",
-				"zoneKind": "dungeon"
+				"otherName": "World Drop",
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -231881,9 +232190,8 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16842,
-				"otherName": "Multiple NPCs",
-				"zoneKind": "dungeon"
+				"otherName": "World Drop",
+				"zoneKind": "world"
 			}
 		]
 	},
@@ -231901,7 +232209,15 @@
 			"healingPower": 26,
 			"spirit": 10,
 			"armor": 62
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287018,
@@ -231918,7 +232234,15 @@
 			"spellDamage": 11,
 			"hitRating": 10,
 			"armor": 47
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287019,
@@ -231942,7 +232266,15 @@
 			]
 		},
 		"setId": 2136,
-		"setName": "Defias Enforcer's Garb"
+		"setName": "Defias Enforcer's Garb",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287020,
@@ -231965,7 +232297,15 @@
 			]
 		},
 		"setId": 2136,
-		"setName": "Defias Enforcer's Garb"
+		"setName": "Defias Enforcer's Garb",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287021,
@@ -231988,7 +232328,15 @@
 			]
 		},
 		"setId": 2136,
-		"setName": "Defias Enforcer's Garb"
+		"setName": "Defias Enforcer's Garb",
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287022,
@@ -232004,7 +232352,15 @@
 			"stamina": 15,
 			"expertiseRating": 10,
 			"armor": 233
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287023,
@@ -232019,7 +232375,15 @@
 			"spirit": 7,
 			"defenseRating": 8,
 			"armor": 244
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287024,
@@ -232034,7 +232398,15 @@
 			"attackPower": 15,
 			"rangedAttackPower": 15,
 			"defenseRating": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287025,
@@ -232064,6 +232436,14 @@
 				"kind": "passive",
 				"durationMs": -1
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"npcId": 255373,
+				"zoneKind": "dungeon"
+			}
 		]
 	},
 	{
@@ -232089,6 +232469,14 @@
 				"kind": "onUse",
 				"durationMs": 10000
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16620,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
 		]
 	},
 	{
@@ -232110,8 +232498,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232134,20 +232521,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"npcId": 247237,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16,
-				"npcId": 250023,
-				"zoneKind": "world"
-			},
-			{
-				"kind": "drop",
-				"zoneId": 16,
-				"npcId": 250027,
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232171,8 +232545,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232195,8 +232568,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232219,8 +232591,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232242,9 +232613,9 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
+				"zoneId": 16554,
 				"otherName": "Multiple NPCs",
-				"zoneKind": "world"
+				"zoneKind": "dungeon"
 			}
 		]
 	},
@@ -232273,8 +232644,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232310,8 +232680,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232338,8 +232707,7 @@
 		"sources": [
 			{
 				"kind": "drop",
-				"zoneId": 16,
-				"otherName": "Multiple NPCs",
+				"otherName": "World Drop",
 				"zoneKind": "world"
 			}
 		]
@@ -232374,7 +232742,15 @@
 			"mobTypes": [
 				"Beast"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287038,
@@ -232391,7 +232767,15 @@
 			"spirit": 17,
 			"armor": 58,
 			"stat39": 18
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287039,
@@ -232408,7 +232792,15 @@
 			"healingPower": 15,
 			"spellDamage": 5,
 			"armor": 74
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287040,
@@ -232424,7 +232816,15 @@
 			"stamina": 18,
 			"armor": 97,
 			"bonusArmor": 100
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287041,
@@ -232440,7 +232840,15 @@
 			"spirit": 5,
 			"hitRating": 10,
 			"armor": 155
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287042,
@@ -232457,7 +232865,15 @@
 			"rangedAttackPower": 24,
 			"defenseRating": 6,
 			"armor": 478
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287043,
@@ -232495,6 +232911,14 @@
 				"kind": "passive",
 				"durationMs": -1
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
 		]
 	},
 	{
@@ -232512,7 +232936,15 @@
 			"attackPower": 11,
 			"rangedAttackPower": 11,
 			"armor": 43
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287045,
@@ -232539,6 +232971,14 @@
 				"name": "Sift Soil (1325180)",
 				"kind": "onUse"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
 		]
 	},
 	{
@@ -232561,7 +233001,15 @@
 			"dps": 52.25,
 			"damageMin": 142,
 			"damageMax": 213
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16667,
+				"otherName": "Multiple NPCs",
+				"zoneKind": "dungeon"
+			}
+		]
 	},
 	{
 		"id": 287068,

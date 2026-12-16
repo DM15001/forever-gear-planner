@@ -2,6 +2,95 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-16: WoWSims 7f10bcf381
+
+57 source gained, 20 source changed, 2 other changes
+
+**Source gained (57)**
+- Deceit (228162, epic 70, weapon): drop npc 10184 zone 2159
+- Dragonslayer's Javelin (228165, epic 70, ranged): drop npc 10184 zone 2159
+- Key to the Kingdom (228166, epic 70, weapon): drop npc 10184 zone 2159
+- Bloodspine Staff (274606, rare 41, weapon): drop npc 260202 zone 16550
+- Viscera Spaulders (274607, rare 41, shoulder): drop npc 260202 zone 16550
+- Knucklebone Ring (274614, rare 41, finger): drop npc 260202 zone 16550
+- Mugg's Jabber (275007, rare 47, weapon): drop npc 258968 zone 16842
+- Mugg's Crosser (275008, rare 47, weapon): drop npc 258968 zone 16842
+- Emblem of Slamming (275009, rare 47, trinket): drop npc 258968 zone 16842
+- Strongly Scented Hood (275010, rare 47, head): drop npc 258968 zone 16842
+- Sash of the Broodmother (278548, epic 68, waist): drop npc 10184 zone 2159
+- Bracers of Royal Authority (278549, epic 68, wrist): drop npc 10184 zone 2159
+- Regent's Veil (278550, epic 68, back): drop npc 10184 zone 2159
+- Matron's Call (278551, epic 70, weapon): drop npc 10184 zone 2159
+- Grips of Influence (278552, epic 68, hands): drop npc 10184 zone 2159
+- Prestor's Stride (278553, epic 68, legs): drop npc 10184 zone 2159
+- Mardenholde Armbands (278570, rare 63, wrist): drop npc 1838 zone 28
+- Fist of Revelation (280077, rare 57, weapon): drop npc 269111 zone 16554
+- Apprentice's Protective Treads (280078, rare 57, feet): drop npc 269111 zone 16554
+- Lunarlight Robe (280079, rare 57, chest): drop npc 269104 zone 16554
+- Claymore of Two Moons (280080, rare 57, weapon): drop npc 269104 zone 16554
+- Sad-Sack Sandals (280081, rare 57, feet): drop npc 247412 zone 16554
+- Staff of Sorrow (280082, rare 57, weapon): drop npc 247412 zone 16554
+- Truesight Rifle (280083, rare 57, ranged): drop npc 269151 zone 16554
+- Furbolg Rib Protector (280084, rare 57, chest): drop npc 269151 zone 16554
+- Tunnelweb Pincer (280085, rare 57, weapon): drop npc 250034 zone 16554
+- Octofinger Gauntlets (280086, rare 57, hands): drop npc 250034 zone 16554
+- Husk of the Husk (284066, uncommon 64, weapon): drop npc 1851 zone 28
+- Scarlet Forgemaster's Bindings (284091, rare 64, wrist): drop npc 1843 zone 28
+- Treads of Rotting Flesh (284161, uncommon 59, feet): drop npc 10821 zone 139
+- Ankle Slicers (284587, epic 63, ranged): drop npc 10366 zone 1583; drop npc 10417 zone 2017; drop npc 10500 zone 2057
+- Krellack's Carapace (286609, uncommon 58, weapon): drop npc 14476 zone 1377
+- Sand-Covered Silk Sash (286612, uncommon 59, waist): drop npc 14472 zone 1377
+- Construct's Grips (286992, rare 33, hands): drop npc 246664 zone 16544
+- Deathcrawler's Chest (286999, rare 40, chest): drop Multiple NPCs zone 16550
+- Risen Sentry's Links (287002, rare 40, legs): drop npc 258792 zone 16550
+- Stretched Footpads (287007, rare 44, feet): drop Multiple NPCs zone 16842
+- Chaplain's Mitre (287017, rare 53, head): drop Multiple NPCs zone 16620
+- Compound Gloves (287018, rare 52, hands): drop Multiple NPCs zone 16620
+- Defias Enforcer's Mask (287019, rare 53, head): drop Multiple NPCs zone 16620
+- Defias Enforcer's Chest (287020, rare 54, chest): drop Multiple NPCs zone 16620
+- Defias Enforcer's Prowlers (287021, rare 53, feet): drop Multiple NPCs zone 16620
+- Spaulders of Containment (287022, rare 52, shoulder): drop Multiple NPCs zone 16620
+- Iron-Wrought Cuffs (287023, rare 53, wrist): drop Multiple NPCs zone 16620
+- Mark of Captivity (287024, rare 52, neck): drop Multiple NPCs zone 16620
+- Enchantresses' Spire (287025, rare 54, weapon): drop npc 255373 zone 16620
+- Escape Plan (287026, rare 54, ranged): drop Multiple NPCs zone 16620
+- Shaper's Robe (287037, rare 60, chest): drop Multiple NPCs zone 16667
+- Naturopathy Footpads (287038, rare 59, feet): drop Multiple NPCs zone 16667
+- Tattered Explorer's Cuffs (287039, rare 60, wrist): drop Multiple NPCs zone 16667
+- Dinosaur Hide Belt (287040, rare 61, waist): drop Multiple NPCs zone 16667
+- Time-Forgotten Bindings (287041, rare 60, wrist): drop Multiple NPCs zone 16667
+- Pauldrons of the Stone Guardian (287042, rare 61, shoulder): drop Multiple NPCs zone 16667
+- Predaceous Band (287043, rare 60, finger): drop Multiple NPCs zone 16667
+- Predator's Shroud (287044, rare 60, back): drop Multiple NPCs zone 16667
+- Ancient Mattock (287045, rare 61, weapon): drop Multiple NPCs zone 16667
+- Pylon Poker (287046, rare 61, weapon): drop Multiple NPCs zone 16667
+
+**Source changed (20)**
+- Destiny (647, epic 57, weapon): drop npc 10558 zone 2017; drop npc 250023 zone 16; drop npc 250027 zone 16 → drop npc 10558 zone 2017; drop npc 250023 zone 16554; drop npc 250027 zone 16554
+- Hurricane (2824, epic 53, ranged): drop npc 250023 zone 16 → drop npc 250023 zone 16554
+- Deep Woodlands Cloak (19121, rare 51, back): quest "Wanted: Vile Priestess Hexx and Her Minions" → quest "WANTED: Vile Priestess Hexx and Her Minions"
+- Woven Ivy Necklace (19159, rare 51, neck): quest "Wanted: Vile Priestess Hexx and Her Minions" → quest "WANTED: Vile Priestess Hexx and Her Minions"
+- Sandstrider's Mark (20646, uncommon 59, ranged): quest "Wanted - Deathclasp, Terror of the Sands" → quest "WANTED: Deathclasp, Terror of the Sands"
+- Black Crystal Dagger (20647, uncommon 59, weapon): quest "Wanted - Deathclasp, Terror of the Sands" → quest "WANTED: Deathclasp, Terror of the Sands"
+- Blood Ritual Ring (274642, rare 48, finger): drop npc 7271 zone 1176 → drop npc 220076 zone 1176; drop npc 7271 zone 1176
+- Outrider's Gloves (287010, rare 44, hands): pvp → drop npc 258102 zone 16842; pvp
+- Krol'dok Warplate Gauntlets (287012, rare 45, hands): drop Multiple NPCs zone 16842 → drop World Drop
+- Krol'dok Warplate Legplates (287013, rare 46, legs): drop Multiple NPCs zone 16842 → drop World Drop
+- Shadow-Seer Orb (287016, rare 45, weapon): drop Multiple NPCs zone 16842 → drop World Drop
+- Tormented Cuffs (287028, rare 58, wrist): drop Multiple NPCs zone 16 → drop World Drop
+- Nature Guardian's Legguards (287029, rare 57, legs): drop npc 247237 zone 16; drop npc 250023 zone 16; drop npc 250027 zone 16 → drop World Drop
+- Blackmaw Bindings (287030, rare 59, wrist): drop Multiple NPCs zone 16 → drop World Drop
+- Spearfisher's Waders (287031, rare 58, legs): drop Multiple NPCs zone 16 → drop World Drop
+- Den Champion's Binding (287032, rare 57, waist): drop Multiple NPCs zone 16 → drop World Drop
+- Furbolg Berserker's Boots (287033, rare 58, feet): drop Multiple NPCs zone 16 → drop Multiple NPCs zone 16554
+- Grove Subjugator's Blade (287034, rare 60, weapon): drop Multiple NPCs zone 16 → drop World Drop
+- Demon Worshipper's Necklace (287035, rare 59, neck): drop Multiple NPCs zone 16 → drop World Drop
+- Satyr's Touch (287036, rare 59, ranged): drop Multiple NPCs zone 16 → drop World Drop
+
+**Other changes (2)**
+- Faded Hakkari Cloak (20218, rare 59, back): unreleased true → -
+- Tattered Hakkari Cape (20219, rare 59, back): unreleased true → -
+
 ## 2026-12-16: WoWSims 91da52dadb
 
 6 other changes
@@ -1172,11 +1261,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 - Alcor's Sunrazor (14555, epic 63, weapon): effects
 - Shimmering Platinum Warhammer (15418, rare 63, weapon): effects
 - Electrified Dagger (19100, rare 65, weapon): effects
-
-## 2026-11-26: WoWSims e745a64c8c
-
-2 other changes
-
-**Other changes (2)**
-- Don Rodrigo's Band (21563, epic 60, finger): classes
-- Magician's Cord (272393, epic 60, waist): classes

@@ -1,16 +1,14 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-934 such items are in the data; this page lists the ones worth checking first. Written by
+925 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
-## In a build's top 10 for a slot (56)
+## In a build's top 10 for a slot (52)
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
-- [Truesight Rifle](https://www.wowhead.com/forever/item=280083) (280083, rare 57, ranged): no source; 9 builds, best #2 (Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS), Rogue: Combat SS, Rogue: Combat BS, …)
-- [Furbolg Rib Protector](https://www.wowhead.com/forever/item=280084) (280084, rare 57, chest): no source; 9 builds, best #3 (Enhancement Shaman, Warrior: Arms (Pre-BiS), Hunter: Marksmanship, Hunter: Beast Mastery, …)
 - [Flurry Axe](https://www.wowhead.com/forever/item=871) (871, epic 47, weapon): no source; 6 builds, best #1 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Death Mark, …)
 - [Sword of Zeal](https://www.wowhead.com/forever/item=6622) (6622, rare 63, weapon): no source; 6 builds, best #2 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Death Mark, …)
 - [Alcor's Sunrazor](https://www.wowhead.com/forever/item=14555) (14555, epic 63, weapon): no source; 6 builds, best #2 (Rogue: Combat SS, Rogue: Combat BS, Rogue: Combat Venom, Rogue: Asn Muti, …)
@@ -36,7 +34,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Dark Phantom Cape](https://www.wowhead.com/forever/item=13122) (13122, rare 55, back): no source; 3 builds, best #8 (Hunter: Marksmanship, Hunter: Beast Mastery, Hunter: Survival)
 - [Myrmidon's Signet](https://www.wowhead.com/forever/item=2246) (2246, epic 58, finger): no source; 2 builds, best #1 (Warrior: Fury (Pre-BiS), Warrior: Protection (Pre-BiS, Beta))
 - [Gut Ripper](https://www.wowhead.com/forever/item=2164) (2164, epic 45, weapon): no source; 2 builds, best #2 (Rogue: Combat BS, Hunter: Survival (melee))
-- [Mardenholde Armbands](https://www.wowhead.com/forever/item=278570) (278570, rare 63, wrist): no source; 2 builds, best #3 (Priest: Smite, Paladin: Retribution (Holy Shock))
 - [Barkskin Baubles](https://www.wowhead.com/forever/item=274417) (274417, rare 58, weapon): no source; 2 builds, best #4 (Priest: Holy (healing), Priest: Discipline (healing))
 - [Glowing Brightwood Staff](https://www.wowhead.com/forever/item=812) (812, epic 54, weapon): no source; 2 builds, best #4 (Priest: Holy (healing), Priest: Discipline (healing))
 - [Assassination Blade](https://www.wowhead.com/forever/item=13036) (13036, rare 57, weapon): no source; 2 builds, best #5 (Hunter: Marksmanship, Hunter: Beast Mastery)
@@ -53,7 +50,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Arena Master](https://www.wowhead.com/forever/item=18706) (18706, uncommon 40, trinket): guessed world drop; 1 build, best #6 (Warrior: Protection (Pre-BiS, Beta))
 - [Warleader's Breastplate](https://www.wowhead.com/forever/item=14862) (14862, uncommon 63, chest): guessed world drop; 1 build, best #7 (Warrior: Protection (Pre-BiS, Beta))
 - [Warleader's Shoulders](https://www.wowhead.com/forever/item=14868) (14868, uncommon 61, shoulder): guessed world drop; 1 build, best #7 (Warrior: Protection (Pre-BiS, Beta))
-- [Scarlet Forgemaster's Bindings](https://www.wowhead.com/forever/item=284091) (284091, rare 64, wrist): no source; 1 build, best #8 (Warrior: Protection (Pre-BiS, Beta))
 - [Warleader's Shield](https://www.wowhead.com/forever/item=15991) (15991, uncommon 63, weapon): guessed world drop; 1 build, best #8 (Warrior: Protection (Pre-BiS, Beta))
 - [Warleader's Greaves](https://www.wowhead.com/forever/item=14865) (14865, uncommon 60, feet): guessed world drop; 1 build, best #9 (Warrior: Protection (Pre-BiS, Beta))
 - [Traveler's Leggings](https://www.wowhead.com/forever/item=8300) (8300, uncommon 60, legs): guessed world drop; 1 build, best #9 (Druid: Feral Cat)
@@ -66,7 +62,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Imbued Plate Vambraces](https://www.wowhead.com/forever/item=10375) (10375, uncommon 57, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (419)
+## Other rare and epic items (418)
 
 - [Dream Prison Shackles](https://www.wowhead.com/forever/item=278507) (278507, epic 75, wrist): guessed world drop
 - [Locket of Forbidden Love](https://www.wowhead.com/forever/item=279498) (279498, epic 75, neck): guessed world drop
@@ -246,7 +242,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Scales of the Devourer](https://www.wowhead.com/forever/item=282027) (282027, rare 62, chest): no source
 - [Bludstone Hammer](https://www.wowhead.com/forever/item=13028) (13028, rare 61, weapon): no source
 - [Drakesfire Epaulets](https://www.wowhead.com/forever/item=13133) (13133, rare 61, shoulder): no source
-- [Pauldrons of the Stone Guardian](https://www.wowhead.com/forever/item=287042) (287042, rare 61, shoulder): no source
 - [Sash of Mercy](https://www.wowhead.com/forever/item=14553) (14553, epic 61, waist): no source
 - [Serathil](https://www.wowhead.com/forever/item=13015) (13015, rare 61, weapon): no source
 - [Band of the Hierophant](https://www.wowhead.com/forever/item=13096) (13096, rare 60, finger): no source
@@ -368,3 +363,4 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Elemental Raiment](https://www.wowhead.com/forever/item=9434) (9434, rare 41, chest): no source
 - [Gazlowe's Charm](https://www.wowhead.com/forever/item=13088) (13088, rare 41, neck): no source
 - [Speedsteel Rapier](https://www.wowhead.com/forever/item=13034) (13034, rare 41, weapon): no source
+- [Sword of the Magistrate](https://www.wowhead.com/forever/item=13042) (13042, rare 41, weapon): no source
