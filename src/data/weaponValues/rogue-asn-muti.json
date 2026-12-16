@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T13:59:54.345Z",
-	"inputs": "f40c4a83536a2cd1",
+	"generatedAt": "2026-12-16T16:12:43.622Z",
+	"inputs": "e03d6acbde18eef1",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.31,
-			"mainHand": -29.09
+			"mainHand": -29.09,
+			"offHand": -3.31
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -40.25,
 			"offHand": -11.17,
+			"mainHand": -40.25,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -71,8 +71,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -11.83,
-			"mainHand": -35.8
+			"mainHand": -35.8,
+			"offHand": -11.83
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -4.78,
-			"mainHand": -25.76
+			"mainHand": -25.76,
+			"offHand": -4.78
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -26.48,
-			"offHand": -6.36
+			"offHand": -6.36,
+			"mainHand": -26.48
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -360,12 +360,12 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -0.61,
-			"offHand": 10.05,
+			"mainHand": -1.4,
+			"offHand": 10.25,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 14.09,
-					"offHand": 21.31
+					"mainHand": 12.28,
+					"offHand": 20.8
 				}
 			}
 		},
@@ -406,8 +406,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -80.01,
-			"offHand": -35.21
+			"offHand": -35.21,
+			"mainHand": -80.01
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
@@ -422,8 +422,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -57.2,
-			"offHand": -16.23
+			"offHand": -16.23,
+			"mainHand": -57.2
 		}
 	},
 	"failed": [],
