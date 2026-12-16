@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T15:55:48.791Z",
-	"inputs": "d9aff6283f93949d",
+	"generatedAt": "2026-12-16T18:04:55.199Z",
+	"inputs": "8d8ded1b5dc7c5d2",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -64,10 +64,10 @@
 				"family:EarthElemental": {
 					"mainHand": -41.16
 				},
-				"family:MountainGiant": {
+				"family:FireElemental": {
 					"mainHand": -41.16
 				},
-				"family:FireElemental": {
+				"family:MountainGiant": {
 					"mainHand": -41.16
 				}
 			}
@@ -1313,11 +1313,11 @@
 			"name": "Abysswalker Greathammer",
 			"mainHand": 16.54,
 			"inFight": {
-				"mobType:Undead": {
-					"mainHand": 35.69
-				},
 				"mobType:Demon": {
 					"mainHand": 28.1
+				},
+				"mobType:Undead": {
+					"mainHand": 35.69
 				}
 			}
 		},

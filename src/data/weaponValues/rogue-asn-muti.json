@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T16:12:43.622Z",
-	"inputs": "e03d6acbde18eef1",
+	"generatedAt": "2026-12-16T18:25:35.237Z",
+	"inputs": "3bf692f5e82858f8",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.09,
-			"offHand": -3.31
+			"offHand": -3.31,
+			"mainHand": -29.09
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -36.99,
-			"offHand": -14.84
+			"offHand": -14.84,
+			"mainHand": -36.99
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -28.22,
-			"offHand": -6.62
+			"offHand": -6.62,
+			"mainHand": -28.22
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -41.51,
-			"offHand": -17.88
+			"offHand": -17.88,
+			"mainHand": -41.51
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -151,8 +151,8 @@
 		},
 		"15783": {
 			"name": "Beasthunter Dagger",
-			"mainHand": -41.95,
 			"offHand": -14.91,
+			"mainHand": -41.95,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -37.41,
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -6.36,
-			"mainHand": -26.48
+			"mainHand": -26.48,
+			"offHand": -6.36
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -245,8 +245,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -38.79,
-			"offHand": -11.47
+			"offHand": -11.47,
+			"mainHand": -38.79
 		},
 		"228162": {
 			"name": "Deceit",

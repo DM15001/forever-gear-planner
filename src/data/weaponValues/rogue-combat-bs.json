@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T16:25:54.828Z",
-	"inputs": "20dd6de0b5b5ba6b",
+	"generatedAt": "2026-12-16T18:28:22.376Z",
+	"inputs": "e21e00d33dea0a85",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -336,8 +336,8 @@
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
-			"offHand": -19.97,
-			"mainHand": -45.4
+			"mainHand": -45.4,
+			"offHand": -19.97
 		},
 		"15782": {
 			"name": "Beaststalker Blade",
@@ -712,15 +712,15 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -27.04,
-					"offHand": -17.07
+					"offHand": -17.07,
+					"mainHand": -27.04
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -18.91,
-			"mainHand": -36.71
+			"mainHand": -36.71,
+			"offHand": -18.91
 		},
 		"274517": {
 			"name": "Unerring Purpose",
