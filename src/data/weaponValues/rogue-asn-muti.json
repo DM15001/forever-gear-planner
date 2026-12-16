@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T03:05:00.797Z",
-	"inputs": "f1038b25bc0d2d05",
+	"generatedAt": "2026-12-16T05:05:52.327Z",
+	"inputs": "683a36774d4b56b6",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.31,
-			"mainHand": -29.09
+			"mainHand": -29.09,
+			"offHand": -3.31
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.6,
-			"mainHand": -36.98
+			"mainHand": -36.98,
+			"offHand": -14.6
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -36.83,
-			"offHand": -11.26
+			"offHand": -11.26,
+			"mainHand": -36.83
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -36.99,
-			"offHand": -14.84
+			"offHand": -14.84,
+			"mainHand": -36.99
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -155,8 +155,8 @@
 			"offHand": -14.91,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -37.41,
-					"offHand": -10.36
+					"offHand": -10.36,
+					"mainHand": -37.41
 				}
 			}
 		},
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -6.36,
-			"mainHand": -26.48
+			"mainHand": -26.48,
+			"offHand": -6.36
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -245,8 +245,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"offHand": -11.47,
-			"mainHand": -38.79
+			"mainHand": -38.79,
+			"offHand": -11.47
 		},
 		"228162": {
 			"name": "Deceit",
@@ -254,8 +254,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -11.81,
-			"mainHand": -44.28
+			"mainHand": -44.28,
+			"offHand": -11.81
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -264,8 +264,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -53.63,
-			"offHand": -17.57
+			"offHand": -17.57,
+			"mainHand": -53.63
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -283,6 +283,24 @@
 			"name": "Darkspear Insurgent's Spellblade",
 			"mainHand": -64.1
 		},
+		"272596": {
+			"name": "Premier High Warlord's Razor",
+			"mainHand": -4.97,
+			"offHand": 2.82
+		},
+		"272683": {
+			"name": "Premier High Warlord's Spellblade",
+			"mainHand": -45.55
+		},
+		"272843": {
+			"name": "Premier Grand Marshal's Dirk",
+			"mainHand": -4.97,
+			"offHand": 2.82
+		},
+		"272856": {
+			"name": "Premier Grand Marshal's Mageblade",
+			"mainHand": -45.55
+		},
 		"274271": {
 			"name": "Deadhead Blade",
 			"mainHand": -46.09,
@@ -296,8 +314,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -12.5,
-			"mainHand": -40.63
+			"mainHand": -40.63,
+			"offHand": -12.5
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -342,8 +360,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"offHand": 10.05,
 			"mainHand": -0.61,
+			"offHand": 10.05,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": 14.09,
@@ -378,8 +396,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"mainHand": -35.78,
-			"offHand": -9.62
+			"offHand": -9.62,
+			"mainHand": -35.78
 		},
 		"282010": {
 			"name": "Tusk of Grunter",

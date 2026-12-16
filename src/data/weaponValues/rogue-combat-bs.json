@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T03:16:57.164Z",
-	"inputs": "4c334da99ff0e3f9",
+	"generatedAt": "2026-12-16T05:23:27.351Z",
+	"inputs": "22b9f04fbab85927",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.48,
 			"offHand": -16.45,
+			"mainHand": -39.48,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.73,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.97,
-			"offHand": -14.46
+			"offHand": -14.46,
+			"mainHand": -38.97
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.8,
-			"mainHand": -24.38
+			"mainHand": -24.38,
+			"offHand": -3.8
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -264,8 +264,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"offHand": 0.14,
-			"mainHand": -16.15
+			"mainHand": -16.15,
+			"offHand": 0.14
 		},
 		"15216": {
 			"name": "Rune Sword",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -22.83,
-			"mainHand": -35.98
+			"mainHand": -35.98,
+			"offHand": -22.83
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -482,12 +482,12 @@
 		},
 		"18758": {
 			"name": "Specter's Blade",
-			"offHand": -11.61,
 			"mainHand": -18.83,
+			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.12,
-					"offHand": -4.91
+					"offHand": -4.91,
+					"mainHand": -12.12
 				}
 			}
 		},
@@ -585,8 +585,8 @@
 		},
 		"24222": {
 			"name": "The Shadowfoot Stabber",
-			"mainHand": -29.7,
-			"offHand": -17.79
+			"offHand": -17.79,
+			"mainHand": -29.7
 		},
 		"228162": {
 			"name": "Deceit",
@@ -612,8 +612,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -47.01,
-			"offHand": -26.65
+			"offHand": -26.65,
+			"mainHand": -47.01
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -639,6 +639,64 @@
 			"name": "Darkspear Insurgent's Spellblade",
 			"mainHand": -71.28
 		},
+		"272452": {
+			"name": "Premier High Warlord's Blade",
+			"offHand": -7.8
+		},
+		"272592": {
+			"name": "Premier High Warlord's Cleaver",
+			"offHand": -7.8
+		},
+		"272596": {
+			"name": "Premier High Warlord's Razor",
+			"mainHand": 13.94,
+			"offHand": -1.72
+		},
+		"272598": {
+			"name": "Premier High Warlord's Left Claw",
+			"offHand": -8.19
+		},
+		"272600": {
+			"name": "Premier High Warlord's Bludgeon",
+			"offHand": -2.3
+		},
+		"272683": {
+			"name": "Premier High Warlord's Spellblade",
+			"mainHand": -34.69
+		},
+		"272684": {
+			"name": "Premier High Warlord's Quickblade",
+			"offHand": 2.66
+		},
+		"272693": {
+			"name": "Premier Grand Marshal's Longsword",
+			"offHand": -7.8
+		},
+		"272839": {
+			"name": "Premier Grand Marshal's Handaxe",
+			"offHand": -7.8
+		},
+		"272843": {
+			"name": "Premier Grand Marshal's Dirk",
+			"mainHand": 13.94,
+			"offHand": -1.72
+		},
+		"272845": {
+			"name": "Premier Grand Marshal's Left Hand Blade",
+			"offHand": -8.19
+		},
+		"272847": {
+			"name": "Premier Grand Marshal's Punisher",
+			"offHand": -2.3
+		},
+		"272856": {
+			"name": "Premier Grand Marshal's Mageblade",
+			"mainHand": -34.69
+		},
+		"272859": {
+			"name": "Premier Grand Marshal's Swiftblade",
+			"offHand": 2.66
+		},
 		"274265": {
 			"name": "Brush Cutter",
 			"offHand": -35.96,
@@ -654,8 +712,8 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -27.04,
-					"offHand": -17.07
+					"offHand": -17.07,
+					"mainHand": -27.04
 				}
 			}
 		},
