@@ -2,6 +2,36 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-16: WoWSims 1f64274b13
+
+24 source gained
+
+**Source gained (24)**
+- Fang of the Forlorn (278223, epic 70, weapon): drop npc 253861 zone 16597
+- Yjn'raathma, Sword of the Still Wind (278224, epic 70, weapon): drop npc 250074 zone 16597
+- Moonsplitter Cord (278308, epic 65, waist): drop npc 249787 zone 16597
+- Froststride Sabatons (278316, epic 68, feet): drop npc 253861 zone 16597
+- Great Bear's Mark (278323, epic 68, neck): drop npc 253861 zone 16597
+- Primeval Beast Girdle (278393, epic 70, waist): drop npc 250074 zone 16597
+- Cloak of the Verdant Conclave (278446, epic 70, back): drop Council of Thorns zone 16597
+- Crown of Vigilance (278451, epic 70, head): drop npc 250074 zone 16597
+- Footwraps of Serenity (278455, epic 70, feet): drop Council of Thorns zone 16597
+- Bracers of Natural Order (278458, epic 70, wrist): drop Council of Thorns zone 16597
+- Idol of the Wild Court (278460, epic 70, ranged): drop Council of Thorns zone 16597
+- Shriekstep Slippers (278463, epic 70, feet): drop npc 250077 zone 16597
+- Sorlandris, Branch of a Thousand Shapes (278477, epic 70, weapon): drop npc 250079 zone 16597
+- Temerabor, Greatsword of Reckoning (278478, epic 70, weapon): drop npc 250079 zone 16597
+- Wild God's Favor (278487, epic 72, trinket): drop npc 250079 zone 16597
+- King's Covenant (278495, epic 72, neck): drop npc 250079 zone 16597
+- Astraea's Promise (278498, epic 75, finger): drop npc 250081 zone 16597
+- Kindred Bands (278499, epic 75, wrist): drop npc 257638 zone 16597
+- Convergence Plate (278500, epic 75, chest): drop npc 249787 zone 16597
+- Stillwind's Bindings (278502, epic 75, wrist): drop npc 250074 zone 16597
+- Starlight Throwing Knives (278540, epic 70, ranged): drop npc 249787 zone 16597
+- Bracers of the Unmade King (280208, epic 72, wrist): drop npc 250079 zone 16597
+- Ritualforged Breastplate (280210, epic 72, chest): drop npc 250079 zone 16597
+- Darkened Apotheosis Signet (280213, epic 72, finger): drop npc 250079 zone 16597
+
 ## 2026-12-16: WoWSims 0824b6242e
 
 7 new items
@@ -1145,10 +1175,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 
 **Other changes (1)**
 - Shell Launcher Shotgun (13146, rare 58, ranged): effects
-
-## 2026-11-25: WoWSims 589c7a574b
-
-1 removed items
-
-**Removed items (1)**
-- Vilerend Slicer (11603, rare 51, weapon)

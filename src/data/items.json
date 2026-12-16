@@ -210363,7 +210363,15 @@
 			"dps": 34.43,
 			"damageMin": 40,
 			"damageMax": 76
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278224,
@@ -210391,6 +210399,14 @@
 				"name": "Yjn'raathma, Sword of the Still Wind (1306933)",
 				"kind": "proc",
 				"ppm": 2.05
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -211909,7 +211925,15 @@
 			"hitRating": 10,
 			"critRating": 14,
 			"armor": 111
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278309,
@@ -212119,6 +212143,14 @@
 				"kind": "passive",
 				"durationMs": -1
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -212285,7 +212317,15 @@
 			"stamina": 16,
 			"expertiseRating": 10,
 			"defenseRating": 5
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 253861,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278389,
@@ -212388,7 +212428,15 @@
 			"holyDamage": 36,
 			"defenseRating": 8,
 			"armor": 445
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278394,
@@ -213483,7 +213531,15 @@
 			"expertiseRating": 16,
 			"defenseRating": 7,
 			"armor": 54
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278447,
@@ -213631,7 +213687,15 @@
 			"spellDamage": 13,
 			"critRating": 14,
 			"armor": 643
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278452,
@@ -213741,7 +213805,15 @@
 			"spirit": 18,
 			"critRating": 14,
 			"armor": 74
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278456,
@@ -213818,7 +213890,15 @@
 			"healingPower": 9,
 			"spellDamage": 9,
 			"armor": 195
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278459,
@@ -213855,6 +213935,14 @@
 			{
 				"name": "Idol of the Wild Court (1307400)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -213905,7 +213993,15 @@
 			"shadowDamage": 36,
 			"hitRating": 13,
 			"armor": 74
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250077,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278464,
@@ -214130,7 +214226,15 @@
 			"dps": 67.13,
 			"damageMin": 145,
 			"damageMax": 218
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278478,
@@ -214167,7 +214271,15 @@
 			"dps": 67.13,
 			"damageMin": 187,
 			"damageMax": 282
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278480,
@@ -214275,7 +214387,15 @@
 				"Beast"
 			]
 		},
-		"limitCategory": 721
+		"limitCategory": 721,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278488,
@@ -214307,7 +214427,15 @@
 			"healingPower": 27,
 			"spellDamage": 27,
 			"hitRating": 11
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278496,
@@ -214374,7 +214502,15 @@
 			"spellDamage": 13,
 			"spirit": 14
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250081,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278499,
@@ -214390,7 +214526,15 @@
 			"intellect": 11,
 			"hitRating": 10,
 			"armor": 208
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 257638,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278500,
@@ -214408,7 +214552,15 @@
 			"holyDamage": 24,
 			"expertiseRating": 12,
 			"armor": 846
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278501,
@@ -214456,7 +214608,15 @@
 			"stamina": 11,
 			"hitRating": 10,
 			"armor": 97
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250074,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278503,
@@ -215014,6 +215174,14 @@
 				"name": "Increase Threat All 01 (1292683)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 249787,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -215486,6 +215654,22 @@
 			"intellect": 24,
 			"critRating": 14
 		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Giant"
+				],
+				"stats": {
+					"attackPower": 42,
+					"rangedAttackPower": 42
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Giant"
+			]
+		},
 		"weapon": {
 			"type": "polearm",
 			"hand": "twoHand",
@@ -215666,6 +215850,21 @@
 			"spellDamage": 13,
 			"hitRating": 10,
 			"armor": 59
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"spellDamage": 28
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
 		},
 		"sources": [
 			{
@@ -215923,6 +216122,21 @@
 			"healingPower": 98,
 			"spellDamage": 98,
 			"spellPiercing": 3
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"spellDamage": 19
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
 		},
 		"weapon": {
 			"type": "fist",
@@ -221871,7 +222085,15 @@
 			"spellDamage": 18,
 			"spellPiercing": 3,
 			"armor": 48
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 280209,
@@ -221913,7 +222135,15 @@
 			"spellDamage": 23,
 			"hitRating": 10,
 			"armor": 458
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 280211,
@@ -221966,6 +222196,14 @@
 			{
 				"name": "Resist Fear 05 (1306680)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -232121,6 +232359,21 @@
 			"spellDamage": 18,
 			"spirit": 15,
 			"armor": 85
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"spellDamage": 26
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
 		}
 	},
 	{
@@ -232905,6 +233158,21 @@
 		"reqLvl": 60,
 		"stats": {
 			"natureResistance": 20
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Beast"
+				],
+				"stats": {
+					"spellDamage": 53
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Beast"
+			]
 		},
 		"limitCategory": 721,
 		"sources": [
