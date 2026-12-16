@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T20:43:17.564Z",
-	"inputs": "009c45e183fc2170",
+	"generatedAt": "2026-12-15T23:16:14.741Z",
+	"inputs": "abd8f875ed58b36b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1223,6 +1223,19 @@
 		"278668": {
 			"name": "The Tangleclaw",
 			"mainHand": -59.38
+		},
+		"278670": {
+			"name": "Edge of Obsession",
+			"mainHand": -23.3,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -16.29
+				}
+			}
+		},
+		"278671": {
+			"name": "Parallax",
+			"mainHand": -26.17
 		},
 		"278991": {
 			"name": "Ancient Verdict",

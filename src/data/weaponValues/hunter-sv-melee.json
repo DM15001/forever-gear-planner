@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-15T21:19:46.529Z",
-	"inputs": "e5a5def46280383a",
+	"generatedAt": "2026-12-15T23:40:56.822Z",
+	"inputs": "81ca11251af76c69",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -24,8 +24,8 @@
 		},
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -57.69,
-			"offHand": -20.04
+			"offHand": -20.04,
+			"mainHand": -57.69
 		},
 		"2244": {
 			"name": "Krol Blade",
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -59.34,
-			"offHand": -19.33
+			"offHand": -19.33,
+			"mainHand": -59.34
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -207,8 +207,8 @@
 			"offHand": -39.09,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -36.56,
-					"offHand": -39.09
+					"offHand": -39.09,
+					"mainHand": -36.56
 				}
 			}
 		},
@@ -471,8 +471,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -50.29,
-			"mainHand": -45.88
+			"mainHand": -45.88,
+			"offHand": -50.29
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"offHand": -34.39,
-			"mainHand": -52.04
+			"mainHand": -52.04,
+			"offHand": -34.39
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -567,8 +567,8 @@
 			"offHand": -22.14,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -18.72,
-					"mainHand": -67.67
+					"mainHand": -67.67,
+					"offHand": -18.72
 				}
 			}
 		},
@@ -679,8 +679,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"offHand": -36.48,
 			"mainHand": -29.77,
+			"offHand": -36.48,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -25.66,
@@ -721,8 +721,8 @@
 		},
 		"18463": {
 			"name": "Ogre Pocket Knife",
-			"mainHand": -39.06,
-			"offHand": -41.52
+			"offHand": -41.52,
+			"mainHand": -39.06
 		},
 		"18482": {
 			"name": "Ogre Toothpick Shooter",
@@ -817,8 +817,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -55.93,
-			"offHand": -24.5
+			"offHand": -24.5,
+			"mainHand": -55.93
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -852,13 +852,13 @@
 		},
 		"19554": {
 			"name": "Protector's Sword",
-			"offHand": -45.13,
-			"mainHand": -15.77
+			"mainHand": -15.77,
+			"offHand": -45.13
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"mainHand": -30.69,
-			"offHand": -49.2
+			"offHand": -49.2,
+			"mainHand": -30.69
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -951,8 +951,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"mainHand": -80.09,
-			"offHand": -28.32
+			"offHand": -28.32,
+			"mainHand": -80.09
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -963,6 +963,11 @@
 			"name": "Great Bear Claw",
 			"offHand": -41.71,
 			"mainHand": -39.77
+		},
+		"269027": {
+			"name": "Sonya's Darkened Glaive",
+			"mainHand": -4.12,
+			"offHand": -38.46
 		},
 		"270107": {
 			"name": "Bloodstained Longbow",
@@ -1069,40 +1074,40 @@
 		},
 		"272859": {
 			"name": "Premier Grand Marshal's Swiftblade",
-			"offHand": -8.56,
-			"mainHand": -21.07
+			"mainHand": -21.07,
+			"offHand": -8.56
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -27.72,
 			"offHand": -53.04,
+			"mainHand": -27.72,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -15.9,
-					"offHand": -49.04
+					"offHand": -49.04,
+					"mainHand": -15.9
 				}
 			}
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -26.78,
 			"mainHand": -71.85,
+			"offHand": -26.78,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -62.86,
-					"offHand": -22.98
+					"offHand": -22.98,
+					"mainHand": -62.86
 				}
 			}
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -69.91,
-			"offHand": -19.91
+			"offHand": -19.91,
+			"mainHand": -69.91
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"offHand": -50.89,
-			"mainHand": -31.33
+			"mainHand": -31.33,
+			"offHand": -50.89
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1135,8 +1140,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.47,
 			"offHand": -46.24,
+			"mainHand": -40.47,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.93,
@@ -1150,8 +1155,8 @@
 			"mainHand": -71.99,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -67.53,
-					"offHand": -18.14
+					"offHand": -18.14,
+					"mainHand": -67.53
 				}
 			}
 		},
@@ -1197,10 +1202,15 @@
 			"mainHand": -20.99,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -20.99,
-					"offHand": 0.2
+					"offHand": 0.2,
+					"mainHand": -20.99
 				}
 			}
+		},
+		"278665": {
+			"name": "Riftbite",
+			"mainHand": -27.09,
+			"offHand": -20.77
 		},
 		"278666": {
 			"name": "Crystalstring Hornbow",
@@ -1210,10 +1220,25 @@
 			"name": "The Tangleclaw",
 			"mainHand": -39.04
 		},
+		"278670": {
+			"name": "Edge of Obsession",
+			"offHand": -13.08,
+			"mainHand": -36.85,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -29.82,
+					"offHand": -5.55
+				}
+			}
+		},
+		"278957": {
+			"name": "Buriza-Do Kyanon",
+			"ranged": -2.22
+		},
 		"279259": {
 			"name": "Ironwood Blade",
-			"offHand": -32.28,
-			"mainHand": -11.87
+			"mainHand": -11.87,
+			"offHand": -32.28
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
@@ -1255,13 +1280,13 @@
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
-			"offHand": -38.55,
-			"mainHand": -19.76
+			"mainHand": -19.76,
+			"offHand": -38.55
 		},
 		"280077": {
 			"name": "Fist of Revelation",
-			"offHand": -42.28,
-			"mainHand": -64.97
+			"mainHand": -64.97,
+			"offHand": -42.28
 		},
 		"280083": {
 			"name": "Truesight Rifle",
@@ -1328,8 +1353,8 @@
 			"offHand": -12.74,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -55.93,
-					"offHand": -9.3
+					"offHand": -9.3,
+					"mainHand": -55.93
 				}
 			}
 		},
