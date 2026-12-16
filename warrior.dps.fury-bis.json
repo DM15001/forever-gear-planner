@@ -1,0 +1,133 @@
+{
+  "apiVersion": 4,
+  "raidBuffs": {
+    "markOfTheWild": true,
+    "powerWordFortitude": true,
+    "strengthOfEarthTotem": 1,
+    "graceOfAirTotem": 1,
+    "windfuryTotem": true,
+    "leaderOfThePack": true
+  },
+  "debuffs": {
+    "curseOfRecklessness": true,
+    "faerieFire": true,
+    "exposeArmor": true,
+    "sunderArmor": true,
+    "giftOfArthas": true
+  },
+  "partyBuffs": {
+  },
+  "player": {
+    "apiVersion": 4,
+    "race": "RaceOrc",
+    "class": "ClassWarrior",
+    "equipment": {
+      "items": [
+        {"id":278488,"enchant":2543},
+        {"id":279498,"enchant":856},
+        {"id":280903},
+        {"id":278412,"enchant":7667},
+        {"id":278452,"enchant":1891},
+        {"id":278977,"enchant":1885},
+        {"id":278537,"enchant":8207},
+        {"id":278308},
+        {"id":278486,"enchant":2543},
+        {"id":280900,"enchant":1887},
+        {"id":278311},
+        {"id":280212},
+        {"id":11815},
+        {"id":22321},
+        {"id":17068,"enchant":1900},
+        {"id":278218,"enchant":1900},
+        {"id":278666}
+      ]
+    },
+    "consumables": {
+      "flaskId": 274274,
+      "foodId": 20452,
+      "explosiveId": 260814,
+      "mhImbueId": 18262,
+      "ohImbueId": 18262,
+      "extraIds": [
+        10646,
+        12451,
+        12460,
+        5206,
+        8410,
+        12217
+      ],
+      "elixirIds": [
+        13452
+      ],
+      "resourcePotId": 13442
+    },
+    "bonusStats": {
+      "apiVersion": 4,
+      "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
+      "pseudoStats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]
+    },
+    "itemSwap": {"items":[{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{},{}],"prepullBonusStats":{"apiVersion":4,"stats":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"pseudoStats":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}},
+    "buffs": {
+      "greaterBlessingOfKings": true,
+      "greaterBlessingOfMight": 1
+    },
+    "dpsWarrior": {
+      "options": {
+        "classOptions": {
+          "defaultStance": "WarriorStanceBerserker",
+          "startingRage": 50,
+          "stanceSnapshot": true,
+          "useBattleShout": true,
+          "queueDelay": 250
+        }
+      }
+    },
+    "talentsString": "30303213102-050530035122100231",
+    "profession1": "Engineering",
+    "profession2": "Blacksmithing",
+    "cooldowns": {
+    },
+    "rotation": {
+      "type": "TypeSimple",
+      "simple": {
+        "specRotationJson": "{\"spec\":\"DpsWarriorSpecFury\",\"useOverpower\":true,\"sunderArmor\":\"WarriorSunderHelp\",\"useRend\":true,\"useStanceDance\":true,\"useHamstring\":true}",
+        "cooldowns": {
+        }
+      }
+    },
+    "reactionTimeMs": 150,
+    "reactionTimeMaxMs": 350,
+    "distanceFromTarget": 25,
+    "healingModel": {
+    }
+  },
+  "encounter": {
+    "apiVersion": 4,
+    "duration": 180,
+    "durationVariation": 5,
+    "executeProportion20": 0.2,
+    "executeProportion35": 0.35,
+    "targets": [
+      {
+        "id": 31146,
+        "name": "Raid Target",
+        "level": 63,
+        "stats": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,337.47,0,0,0,0,0,0,0,0,0,54,0,0,3731,0,1428900,0,0,0,0,0,0,0,0,0,0],
+        "minBaseDamage": 5085.15,
+        "damageSpread": 0.116,
+        "swingSpeed": 3,
+        "parryHaste": true,
+        "canCrush": true,
+        "creatureMeleeDamageMod": 1.05
+      }
+    ],
+    "areaTypes": [
+      "AreaTypeForestGrassland",
+      "AreaTypeMountainous"
+    ],
+    "zoneId": 16597
+  },
+  "healingSettings": {
+    "groupSize": 10
+  }
+}
