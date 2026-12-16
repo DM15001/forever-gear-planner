@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T11:23:59.093Z",
-	"inputs": "10d549eefa772915",
+	"generatedAt": "2026-12-16T14:16:08.200Z",
+	"inputs": "3b2483c8175721d6",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,8 +56,8 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"mainHand": -59.34,
-			"offHand": -19.33
+			"offHand": -19.33,
+			"mainHand": -59.34
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
@@ -98,13 +98,13 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"mainHand": -76.2,
-			"offHand": -23.48
+			"offHand": -23.48,
+			"mainHand": -76.2
 		},
 		"10797": {
 			"name": "Firebreather",
-			"offHand": -38.09,
-			"mainHand": -41.11
+			"mainHand": -41.11,
+			"offHand": -38.09
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -315,8 +315,8 @@
 		},
 		"13015": {
 			"name": "Serathil",
-			"mainHand": -44.74,
-			"offHand": -29.09
+			"offHand": -29.09,
+			"mainHand": -44.74
 		},
 		"13022": {
 			"name": "Gryphonwing Long Bow",
@@ -350,8 +350,8 @@
 		},
 		"13198": {
 			"name": "Hurd Smasher",
-			"mainHand": -50.7,
-			"offHand": -27.93
+			"offHand": -27.93,
+			"mainHand": -50.7
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -38.59,
-			"mainHand": -15.4
+			"mainHand": -15.4,
+			"offHand": -38.59
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -452,8 +452,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -60.6,
-			"offHand": -25.7
+			"offHand": -25.7,
+			"mainHand": -60.6
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -491,8 +491,8 @@
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -88.35,
-			"offHand": -28.79
+			"offHand": -28.79,
+			"mainHand": -88.35
 		},
 		"15246": {
 			"name": "Demon Blade",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -38.67,
-			"mainHand": -51.4
+			"mainHand": -51.4,
+			"offHand": -38.67
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -679,8 +679,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -29.77,
 			"offHand": -36.48,
+			"mainHand": -29.77,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -25.66,
@@ -827,8 +827,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -20.85,
-			"mainHand": -70.84
+			"mainHand": -70.84,
+			"offHand": -20.85
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -847,8 +847,8 @@
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
-			"mainHand": -30.69,
-			"offHand": -49.2
+			"offHand": -49.2,
+			"mainHand": -30.69
 		},
 		"19554": {
 			"name": "Protector's Sword",
@@ -1030,8 +1030,8 @@
 		},
 		"272684": {
 			"name": "Premier High Warlord's Quickblade",
-			"mainHand": -21.26,
-			"offHand": -12.22
+			"offHand": -12.22,
+			"mainHand": -21.26
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
@@ -1040,8 +1040,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 15.75,
-			"offHand": -37.41
+			"offHand": -37.41,
+			"mainHand": 15.75
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1079,8 +1079,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"mainHand": -27.72,
 			"offHand": -53.04,
+			"mainHand": -27.72,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -49.04,
@@ -1198,8 +1198,8 @@
 		},
 		"278461": {
 			"name": "Secare'alas, Edge of Shattering Skies",
-			"mainHand": -20.99,
 			"offHand": 0.2,
+			"mainHand": -20.99,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -20.99,
@@ -1227,8 +1227,8 @@
 		},
 		"278670": {
 			"name": "Edge of Obsession",
-			"offHand": -13.08,
 			"mainHand": -36.85,
+			"offHand": -13.08,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -29.82,
@@ -1340,8 +1340,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"mainHand": -31.63,
-			"offHand": -42.36
+			"offHand": -42.36,
+			"mainHand": -31.63
 		},
 		"284230": {
 			"name": "Rage Paw",

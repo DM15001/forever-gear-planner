@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T11:27:09.991Z",
-	"inputs": "2a8c3488a634e9ea",
+	"generatedAt": "2026-12-16T14:12:27.369Z",
+	"inputs": "c05abd64ed81263f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.39,
-			"offHand": -9.28
+			"offHand": -9.28,
+			"mainHand": -25.39
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.48,
 			"offHand": -16.45,
+			"mainHand": -39.48,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.73,
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.97,
-			"offHand": -14.46
+			"offHand": -14.46,
+			"mainHand": -38.97
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -12,
-			"mainHand": -14.2
+			"mainHand": -14.2,
+			"offHand": -12
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.8,
-			"mainHand": -24.38
+			"mainHand": -24.38,
+			"offHand": -3.8
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -264,8 +264,8 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"offHand": 0.14,
-			"mainHand": -16.15
+			"mainHand": -16.15,
+			"offHand": 0.14
 		},
 		"15216": {
 			"name": "Rune Sword",
@@ -493,8 +493,8 @@
 		},
 		"19099": {
 			"name": "Glacial Blade",
-			"mainHand": -15.01,
-			"offHand": -10.34
+			"offHand": -10.34,
+			"mainHand": -15.01
 		},
 		"19100": {
 			"name": "Electrified Dagger",
@@ -516,8 +516,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -20.02,
-			"offHand": -11.42
+			"offHand": -11.42,
+			"mainHand": -20.02
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -526,13 +526,13 @@
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
-			"mainHand": -20.02,
-			"offHand": -11.42
+			"offHand": -11.42,
+			"mainHand": -20.02
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -38.07,
-			"offHand": -20.66
+			"offHand": -20.66,
+			"mainHand": -38.07
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -612,8 +612,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -26.65,
-			"mainHand": -47.01
+			"mainHand": -47.01,
+			"offHand": -26.65
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -869,8 +869,8 @@
 		},
 		"280021": {
 			"name": "Tooth of the Matriarch",
-			"mainHand": -18.2,
-			"offHand": -9.78
+			"offHand": -9.78,
+			"mainHand": -18.2
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
@@ -925,8 +925,8 @@
 			"offHand": -8.31,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -15.57,
-					"offHand": -3.52
+					"offHand": -3.52,
+					"mainHand": -15.57
 				}
 			}
 		},

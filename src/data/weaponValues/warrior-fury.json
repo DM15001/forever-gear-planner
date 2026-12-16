@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T13:14:52.077Z",
-	"inputs": "a5e3fd70160c66b6",
+	"generatedAt": "2026-12-16T15:11:58.923Z",
+	"inputs": "e295597a56cc0e1f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -264,8 +264,8 @@
 		},
 		"12061": {
 			"name": "Blade of Reckoning",
-			"offHand": -22.64,
 			"mainHand": -63.07,
+			"offHand": -22.64,
 			"inFight": {
 				"mobType:Dragonkin": {
 					"mainHand": -61.02,
@@ -317,8 +317,8 @@
 		},
 		"12773": {
 			"name": "Ornate Thorium Handaxe",
-			"mainHand": -90.76,
-			"offHand": -21.29
+			"offHand": -21.29,
+			"mainHand": -90.76
 		},
 		"12774": {
 			"name": "Dawn's Edge",
@@ -489,8 +489,8 @@
 		},
 		"13984": {
 			"name": "Darrowspike",
-			"offHand": -19.31,
-			"mainHand": -103.94
+			"mainHand": -103.94,
+			"offHand": -19.31
 		},
 		"14024": {
 			"name": "Frightalon",
@@ -528,8 +528,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -23.54,
-			"mainHand": -101.07
+			"mainHand": -101.07,
+			"offHand": -23.54
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -562,8 +562,8 @@
 		},
 		"15238": {
 			"name": "Warlord's Axe",
-			"offHand": -28.76,
-			"mainHand": -77.02
+			"mainHand": -77.02,
+			"offHand": -28.76
 		},
 		"15239": {
 			"name": "Felstone Reaver",
@@ -633,8 +633,8 @@
 		},
 		"15806": {
 			"name": "Mirah's Song",
-			"offHand": -6.72,
-			"mainHand": -69.11
+			"mainHand": -69.11,
+			"offHand": -6.72
 		},
 		"15814": {
 			"name": "Hameya's Slayer",
@@ -670,8 +670,8 @@
 		},
 		"17068": {
 			"name": "Deathbringer",
-			"offHand": -3.24,
-			"mainHand": 25.31
+			"mainHand": 25.31,
+			"offHand": -3.24
 		},
 		"17075": {
 			"name": "Vis'kag the Bloodletter",
@@ -735,8 +735,8 @@
 			"offHand": -15.02,
 			"inFight": {
 				"mobType:Elemental": {
-					"mainHand": -44.34,
-					"offHand": -9.3
+					"offHand": -9.3,
+					"mainHand": -44.34
 				}
 			}
 		},
@@ -793,8 +793,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -15.71,
 			"mainHand": -71.51,
+			"offHand": -15.71,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -12.09,
@@ -817,8 +817,8 @@
 			"mainHand": -76.3,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -6.97,
-					"mainHand": -73.5
+					"mainHand": -73.5,
+					"offHand": -6.97
 				}
 			}
 		},
@@ -845,8 +845,8 @@
 		},
 		"19103": {
 			"name": "Frostbite",
-			"mainHand": -19.89,
-			"offHand": -8.36
+			"offHand": -8.36,
+			"mainHand": -19.89
 		},
 		"19104": {
 			"name": "Stormstrike Hammer",
@@ -983,8 +983,8 @@
 		},
 		"250618": {
 			"name": "Bagh Nakh",
-			"offHand": -12.53,
-			"mainHand": -27.15
+			"mainHand": -27.15,
+			"offHand": -12.53
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -1044,8 +1044,8 @@
 		},
 		"272452": {
 			"name": "Premier High Warlord's Blade",
-			"mainHand": 17.04,
-			"offHand": -0.08
+			"offHand": -0.08,
+			"mainHand": 17.04
 		},
 		"272592": {
 			"name": "Premier High Warlord's Cleaver",
@@ -1067,8 +1067,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"offHand": -0.08,
-			"mainHand": 17.04
+			"mainHand": 17.04,
+			"offHand": -0.08
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1085,8 +1085,8 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 17.04,
-			"offHand": -0.08
+			"offHand": -0.08,
+			"mainHand": 17.04
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
@@ -1215,8 +1215,8 @@
 			"offHand": -13.84,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -19.83,
-					"offHand": -5.58
+					"offHand": -5.58,
+					"mainHand": -19.83
 				}
 			}
 		},
@@ -1280,8 +1280,8 @@
 		},
 		"278555": {
 			"name": "Deepscar Knucklebreaker",
-			"mainHand": 10.17,
 			"offHand": 3.09,
+			"mainHand": 10.17,
 			"inFight": {
 				"mobType:Humanoid": {
 					"offHand": 16.45,
@@ -1321,8 +1321,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -25.49,
-			"mainHand": -115.24
+			"mainHand": -115.24,
+			"offHand": -25.49
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -1350,8 +1350,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -10.93,
-			"mainHand": -42.24
+			"mainHand": -42.24,
+			"offHand": -10.93
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
@@ -1402,8 +1402,8 @@
 		},
 		"284157": {
 			"name": "Ranger Lord's Longsword",
-			"offHand": -21.84,
-			"mainHand": -53.83
+			"mainHand": -53.83,
+			"offHand": -21.84
 		},
 		"284230": {
 			"name": "Rage Paw",
