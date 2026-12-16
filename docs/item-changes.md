@@ -2,6 +2,18 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-16: WoWSims 91da52dadb
+
+6 other changes
+
+**Other changes (6)**
+- Deathbringer (17068, epic 70, weapon): effects
+- Eskhandar's Left Claw (18202, epic 70, weapon): effects
+- Yjn'raathma, Sword of the Still Wind (278224, epic 70, weapon): effects
+- Secare'alas, Edge of Shattering Skies (278461, epic 70, weapon): effects
+- Hexcalibur (278661, epic 70, weapon): effects
+- Amalgamation Splitter (280207, epic 70, weapon): effects
+
 ## 2026-12-16: WoWSims 1f64274b13
 
 24 source gained
@@ -1168,10 +1180,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 **Other changes (2)**
 - Don Rodrigo's Band (21563, epic 60, finger): classes
 - Magician's Cord (272393, epic 60, waist): classes
-
-## 2026-11-25: WoWSims df07dfe400
-
-1 other changes
-
-**Other changes (1)**
-- Shell Launcher Shotgun (13146, rare 58, ranged): effects
