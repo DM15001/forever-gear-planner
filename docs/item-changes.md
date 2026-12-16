@@ -2,6 +2,149 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-16: WoWSims c34903c57d
+
+11 new items, 310 stats changed, 310 other changes
+
+**New items (11)**
+- Sayaadstep Sandals (278556, epic 70, feet): no source
+- Umbrinoth's Heart (278913, epic 72, neck): no source
+- Circlet of Preserved Moments (278940, epic 70, head): no source
+- Deepburn Mantle (278946, epic 72, shoulder): no source
+- Darlissa's Embrace (278964, epic 70, chest): no source
+- Kilt of Eternal Devotion (278967, epic 70, legs): no source
+- Footpads of Final Judgment (278976, epic 72, feet): no source
+- Nightwarden Bindings (278977, epic 72, wrist): no source
+- Warden's Resolve (278979, epic 72, chest): no source
+- Legionmaster's Handgrips (278988, epic 72, hands): no source
+- Band of Fallen Ambition (280212, epic 72, finger): no source
+
+**Stats changed (310)**
+- Premier High Warlord's Blade (272452, epic 68, weapon): stamina 2 → 14, attackPower 24 → 21, rangedAttackPower 24 → 21, critRating 14 → 7, dps 47.34 → 49.84, damageMin 109 → 115, damageMax 165 → 173
+- Premier Warlord's Magus Cowl (272498, epic 68, head): stamina 37 → 38, armor 81 → 85
+- Premier General's Magus Trousers (272499, epic 70, legs): stamina 34 → 35, intellect 17 → 18, healingPower 18 → 19, spellDamage 18 → 19, armor 88 → 94
+- Premier Warlord's Magus Raiment (272500, epic 70, chest): stamina 34 → 35, intellect 12 → 13, healingPower 18 → 19, spellDamage 18 → 19, critRating 14 → 15, armor 100 → 107
+- Premier General's Magus Amice (272501, epic 68, shoulder): stamina 26 → 27, armor 75 → 78
+- Premier Legionnaire's Magus Sash (272502, epic 68, waist): stamina 26 → 27, armor 56 → 59
+- Premier Legionnaire's Magus Cuffs (272503, epic 68, wrist): stamina 20 → 21, armor 44 → 46
+- Premier Centurion's Magus Boots (272504, epic 68, feet): stamina 26 → 27, armor 69 → 72
+- Premier Champion's Magus Handguards (272505, epic 68, hands): stamina 26 → 27, armor 63 → 65
+- Premier Warlord's Mortarplate Armor (272506, epic 70, chest): strength 21 → 22, stamina 34 → 35, critRating 14 → 15, armor 738 → 792
+- Premier Warlord's Mortarplate Headpiece (272507, epic 68, head): stamina 34 → 35, armor 599 → 626, bonusArmor 70 → 71
+- Premier General's Mortarplate Leggings (272508, epic 70, legs): strength 21 → 22, agility 13 → 14, stamina 34 → 35, armor 646 → 693
+- Premier General's Mortarplate Shoulders (272509, epic 68, shoulder): stamina 26 → 27, armor 553 → 578
+- Premier Centurion's Mortarplate Boots (272510, epic 68, feet): agility 11 → 12, stamina 28 → 29, armor 507 → 530
+- Premier Legionnaire's Mortarplate Armguards (272511, epic 68, wrist): stamina 21 → 22, armor 323 → 337
+- Premier Legionnaire's Mortarplate Girdle (272512, epic 68, waist): stamina 26 → 27, armor 415 → 433
+- Premier Champion's Mortarplate Gauntlets (272513, epic 68, hands): stamina 26 → 27, armor 461 → 482
+- Premier Warlord's Dragonhide Hauberk (272514, epic 70, chest): strength 12 → 13, stamina 37 → 39, critRating 14 → 15, armor 197 → 210
+- Premier Warlord's Dragonhide Helmet (272515, epic 68, head): strength 18 → 19, stamina 37 → 38, armor 160 → 167, bonusArmor 50 → 51
+- Premier General's Dragonhide Epaulets (272516, epic 68, shoulder): stamina 28 → 29, armor 148 → 154, bonusArmor 40 → 41
+- Premier General's Dragonhide Leggings (272517, epic 70, legs): strength 17 → 18, stamina 34 → 35, dodgeRating 12 → 13, armor 173 → 184
+- Premier Legionnaire's Dragonhide Bracers (272518, epic 68, wrist): stamina 20 → 21, armor 86 → 90
+- Premier Centurion's Dragonhide Boots (272519, epic 68, feet): stamina 26 → 27, armor 136 → 141
+- Premier Champion's Dragonhide Gloves (272520, epic 68, hands): stamina 26 → 27, armor 123 → 128, bonusArmor 40 → 41
+- Premier Legionnaire's Dragonhide Belt (272521, epic 68, waist): stamina 26 → 27, armor 111 → 115
+- Premier Legionnaire's Shadowhide Girdle (272522, epic 68, waist): stamina 26 → 27, armor 111 → 115
+- Premier Centurion's Shadowhide Treads (272523, epic 68, feet): agility 20 → 21, stamina 26 → 27, armor 136 → 141, bonusArmor 40 → 41
+- Premier Legionnaire's Shadowhide Armsplints (272524, epic 68, wrist): stamina 21 → 22, armor 86 → 90
+- Premier Champion's Shadowhide Mitts (272525, epic 68, hands): stamina 26 → 27, attackPower 28 → 29, rangedAttackPower 28 → 29, armor 123 → 128
+- Premier Warlord's Shadowhide Helm (272526, epic 68, head): stamina 37 → 38, armor 160 → 167
+- Premier General's Shadowhide Spaulders (272527, epic 68, shoulder): stamina 26 → 27, attackPower 28 → 29, rangedAttackPower 28 → 29, armor 148 → 154
+- Premier Warlord's Shadowhide Breastplate (272528, epic 70, chest): stamina 37 → 39, attackPower 32 → 33, rangedAttackPower 32 → 33, critRating 14 → 15, armor 197 → 210
+- Premier General's Shadowhide Legguards (272529, epic 70, legs): agility 17 → 18, stamina 37 → 39, dodgeRating 12 → 13, armor 173 → 184
+- Premier Warlord's Chain Chestpiece (272530, epic 70, chest): agility 18 → 19, stamina 34 → 35, intellect 12 → 13, attackPower 24 → 25, rangedAttackPower 24 → 25, armor 416 → 446
+- Premier Warlord's Chain Helmet (272531, epic 68, head): stamina 34 → 35, attackPower 24 → 25, rangedAttackPower 24 → 25, armor 338 → 353
+- Premier General's Chain Legguards (272532, epic 70, legs): agility 17 → 18, stamina 34 → 35, intellect 12 → 13, dodgeRating 12 → 13, armor 364 → 390
+- Premier General's Chain Shoulders (272533, epic 68, shoulder): stamina 26 → 27, attackPower 18 → 19, rangedAttackPower 18 → 19, armor 312 → 326
+- Premier Centurion's Chain Sabatons (272534, epic 68, feet): stamina 26 → 27, attackPower 18 → 19, rangedAttackPower 18 → 19, armor 286 → 298
+- Premier Legionnaire's Chain Wristguards (272535, epic 68, wrist): stamina 21 → 22, armor 182 → 190
+- Premier Champion's Chain Gloves (272536, epic 68, hands): stamina 27 → 28, attackPower 18 → 19, rangedAttackPower 18 → 19, armor 260 → 271
+- Premier Legionnaire's Chain Girdle (272537, epic 68, waist): stamina 26 → 27, armor 234 → 244
+- Premier Centurion's Linked Boots (272538, epic 68, feet): stamina 21 → 22, armor 286 → 298
+- Premier Champion's Linked Gauntlets (272539, epic 68, hands): stamina 26 → 27, armor 260 → 271
+- Premier Legionnaire's Linked Waistband (272540, epic 68, waist): stamina 26 → 27, armor 234 → 244
+- Premier Legionnaire's Linked Bracers (272541, epic 68, wrist): stamina 20 → 21, armor 182 → 190
+- Premier Warlord's Linked Armor (272542, epic 70, chest): strength 16 → 17, stamina 34 → 35, critRating 14 → 15, armor 416 → 446
+- Premier Warlord's Linked Helm (272543, epic 68, head): stamina 34 → 35, armor 338 → 353
+- Premier General's Linked Leggings (272544, epic 70, legs): strength 18 → 19, stamina 34 → 35, dodgeRating 12 → 13, armor 364 → 390
+- Premier General's Linked Spaulders (272545, epic 68, shoulder): stamina 26 → 27, armor 312 → 326
+- Premier Centurion's Felweave Boots (272554, epic 68, feet): stamina 26 → 27, intellect 12 → 13, healingPower 18 → 19, spellDamage 18 → 19, armor 69 → 72
+- Premier Legionnaire's Felweave Bracers (272555, epic 68, wrist): stamina 20 → 21, armor 44 → 46
+- Premier Champion's Felweave Gloves (272556, epic 68, hands): stamina 26 → 27, armor 63 → 65
+- Premier Legionnaire's Felweave Belt (272557, epic 68, waist): stamina 26 → 27, armor 56 → 59
+- Premier General's Felweave Mantle (272558, epic 68, shoulder): stamina 26 → 27, armor 75 → 78
+- Premier Warlord's Felweave Hood (272559, epic 68, head): stamina 34 → 35, armor 81 → 85, bonusArmor 40 → 41
+- Premier Warlord's Felweave Robe (272560, epic 70, chest): stamina 34 → 35, intellect 12 → 13, healingPower 23 → 24, spellDamage 23 → 24, armor 100 → 107
+- Premier General's Felweave Pants (272561, epic 70, legs): stamina 34 → 35, intellect 20 → 21, healingPower 18 → 19, spellDamage 18 → 19, armor 88 → 94
+- Premier Centurion's Satin Boots (272570, epic 68, feet): stamina 26 → 27, healingPower 19 → 20, spellDamage 19 → 20, armor 69 → 72
+- Premier Legionnaire's Satin Bracers (272571, epic 68, wrist): stamina 20 → 21, armor 44 → 46
+- Premier Champion's Satin Gloves (272572, epic 68, hands): stamina 26 → 27, armor 63 → 65
+- … and 250 more
+
+**Other changes (310)**
+- Premier High Warlord's Blade (272452, epic 68, weapon): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Magus Cowl (272498, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier General's Magus Trousers (272499, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier Warlord's Magus Raiment (272500, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier General's Magus Amice (272501, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Magus Sash (272502, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Magus Cuffs (272503, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Magus Boots (272504, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Magus Handguards (272505, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Mortarplate Armor (272506, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier Warlord's Mortarplate Headpiece (272507, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier General's Mortarplate Leggings (272508, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier General's Mortarplate Shoulders (272509, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Mortarplate Boots (272510, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Mortarplate Armguards (272511, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Mortarplate Girdle (272512, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Mortarplate Gauntlets (272513, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Dragonhide Hauberk (272514, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier Warlord's Dragonhide Helmet (272515, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier General's Dragonhide Epaulets (272516, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier General's Dragonhide Leggings (272517, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier Legionnaire's Dragonhide Bracers (272518, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Dragonhide Boots (272519, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Dragonhide Gloves (272520, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Dragonhide Belt (272521, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Shadowhide Girdle (272522, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Shadowhide Treads (272523, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Shadowhide Armsplints (272524, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Shadowhide Mitts (272525, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Shadowhide Helm (272526, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier General's Shadowhide Spaulders (272527, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Shadowhide Breastplate (272528, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier General's Shadowhide Legguards (272529, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier Warlord's Chain Chestpiece (272530, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier Warlord's Chain Helmet (272531, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier General's Chain Legguards (272532, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier General's Chain Shoulders (272533, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Chain Sabatons (272534, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Chain Wristguards (272535, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Chain Gloves (272536, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Chain Girdle (272537, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Linked Boots (272538, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Linked Gauntlets (272539, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Linked Waistband (272540, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Linked Bracers (272541, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Linked Armor (272542, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier Warlord's Linked Helm (272543, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier General's Linked Leggings (272544, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier General's Linked Spaulders (272545, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier Centurion's Felweave Boots (272554, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Felweave Bracers (272555, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Felweave Gloves (272556, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Felweave Belt (272557, epic 68, waist): ilvl 65 → 68, unreleased - → true
+- Premier General's Felweave Mantle (272558, epic 68, shoulder): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Felweave Hood (272559, epic 68, head): ilvl 65 → 68, unreleased - → true
+- Premier Warlord's Felweave Robe (272560, epic 70, chest): ilvl 65 → 70, unreleased - → true
+- Premier General's Felweave Pants (272561, epic 70, legs): ilvl 65 → 70, unreleased - → true
+- Premier Centurion's Satin Boots (272570, epic 68, feet): ilvl 65 → 68, unreleased - → true
+- Premier Legionnaire's Satin Bracers (272571, epic 68, wrist): ilvl 65 → 68, unreleased - → true
+- Premier Champion's Satin Gloves (272572, epic 68, hands): ilvl 65 → 68, unreleased - → true
+- … and 250 more
+
 ## 2026-12-15: WoWSims 9d9650fa29
 
 19 new items

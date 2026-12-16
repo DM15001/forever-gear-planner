@@ -1,11 +1,11 @@
 {
-	"simVersion": "484de468f8",
-	"simDate": "2026-12-15",
+	"simVersion": "c34903c57d",
+	"simDate": "2026-12-16",
 	"builds": {
 		"druid-balance": {
 			"effects": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -17,11 +17,11 @@
 		"druid-cat": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -32,23 +32,23 @@
 		"elemental-shaman": {
 			"effects": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": false
 			}
 		},
 		"enhancement-shaman": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -59,11 +59,11 @@
 		"hunter-bm": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -74,11 +74,11 @@
 		"hunter-mm": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -89,11 +89,11 @@
 		"hunter-sv-melee": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -104,11 +104,11 @@
 		"hunter-sv-weave": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -119,11 +119,11 @@
 		"hunter-sv": {
 			"effects": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-15",
@@ -134,83 +134,83 @@
 		"mage-arcane-fire": {
 			"effects": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": false
 			}
 		},
 		"mage-arcane": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": false
 			}
 		},
 		"mage-ffb": {
 			"effects": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": true
 			}
 		},
 		"mage-fire": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": true
 			}
 		},
 		"mage-frost-incin": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": true
 			}
 		},
 		"mage-frost": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
 				"at": "2026-12-15",
-				"current": true,
+				"current": false,
 				"held": true
 			}
 		},
 		"paladin-ret-holy-shock": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -221,11 +221,11 @@
 		"paladin-ret": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -236,7 +236,7 @@
 		"priest-disc": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": null
@@ -244,7 +244,7 @@
 		"priest-holy": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": null
@@ -252,7 +252,7 @@
 		"priest-shadow": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -264,7 +264,7 @@
 		"priest-smite": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -276,11 +276,11 @@
 		"rogue-asn-muti": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -291,11 +291,11 @@
 		"rogue-combat-bs": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -306,11 +306,11 @@
 		"rogue-combat-ss": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -321,11 +321,11 @@
 		"rogue-combat-venom": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-15",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -336,11 +336,11 @@
 		"rogue-hemo-sf": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -351,11 +351,11 @@
 		"rogue-sub-hemo": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -366,7 +366,7 @@
 		"warlock-affliction": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -378,7 +378,7 @@
 		"warlock-demo-fire": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -390,7 +390,7 @@
 		"warlock-demo-shadow": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -402,7 +402,7 @@
 		"warlock-destruction": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -414,7 +414,7 @@
 		"warlock-sm-ruin": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": null,
 			"weights": {
@@ -426,11 +426,11 @@
 		"warrior-arms": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -441,11 +441,11 @@
 		"warrior-fury": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
@@ -456,11 +456,11 @@
 		"warrior-prot": {
 			"effects": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weapons": {
 				"at": "2026-12-16",
-				"current": true
+				"current": false
 			},
 			"weights": {
 				"at": "2026-12-16",
