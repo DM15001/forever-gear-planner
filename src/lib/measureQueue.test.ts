@@ -1,10 +1,61 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error a plain script without types
-import { affected, dbTouches, focusTouches, goCode, inWasm, namesEmbedded, namesTouches, plainWasmBuild, simlToolImported, spellTouches, touches } from '../../scripts/measure-queue.mjs';
+import { affected, aplTouches, dbTouches, focusTouches, goCode, inWasm, namesEmbedded, namesTouches, plainWasmBuild, simlToolImported, spellTouches, touches } from '../../scripts/measure-queue.mjs';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
 describe('which builds a WoWSims update touches', () => {
+	it('reads the rotation messages message by message, and counts them as everybody on the file list alone', () => {
+		expect(touches('proto/apl.proto')).toBe('apl');
+		expect(affected(['proto/apl.proto']).length).toBe(affected(['sim/core/spell.go']).length);
+		const base = [
+			'syntax = "proto3";',
+			'package proto;',
+			'option go_package = "./proto";',
+			'import "warlock.proto";',
+			'message APLValue {',
+			'    oneof value {',
+			'\t\tAPLValueConst const = 1;',
+			'\t\tAPLValueHunterActiveHawks hunter_active_hawks = 148;',
+			'    }',
+			'}',
+			'// The hunter\'s hawks up on the target now, from none to two.',
+			'message APLValueHunterActiveHawks {}',
+			'message APLValueWarlockTimeToHalfTick {',
+			'\tenum WrackDot {',
+			'\t\tCorruption = 0;',
+			'\t}',
+			'\tWrackDot dot = 2;',
+			'}',
+			'enum APLValueType {',
+			'\tValueTypeUnknown = 0;',
+			'}',
+			'message APLValueConst { string val = 1; }',
+		];
+		const text = (lines: string[]) => lines.join('\n');
+		const insert = (at: number, ...lines: string[]) => text([...base.slice(0, at), ...lines, ...base.slice(at)]);
+		// The real update of 2026-12-15 (wowsims/forever f4f2be059): a new hunter value and its line in the list.
+		const weave = insert(8, '\t\tAPLValueHunterWeaveWindow hunter_weave_window = 150;') + '\n// True when the hunter takes the weave window.\nmessage APLValueHunterWeaveWindow {}';
+		expect(aplTouches(text(base), weave)).toEqual(['hunter']);
+		// A class's own message changed, or removed with its line.
+		expect(aplTouches(text(base), text(base).replace('Corruption = 0;', 'Corruption = 0;\n\t\tSiphonLife = 1;'))).toEqual(['warlock']);
+		expect(aplTouches(text(base), text(base.filter(line => !/HunterActiveHawks/.test(line))))).toEqual(['hunter']);
+		// Comments alone count for nobody.
+		expect(aplTouches(text(base), insert(5, '// Every value the rotation can read.'))).toEqual([]);
+		expect(aplTouches(text(base), text(base).replace('= 148;', '= 148; // two at most'))).toEqual([]);
+		// A class's own line in the list renumbered: still that class's alone.
+		expect(aplTouches(text(base), text(base).replace('= 148;', '= 152;'))).toEqual(['hunter']);
+		// Everything else is everybody: a shared message, the shared enum, a line in the list of another shape or under
+		// a field name of another class, a new shared message, an import or option, a comment holding a quote mark.
+		expect(aplTouches(text(base), text(base).replace('string val = 1;', 'string val = 1; bool exact = 2;'))).toBe('all');
+		expect(aplTouches(text(base), text(base).replace('ValueTypeUnknown = 0;', 'ValueTypeUnknown = 0;\n\tValueTypeBool = 1;'))).toBe('all');
+		expect(aplTouches(text(base), insert(8, '\t\tAPLValueConst other_const = 151;'))).toBe('all');
+		expect(aplTouches(text(base), insert(8, '\t\tAPLValueHunterWeaveWindow mage_weave_window = 150;'))).toBe('all');
+		expect(aplTouches(text(base), text(base) + '\nmessage APLValueTimeToFoo {}')).toBe('all');
+		expect(aplTouches(text(base), insert(4, 'import "hunter.proto";'))).toBe('all');
+		expect(aplTouches(text(base), text(base).replace('"./proto";', '"./proto"; // "x"'))).toBe('all');
+		expect(aplTouches(text(base), text(base).replace('message APLValueConst { string val = 1; }', 'message APLValueConst { string val = 1;'))).toBe('all');
+	});
 	it('reads a class from its folder, in the simulator and in the presets', () => {
 		expect(touches('sim/mage/fireball.go')).toBe('mage');
 		expect(touches('ui/specs/hunter/dps/presets.ts')).toBe('hunter');
@@ -27,7 +78,7 @@ describe('which builds a WoWSims update touches', () => {
 	it('gives a class proto file to its class alone, and keeps the shared proto files as everybody', () => {
 		expect(touches('proto/priest.proto')).toBe('priest');
 		expect(touches('proto/warrior.proto')).toBe('warrior');
-		for (const path of ['proto/common.proto', 'proto/api.proto', 'proto/apl.proto', 'proto/buffs.proto', 'proto/spell.proto', 'proto/db.proto', 'proto/test.proto']) expect(touches(path)).toBe('all');
+		for (const path of ['proto/common.proto', 'proto/api.proto', 'proto/buffs.proto', 'proto/spell.proto', 'proto/db.proto', 'proto/test.proto']) expect(touches(path)).toBe('all');
 		const priest = affected(['proto/priest.proto', 'sim/priest/healer/healer.go', 'ui/specs/priest/healer/spec.ts']);
 		expect(priest.length).toBeGreaterThan(0);
 		expect(priest.every((id: string) => id.startsWith('priest'))).toBe(true);

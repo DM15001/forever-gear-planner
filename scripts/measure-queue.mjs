@@ -52,6 +52,7 @@ export function touches(path) {
 	if (path.startsWith('sim/siml/testdata/') || path === 'proto/ui.proto') return 'none'; // test set-ups; what the interface saves
 	if (path === NAMES_FILE) return 'names'; // read class by class (namesTouches below)
 	if (path === FOCUS_FILE) return 'focus'; // the focus bar: whoever switches one on (focusTouches below)
+	if (path === APL_FILE) return 'apl'; // the rotation messages: read message by message (aplTouches below)
 	// Prose of WoWSims' text format for presets: the guide for writing it, and the record of names that were given a new meaning.
 	if (path === 'sim/siml/llm_head.txt' || path === 'sim/siml/gen/repinned.txt') return 'none';
 	// The generator of the name table (sim/siml/gen) and the command that runs it (sim/siml/cmd, package main). Only that
@@ -96,7 +97,7 @@ export function touches(path) {
 /** The builds an update touches, from the list of changed files. A change of the item database alone counts as every build here. */
 export function affected(paths) {
 	const hit = new Set(paths.map(touches));
-	if (['all', 'db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool'].some(kind => hit.has(kind))) return specs.map(spec => spec.id);
+	if (['all', 'db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool', 'apl'].some(kind => hit.has(kind))) return specs.map(spec => spec.id);
 	return specs.filter(spec => hit.has(String(spec.className).toLowerCase())).map(spec => spec.id);
 }
 
@@ -104,6 +105,7 @@ const DB_FILE = 'assets/database/db.json';
 const SPELL_FILE = 'sim/core/spelldata/spells_auto_gen.go';
 const NAMES_FILE = 'sim/siml/names.json';
 const FOCUS_FILE = 'sim/core/focus.go';
+const APL_FILE = 'proto/apl.proto';
 const FOCUS_SWITCH = 'EnableFocusBar(';
 const SIML_TOOL_IMPORT = '"github.com/wowsims/forever/sim/siml/';
 
@@ -224,6 +226,74 @@ export function namesTouches(beforeText, afterText) {
 	}
 	return [...classes];
 }
+/**
+ * Which classes a change of the rotation messages (proto/apl.proto) touches. WoWSims adds a class's own rotation
+ * values and actions there: a message named after the class (APLValueHunterWeaveWindow, APLActionWarlock...) and one
+ * line in the list of values or actions ("APLValueHunterWeaveWindow hunter_weave_window = 150;"). The class's own
+ * code turns that message into something the simulator does (sim/hunter/apl_values.go); shared code never names it,
+ * and a build only meets it when its rotation uses it. So such a change counts for that class. Comments count for
+ * nobody. Any other change (a shared message or enum, an option, an import, a line in another shape) returns 'all'.
+ */
+export function aplTouches(beforeText, afterText) {
+	const Classes = Object.fromEntries(CLASSES.map(name => [name[0].toUpperCase() + name.slice(1), name]));
+	const classOf = message => {
+		const match = /^APL(?:Value|Action)([A-Z][a-z]+)/.exec(message);
+		return match && Classes[match[1]] ? Classes[match[1]] : null;
+	};
+	const read = text => {
+		const blocks = new Map();
+		const rest = [];
+		let name = null;
+		let depth = 0;
+		for (const raw of text.split('\n')) {
+			// A comment that holds no quote mark; one that does stays part of the line, so it counts as a change.
+			const line = raw.replace(/\s*\/\/[^"]*$/, '').trim();
+			if (!line) continue;
+			if (depth === 0) {
+				const start = /^(?:message|enum)\s+(\w+)/.exec(line);
+				if (start) {
+					name = start[1];
+					if (blocks.has(name)) return null; // two blocks of one name: cannot pair them
+					blocks.set(name, []);
+				}
+			}
+			if (name !== null) blocks.get(name).push(line);
+			else rest.push(line);
+			for (const char of line) {
+				if (char === '{') depth++;
+				else if (char === '}') depth--;
+			}
+			if (depth < 0) return null;
+			if (depth === 0 && name !== null && line.includes('}')) name = null;
+		}
+		return depth === 0 && name === null ? { blocks, rest: rest.join('\n') } : null;
+	};
+	const [before, after] = [read(beforeText), read(afterText)];
+	if (!before || !after || before.rest !== after.rest) return 'all';
+	const classes = new Set();
+	for (const name of new Set([...before.blocks.keys(), ...after.blocks.keys()])) {
+		const [was, is] = [before.blocks.get(name) ?? [], after.blocks.get(name) ?? []];
+		if (was.join('\n') === is.join('\n')) continue;
+		const owner = classOf(name);
+		if (owner) {
+			classes.add(owner);
+			continue;
+		}
+		// A shared message: only lines added or removed that each name a class's own message, under a field of that class.
+		if (!before.blocks.has(name) || !after.blocks.has(name)) return 'all';
+		const count = lines => lines.reduce((map, line) => map.set(line, (map.get(line) ?? 0) + 1), new Map());
+		const [old, now] = [count(was), count(is)];
+		for (const line of new Set([...was, ...is])) {
+			if ((old.get(line) ?? 0) === (now.get(line) ?? 0)) continue;
+			const field = /^(APL(?:Value|Action)\w+)\s+(\w+)\s*=\s*\d+\s*;$/.exec(line);
+			const who = field && classOf(field[1]);
+			if (!who || !field[2].startsWith(who + '_')) return 'all';
+			classes.add(who);
+		}
+	}
+	return [...classes];
+}
+
 /**
  * Which classes a change of the focus bar touches. Focus is the resource of hunter pets; the file holds the bar
  * and the cost of spells paid in focus, and does nothing for a unit that has no bar. Takes the files that switch a
@@ -554,7 +624,7 @@ if (command === 'add') {
 			const unbuilt = every.filter(outside);
 			const paths = every.filter(path => !quiet.includes(path) && !unbuilt.includes(path));
 			const kinds = [...new Set(paths.map(touches))].filter(kind => kind !== 'none');
-			const rest = paths.filter(path => !['db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool'].includes(touches(path)));
+			const rest = paths.filter(path => !['db', 'db-twin', 'spells', 'names', 'focus', 'siml-tool', 'apl'].includes(touches(path)));
 			ids = affected(rest);
 			if (kinds.includes('siml-tool') && ids.length < specs.length) {
 				// Who imports the generator, before and after the update: if the simulator does, it counts as everybody.
@@ -594,6 +664,12 @@ if (command === 'add') {
 				const more = classes === 'all' ? specs : specs.filter(spec => classes.includes(String(spec.className).toLowerCase()));
 				ids = [...new Set([...ids, ...more.map(spec => spec.id)])];
 				spellNote += `${spellNote ? '; ' : ''}${classes === 'all' ? 'a spell of no class changed' : `spells changed for ${classes.join(', ') || 'nobody'}`}`;
+			}
+			if (kinds.includes('apl') && ids.length < specs.length) {
+				const classes = aplTouches(show(from, APL_FILE), show(to, APL_FILE));
+				const more = classes === 'all' ? specs : specs.filter(spec => classes.includes(String(spec.className).toLowerCase()));
+				ids = [...new Set([...ids, ...more.map(spec => spec.id)])];
+				spellNote += `${spellNote ? '; ' : ''}${classes === 'all' ? 'a shared rotation message changed' : `rotation messages changed for ${classes.join(', ') || 'nobody'}`}`;
 			}
 			// The name table counts for nobody when lib.wasm holds none, before and after the update (namesEmbedded).
 			const namesBuiltIn = () =>
