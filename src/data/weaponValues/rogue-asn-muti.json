@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T05:05:52.327Z",
-	"inputs": "683a36774d4b56b6",
+	"generatedAt": "2026-12-16T08:35:57.923Z",
+	"inputs": "b0e3aba91c2f24f8",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.09,
-			"offHand": -3.31
+			"offHand": -3.31,
+			"mainHand": -29.09
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -11.17,
 			"mainHand": -40.25,
+			"offHand": -11.17,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -11.26,
-			"mainHand": -36.83
+			"mainHand": -36.83,
+			"offHand": -11.26
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -14.84,
-			"mainHand": -36.99
+			"mainHand": -36.99,
+			"offHand": -14.84
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"mainHand": -28.22,
-			"offHand": -6.62
+			"offHand": -6.62,
+			"mainHand": -28.22
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -155,8 +155,8 @@
 			"offHand": -14.91,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -10.36,
-					"mainHand": -37.41
+					"mainHand": -37.41,
+					"offHand": -10.36
 				}
 			}
 		},
@@ -264,8 +264,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"offHand": -17.57,
-			"mainHand": -53.63
+			"mainHand": -53.63,
+			"offHand": -17.57
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -307,8 +307,8 @@
 			"offHand": -15.91,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -36.62,
-					"offHand": -8.65
+					"offHand": -8.65,
+					"mainHand": -36.62
 				}
 			}
 		},
@@ -371,8 +371,8 @@
 		},
 		"278670": {
 			"name": "Edge of Obsession",
-			"mainHand": -3.34,
 			"offHand": 5.24,
+			"mainHand": -3.34,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": 6.68,

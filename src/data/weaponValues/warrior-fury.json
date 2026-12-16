@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T06:47:57.349Z",
-	"inputs": "6a55eb5c43c4c5b7",
+	"generatedAt": "2026-12-16T10:23:31.411Z",
+	"inputs": "8650a474c80f6458",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -60,8 +60,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -130.3,
-			"offHand": -30.26
+			"offHand": -30.26,
+			"mainHand": -130.3
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -191,8 +191,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -125.08,
-			"offHand": -22.69
+			"offHand": -22.69,
+			"mainHand": -125.08
 		},
 		"11684": {
 			"name": "Ironfoe",
@@ -294,13 +294,13 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -22.64,
-			"mainHand": -101.22
+			"mainHand": -101.22,
+			"offHand": -22.64
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -4.01,
-			"mainHand": -63.06
+			"mainHand": -63.06,
+			"offHand": -4.01
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -322,13 +322,13 @@
 		},
 		"12774": {
 			"name": "Dawn's Edge",
-			"offHand": -14.85,
-			"mainHand": -68.83
+			"mainHand": -68.83,
+			"offHand": -14.85
 		},
 		"12777": {
 			"name": "Blazing Rapier",
-			"offHand": -22.73,
-			"mainHand": -59.81
+			"mainHand": -59.81,
+			"offHand": -22.73
 		},
 		"12781": {
 			"name": "Serenity",
@@ -528,8 +528,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -23.54,
-			"mainHand": -101.07
+			"mainHand": -101.07,
+			"offHand": -23.54
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -557,8 +557,8 @@
 		},
 		"15237": {
 			"name": "Corpse Harvester",
-			"offHand": -31.44,
-			"mainHand": -70.68
+			"mainHand": -70.68,
+			"offHand": -31.44
 		},
 		"15238": {
 			"name": "Warlord's Axe",
@@ -643,8 +643,8 @@
 		},
 		"15853": {
 			"name": "Windreaper",
-			"offHand": -18.25,
-			"mainHand": -54.78
+			"mainHand": -54.78,
+			"offHand": -18.25
 		},
 		"15862": {
 			"name": "Blitzcleaver",
@@ -755,8 +755,8 @@
 		},
 		"18376": {
 			"name": "Timeworn Mace",
-			"mainHand": -58.78,
-			"offHand": -15.64
+			"offHand": -15.64,
+			"mainHand": -58.78
 		},
 		"18392": {
 			"name": "Distracting Dagger",
@@ -793,8 +793,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -15.71,
 			"mainHand": -71.51,
+			"offHand": -15.71,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -12.09,
@@ -840,8 +840,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -16.33,
-			"mainHand": -87.67
+			"mainHand": -87.67,
+			"offHand": -16.33
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -988,8 +988,8 @@
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
-			"offHand": -27.63,
-			"mainHand": -122.02
+			"mainHand": -122.02,
+			"offHand": -27.63
 		},
 		"260180": {
 			"name": "Scout's Dagger",
@@ -1067,8 +1067,8 @@
 		},
 		"272600": {
 			"name": "Premier High Warlord's Bludgeon",
-			"mainHand": 17.04,
-			"offHand": -0.08
+			"offHand": -0.08,
+			"mainHand": 17.04
 		},
 		"272681": {
 			"name": "Premier High Warlord's Battle Mace",
@@ -1085,13 +1085,13 @@
 		},
 		"272693": {
 			"name": "Premier Grand Marshal's Longsword",
-			"mainHand": 17.04,
-			"offHand": -0.08
+			"offHand": -0.08,
+			"mainHand": 17.04
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"mainHand": 17.04,
-			"offHand": -0.08
+			"offHand": -0.08,
+			"mainHand": 17.04
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
@@ -1141,8 +1141,8 @@
 			"mainHand": -114,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -104.24,
-					"offHand": -22.9
+					"offHand": -22.9,
+					"mainHand": -104.24
 				}
 			}
 		},
@@ -1340,8 +1340,8 @@
 		},
 		"280022": {
 			"name": "Scaleguard Scimitar",
-			"mainHand": -57.31,
-			"offHand": -15.45
+			"offHand": -15.45,
+			"mainHand": -57.31
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
