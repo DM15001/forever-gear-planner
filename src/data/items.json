@@ -216033,6 +216033,43 @@
 		}
 	},
 	{
+		"id": 278678,
+		"name": "Drazhuul, Harvester of Empires",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 25,
+			"stamina": 16,
+			"hitRating": 16
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 75,
+					"rangedAttackPower": 75
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"weapon": {
+			"type": "polearm",
+			"hand": "twoHand",
+			"speed": 3.8,
+			"dps": 67.13,
+			"damageMin": 204,
+			"damageMax": 306
+		}
+	},
+	{
 		"id": 278913,
 		"name": "Umbrinoth's Heart",
 		"icon": "inv_misc_organ_01",
@@ -216071,6 +216108,24 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278916,
+		"name": "Waistguard of Hidden Splendor",
+		"icon": "inv_belt_28",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 7,
+			"intellect": 9,
+			"healingPower": 29,
+			"spellDamage": 10,
+			"critRating": 28,
+			"armor": 445
+		}
 	},
 	{
 		"id": 278918,
@@ -216216,6 +216271,38 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278925,
+		"name": "Skullforged Pauldrons",
+		"icon": "inv_shoulder_71",
+		"slot": "shoulder",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 22,
+			"stamina": 11,
+			"intellect": 20,
+			"armor": 344
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		}
 	},
 	{
 		"id": 278927,
@@ -216653,6 +216740,43 @@
 		}
 	},
 	{
+		"id": 278944,
+		"name": "Waistguard of the Inexorable",
+		"icon": "inv_belt_34",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 19,
+			"stamina": 17,
+			"armor": 458
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 51,
+					"rangedAttackPower": 51
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		},
+		"effects": [
+			{
+				"name": "Resist Snare/Root 10 (1309230)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
 		"id": 278945,
 		"name": "The Uncertain Circle",
 		"icon": "inv_jewelry_ring_21",
@@ -216937,6 +217061,29 @@
 		}
 	},
 	{
+		"id": 278965,
+		"name": "Lover's Guile",
+		"icon": "inv_belt_25",
+		"slot": "waist",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 12,
+			"agility": 21,
+			"stamina": 16,
+			"hitRating": 12,
+			"armor": 118
+		},
+		"effects": [
+			{
+				"name": "Resist Charm 05 (1294786)",
+				"kind": "passive"
+			}
+		]
+	},
+	{
 		"id": 278966,
 		"name": "Footpads of Secret Trysts",
 		"icon": "inv_boots_03",
@@ -216975,6 +217122,24 @@
 		}
 	},
 	{
+		"id": 278968,
+		"name": "Mantle of Desire",
+		"icon": "inv_shoulder_31",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 29,
+			"intellect": 12,
+			"healingPower": 14,
+			"spellDamage": 14,
+			"hasteRating": 10,
+			"armor": 594
+		}
+	},
+	{
 		"id": 278969,
 		"name": "Idol of Primal Attraction",
 		"icon": "inv_relics_idolofferocity",
@@ -216994,6 +217159,24 @@
 				"kind": "passive"
 			}
 		]
+	},
+	{
+		"id": 278970,
+		"name": "Legwraps of Gathering Flame",
+		"icon": "inv_pants_11",
+		"slot": "legs",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 25,
+			"intellect": 17,
+			"healingPower": 44,
+			"spellDamage": 15,
+			"critRating": 14,
+			"armor": 97
+		}
 	},
 	{
 		"id": 278971,
