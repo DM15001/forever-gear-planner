@@ -2,6 +2,183 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-16",
+			"summary": "The class tuning of 15 December is confirmed live: big healing buffs for Holy Paladins, Priests and Restoration Shamans, a stronger Mortal Strike and Enrage for Warriors, and easier Barrow Deeps and Hyjal Summit. PvP gear is being raised to item level 68 and 70; WoWSims already has those numbers and the Warrior and Priest changes.",
+			"sections": [
+				{
+					"title": "Game",
+					"items": [
+						{
+							"title": "Class tuning of 15 December is live",
+							"text": "Blizzard's notes for 15 December confirm the buffs announced last week: stronger healing for Holy Paladins, Priests and Restoration Shamans, and a Warrior pass aimed mostly at PvP. The details follow per class.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Paladin",
+								"Priest",
+								"Shaman"
+							]
+						},
+						{
+							"title": "Paladin: Holy Shock and Flash of Light heal much more",
+							"text": "Holy Shock's base healing is doubled, and Oath of Light now adds 600 healing to Holy Shock (was 345) and 350 to Flash of Light (was 175) at level 60 and costs no mana. Infusion of Light has no charges any more and shortens every Holy Light by 1 second for its full 15 seconds, Illumination refunds 70% of the base mana cost instead of 50%, and Light's Vigil costs 20% less mana.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Paladin"
+							]
+						},
+						{
+							"title": "Priest: Penance doubled, cheap shields with Soul Warding",
+							"text": "Penance's base healing is doubled, and Soul Warding now cuts the mana cost of Power Word: Shield by 60% instead of 15%. Power Infusion always also lands on the Priest, and Power Word: Shield now profits from it. Discipline healers get more out of talents and less out of gear in relative terms, and shields become affordable to cast often.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Priest"
+							]
+						},
+						{
+							"title": "Shaman: Riptide and Restoration talents buffed",
+							"text": "Riptide's cooldown drops from 12 to 8 seconds, each tick gains 20% of spell power instead of 10%, it heals once right when applied, and its bonus to Chain Heal is 50% instead of 25%. Purification also shortens Healing Wave and Chain Heal by up to 0.5 seconds, Tidal Focus saves up to 10% mana instead of 5%, and Mana Tide Totem restores 25% more mana.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Shaman"
+							]
+						},
+						{
+							"title": "Warrior: Mortal Strike hits harder, Enrage triggers more often",
+							"text": "Mortal Strike deals 150% weapon damage instead of 100%. Spearing Strike now generates 15 rage instead of costing it, has a 15 second cooldown (was 20) and keeps its bonus damage against targets with a physical absorb shield. Enrage gains a second, weaker trigger: a 30% chance for up to 10% physical damage after any hit taken, while a critical hit taken still always gives up to 25%. Iron Will becomes a 3-point talent with the same 15% at full rank, which frees two talent points for Protection builds.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Warrior",
+								"PvP"
+							]
+						},
+						{
+							"title": "Barrow Deeps and Hyjal Summit made easier",
+							"text": "Trash in both raids has 15% less health. In Barrow Deeps, Chillhowl, Khalith the Dreadspinner, Elder Tangleclaw and the Well of Sorrow deal 9 to 15% less damage with their main abilities. In Hyjal Summit, Bandalar, Kathris, the Ancient of Decay, Gharalis, Anara Chillwind and the Wild King were toned down by 10 to 33%, and Anara's Lunar Mark hits 4 players instead of 5. Several encounter bugs were fixed too (resets at Elder Tangleclaw, Del'lynar Songwood not ending, Jereman vanishing).",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Shaper's Terrace bosses drop Tarnished Undermine Reals",
+							"text": "Snowtalon, Cinder, Bolt and Vitrix in Shaper's Terrace now each drop Tarnished Undermine Reals when defeated, which makes the dungeon a better place to farm that currency.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Dungeons"
+							]
+						},
+						{
+							"title": "Three 4-piece set bonuses work now",
+							"text": "The 4-piece bonuses of the sets belonging to Rock Sentinel Slicer, Matron's Call and Spirit of Eskhandar did not switch on; they do now. If you skipped one of these sets because its bonus did nothing, it is worth another look.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Items"
+							]
+						},
+						{
+							"title": "Quest and world fixes",
+							"text": "The Hyjal Summit raid quest The Wild King Must Die now gives a reward; if you already finished it, collect the reward from the Lost and Found vendor Rix Xizzix in Booty Bay. Enemies in Beren's Peril in Silverpine Forest respawn more slowly.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040",
+							"source": "Blizzard forums",
+							"tags": [
+								"Quests",
+								"World"
+							]
+						},
+						{
+							"title": "PvP gear is getting stronger",
+							"text": "Blizzard says the epic PvP armor is being raised to item level 68, the chests and legs to item level 70, and the rank 14 weapons to item level 68 with more of their stats moved into Stamina. The work was expected to finish around 16 December and will be confirmed in a coming hotfix note, so it may not be live yet.",
+							"url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2",
+							"source": "Blizzard forums",
+							"tags": [
+								"PvP",
+								"Items",
+								"Upcoming"
+							]
+						}
+					]
+				},
+				{
+					"title": "WoWSims",
+					"items": [
+						{
+							"title": "Warrior and Priest buffs of 15 December are modelled",
+							"text": "After the simulator update of the evening of 15 December, the Arms preset deals about 10% more damage and the Fury preset about 1% more, which fits the stronger Mortal Strike and the new Enrage trigger. The Discipline Priest's numbers rose by about a fifth, in line with the doubled Penance. The Warrior presets also got reworked rotations, which is part of the gain.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Warrior",
+								"Priest",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "PvP gear already has the new item levels",
+							"text": "All 530 epic PvP items now carry the announced values: armor at item level 68, chests and legs at 70, with slightly higher stats and armor. The rank 14 weapons have a bit more weapon damage and clearly more Stamina, paid for with some attack power and crit.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"PvP",
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "18 more raid items added",
+							"text": "Eighteen new epics of item level 70 and 72 joined the database, among them Drazhuul, Harvester of Empires, Umbrinoth's Heart and Band of Fallen Ambition. None of them lists a boss yet.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Dungeons",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "More drop sources known",
+							"text": "24 Hyjal Summit items are now listed under the Council of Thorns, three Onyxia weapons (Deceit, Dragonslayer's Javelin, Key to the Kingdom) got their source, and several dozen rare items from the new dungeons now show where they drop. A handful of rares moved from a zone to world drop.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Dungeons",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Weapon effects reworked on six raid weapons",
+							"text": "The effects of Deathbringer, Eskhandar's Left Claw, Yjn'raathma, Secare'alas, Hexcalibur and Amalgamation Splitter were changed in the simulator, so their value against other weapons can shift.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"WoWSims"
+							]
+						},
+						{
+							"title": "Hakkari cloaks released, Molten Core leftovers held back",
+							"text": "Faded Hakkari Cloak and Tattered Hakkari Cape, both quest rewards, now count as available. Ten old Molten Core items that lost their source on 14 December, such as Band of Sulfuras and Quick Strike Ring, are now marked as not released.",
+							"url": "https://github.com/wowsims/forever",
+							"source": "WoWSims",
+							"tags": [
+								"Items",
+								"Quests",
+								"WoWSims"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-15",
 			"summary": "Blizzard's hotfix notes for 14 December bring the raid loot rework: most drops from Barrow Deeps, Hyjal Summit and Onyxia's Lair are a bit stronger, and Mages get a fairer Winter's Chill. WoWSims already has the new raid items, with higher item levels and about 9% more weapon damage. Whether the class buffs announced for 15 December are live is not confirmed yet.",
 			"sections": [
