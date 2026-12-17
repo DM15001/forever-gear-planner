@@ -1,0 +1,14 @@
+.plan-next .depth-pick-label {
+	font-weight: 700;
+	color: var(--brass);
+}
+.plan-next-actions .button-primary.calculate-ready:not(:disabled) {
+	font-size: 1.075rem;
+	font-weight: 700;
+	margin-block: .2rem;
+	box-shadow: inset 0 0 0 1px #ffedac, inset 0 0 0 3px #4d1f0c, 0 0 0 2px #bc8839, 0 0 14px #ffa92766;
+}
+.plan-next-actions .calculate-ready:focus-visible {
+	outline: 3px solid white;
+	outline-offset: 4px;
+}
