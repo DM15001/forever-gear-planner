@@ -1,3 +1,4 @@
+import './PlanNext.css';
 import { DpsChoices } from './DpsChoices';
 import { TankMinimums } from './TankMinimums';
 import { STORAGE } from '../lib/storageKeys';
@@ -319,11 +320,20 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 							</span>
 						</p>
 					);
+	const canCalculate = depth !== null && !job.running && measuring === null && staleCount === 0;
+	const checked = checkedPlan === planKey;
+	const prompt = import.meta.env.VITE_NO_SIM ? 'Simulation unavailable in this preview.'
+		: job.running ? 'WoWSims is running. You can keep browsing.'
+		: measuring !== null ? 'Wait for the stat weights to finish.'
+		: staleCount > 0 ? 'Resolve the unavailable items below before calculating.'
+		: checked ? 'WoWSims has checked this plan. You can choose a depth and run it again.'
+		: depth === null ? 'This is an estimate. Choose a depth to unlock Calculate.'
+		: 'WoWSims has not started yet. Press Calculate below to run it.';
 	const checkButtons = (
 		<>
 			{!import.meta.env.VITE_NO_SIM && NEW_HEAD && (
 				<div className="depth-pick" role="radiogroup" aria-label="How thorough the check is">
-					<span className="depth-pick-label">How thorough</span>
+					<span className="depth-pick-label">1. Choose a depth</span>
 					<div className="depth-pick-row">
 						{REFINE_DEPTHS.map((option, step) => (
 							<button key={option.depth} type="button" role="radio" aria-checked={depth === option.depth} className={depth === option.depth ? 'depth-option depth-option-on' : 'depth-option'} disabled={refining !== null} title={`${option.label}: ${option.note}`} onClick={() => setDepth(option.depth)}>
@@ -349,8 +359,8 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 				</label>
 			)}
 			{!import.meta.env.VITE_NO_SIM && (
-				<button className="button button-primary" onClick={refine} disabled={depth === null || job.running || measuring !== null || staleCount > 0}>
-					Calculate
+				<button type="button" className={canCalculate && !checked ? 'button button-primary calculate-ready' : 'button button-primary'} onClick={refine} disabled={!canCalculate} aria-describedby={NEW_HEAD ? 'calculate-help' : undefined}>
+					{job.running ? 'Calculating…' : checked ? 'Calculate again' : '2. Calculate'}
 				</button>
 			)}
 			{refining && (
@@ -436,12 +446,8 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 								<div className="actions plan-hero-tools">{toolButtons}</div>
 							</div>
 							<aside className={checkedPlan === planKey && !refining ? 'plan-next plan-next-done' : 'plan-next'} aria-label="Calculate">
-								<h3>{refining ? 'Checking the plan…' : checkedPlan === planKey ? 'Checked with the simulator' : 'Next: check it for real'}</h3>
-								<p>
-									{checkedPlan === planKey && !refining
-										? 'This plan was tested with real simulations. It asks for a new check when you change the plan, the enemy or the sim setup.'
-										: 'This plan is an estimate. Choose a depth, then press Calculate to start WoWSims.'}
-								</p>
+								<h3>{refining ? 'Checking the plan…' : checked ? 'Checked with WoWSims' : 'Verify your plan'}</h3>
+								<p id="calculate-help" role="status">{prompt}</p>
 								<div className="plan-next-actions">{checkButtons}</div>
 								<div id="plan-next-setup" className="plan-next-setup" />
 								{progress}
