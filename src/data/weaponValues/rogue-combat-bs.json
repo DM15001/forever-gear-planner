@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T06:28:50.725Z",
-	"inputs": "1df76aef5558962f",
+	"generatedAt": "2026-12-17T10:17:52.747Z",
+	"inputs": "8339a629a2dbaba9",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -17.83,
-			"offHand": -9.49
+			"offHand": -9.49,
+			"mainHand": -17.83
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -21,8 +21,8 @@
 		},
 		"5267": {
 			"name": "Scarlet Kris",
-			"mainHand": -25.39,
-			"offHand": -9.28
+			"offHand": -9.28,
+			"mainHand": -25.39
 		},
 		"6660": {
 			"name": "Julie's Dagger",
@@ -44,8 +44,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -16.45,
 			"mainHand": -39.48,
+			"offHand": -16.45,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -34.73,
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -24.38,
-			"offHand": -3.8
+			"offHand": -3.8,
+			"mainHand": -24.38
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -255,8 +255,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -7.89,
-			"mainHand": -29.27
+			"mainHand": -29.27,
+			"offHand": -7.89
 		},
 		"14487": {
 			"name": "Bonechill Hammer",
@@ -486,8 +486,8 @@
 			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -12.12,
-					"offHand": -4.91
+					"offHand": -4.91,
+					"mainHand": -12.12
 				}
 			}
 		},
