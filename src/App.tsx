@@ -7,7 +7,6 @@ import { createPortal } from 'react-dom';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { CharacterSheet } from './components/CharacterSheet';
-import { CheerDwarf, CheerFriends, CheerGnome } from './components/Cheer';
 import { EnchantsTab } from './components/EnchantsTab';
 import { countsMending } from './lib/sim/mending';
 import { scenarioSpec as scenarioSpecOf } from './lib/sim/scenario';
@@ -189,15 +188,34 @@ function ThemeMenu() {
 	);
 }
 
+/** Start the four seconds only when the artwork has loaded. */
+function PartyGreeting({ dismiss }: { dismiss: () => void }) {
+	const [loaded, setLoaded] = useState(false);
+	useEffect(() => {
+		const timer = window.setTimeout(dismiss, loaded ? 4000 : 15000);
+		return () => window.clearTimeout(timer);
+	}, [loaded, dismiss]);
+	return createPortal(
+		<img
+			className={loaded ? 'cheer-party' : undefined}
+			hidden={!loaded}
+			src={import.meta.env.BASE_URL + 'party.webp'}
+			alt="Afly, Larry, Bogdan and Knallar"
+			onLoad={() => setLoaded(true)}
+			onError={dismiss}
+		/>,
+		document.body,
+	);
+}
+
 /** Hidden on the live site until the unlock word is typed anywhere outside a text field; typing it again hides it. The dev copy always shows it, as the way back. */
 function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlocked: (value: boolean) => void }) {
 	const [cheer, setCheer] = useState(false);
-	const [artFailed, setArtFailed] = useState(false);
+	const dismiss = useCallback(() => setCheer(false), []);
 	const [report, setReport] = useState<string | null>(null);
 	const shown = useRef(unlocked);
 	useEffect(() => {
 		let typed = '';
-		let cheerTimer: ReturnType<typeof setTimeout> | undefined;
 		const onKey = (event: KeyboardEvent) => {
 			const target = event.target as HTMLElement | null;
 			if (target && (target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName))) return;
@@ -214,15 +232,11 @@ function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlock
 				// Private windows may refuse storage; the switch then lasts until the page is closed.
 			}
 			setUnlocked(next);
-			// A short hello from the party when the switch comes out; gone again by itself.
-			clearTimeout(cheerTimer);
 			setCheer(next);
-			if (next) cheerTimer = setTimeout(() => setCheer(false), 4000);
 		};
 		window.addEventListener('keydown', onKey);
 		return () => {
 			window.removeEventListener('keydown', onKey);
-			clearTimeout(cheerTimer);
 		};
 	}, [setUnlocked]);
 	if (!IS_DEV && !unlocked) return null;
@@ -243,23 +257,7 @@ function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlock
 					</span>
 				)}
 			</div>
-			{/* Keep the original SVGs as an offline fallback. */}
-			{cheer &&
-				createPortal(
-					artFailed ? <>
-						<CheerFriends />
-						<CheerDwarf />
-						<CheerGnome />
-					</> : (
-						<img
-							className="cheer-party"
-							src={import.meta.env.BASE_URL + 'party.webp'}
-							alt="Afly, Larry, Bogdan and Knallar"
-							onError={() => setArtFailed(true)}
-						/>
-					),
-					artFailed ? document.querySelector('.tab-bar') ?? document.body : document.body,
-				)}
+			{cheer && <PartyGreeting dismiss={dismiss} />}
 		</>
 	);
 }
