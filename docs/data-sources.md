@@ -121,8 +121,13 @@ is the item and not luck.
   (`src/data/measureQueue.json`): an upstream change in a class folder queues that
   class's builds; the nightly run queues everything.
 - **Stat weights that move too far are held back.** The file is written with
-  `"held": true` and the planner keeps the previous weights until a person accepts them
-  (`--accept`). An issue is opened.
+  `"held": true` and the planner uses the build defaults until a person accepts the new weights
+  (`--accept`). An issue is opened. On changed held DPS measurements the weights
+  workflow compares the automatic plan with a shadow plan using the pending values.
+  To replay: `node_modules/.bin/vite-node scripts/check-held.ts -- warrior-fury`.
+  This uses the bundled simulator, the preset gear, no professions, default content,
+  two seeds and 2,000 fights per distinct set per seed. The summary is diagnostic.
+  Matching plans do not establish equal weights. No results are auto-accepted.
 - **Values inside the noise of the measurement are left out**, so a missing value means
   "nothing measurable", not "not measured".
 - **Sanity checks after each run:** `scripts/check-rankings.ts` writes

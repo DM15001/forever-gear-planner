@@ -11,7 +11,7 @@ Where the project stands, what is next, what is open. Updated every session.
 
 DPS comparison (D-012): Build plan can preview five alternatives in the
 browser. Filters for a comparison last for one search. Next, validate held
-DPS weights against competing sets before changing the active values.
+DPS weights beyond the new two-seed default-content check before changing active values.
 
 ## Foundation work, in order
 

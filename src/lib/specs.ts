@@ -74,7 +74,15 @@ export const weightsHeld = (id: string) => Boolean(MEASURED[id]?.held);
 
 /** A build with its latest measured weights, if there are any that were not held back. */
 function withMeasured(spec: SpecConfig): SpecConfig {
-	const measured = MEASURED[spec.id];
+	return applyMeasurement(spec, MEASURED[spec.id]);
+}
+
+/** Compare a pending measurement offline without changing the registered build. */
+export function previewMeasurement(spec: SpecConfig, measurement: MeasuredWeights): SpecConfig {
+	return inDps(applyMeasurement(spec, { ...measurement, held: false }));
+}
+
+function applyMeasurement(spec: SpecConfig, measured?: MeasuredWeights): SpecConfig {
 	if (!measured || measured.held) return spec;
 	return {
 		...spec,
