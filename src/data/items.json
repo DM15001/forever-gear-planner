@@ -215070,7 +215070,15 @@
 			"spellDamage": 16,
 			"spirit": 16,
 			"armor": 144
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"otherName": "Council of Thorns",
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278524,
@@ -215796,6 +215804,23 @@
 		]
 	},
 	{
+		"id": 278613,
+		"name": "Pit Lord Pauldrons",
+		"icon": "inv_shoulder_20",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 22,
+			"stamina": 16,
+			"expertiseRating": 16,
+			"defenseRating": 8,
+			"armor": 610
+		}
+	},
+	{
 		"id": 278614,
 		"name": "Strataspike",
 		"slot": "weapon",
@@ -215893,6 +215918,38 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278655,
+		"name": "Felclaw Gauntlets",
+		"icon": "inv_gauntlets_12",
+		"slot": "hands",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 22,
+			"stamina": 15,
+			"intellect": 14,
+			"armor": 286
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Humanoid"
+				],
+				"stats": {
+					"attackPower": 45,
+					"rangedAttackPower": 45
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Humanoid"
+			]
+		}
 	},
 	{
 		"id": 278656,
@@ -216493,7 +216550,15 @@
 			"spellDamage": 10,
 			"critRating": 28,
 			"armor": 445
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278918,
@@ -216639,6 +216704,24 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278924,
+		"name": "Mooncrusher Handguards",
+		"icon": "inv_gauntlets_08",
+		"slot": "hands",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 17,
+			"stamina": 22,
+			"expertiseRating": 11,
+			"defenseRating": 8,
+			"armor": 134,
+			"bonusArmor": 60
+		}
 	},
 	{
 		"id": 278925,
@@ -217203,6 +217286,41 @@
 		]
 	},
 	{
+		"id": 278951,
+		"name": "Darklash Girdle",
+		"icon": "inv_belt_16",
+		"slot": "waist",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 22,
+			"stamina": 15,
+			"intellect": 15,
+			"critRating": 14,
+			"armor": 258
+		}
+	},
+	{
+		"id": 278956,
+		"name": "Doomseer Breastplate",
+		"icon": "inv_chest_plate08",
+		"slot": "chest",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 13,
+			"healingPower": 59,
+			"spellDamage": 20,
+			"spirit": 29,
+			"critRating": 14,
+			"armor": 814
+		}
+	},
+	{
 		"id": 278957,
 		"name": "Buriza-Do Kyanon",
 		"slot": "ranged",
@@ -217426,7 +217544,15 @@
 			"mobTypes": [
 				"Demon"
 			]
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278965,
@@ -217730,6 +217856,28 @@
 			"hitRating": 12
 		},
 		"unique": true
+	},
+	{
+		"id": 278985,
+		"name": "Felbrand",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"healingPower": 184,
+			"spellDamage": 61,
+			"critRating": 14,
+			"hasteRating": 18
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "mainHand",
+			"speed": 2.4,
+			"dps": 34.43,
+			"damageMin": 57,
+			"damageMax": 107
+		}
 	},
 	{
 		"id": 278988,
@@ -222231,7 +222379,15 @@
 			"spirit": 6,
 			"hasteRating": 10,
 			"armor": 55
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 280206,

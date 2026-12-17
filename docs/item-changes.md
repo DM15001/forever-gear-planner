@@ -2,6 +2,24 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-17: WoWSims 90ac634298
+
+6 new items, 4 source gained
+
+**New items (6)**
+- Pit Lord Pauldrons (278613, epic 72, shoulder): no source
+- Felclaw Gauntlets (278655, epic 72, hands): no source
+- Mooncrusher Handguards (278924, epic 72, hands): no source
+- Darklash Girdle (278951, epic 72, waist): no source
+- Doomseer Breastplate (278956, epic 72, chest): no source
+- Felbrand (278985, epic 70, weapon): no source
+
+**Source gained (4)**
+- Footpads of the Sisterhood (278522, epic 70, feet): drop Council of Thorns zone 16597
+- Waistguard of Hidden Splendor (278916, epic 70, waist): drop npc 259906 zone 16871
+- Darlissa's Embrace (278964, epic 70, chest): drop npc 259906 zone 16871
+- Cloak of Wild Majesty (280205, epic 72, back): drop npc 250079 zone 16597
+
 ## 2026-12-16: WoWSims f160304ac5
 
 2 new items
@@ -1249,10 +1267,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 **Other changes (2)**
 - Demonfork (12621, rare 59, weapon): effects
 - Seeping Willow (12969, rare 63, weapon): effects
-
-## 2026-11-27: WoWSims 49ec497e87
-
-1 new items
-
-**New items (1)**
-- Vilerend Slicer (11603, rare 51, weapon): no source

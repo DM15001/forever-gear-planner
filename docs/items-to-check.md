@@ -1,7 +1,7 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-927 such items are in the data; this page lists the ones worth checking first. Written by
+929 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
@@ -62,7 +62,7 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Imbued Plate Vambraces](https://www.wowhead.com/forever/item=10375) (10375, uncommon 57, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
 - [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (420)
+## Other rare and epic items (422)
 
 - [Dream Prison Shackles](https://www.wowhead.com/forever/item=278507) (278507, epic 75, wrist): guessed world drop
 - [Locket of Forbidden Love](https://www.wowhead.com/forever/item=279498) (279498, epic 75, neck): guessed world drop
@@ -79,12 +79,14 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Breastplate of Glory](https://www.wowhead.com/forever/item=280902) (280902, epic 72, chest): guessed world drop
 - [Chaps of Faded Reverie](https://www.wowhead.com/forever/item=278408) (278408, epic 72, legs): guessed world drop
 - [Chestguard of Glory](https://www.wowhead.com/forever/item=280908) (280908, epic 72, chest): guessed world drop
-- [Cloak of Wild Majesty](https://www.wowhead.com/forever/item=280205) (280205, epic 72, back): guessed world drop
+- [Darklash Girdle](https://www.wowhead.com/forever/item=278951) (278951, epic 72, waist): guessed world drop
 - [Deepburn Mantle](https://www.wowhead.com/forever/item=278946) (278946, epic 72, shoulder): guessed world drop
 - [Demonheart Leggings](https://www.wowhead.com/forever/item=280886) (280886, epic 72, legs): guessed world drop
 - [Demonheart Robes](https://www.wowhead.com/forever/item=280883) (280883, epic 72, chest): guessed world drop
 - [Demonhide Harness](https://www.wowhead.com/forever/item=278608) (278608, epic 72, chest): guessed world drop
+- [Doomseer Breastplate](https://www.wowhead.com/forever/item=278956) (278956, epic 72, chest): guessed world drop
 - [Dreamless Sky Epaulets](https://www.wowhead.com/forever/item=278441) (278441, epic 72, shoulder): guessed world drop
+- [Felclaw Gauntlets](https://www.wowhead.com/forever/item=278655) (278655, epic 72, hands): guessed world drop
 - [Footpads of Final Judgment](https://www.wowhead.com/forever/item=278976) (278976, epic 72, feet): guessed world drop
 - [Garb of Conviction](https://www.wowhead.com/forever/item=280919) (280919, epic 72, chest): guessed world drop
 - [Gloves of Stolen Divinity](https://www.wowhead.com/forever/item=280209) (280209, epic 72, hands): guessed world drop
@@ -114,9 +116,11 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Lucid Slumber Leggings](https://www.wowhead.com/forever/item=278448) (278448, epic 72, legs): guessed world drop
 - [Manaflare Pants](https://www.wowhead.com/forever/item=280453) (280453, epic 72, legs): guessed world drop
 - [Manaflare Robes](https://www.wowhead.com/forever/item=280450) (280450, epic 72, chest): guessed world drop
+- [Mooncrusher Handguards](https://www.wowhead.com/forever/item=278924) (278924, epic 72, hands): guessed world drop
 - [Mortal King Legguards](https://www.wowhead.com/forever/item=278486) (278486, epic 72, legs): guessed world drop
 - [Nightwarden Bindings](https://www.wowhead.com/forever/item=278977) (278977, epic 72, wrist): guessed world drop
 - [Pants of Conviction](https://www.wowhead.com/forever/item=280922) (280922, epic 72, legs): guessed world drop
+- [Pit Lord Pauldrons](https://www.wowhead.com/forever/item=278613) (278613, epic 72, shoulder): guessed world drop
 - [Robes of Conviction](https://www.wowhead.com/forever/item=280912) (280912, epic 72, chest): guessed world drop
 - [Signet of Darkhallow](https://www.wowhead.com/forever/item=278981) (278981, epic 72, finger): guessed world drop
 - [Skullforged Pauldrons](https://www.wowhead.com/forever/item=278925) (278925, epic 72, shoulder): guessed world drop
@@ -137,7 +141,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Buriza-Do Kyanon](https://www.wowhead.com/forever/item=278957) (278957, epic 70, ranged): guessed world drop
 - [Circlet of Preserved Moments](https://www.wowhead.com/forever/item=278940) (278940, epic 70, head): guessed world drop
 - [Crown of Conviction](https://www.wowhead.com/forever/item=280924) (280924, epic 70, head): guessed world drop
-- [Darlissa's Embrace](https://www.wowhead.com/forever/item=278964) (278964, epic 70, chest): guessed world drop
 - [Demonheart Boots](https://www.wowhead.com/forever/item=280889) (280889, epic 70, feet): guessed world drop
 - [Demonheart Gloves](https://www.wowhead.com/forever/item=280888) (280888, epic 70, hands): guessed world drop
 - [Demonheart Skullcap](https://www.wowhead.com/forever/item=280887) (280887, epic 70, head): guessed world drop
@@ -145,9 +148,9 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Direclaw Greaves](https://www.wowhead.com/forever/item=278459) (278459, epic 70, feet): guessed world drop
 - [Drazhuul, Harvester of Empires](https://www.wowhead.com/forever/item=278678) (278678, epic 70, weapon): guessed world drop
 - [Edge of Obsession](https://www.wowhead.com/forever/item=278670) (278670, epic 70, weapon): guessed world drop
+- [Felbrand](https://www.wowhead.com/forever/item=278985) (278985, epic 70, weapon): guessed world drop
 - [Flickerstep Treads](https://www.wowhead.com/forever/item=278937) (278937, epic 70, feet): guessed world drop
 - [Footpads of Secret Trysts](https://www.wowhead.com/forever/item=278966) (278966, epic 70, feet): guessed world drop
-- [Footpads of the Sisterhood](https://www.wowhead.com/forever/item=278522) (278522, epic 70, feet): guessed world drop
 - [Gauntlets of Glory](https://www.wowhead.com/forever/item=280899) (280899, epic 70, hands): guessed world drop
 - [Gloves of Conviction](https://www.wowhead.com/forever/item=280920) (280920, epic 70, hands): guessed world drop
 - [Gloves of Distant Self](https://www.wowhead.com/forever/item=278971) (278971, epic 70, hands): guessed world drop
@@ -225,7 +228,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [The Uncertain Circle](https://www.wowhead.com/forever/item=278945) (278945, epic 70, finger): guessed world drop
 - [Treads of Conviction](https://www.wowhead.com/forever/item=280921) (280921, epic 70, feet): guessed world drop
 - [Vanguard Greathelm](https://www.wowhead.com/forever/item=279490) (279490, epic 70, head): guessed world drop
-- [Waistguard of Hidden Splendor](https://www.wowhead.com/forever/item=278916) (278916, epic 70, waist): guessed world drop
 - [Wildstalker's Gauntlets](https://www.wowhead.com/forever/item=280893) (280893, epic 70, hands): guessed world drop
 - [Wildstalker's Greaves](https://www.wowhead.com/forever/item=280894) (280894, epic 70, feet): guessed world drop
 - [Wildstalker's Helm](https://www.wowhead.com/forever/item=280898) (280898, epic 70, head): guessed world drop
@@ -362,5 +364,3 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Black Ogre Kickers](https://www.wowhead.com/forever/item=1678) (1678, rare 41, feet): no source
 - [Crushridge Bindings](https://www.wowhead.com/forever/item=13199) (13199, rare 41, wrist): no source
 - [Dazzling Longsword](https://www.wowhead.com/forever/item=869) (869, epic 41, weapon): no source
-- [Elemental Raiment](https://www.wowhead.com/forever/item=9434) (9434, rare 41, chest): no source
-- [Gazlowe's Charm](https://www.wowhead.com/forever/item=13088) (13088, rare 41, neck): no source
