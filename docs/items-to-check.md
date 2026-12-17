@@ -1,7 +1,7 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-901 such items are in the data; this page lists the ones worth checking first. Written by
+906 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
@@ -9,9 +9,9 @@ Items whose source the planner does not know: it either guesses "World drop (ass
 
 Most builds first. "best #2" = second-best item of its slot for at least one build, starting from empty gear.
 
+- [Alcor's Sunrazor](https://www.wowhead.com/forever/item=14555) (14555, epic 63, weapon): no source; 7 builds, best #2 (Rogue: Combat SS, Rogue: Combat BS, Rogue: Combat Venom, Rogue: Asn Muti, …)
 - [Flurry Axe](https://www.wowhead.com/forever/item=871) (871, epic 47, weapon): no source; 6 builds, best #1 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Death Mark, …)
 - [Sword of Zeal](https://www.wowhead.com/forever/item=6622) (6622, rare 63, weapon): no source; 6 builds, best #2 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Death Mark, …)
-- [Alcor's Sunrazor](https://www.wowhead.com/forever/item=14555) (14555, epic 63, weapon): no source; 6 builds, best #2 (Rogue: Combat SS, Rogue: Combat BS, Rogue: Combat Venom, Rogue: Asn Muti, …)
 - [Sonya's Darkened Glaive](https://www.wowhead.com/forever/item=269027) (269027, epic 70, weapon): no source; 6 builds, best #3 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Death Mark, …)
 - [Signet of the Soulless Rider](https://www.wowhead.com/forever/item=284102) (284102, rare 62, finger): no source; 6 builds, best #4 (Enhancement Shaman, Warrior: Fury (Pre-BiS), Warrior: Arms (Pre-BiS), Rogue: Asn Muti, …)
 - [Axe of the Deep Woods](https://www.wowhead.com/forever/item=811) (811, epic 57, weapon): no source; 6 builds, best #4 (Warrior: Fury (Pre-BiS), Rogue: Combat SS, Rogue: Combat Venom, Rogue: Subtlety Death Mark, …)
@@ -58,11 +58,11 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Gryphonwing Long Bow](https://www.wowhead.com/forever/item=13022) (13022, rare 55, ranged): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Aegis of Stormwind](https://www.wowhead.com/forever/item=1203) (1203, rare 54, weapon): no source; 1 build, best #9 (Warrior: Protection (Pre-BiS, Beta))
 - [Axe of Rin'ji](https://www.wowhead.com/forever/item=13014) (13014, rare 53, weapon): no source; 1 build, best #9 (Warrior: Protection (Pre-BiS, Beta))
+- [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #9 (Hunter: Survival (melee))
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
 - [Imbued Plate Vambraces](https://www.wowhead.com/forever/item=10375) (10375, uncommon 57, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
-- [Guardian's Maulers](https://www.wowhead.com/forever/item=277244) (277244, rare 45, weapon): no source; 1 build, best #10 (Hunter: Survival (melee))
 
-## Other rare and epic items (394)
+## Other rare and epic items (399)
 
 - [Dream Prison Shackles](https://www.wowhead.com/forever/item=278507) (278507, epic 75, wrist): guessed world drop
 - [Ring of Root and Star](https://www.wowhead.com/forever/item=278506) (278506, epic 75, finger): guessed world drop
@@ -76,16 +76,19 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Chaps of Faded Reverie](https://www.wowhead.com/forever/item=278408) (278408, epic 72, legs): guessed world drop
 - [Chestguard of Glory](https://www.wowhead.com/forever/item=280908) (280908, epic 72, chest): guessed world drop
 - [Darklash Girdle](https://www.wowhead.com/forever/item=278951) (278951, epic 72, waist): guessed world drop
+- [Defiance Waistcord](https://www.wowhead.com/forever/item=278986) (278986, epic 72, waist): guessed world drop
 - [Demonheart Leggings](https://www.wowhead.com/forever/item=280886) (280886, epic 72, legs): guessed world drop
 - [Demonheart Robes](https://www.wowhead.com/forever/item=280883) (280883, epic 72, chest): guessed world drop
 - [Demonhide Harness](https://www.wowhead.com/forever/item=278608) (278608, epic 72, chest): guessed world drop
 - [Doomseer Breastplate](https://www.wowhead.com/forever/item=278956) (278956, epic 72, chest): guessed world drop
+- [Dreadbound Sabatons](https://www.wowhead.com/forever/item=278974) (278974, epic 72, feet): guessed world drop
 - [Dreamless Sky Epaulets](https://www.wowhead.com/forever/item=278441) (278441, epic 72, shoulder): guessed world drop
 - [Felclaw Gauntlets](https://www.wowhead.com/forever/item=278655) (278655, epic 72, hands): guessed world drop
 - [Garb of Conviction](https://www.wowhead.com/forever/item=280919) (280919, epic 72, chest): guessed world drop
 - [Gloves of Stolen Divinity](https://www.wowhead.com/forever/item=280209) (280209, epic 72, hands): guessed world drop
 - [Grimstitch Chestpiece](https://www.wowhead.com/forever/item=280879) (280879, epic 72, chest): guessed world drop
 - [Grimstitch Pants](https://www.wowhead.com/forever/item=280872) (280872, epic 72, legs): guessed world drop
+- [Grips of Tortured Worlds](https://www.wowhead.com/forever/item=278923) (278923, epic 72, hands): guessed world drop
 - [Grovekeeper Armor](https://www.wowhead.com/forever/item=280988) (280988, epic 72, chest): guessed world drop
 - [Grovekeeper Chestguard](https://www.wowhead.com/forever/item=280974) (280974, epic 72, chest): guessed world drop
 - [Grovekeeper Kilt](https://www.wowhead.com/forever/item=280995) (280995, epic 72, legs): guessed world drop
@@ -110,7 +113,9 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Mooncrusher Handguards](https://www.wowhead.com/forever/item=278924) (278924, epic 72, hands): guessed world drop
 - [Mortal King Legguards](https://www.wowhead.com/forever/item=278486) (278486, epic 72, legs): guessed world drop
 - [Pants of Conviction](https://www.wowhead.com/forever/item=280922) (280922, epic 72, legs): guessed world drop
+- [Pauldrons of Shattered Summits](https://www.wowhead.com/forever/item=278915) (278915, epic 72, shoulder): guessed world drop
 - [Pit Lord Pauldrons](https://www.wowhead.com/forever/item=278613) (278613, epic 72, shoulder): guessed world drop
+- [Right Tusk of Umbrinoth](https://www.wowhead.com/forever/item=280573) (280573, epic 72, trinket): guessed world drop
 - [Robes of Conviction](https://www.wowhead.com/forever/item=280912) (280912, epic 72, chest): guessed world drop
 - [Spiritcaller Armor](https://www.wowhead.com/forever/item=280955) (280955, epic 72, chest): guessed world drop
 - [Spiritcaller Breastplate](https://www.wowhead.com/forever/item=280950) (280950, epic 72, chest): guessed world drop
@@ -359,8 +364,3 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Black Duskwood Staff](https://www.wowhead.com/forever/item=937) (937, rare 38, weapon): no source
 - [Howling Blade](https://www.wowhead.com/forever/item=6331) (6331, rare 38, weapon): no source
 - [Midnight Mace](https://www.wowhead.com/forever/item=936) (936, rare 38, weapon): no source
-- [Pads of the Venom Spider](https://www.wowhead.com/forever/item=13103) (13103, rare 38, shoulder): no source
-- [Skullance Shield](https://www.wowhead.com/forever/item=13081) (13081, rare 38, weapon): no source
-- [Wing of the Whelpling](https://www.wowhead.com/forever/item=13121) (13121, rare 38, back): no source
-- [Blush Ember Ring](https://www.wowhead.com/forever/item=13093) (13093, rare 37, finger): no source
-- [Deadwood Sledge](https://www.wowhead.com/forever/item=13025) (13025, rare 37, weapon): no source

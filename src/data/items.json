@@ -216535,6 +216535,45 @@
 		]
 	},
 	{
+		"id": 278915,
+		"name": "Pauldrons of Shattered Summits",
+		"icon": "inv_shoulder_27",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"hitRating": 11,
+			"critRating": 21,
+			"armor": 610
+		},
+		"inArea": [
+			{
+				"area": "Mountainous",
+				"stats": {
+					"strength": 6
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Mountainous"
+			]
+		},
+		"effects": [
+			{
+				"name": "Pauldrons of Shattered Summits (1308764)",
+				"kind": "passive",
+				"durationMs": -1,
+				"stats": {
+					"strength": 6
+				}
+			}
+		]
+	},
+	{
 		"id": 278916,
 		"name": "Waistguard of Hidden Splendor",
 		"icon": "inv_belt_28",
@@ -216704,6 +216743,24 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278923,
+		"name": "Grips of Tortured Worlds",
+		"icon": "inv_gauntlets_24",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 23,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"critRating": 21,
+			"armor": 69
+		}
 	},
 	{
 		"id": 278924,
@@ -217708,6 +217765,23 @@
 		}
 	},
 	{
+		"id": 278974,
+		"name": "Dreadbound Sabatons",
+		"icon": "inv_boots_plate_01",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"healingPower": 34,
+			"spellDamage": 34,
+			"defenseRating": 7,
+			"armor": 559
+		}
+	},
+	{
 		"id": 278975,
 		"name": "Inverted Stopwatch",
 		"icon": "inv_misc_pocketwatch_02",
@@ -217877,6 +217951,25 @@
 			"dps": 34.43,
 			"damageMin": 57,
 			"damageMax": 107
+		}
+	},
+	{
+		"id": 278986,
+		"name": "Defiance Waistcord",
+		"icon": "inv_belt_29",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"intellect": 12,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 19,
+			"critRating": 14,
+			"armor": 62
 		}
 	},
 	{
@@ -222970,6 +223063,31 @@
 		],
 		"setId": 2098,
 		"setName": "Manaflare Regalia"
+	},
+	{
+		"id": 280573,
+		"name": "Right Tusk of Umbrinoth",
+		"icon": "inv_misc_horn_03",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"expertiseRating": 11
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"limitCategory": 713,
+		"effects": [
+			{
+				"name": "Right Tusk of Umbrinoth (1309322)",
+				"kind": "proc",
+				"icdMs": 100
+			}
+		]
 	},
 	{
 		"id": 280604,
