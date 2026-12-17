@@ -167,6 +167,7 @@ function ThemeMenu() {
 /** Hidden on the live site until the unlock word is typed anywhere outside a text field; typing it again hides it. The dev copy always shows it, as the way back. */
 function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlocked: (value: boolean) => void }) {
 	const [cheer, setCheer] = useState(false);
+	const [artFailed, setArtFailed] = useState(false);
 	const [report, setReport] = useState<string | null>(null);
 	const shown = useRef(unlocked);
 	useEffect(() => {
@@ -188,7 +189,7 @@ function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlock
 				// Private windows may refuse storage; the switch then lasts until the page is closed.
 			}
 			setUnlocked(next);
-			// A short hello from the dwarf when the switch comes out; gone again by itself.
+			// A short hello from the party when the switch comes out; gone again by itself.
 			clearTimeout(cheerTimer);
 			setCheer(next);
 			if (next) cheerTimer = setTimeout(() => setCheer(false), 4000);
@@ -217,15 +218,22 @@ function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlock
 					</span>
 				)}
 			</div>
-			{/* He stands in the middle of the tab bar. */}
+			{/* Keep the original SVGs as an offline fallback. */}
 			{cheer &&
 				createPortal(
-					<>
+					artFailed ? <>
 						<CheerFriends />
 						<CheerDwarf />
 						<CheerGnome />
-					</>,
-					document.querySelector('.tab-bar') ?? document.body,
+					</> : (
+						<img
+							className="cheer-party"
+							src={import.meta.env.BASE_URL + 'party.webp'}
+							alt="Afly, Larry, Bogdan and Knallar"
+							onError={() => setArtFailed(true)}
+						/>
+					),
+					artFailed ? document.querySelector('.tab-bar') ?? document.body : document.body,
 				)}
 		</>
 	);
