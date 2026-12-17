@@ -119,6 +119,8 @@ Before every pull request: `npm test`, `npm run build` and `npm run reference`.
 | `docs/decisions.md` | Append-only log of decisions with reasons. |
 | `docs/working-model.md` | Pull requests, who may write to `main`, the GitHub settings this needs. |
 | `docs/data-sources.md` | Where every piece of data comes from, who writes it, and how it is refreshed. |
+| `docs/architecture.md` | How it is built: layers, the two kinds of numbers, the search, storage. |
+| `docs/roadmap.md` | What is built, planned and deliberately left out. |
 | `docs/AUDIT.md` | The foundation audit of 17 December 2026. |
 | `SPEC.md` | The original plan and milestones. History; not current. |
 | `src/lib/` | Domain logic: scoring, plan, farm, loot, storage, tank, simulator requests. |
