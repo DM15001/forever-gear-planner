@@ -1,3 +1,4 @@
+import { DpsChoices } from './DpsChoices';
 import { TankMinimums } from './TankMinimums';
 import { STORAGE } from '../lib/storageKeys';
 import type { ReactNode } from 'react';
@@ -16,7 +17,7 @@ import { DepthArt } from './DepthArt';
 import { buildPlan, fallbacks, gotEnchant, gotItem, type PlanStep, planSteps } from '../lib/plan';
 import { EMPTY_SLOT, EVERYTHING, isUnmeasured, lockedSlots, plannedGear, scoreSet, slotInUse, type SourceFilter, usableSources, withItem, isObtainable } from '../lib/scoring';
 import { simClient } from '../lib/sim/client';
-import { measureWeights, REFINE_DEPTH, REFINE_DEPTHS, weightRuns } from '../lib/sim/live';
+import { measureWeights, REFINE_DEPTHS, weightRuns } from '../lib/sim/live';
 import { planKeyOf, refineJob, useRefineJob } from '../lib/sim/refineJob';
 import { sourceLine, statLine, wowheadItemUrl, wowheadData, wowheadEnchantUrl, wowheadEnchantData, wowheadSourceLink } from '../lib/stats';
 import type { Character, Enchant, Item, SpecConfig } from '../lib/types';
@@ -90,11 +91,11 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	const job = useRefineJob();
 	const refining = job.running ? (job.label ?? '') : null;
 	const refineSteps = { done: job.done, total: job.total };
-	const refineNote = job.note;
+	const refineNote = job.checkedKey === planKeyOf(character) || job.inputKey === planKeyOf(character) ? job.note : null;
 	const checkedPlan = job.checkedKey;
 	const planKey = planKeyOf(character);
-	// How deep the check looks into each slot's list. Every visit starts on Normal: a choice remembered from last time looked like a wrong default.
-	const [depth, setDepth] = useState(REFINE_DEPTH);
+	// How deep the check looks into each slot's list. Require explicit selection on every visit.
+	const [depth, setDepth] = useState<number | null>(null);
 	useEffect(() => {
 		try {
 			localStorage.removeItem(STORAGE.legacyRefineDepth);
@@ -102,7 +103,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 			/* nothing was saved */
 		}
 	}, []);
-	const refine = () => void refineJob.start({ character, data, spec, filter }, depth);
+	const refine = () => depth !== null && !staleCount && void refineJob.start({ character, data, spec, filter }, depth);
 	// Stat weights for these talents: measured with the simulator, then the plan is built again with them.
 	const [measuring, setMeasuring] = useState<string | null>(null);
 	const measuredForMe = /^Measured for this character/.test(spec.weights.source ?? '');
@@ -174,8 +175,8 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	};
 	const equipped = useMemo(() => scoreSet(character.gear, character, data, spec), [character, data, spec]);
 	const planned = useMemo(() => scoreSet(gear, character, data, spec), [gear, character, data, spec]);
-	const sheetNow = useSheetHit(character, character.gear, spec.hitCapPercent > 0);
-	const sheetPlanned = useSheetHit(character, gear, spec.hitCapPercent > 0);
+	const sheetNow = useSheetHit(character, character.gear, checkedPlan === planKey && spec.hitCapPercent > 0);
+	const sheetPlanned = useSheetHit(character, gear, checkedPlan === planKey && spec.hitCapPercent > 0);
 	const steps = useMemo(() => planSteps(options), [options]);
 	const openCount = steps.reduce((sum, step) => sum + step.items.length, 0);
 	const hasPlan = openCount > 0;
@@ -280,7 +281,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 						<button
 							type="button"
 							className="button button-small standard-talents"
-							disabled={measuring !== null || refining !== null}
+							disabled={depth === null || measuring !== null || refining !== null}
 							title={`Runs the simulator ${weightRuns(spec)} times with your talents and gear, a few minutes in all, and rebuilds the plan with what it finds. The numbers in the lists then fit your talents.`}
 							onClick={measureForMe}>
 							{measuring ?? 'Fit the estimate to my talents'}
@@ -303,7 +304,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	);
 	const simSummary = (
 		<>
-			<SimSummary equipped={character.gear} planned={gear} hasPlan={hasPlan} auto estimated={hasPlan ? (planned.offense ?? planned.score) - (equipped.offense ?? equipped.score) : undefined} tradeOff={tankTradeOff} caveats={caveats} onStandardTalents={talentsDiffer ? standardTalents : undefined} />
+			<SimSummary equipped={character.gear} planned={gear} hasPlan={hasPlan} ready={depth !== null && !job.running && (!!spec.role)} estimated={hasPlan ? (planned.offense ?? planned.score) - (equipped.offense ?? equipped.score) : undefined} tradeOff={tankTradeOff} caveats={caveats} onStandardTalents={talentsDiffer ? standardTalents : undefined} />
 		</>
 	);
 	const callout = !import.meta.env.VITE_NO_SIM && hasPlan && !refining && checkedPlan !== planKey && (
@@ -314,17 +315,12 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 								<circle cx="12" cy="17.2" r="1.3" fill="currentColor" />
 							</svg>
 							<span>
-								<strong>This plan is an estimate.</strong> "Check the plan with the simulator" tests it for real and swaps in what is better. A few minutes, once per plan.
+								<strong>This plan is an estimate.</strong> "Calculate" tests it for real and swaps in what is better. A few minutes, once per plan.
 							</span>
 						</p>
 					);
 	const checkButtons = (
 		<>
-			{!import.meta.env.VITE_NO_SIM && (
-				<button className="button button-primary" onClick={refine} disabled={refining !== null}>
-					Check the plan with the simulator
-				</button>
-			)}
 			{!import.meta.env.VITE_NO_SIM && NEW_HEAD && (
 				<div className="depth-pick" role="radiogroup" aria-label="How thorough the check is">
 					<span className="depth-pick-label">How thorough</span>
@@ -342,7 +338,8 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 			{!import.meta.env.VITE_NO_SIM && !NEW_HEAD && (
 				<label className="refine-depth">
 					How thorough
-					<select value={depth} onChange={event => setDepth(Number(event.target.value))} disabled={refining !== null}>
+					<select value={depth ?? ''} onChange={event => setDepth(Number(event.target.value))} disabled={refining !== null}>
+						<option value="" disabled>Choose depth</option>
 						{REFINE_DEPTHS.map(option => (
 							<option key={option.depth} value={option.depth}>
 								{option.label}: {option.note}
@@ -350,6 +347,11 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 						))}
 					</select>
 				</label>
+			)}
+			{!import.meta.env.VITE_NO_SIM && (
+				<button className="button button-primary" onClick={refine} disabled={depth === null || job.running || measuring !== null || staleCount > 0}>
+					Calculate
+				</button>
 			)}
 			{refining && (
 				<button className="button" onClick={() => refineJob.stop()}>
@@ -433,12 +435,12 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 								{scores}
 								<div className="actions plan-hero-tools">{toolButtons}</div>
 							</div>
-							<aside className={checkedPlan === planKey && !refining ? 'plan-next plan-next-done' : 'plan-next'} aria-label="Check the plan with the simulator">
+							<aside className={checkedPlan === planKey && !refining ? 'plan-next plan-next-done' : 'plan-next'} aria-label="Calculate">
 								<h3>{refining ? 'Checking the plan…' : checkedPlan === planKey ? 'Checked with the simulator' : 'Next: check it for real'}</h3>
 								<p>
 									{checkedPlan === planKey && !refining
 										? 'This plan was tested with real simulations. It asks for a new check when you change the plan, the enemy or the sim setup.'
-										: 'This plan is an estimate. The simulator tests it and swaps in what is better. A few minutes, once per plan.'}
+										: 'This plan is an estimate. Choose a depth, then press Calculate to start WoWSims.'}
 								</p>
 								<div className="plan-next-actions">{checkButtons}</div>
 								<div id="plan-next-setup" className="plan-next-setup" />
@@ -450,6 +452,17 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 							{scores}
 							{simSummary}
 						</>
+					)}
+					{checkedPlan === planKey && !!job.finals?.length && (
+						<details><summary>WoWSims finalists · distinct sets</summary>
+							<p>Drop limits apply to new drops only. Other sources can still take time.</p>
+							{job.finals.map(row => <p key={row.key}>{row.label} · {row.outcome.dps.toFixed(1)} DPS (SE {row.outcome.error.toFixed(2)}) · {row.gear.flatMap((piece,i) => piece && piece.id !== character.gear[i]?.id ? [data.itemById.get(piece.id)?.name ?? piece.id] : []).join(', ') || 'No new items'}</p>)}
+						</details>
+					)}
+					{depth !== null && !spec.role && !import.meta.env.VITE_NO_SIM && (
+						<DpsChoices key={JSON.stringify([planKey, character.planLocks, character.simSettings, filter, spec.weights, character.hitTarget, data.builtAt])}
+							options={options} gear={gear} busy={job.running || measuring !== null}
+							apply={plan => onChange({ ...character, ...plan })} />
 					)}
 					{staleCount > 0 && (
 						<p className="notice" role="status">
@@ -505,7 +518,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 									?
 								</span>
 								<span className="powered-pop" role="tooltip">
-									<strong>What "Check the plan with the simulator" does</strong>
+									<strong>What "Calculate" does</strong>
 									<ol>
 										<li>It runs your plan, the guides' sets and what you wear against each other and starts from the best.</li>
 										<li>Slot by slot it tries the best items (as many as "How thorough" says), then the enchants.</li>

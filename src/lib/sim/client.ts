@@ -169,6 +169,20 @@ export class SimClient {
 	}
 
 	/** Simulated DPS of `gear` on this character. */
+	/** Refuse a comparison if either loadout would be silently incomplete. */
+	async compareDps(character: Character, gear: Gear, iterations: number): Promise<SimOutcome> {
+		const { db, itemById } = await this.load(specOf(character).id);
+		for (const piece of gear) {
+			if (!piece) continue;
+			if (!itemById.has(piece.id)) throw new Error('WoWSims is missing item #' + piece.id);
+			if (piece.enchant && !db.enchants.some(e => e.effectId === piece.enchant)) throw new Error('WoWSims is missing enchant #' + piece.enchant);
+			if (piece.randomSuffix && !db.randomSuffixes.some(s => s.id === piece.randomSuffix)) throw new Error('WoWSims is missing suffix #' + piece.randomSuffix);
+		}
+		const result = await this.run(character, gear, iterations);
+		if (result.healing || result.threat || !Number.isFinite(result.dps) || !Number.isFinite(result.error)) throw new Error('No valid DPS result.');
+		return result;
+	}
+
 	run(character: Character, gear: Gear, iterations: number, bonus?: BonusStats): Promise<SimOutcome> {
 		const key = simKey(character, gear, iterations, bonus);
 		let outcome = this.cache.get(key);
