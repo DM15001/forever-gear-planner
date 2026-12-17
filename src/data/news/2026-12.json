@@ -2,6 +2,25 @@
 	"_comment": "News of one month, newest day first. Written once a day by the scheduled task 'WoW Forever daily news (gear planner)'; nothing is ever deleted, this is also the changelog. Sections in this order when they have items: 'Game' (hotfixes, patch notes, fixed quests, announcements), 'WoWSims' (changes to the simulator). Every item: title, text (own words, one or two sentences), url, source, and tags. Tags, one to three per item, only from this list: Druid, Hunter, Mage, Paladin, Priest, Rogue, Shaman, Warlock, Warrior, Items, Dungeons, Quests, Professions, PvP, World, Races, Upcoming, WoWSims. A last section 'Gear Planner' holds the planner's own patch notes (tag 'Planner', source 'Gear Planner', no url; the News page shows it as a feed of its own); it is written when the site changes and must be kept when the day's news is added. Never mention the cheering figures (Bogdan, Afly, Larry) in the Gear Planner changelog: they are a surprise.",
 	"entries": [
 		{
+			"date": "2026-12-17",
+			"summary": "Planner update: 28 Barrow Deeps items gained their source. The day's game and WoWSims news follows with the daily update.",
+			"sections": [
+				{
+					"title": "Gear Planner",
+					"items": [
+						{
+							"title": "28 Barrow Deeps items gained their source",
+							"text": "Items WoWSims has no boss for yet, among them Deepburn Mantle, Gloves of Distant Self, Signet of Darkhallow, Inverted Stopwatch and Buriza-Do Kyanon, now count as Barrow Deeps loot and show under its raid switch. Three have their boss: Signet of Darkhallow (Sonya Darkhallow), Songwood Grasps (Del'lynar Songwood) and Umbrinoth's Heart (Umbrinoth); the rest show as Barrow Deeps without a boss. Taken from public raid loot tables where at least two agree; as soon as WoWSims names a boss, theirs is used.",
+							"source": "Gear Planner",
+							"tags": [
+								"Change"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
 			"date": "2026-12-16",
 			"summary": "The class tuning of 15 December is confirmed live: big healing buffs for Holy Paladins, Priests and Restoration Shamans, a stronger Mortal Strike and Enrage for Warriors, and easier Barrow Deeps and Hyjal Summit. PvP gear is being raised to item level 68 and 70; WoWSims already has those numbers and the Warrior and Priest changes.",
 			"sections": [
