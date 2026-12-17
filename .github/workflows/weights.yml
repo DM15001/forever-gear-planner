@@ -43,7 +43,7 @@ jobs:
       specs: ${{ steps.specs.outputs.specs }}
       seq: ${{ steps.specs.outputs.seq }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - id: specs
         env:
           ONLY: ${{ inputs.specs }}
@@ -69,13 +69,13 @@ jobs:
       matrix:
         spec: ${{ fromJson(needs.list.outputs.specs) }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
       - name: Measure
         run: node scripts/build-weights.mjs --spec "${{ matrix.spec }}" ${{ inputs.force && ' ' || '--if-changed' }} ${{ inputs.accept && '--accept' || ' ' }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: weights-${{ matrix.spec }}
           path: src/data/weights/${{ matrix.spec }}.json
@@ -87,15 +87,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # The newest main, not the commit that started the run: a measurement takes hours and main moves on.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           pattern: weights-*
           path: src/data/weights
           merge-multiple: true
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
           cache: npm
@@ -160,7 +160,15 @@ jobs:
           done
           [ -n "$held" ] || exit 0
           text="The stat weight measurement moved these weights far from the ones the planner uses, so they were **not applied**. The planner keeps its current weights for these builds."$'\n'"$body"$'\n'"If the new numbers make sense (for example after a class change), run the workflow \"Measure stat weights\" by hand with \`specs\` =\`$held\` and \`accept\` ticked. If not, close this issue; the builds are measured again when the simulator changes."
-          gh api "repos/${{ github.repository }}/issues" -f title="Stat weights held back:$held" -f body="$text" -f "labels[]=planner-followup" || gh api "repos/${{ github.repository }}/issues" -f title="Stat weights held back:$held" -f body="$text"
+          # One open issue for held weights, kept current: every run used to open a new one.
+          title="Stat weights held back"
+          text="Builds:$held"$'\n\n'"$text"$'\n\n'"Last measured by run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. This issue is updated by every run that holds weights back, and is the only one of its kind."
+          number=$(gh api -X GET search/issues -f q="repo:${{ github.repository }} is:issue is:open in:title \"$title\"" -f sort=updated -f order=desc -f per_page=100 --jq "[.items[] | select(.title == \"$title\")][0].number // empty")
+          if [ -n "$number" ]; then
+            gh api -X PATCH "repos/${{ github.repository }}/issues/$number" -f body="$text" > /dev/null
+          else
+            gh api "repos/${{ github.repository }}/issues" -f title="$title" -f body="$text" -f "labels[]=planner-followup" > /dev/null
+          fi
       - name: Tests on the new numbers
         id: tests
         if: steps.commit.outputs.pushed == 'true'

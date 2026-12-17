@@ -12,7 +12,8 @@ settings that needs. The decisions behind it are D-001 to D-003 and D-010 in
 3. **Before opening it:** `npm test` and `npm run build` pass locally.
 4. **Open the pull request** with `.github/pull_request_template.md` filled in: what
    changed, which files, risks, tests run, and whether any result changes.
-5. **The owner reads it and merges.** The author, person or agent, never merges.
+5. **The owner reads it and merges,** or tells the agent to merge that one. Nobody
+   merges their own pull request unasked.
 6. **After the merge** `pages.yml` tests, builds and publishes. The change is live when
    that run for the merged commit has finished successfully.
 

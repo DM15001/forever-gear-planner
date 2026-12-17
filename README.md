@@ -143,16 +143,7 @@ which WoWSims preset it is.
 
 ## Credits and licenses
 
-- Item data, stat weights, gear presets and the simulator come from
-  [WoWSims Forever](https://github.com/wowsims/forever) (MIT).
-- `public/sim/wasm_exec.js` is the WebAssembly support file of the Go project (BSD-style
-  license, see the file's header).
-- Item icons load from Blizzard's image server (`render.worldofwarcraft.com`), with Wowhead's as a
-  fallback. World of Warcraft and its icons are © Blizzard Entertainment; this is a free fan project.
-- Guide picks: the top (BiS) rows of Wowhead's Forever guides, where a guide has them (`src/config/guides/`, each file links its guide). The full guides are on [Wowhead](https://www.wowhead.com/forever).
-- Drop chances: Wowhead's Forever item pages (`src/config/wowhead/loot.json`) and, as a fallback, the WoW Classic drop rates from [AtlasLootClassic](https://github.com/Hoizame/AtlasLootClassic) (`src/config/droprates.classic.json`, GPL v2). That file stays under the GPL v2.
-- Icon names for items new in Forever: Wowhead tooltips (`src/config/wowhead/icons.json`).
-- Sources for items from the new Forever dungeons and raids: the loot tables of the AtlasLoot Classic Forever addon by Sliccer (CurseForge, GPL v2) and AtlasLoot Continued by Okrah and Lag (GPL v2), imported with `node scripts/import-atlasloot.mjs path/to/AddOns` into `src/config/atlasloot/sources.json`. `.github/workflows/atlasloot.yml` repeats that weekly from CurseForge's API once a `CURSEFORGE_API_KEY` repository secret exists.
-- Builds: `scripts/builds/*.build.json` are what wowsims.com shows when a preset is loaded. `.github/workflows/presets.yml` reads them from WoWSims itself after every simulator update (WoWSims' own code loads each preset the way the page does; the exports are kept on the branch `wowsims-presets`), and `scripts/apply-presets.mjs` writes them here. Each build names its preset with `wowsims` in `src/specs/<id>.json`. The two healing Priest builds are the planner's own.
-- Hand-kept sources: `src/config/sources.manual.json` (where an item comes from) and `src/config/not-available.json` (what cannot be had yet). `docs/items-to-check.md` lists the items whose source is still a guess, most used first (`npm run items-to-check`); `docs/item-changes.md` logs what each WoWSims update changed in the item list (`scripts/item-report.mjs`).
-- Headings are set in [Cinzel](https://github.com/NDISCOVER/Cinzel) (SIL Open Font License), bundled through `@fontsource/cinzel`. The bar end pieces and emblems are drawn for this project (`src/components/Ornaments.tsx`).
+The planner stands on other people's work, above all [WoWSims Forever](https://github.com/wowsims/forever) (MIT):
+its item data, presets and simulator. Every third-party source and its license is listed in
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). World of Warcraft and its icons are © Blizzard
+Entertainment; this is a free fan project, not affiliated with or endorsed by Blizzard.

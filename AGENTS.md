@@ -59,7 +59,7 @@ runs on every pull request (`.github/workflows/pr.yml`). Do not add lint warning
 - Never push to `main` and never force-push. Changes by a person or an agent reach
   `main` through a pull request. The data workflows listed in `docs/working-model.md`
   are the only writers that push directly.
-- Never merge a pull request. The owner merges.
+- Never merge a pull request unless the owner tells you to merge that one.
 - Never rewrite git history (no rebase of pushed commits, no filter-repo) and never
   change repository settings. Propose, and wait.
 - Never weaken, skip or delete a test to make it pass. If a test looks wrong, stop
@@ -124,6 +124,7 @@ runs on every pull request (`.github/workflows/pr.yml`). Do not add lint warning
 | `docs/architecture.md` | How it is built: layers, the two kinds of numbers, the search, storage. |
 | `docs/roadmap.md` | What is built, planned and deliberately left out. |
 | `docs/AUDIT.md` | The foundation audit of 17 December 2026. |
+| `THIRD_PARTY_NOTICES.md` | Every outside source and its license. |
 | `SPEC.md` | The original plan and milestones. History; not current. |
 | `src/lib/` | Domain logic: scoring, plan, farm, loot, storage, tank, simulator requests. |
 | `src/components/`, `src/App.tsx`, `src/styles.css` | The interface. |
