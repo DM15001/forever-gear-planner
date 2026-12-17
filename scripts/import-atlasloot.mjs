@@ -67,7 +67,12 @@ if (!folder) {
 	process.exit(1);
 }
 const foreverFile = ['forever.lua', 'data-forever.lua'].map(name => join(folder, name)).find(path => existsSync(path));
-const instances = [...parse(join(folder, 'data.lua')), ...(foreverFile ? parse(foreverFile) : [])];
+if (!foreverFile) throw Error('Missing Forever loot table. Keeping existing sources.');
+const forever = parse(foreverFile);
+if (!forever.some(instance => instance.bosses.some(boss => boss.name && boss.items.length))) {
+	throw Error('No Forever boss loot parsed. Check the addon format.');
+}
+const instances = [...parse(join(folder, 'data.lua')), ...forever];
 console.log(`Read ${folder.split(/[\\/]/).pop()}${foreverFile ? ` with ${foreverFile.split(/[\\/]/).pop()}` : ', without a Forever file'}.`);
 const items = JSON.parse(readFileSync(join(root, 'src/data/items.json'), 'utf8'));
 const zones = JSON.parse(readFileSync(join(root, 'src/data/zones.json'), 'utf8'));
@@ -109,6 +114,8 @@ for (const instance of instances) {
 		}
 	}
 }
+
+if (!Object.keys(sources).length) throw Error('No matching sources. Review the addon before publishing.');
 
 // Two addons, not the same tables: an item an earlier import placed in a real dungeon stays there when this one
 // does not list it and nothing else names a source for it. Made-up zones are not carried over: their ids are reused.

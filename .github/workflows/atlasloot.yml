@@ -5,7 +5,7 @@ name: Refresh the AtlasLoot sources
 # scripts/import-atlasloot.mjs, and commits src/config/atlasloot/sources.json if it changed and the tests pass.
 #
 # It needs a CurseForge API key (free, from console.curseforge.com) saved as the repository secret
-# CURSEFORGE_API_KEY. Without the secret the run does nothing and says so.
+# CURSEFORGE_API_KEY. Missing configuration must fail visibly.
 
 on:
   schedule:
@@ -27,41 +27,35 @@ jobs:
     timeout-minutes: 20
     env:
       GH_TOKEN: ${{ github.token }}
-      CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
       PROJECT: 1422985
     steps:
-      - name: Is there a key?
-        id: key
-        run: |
-          if [ -z "$CURSEFORGE_API_KEY" ]; then
-            echo "::notice::No CURSEFORGE_API_KEY secret: nothing to do."
-          else
-            echo "set=true" >> "$GITHUB_OUTPUT"
-          fi
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
-        if: steps.key.outputs.set == 'true'
         with:
           ref: main
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
-        if: steps.key.outputs.set == 'true'
         with:
           node-version: 22
           cache: npm
       - name: Get the newest release
-        id: get
-        if: steps.key.outputs.set == 'true'
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
         run: |
+          if [ -z "$CURSEFORGE_API_KEY" ]; then
+            echo "::error::Set CURSEFORGE_API_KEY to enable AtlasLoot. No import performed."
+            exit 1
+          fi
           curl -fsS -H "x-api-key: $CURSEFORGE_API_KEY" -H "Accept: application/json" "https://api.curseforge.com/v1/mods/$PROJECT/files?pageSize=1" -o "$RUNNER_TEMP/files.json"
           node -e '
             const file = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).data?.[0];
-            if (!file?.downloadUrl) { console.log("::warning::CurseForge gave no download link (the author may not allow other apps to download)."); process.exit(0); }
-            console.log(`Newest file: ${file.displayName} (${file.fileDate})`);
-            require("fs").appendFileSync(process.env.GITHUB_OUTPUT, `url=${file.downloadUrl}\nname=${file.displayName}\n`);
+            if (!file?.downloadUrl || !Number.isSafeInteger(file.id)) throw Error("No usable CurseForge download");
+            const url = new URL(file.downloadUrl);
+            if (url.protocol !== "https:" || !url.hostname.endsWith(".forgecdn.net")) throw Error("Unexpected CurseForge host");
+            require("fs").writeFileSync(process.env.RUNNER_TEMP + "/download-url", url.href);
+            require("fs").appendFileSync(process.env.GITHUB_ENV, "FILE_ID=" + file.id + "\n");
           ' "$RUNNER_TEMP/files.json"
       - name: Import
-        if: steps.get.outputs.url != ''
         run: |
-          curl -fsSL "${{ steps.get.outputs.url }}" -o "$RUNNER_TEMP/addon.zip"
+          curl -fsSL --proto '=https' --proto-redir '=https' "$(cat "$RUNNER_TEMP/download-url")" -o "$RUNNER_TEMP/addon.zip"
           mkdir "$RUNNER_TEMP/AddOns"
           unzip -q "$RUNNER_TEMP/addon.zip" -d "$RUNNER_TEMP/AddOns"
           cp src/config/atlasloot/sources.json "$RUNNER_TEMP/before.json"
@@ -69,17 +63,16 @@ jobs:
           # Only the import date changed: not worth a commit.
           if node -e 'const f=p=>{const j=JSON.parse(require("fs").readFileSync(p,"utf8"));delete j.importedAt;return JSON.stringify(j)};process.exit(f(process.argv[1])===f(process.argv[2])?0:1)' "$RUNNER_TEMP/before.json" src/config/atlasloot/sources.json; then
             cp "$RUNNER_TEMP/before.json" src/config/atlasloot/sources.json
-            echo "No new loot in ${{ steps.get.outputs.name }}."
+            echo "No new loot in file $FILE_ID."
           fi
       - name: Test, commit and publish
-        if: steps.get.outputs.url != ''
         run: |
           if git diff --quiet; then exit 0; fi
           npm ci
           if ! npm test; then
             title="AtlasLoot update needs a look"
             if [ "$(gh issue list --state open --search "$title in:title" --json number --jq length)" = "0" ]; then
-              gh issue create --title "$title" --label planner-followup --body "The newest AtlasLoot Classic Forever release (${{ steps.get.outputs.name }}) changes the item sources, but the planner's tests fail with it, so it was **not** taken over. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+              gh issue create --title "$title" --label planner-followup --body "The newest AtlasLoot Classic Forever release (file $FILE_ID) changes the item sources, but the planner's tests fail with it, so it was **not** taken over. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
             fi
             exit 1
           fi
@@ -87,6 +80,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/config/atlasloot docs
-          git commit -q -m "Item sources updated from AtlasLoot Classic Forever (${{ steps.get.outputs.name }})" -m "Written by .github/workflows/atlasloot.yml with scripts/import-atlasloot.mjs."
-          git pull -q --rebase origin main && git push -q origin HEAD:main
+          git commit -q -m "Item sources updated from AtlasLoot Classic Forever (file $FILE_ID)" -m "Written by .github/workflows/atlasloot.yml with scripts/import-atlasloot.mjs."
+          npm run build
+          git push -q origin HEAD:main
           gh workflow run pages.yml --ref main

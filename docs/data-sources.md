@@ -24,7 +24,7 @@ scheduled workflows a few minutes late when it is busy.
 | Right after each such update | `presets.yml`, started by `engine.yml` | The WoWSims presets; builds brought in line. |
 | Right after that | `measure.yml`, `weights.yml`, `weapons.yml`, started by the queue | Measure the builds the update touched. One run of each kind at a time; a run starts its successor if more is queued. |
 | Daily at 04:41 | `engine.yml`, nightly step | Queues every build for all three measurements, whatever changed. |
-| Wednesdays at 04:17 | `atlasloot.yml` | AtlasLoot's loot tables from CurseForge. Does nothing without the `CURSEFORGE_API_KEY` secret. |
+| Wednesdays at 04:17 | `atlasloot.yml` | AtlasLoot's loot tables from CurseForge. Reports a failed run without the `CURSEFORGE_API_KEY` secret. |
 | On every push to `main` | `pages.yml` | Nothing fetched: tests, build, publish. |
 | Daily at 03:47 German time | Scheduled agent task "WoW gear planner daily update" | Checks the Prayer of Mending bug in the simulator, the health of the measurement runs, odd measured numbers (opens an issue), and on Mondays Wowhead's guide pages, one request per guide. |
 | Daily at 19:17 German time | Scheduled agent task "WoW Forever daily news (gear planner)" | Blizzard's posts (through BlueTracker and the forums) and the WoWSims commit log; writes the day's news entry and opens a follow-up issue if the planner has to react. |
@@ -146,8 +146,8 @@ Sources are taken in this order; the first one that has an answer wins:
 2. **AtlasLoot import** `src/config/atlasloot/sources.json`: loot tables of the addons
    AtlasLoot Classic Forever (by Sliccer) and AtlasLoot Continued (by Okrah and Lag),
    both GPL v2. Written by `scripts/import-atlasloot.mjs` from an unpacked copy of the
-   addon. `atlasloot.yml` would repeat that weekly through CurseForge's API; it does
-   nothing until the repository secret `CURSEFORGE_API_KEY` exists. Raids the WoWSims
+   addon. `atlasloot.yml` runs weekly through CurseForge's API. The checks
+   fail unless the repository secret `CURSEFORGE_API_KEY` exists. Raids the WoWSims
    data lists under other zone ids are mapped by `raidZoneAliases` in
    `src/config/not-available.json`.
 3. **Hand-kept sources** `src/config/sources.manual.json`: one entry per item with
