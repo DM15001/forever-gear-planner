@@ -1,4 +1,5 @@
 import simIssues from '../config/sim-issues.json';
+import { STORAGE } from '../lib/storageKeys';
 import unknownProcs from '../data/unknownProcs.json';
 import { wowheadData, wowheadItemUrl } from '../lib/stats';
 import { useEffect, useMemo, useState } from 'react';
@@ -30,7 +31,7 @@ const MONTHS = Object.keys(FILES)
 	.reverse();
 const loadMonth = (month: string) => FILES[`../data/news/${month}.json`]().then(file => file.default.entries);
 
-const SEEN_KEY = 'forever-gear-planner.news-seen';
+const SEEN_KEY = STORAGE.newsSeen;
 /** How many of the newest days are shown open; older ones fold by month. */
 const OPEN_DAYS = 7;
 /** The tags an item can carry, in the order the filter shows them. */

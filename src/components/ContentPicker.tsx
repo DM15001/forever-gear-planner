@@ -1,4 +1,5 @@
 import { type ReactNode, useMemo, useState } from 'react';
+import { STORAGE } from '../lib/storageKeys';
 
 import { contentCatalog, presets, sameFilter, toggled } from '../lib/content';
 import type { GameData } from '../lib/gameData';
@@ -34,7 +35,7 @@ const OPEN_RAID_IDS = RAIDS.flatMap(raid => (raid.zoneId ? [raid.zoneId] : []));
 /** The ordinary sources under "Everything else": the ones All on and All off switch. */
 const OTHER_SOURCES = ['quest', 'crafted', 'drop', 'randomSuffix', 'currency', 'vendor'] as const;
 
-const FOLD_KEY = 'fgp.contentOpen';
+const FOLD_KEY = STORAGE.contentOpen;
 
 /** Whether the content choice is open: it is, until somebody closes it; the browser remembers. */
 export function useContentOpen(): [boolean, (open: boolean) => void] {

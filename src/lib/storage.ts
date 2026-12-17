@@ -1,9 +1,10 @@
 import { GEAR_SLOTS } from './constants';
+import { STORAGE } from './storageKeys';
 import { DEFAULT_FILTER, type SourceFilter, CLOSED_REPUTATIONS } from './scoring';
 import { EMPTY_ROSTER, isCharacter, type Roster } from './roster';
 import type { Character, SpecConfig } from './types';
 
-const KEY = 'forever-gear-planner.character.v1';
+const KEY = STORAGE.legacyCharacter;
 
 /** The saved character, or null when there is none or it cannot be read. */
 export function loadCharacter(): Character | null {
@@ -28,7 +29,7 @@ export function saveCharacter(character: Character | null): void {
 }
 
 type Weights = SpecConfig['weights'];
-const weightsKey = (specId: string) => `forever-gear-planner.weights.${specId}.v2`;
+const weightsKey = STORAGE.weights;
 
 /** The user's own stat weights for a spec, or null to use the spec's defaults. */
 export function loadWeights(specId: string): Weights | null {
@@ -50,7 +51,7 @@ export function saveWeights(specId: string, weights: Weights | null): void {
 	}
 }
 
-const FILTER_KEY = 'forever-gear-planner.content.v1';
+const FILTER_KEY = STORAGE.legacyFilter;
 
 /** The saved content choice. Settings added in a later version fall back to their defaults. */
 /** A saved content choice with today's fields: missing ones take their default. */
@@ -71,7 +72,7 @@ export function normalFilter(saved: Partial<SourceFilter>): SourceFilter | null 
 const FILTER_DEFAULTS = 2;
 /** Factions that were closed and are in the game now: every saved choice had them switched off, so they come back on once. */
 const REOPENED_REPUTATIONS = ['The Watchers'];
-const FILTER_DEFAULTS_KEY = 'forever-gear-planner.filter.defaults';
+const FILTER_DEFAULTS_KEY = STORAGE.filterDefaults;
 
 export function loadFilter(): SourceFilter {
 	try {
@@ -104,7 +105,7 @@ export function saveFilter(filter: SourceFilter): void {
 	}
 }
 
-const ROSTER_KEY = 'forever-gear-planner.characters.v1';
+const ROSTER_KEY = STORAGE.roster;
 
 /** All saved characters. A single character saved by an earlier version is taken over. */
 export function loadRoster(): Roster {

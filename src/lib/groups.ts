@@ -1,5 +1,7 @@
+import { STORAGE } from './storageKeys';
+
 /** The named groups of "Group up": each keeps who is in it, by the character's place among the saved ones. */
-export const GROUPS_KEY = 'fgp.groups';
+export const GROUPS_KEY = STORAGE.groups;
 export const GROUPS_EVENT = 'fgp-groups-changed';
 
 export interface NamedGroup {
@@ -39,8 +41,8 @@ export function groupsAfterRemoval(index: number): void {
 		const saved = loadGroups();
 		if (saved) localStorage.setItem(GROUPS_KEY, JSON.stringify(withoutMember(saved, index)));
 		// The ticks from before there were groups: the same shift.
-		const old = JSON.parse(localStorage.getItem('fgp.group') ?? 'null') as { out?: number[] } | null;
-		if (old && Array.isArray(old.out)) localStorage.setItem('fgp.group', JSON.stringify({ ...old, out: old.out.filter(i => i !== index).map(i => (i > index ? i - 1 : i)) }));
+		const old = JSON.parse(localStorage.getItem(STORAGE.groupView) ?? 'null') as { out?: number[] } | null;
+		if (old && Array.isArray(old.out)) localStorage.setItem(STORAGE.groupView, JSON.stringify({ ...old, out: old.out.filter(i => i !== index).map(i => (i > index ? i - 1 : i)) }));
 	} catch {
 		// Without storage there is nothing saved to keep right.
 	}

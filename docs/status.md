@@ -16,8 +16,8 @@ Where the project stands, what is next, what is open. Updated every session.
 | 1 | Working model, agent rules, data sources | Merged |
 | 2 | Reference characters and regression tests; the tank ranking case | Merged |
 | 3 | `docs/architecture.md`, `docs/roadmap.md`, `README.md` brought up to date, storage keys documented | Merged |
-| 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Open |
-| 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place | Not started |
+| 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Merged; protection not switched on |
+| 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place, a healer's weights decided in `src/lib/` | Open |
 | 6 | `scoring.ts` split by concern behind the same API | Not started; needs 2 |
 | 7 | Simulator binary fetched by commit instead of committed; Dependabot, pinned Actions, third-party notices, issue duplicates | Not started |
 
@@ -48,9 +48,6 @@ smoke tests.
   simulator; the estimate ranks two hand-built sets the wrong way round by 29 TPS; and survival
   above a floor counts as nothing. None of this is fixed yet: the reference character
   `tank-raid-hard` records it so that a fix shows as a change.
-- **Which weights a healer's character uses is decided in `src/App.tsx`** (lines around
-  "scenarioSpec"), not in `src/lib/`. `tests/reference/evaluate.ts` repeats that logic. It should
-  move to one function in `src/lib/` in the clean-up pull request.
 - **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
   automation.
 - **`atlasloot.yml` does nothing** until the `CURSEFORGE_API_KEY` secret exists.

@@ -1,4 +1,5 @@
 import { TankMinimums } from './TankMinimums';
+import { STORAGE } from '../lib/storageKeys';
 import type { ReactNode } from 'react';
 import { sheetHitText, useSheetHit } from '../lib/sim/sheetHit';
 import { reportSource } from './ReportSource';
@@ -96,7 +97,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 	const [depth, setDepth] = useState(REFINE_DEPTH);
 	useEffect(() => {
 		try {
-			localStorage.removeItem('fgp.refineDepth');
+			localStorage.removeItem(STORAGE.legacyRefineDepth);
 		} catch {
 			/* nothing was saved */
 		}

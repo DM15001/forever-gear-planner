@@ -1,4 +1,5 @@
 import { Help } from './Help';
+import { STORAGE } from '../lib/storageKeys';
 import { useRefineJob } from '../lib/sim/refineJob';
 import { ordinal } from '../lib/format';
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
@@ -16,7 +17,7 @@ import type { Character, Item } from '../lib/types';
 import DUNGEON_ICONS from '../config/dungeonIcons.json';
 import { DungeonIcon, ItemIcon } from './ItemIcon';
 
-const GROUP_KEY = 'fgp.group';
+const GROUP_KEY = STORAGE.groupView;
 const MOST = 10;
 
 interface Saved {
