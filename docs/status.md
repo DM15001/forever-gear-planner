@@ -32,6 +32,9 @@ smoke tests.
   follows after pull request 7.
 - **`dev`:** stays as it is for now (D-010).
 - **A license for the project's own code:** there is none yet.
+- **The scheduled agent task "WoW gear planner daily update"** still rebuilds data and pushes to
+  `main` itself, and may change tests to fit new data. `engine.yml` has taken over the rebuild.
+  Proposal: narrow the task to its checks (`docs/data-sources.md`, "When what is fetched").
 
 ## Known problems
 
