@@ -18,8 +18,9 @@ Where the project stands, what is next, what is open. Updated every session.
 | 3 | `docs/architecture.md`, `docs/roadmap.md`, `README.md` brought up to date, storage keys documented | Merged |
 | 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Merged; protection not switched on |
 | 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place, a healer's weights decided in `src/lib/` | Merged |
-| 6 | `scoring.ts` split by concern behind the same API | Open |
-| 7 | Simulator binary fetched by commit instead of committed; Dependabot, pinned Actions, third-party notices, issue duplicates | Not started |
+| 6 | `scoring.ts` split by concern behind the same API | Merged |
+| 7a | Dependabot, Actions pinned to commits, `THIRD_PARTY_NOTICES.md`, one issue for held weights instead of a new one per run | Open |
+| 7b | The simulator binary no longer committed | Not started: needs a decision, see below |
 
 Later: measurement provenance per value shown in the lists; three or four browser
 smoke tests.
@@ -28,8 +29,18 @@ smoke tests.
 
 - **Protecting `main`:** how the data workflows keep pushing. Findings and options in
   `docs/working-model.md`. Needs a test before anything is switched on.
-- **History rewrite** for the repository size: not approved (D-006); a proposal
-  follows after pull request 7.
+- **Where the simulator binary should live.** It cannot be fetched from WoWSims by
+  commit: their deployment repository (`wowsims/pages-deploy`) keeps a single commit and
+  overwrites it on every deploy (checked 17 December 2026), so yesterday's binary is gone
+  upstream. Options: (a) `engine.yml` uploads each binary as a release asset of this
+  repository, named by the WoWSims commit, and every build downloads it by that name and
+  checks its hash; (b) build the binary from the WoWSims source at the commit, in the
+  workflows (slow, needs Go); (c) keep committing it. Recommended: (a). It touches every
+  workflow and the local setup, so it is its own pull request and wants a trial run first.
+- **History rewrite** for the repository size: not approved (D-006). It only pays off
+  after the binary is out; a proposal follows then.
+- **The 136 older "Stat weights held back" issues** can be closed once the single
+  issue exists: each is superseded by the next run's. Closing them is the owner's call.
 - **`dev`:** stays as it is for now (D-010).
 - **A license for the project's own code:** there is none yet.
 - **The scheduled agent task "WoW gear planner daily update"** still rebuilds data and pushes to
@@ -38,6 +49,11 @@ smoke tests.
 
 ## Known problems
 
+- **Ten builds run on old stat weights** because their new measurements were held back and
+  nobody accepted or rejected them: Enhancement Shaman, four Mage builds, both Retribution
+  builds, Combat BS Rogue, Destruction Warlock, Fury Warrior (issue 193, 17 December). Some
+  gaps are large (Enhancement hit rating 5.2 in use, 7.29 measured). Each needs a look and
+  then "accept" or a reason why not.
 - **The test runner has known vulnerabilities** (`npm audit`: vitest 3 through `tinypool` and
   `@vitest/mocker`, two rated critical). Development only, nothing of it ships to the site. The
   fix is vitest 5, a breaking upgrade: its own pull request.

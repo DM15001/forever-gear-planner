@@ -224,6 +224,5 @@ scripts print no player, guild or server names, because workflow logs are public
 
 ## 10. Licenses and credit
 
-The credits section of `README.md` is the authoritative list of third-party sources
-and their licenses. A new outside source is added there and here in the same pull
-request.
+`THIRD_PARTY_NOTICES.md` is the one list of third-party sources and their licenses. A
+new outside source is added there and here in the same pull request.
