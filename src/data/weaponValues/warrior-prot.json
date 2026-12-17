@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T10:56:06.627Z",
-	"inputs": "b2ebb684778f8995",
+	"generatedAt": "2026-12-17T19:02:36.831Z",
+	"inputs": "a5fc42fe44a5707c",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1379,9 +1379,44 @@
 			"name": "Shimmerwine Shanker",
 			"mainHand": -11.4
 		},
+		"278209": {
+			"name": "Bandalar's Grasp",
+			"mainHand": -82.64,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -81.21
+				}
+			}
+		},
+		"278216": {
+			"name": "Bulwark of Lost Seasons",
+			"offHand": 6.05
+		},
+		"278218": {
+			"name": "Rumination",
+			"mainHand": -13.72
+		},
 		"278220": {
 			"name": "Stormwraith's Talon",
 			"mainHand": 38.78
+		},
+		"278221": {
+			"name": "Eventide Blade",
+			"mainHand": -43.98,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -42.46
+				}
+			}
+		},
+		"278222": {
+			"name": "Beastbreaker",
+			"mainHand": 33.62,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": 47.4
+				}
+			}
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -1389,6 +1424,19 @@
 			"inFight": {
 				"area:Snowy": {
 					"mainHand": -0.06
+				}
+			}
+		},
+		"278224": {
+			"name": "Yjn'raathma, Sword of the Still Wind",
+			"mainHand": -19.16
+		},
+		"278227": {
+			"name": "Dreadmire Hatchet",
+			"mainHand": -17.21,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": 7.33
 				}
 			}
 		},
@@ -1472,6 +1520,14 @@
 		"279259": {
 			"name": "Ironwood Blade",
 			"mainHand": -24.78
+		},
+		"279261": {
+			"name": "Greenhammer",
+			"mainHand": -21.12
+		},
+		"279262": {
+			"name": "Evergreen Shield",
+			"offHand": -1.76
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
@@ -1585,6 +1641,10 @@
 		"287034": {
 			"name": "Grove Subjugator's Blade",
 			"mainHand": -19.73
+		},
+		"287045": {
+			"name": "Ancient Mattock",
+			"mainHand": -69.87
 		}
 	},
 	"failed": [],

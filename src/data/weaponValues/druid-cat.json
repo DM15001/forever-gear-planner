@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T10:37:08.139Z",
-	"inputs": "b6acf5bf78590dfe",
+	"generatedAt": "2026-12-17T18:07:21.799Z",
+	"inputs": "547bda8b79a30275",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1160,9 +1160,27 @@
 			"name": "Dreampiercer",
 			"mainHand": 7.67
 		},
+		"278209": {
+			"name": "Bandalar's Grasp",
+			"mainHand": -54.51,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -53.5
+				}
+			}
+		},
 		"278220": {
 			"name": "Stormwraith's Talon",
 			"mainHand": -19.46
+		},
+		"278222": {
+			"name": "Beastbreaker",
+			"mainHand": -27.79,
+			"inFight": {
+				"mobType:Beast": {
+					"mainHand": -22.73
+				}
+			}
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -1170,6 +1188,19 @@
 			"inFight": {
 				"area:Snowy": {
 					"mainHand": -60.58
+				}
+			}
+		},
+		"278228": {
+			"name": "Halberd of Regret",
+			"mainHand": 11.54
+		},
+		"278229": {
+			"name": "Soulrip Staff",
+			"mainHand": -18.38,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -18.14
 				}
 			}
 		},
@@ -1259,6 +1290,10 @@
 		"278991": {
 			"name": "Ancient Verdict",
 			"mainHand": -9.76
+		},
+		"279261": {
+			"name": "Greenhammer",
+			"mainHand": -30.5
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",

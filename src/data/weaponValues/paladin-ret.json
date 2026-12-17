@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T09:58:58.255Z",
-	"inputs": "1ba2e0866f93eae3",
+	"generatedAt": "2026-12-17T18:08:22.271Z",
+	"inputs": "42894fce8e84bf24",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -576,6 +576,25 @@
 			"name": "Dreampiercer",
 			"mainHand": -34.75
 		},
+		"278217": {
+			"name": "Wyr'raendor, the Rotcleaver",
+			"mainHand": 23.41,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": 29.4
+				},
+				"mobType:Undead": {
+					"mainHand": 55.7
+				},
+				"family:Plant": {
+					"mainHand": 61.44
+				}
+			}
+		},
+		"278228": {
+			"name": "Halberd of Regret",
+			"mainHand": -65.91
+		},
 		"278427": {
 			"name": "Worldspine Maul",
 			"mainHand": 1.37
@@ -618,6 +637,10 @@
 		"278991": {
 			"name": "Ancient Verdict",
 			"mainHand": -43.59
+		},
+		"279260": {
+			"name": "Forest Defender's Axe",
+			"mainHand": -31.64
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",

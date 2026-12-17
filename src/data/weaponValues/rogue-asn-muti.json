@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T10:00:42.425Z",
-	"inputs": "4f4407d0d562cb4e",
+	"generatedAt": "2026-12-17T18:08:55.935Z",
+	"inputs": "b1cf55a03cfe6a98",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.09,
-			"offHand": -3.31
+			"offHand": -3.31,
+			"mainHand": -29.09
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.6,
-			"mainHand": -36.98
+			"mainHand": -36.98,
+			"offHand": -14.6
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -11.26,
-			"mainHand": -36.83
+			"mainHand": -36.83,
+			"offHand": -11.26
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -36.99,
-			"offHand": -14.84
+			"offHand": -14.84,
+			"mainHand": -36.99
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -126,18 +126,18 @@
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
-			"mainHand": -13.26,
-			"offHand": -1.83
+			"offHand": -1.83,
+			"mainHand": -13.26
 		},
 		"15245": {
 			"name": "Vorpal Dagger",
-			"mainHand": -60.13,
-			"offHand": -24.57
+			"offHand": -24.57,
+			"mainHand": -60.13
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"mainHand": -45.49,
-			"offHand": -17.49
+			"offHand": -17.49,
+			"mainHand": -45.49
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -204,8 +204,8 @@
 		},
 		"19324": {
 			"name": "The Lobotomizer",
-			"mainHand": -27.44,
-			"offHand": -10.88
+			"offHand": -10.88,
+			"mainHand": -27.44
 		},
 		"19542": {
 			"name": "Scout's Blade",
@@ -254,8 +254,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -11.81,
-			"mainHand": -44.28
+			"mainHand": -44.28,
+			"offHand": -11.81
 		},
 		"260172": {
 			"name": "Assassin's Dagger",
@@ -294,8 +294,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -4.97,
-			"offHand": 2.82
+			"offHand": 2.82,
+			"mainHand": -4.97
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -15.91,
 			"mainHand": -46.09,
+			"offHand": -15.91,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -371,8 +371,8 @@
 		},
 		"278670": {
 			"name": "Edge of Obsession",
-			"offHand": 5.24,
 			"mainHand": -3.34,
+			"offHand": 5.24,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": 6.68,
@@ -396,8 +396,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -9.62,
-			"mainHand": -35.78
+			"mainHand": -35.78,
+			"offHand": -9.62
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
@@ -406,8 +406,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"mainHand": -80.01,
-			"offHand": -35.21
+			"offHand": -35.21,
+			"mainHand": -80.01
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",

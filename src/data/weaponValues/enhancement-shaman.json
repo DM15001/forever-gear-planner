@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T09:50:57.687Z",
-	"inputs": "8e47b7a2bd6539d8",
+	"generatedAt": "2026-12-17T17:57:41.024Z",
+	"inputs": "297f6c30a698168f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -557,6 +557,30 @@
 			"name": "Alcaz Willcrusher",
 			"mainHand": -37.65
 		},
+		"278217": {
+			"name": "Wyr'raendor, the Rotcleaver",
+			"mainHand": 24.41,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": 28.85
+				},
+				"mobType:Undead": {
+					"mainHand": 45.62
+				},
+				"family:Plant": {
+					"mainHand": 45.62
+				}
+			}
+		},
+		"278229": {
+			"name": "Soulrip Staff",
+			"mainHand": 10.67,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": 13.14
+				}
+			}
+		},
 		"278427": {
 			"name": "Worldspine Maul",
 			"mainHand": 22.19
@@ -580,6 +604,10 @@
 		"278991": {
 			"name": "Ancient Verdict",
 			"mainHand": -12.37
+		},
+		"279260": {
+			"name": "Forest Defender's Axe",
+			"mainHand": -0.2
 		},
 		"280018": {
 			"name": "Hammer of Thundering Hooves",

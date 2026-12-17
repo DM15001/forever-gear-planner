@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T10:17:52.747Z",
-	"inputs": "8339a629a2dbaba9",
+	"generatedAt": "2026-12-17T18:10:02.866Z",
+	"inputs": "f8b7bff939a554b7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.97,
-			"offHand": -14.46
+			"offHand": -14.46,
+			"mainHand": -38.97
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.8,
-			"mainHand": -24.38
+			"mainHand": -24.38,
+			"offHand": -3.8
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -35.98,
-			"offHand": -22.83
+			"offHand": -22.83,
+			"mainHand": -35.98
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -486,8 +486,8 @@
 			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.91,
-					"mainHand": -12.12
+					"mainHand": -12.12,
+					"offHand": -4.91
 				}
 			}
 		},
@@ -712,8 +712,8 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.07,
-					"mainHand": -27.04
+					"mainHand": -27.04,
+					"offHand": -17.07
 				}
 			}
 		},
@@ -785,9 +785,31 @@
 			"name": "Shimmerwine Shanker",
 			"mainHand": -50.19
 		},
+		"278209": {
+			"name": "Bandalar's Grasp",
+			"offHand": -27.12,
+			"inFight": {
+				"mobType:Demon": {
+					"offHand": -25.66
+				}
+			}
+		},
+		"278218": {
+			"name": "Rumination",
+			"offHand": 8.24
+		},
 		"278220": {
 			"name": "Stormwraith's Talon",
 			"offHand": 3.65
+		},
+		"278222": {
+			"name": "Beastbreaker",
+			"offHand": 7,
+			"inFight": {
+				"mobType:Beast": {
+					"offHand": 14.73
+				}
+			}
 		},
 		"278223": {
 			"name": "Fang of the Forlorn",
@@ -795,6 +817,19 @@
 			"inFight": {
 				"area:Snowy": {
 					"mainHand": -42.66
+				}
+			}
+		},
+		"278224": {
+			"name": "Yjn'raathma, Sword of the Still Wind",
+			"offHand": -0.54
+		},
+		"278227": {
+			"name": "Dreadmire Hatchet",
+			"offHand": -10.81,
+			"inFight": {
+				"mobType:Elemental": {
+					"offHand": 2.55
 				}
 			}
 		},
@@ -849,6 +884,10 @@
 		"279259": {
 			"name": "Ironwood Blade",
 			"offHand": -9.44
+		},
+		"279261": {
+			"name": "Greenhammer",
+			"offHand": -2.18
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
@@ -934,6 +973,10 @@
 			"name": "Grove Subjugator's Blade",
 			"mainHand": -54.87,
 			"offHand": -27.34
+		},
+		"287045": {
+			"name": "Ancient Mattock",
+			"offHand": -29.2
 		}
 	},
 	"failed": [],

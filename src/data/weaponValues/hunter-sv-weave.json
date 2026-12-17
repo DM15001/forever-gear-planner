@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T10:15:47.038Z",
-	"inputs": "b6ed791a75ef1802",
+	"generatedAt": "2026-12-17T18:19:46.293Z",
+	"inputs": "27475545b2eb9132",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -870,6 +870,38 @@
 			"name": "Dreampiercer",
 			"mainHand": -35.57
 		},
+		"278217": {
+			"name": "Wyr'raendor, the Rotcleaver",
+			"mainHand": 12.91,
+			"inFight": {
+				"mobType:Elemental": {
+					"mainHand": 21.67
+				},
+				"mobType:Undead": {
+					"mainHand": 31.94
+				},
+				"family:Plant": {
+					"mainHand": 31.94
+				}
+			}
+		},
+		"278219": {
+			"name": "Featherstorm Longbow",
+			"ranged": 8.26
+		},
+		"278228": {
+			"name": "Halberd of Regret",
+			"mainHand": -89.54
+		},
+		"278229": {
+			"name": "Soulrip Staff",
+			"mainHand": -47.79,
+			"inFight": {
+				"mobType:Undead": {
+					"mainHand": -47.79
+				}
+			}
+		},
 		"278477": {
 			"name": "Sorlandris, Branch of a Thousand Shapes",
 			"mainHand": -51.71
@@ -924,6 +956,10 @@
 		"278957": {
 			"name": "Buriza-Do Kyanon",
 			"ranged": 13.84
+		},
+		"279260": {
+			"name": "Forest Defender's Axe",
+			"mainHand": -38.21
 		},
 		"279910": {
 			"name": "Beastslayer's Trident",
