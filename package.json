@@ -9,6 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "lint": "eslint .",
     "reference": "vite-node scripts/reference.ts --",
     "build-data": "node scripts/build-data.mjs",
     "build-sim-values": "node scripts/build-sim-values.mjs",
@@ -24,11 +25,16 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.6",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
     "typescript": "^5.6.0",
+    "typescript-eslint": "^8.76.0",
     "vite": "^7.0.0",
     "vitest": "^3.0.0"
   }

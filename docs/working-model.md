@@ -16,8 +16,16 @@ settings that needs. The decisions behind it are D-001 to D-003 and D-010 in
 6. **After the merge** `pages.yml` tests, builds and publishes. The change is live when
    that run for the merged commit has finished successfully.
 
-There is no automatic check on pull requests yet. Until that workflow exists
-(planned, see `docs/status.md`), step 3 is the only check, so it is not optional.
+Every pull request is checked by `.github/workflows/pr.yml`, in two jobs:
+
+- **check:** lint, unit tests, type check and build. It has to be green before a merge.
+- **reference:** runs the reference characters on the base branch and on the pull
+  request, on the same data, and compares. It is red when a plan or an estimate changes.
+  Red here does not mean broken: it means "results change", the pull request has to say
+  why, and the owner decides. It is never made a required check.
+
+Lint findings are warnings for now (93 in the existing code on 17 December 2026) and
+do not fail the check. New code adds none.
 
 ## Who must use a pull request
 
@@ -88,12 +96,11 @@ The aim: no direct push by a person or an agent, while the data workflows keep w
   because `engine.yml` starts the others with `gh workflow run`. A deploy key or App
   token would start `pages.yml` on push as well; the explicit starts then need a look so
   nothing runs twice.
-- **A required check needs the pull-request workflow first.** Requiring a check that
-  does not exist would block every merge.
+- **The check to require is the job `check` of `pr.yml`,** not `reference`.
 
 ### Proposed order
 
-1. Add the pull-request check (its own pull request).
+1. Add the pull-request check. Done: `pr.yml`; the job to require is `check`.
 2. Try option 1 on a throwaway branch with a copy of one data workflow.
 3. Only then: a ruleset on `main` with "require a pull request", "block force pushes",
    the deploy key as the only bypass, and the check required. Switched on by the owner.

@@ -1,0 +1,74 @@
+name: Check a pull request
+
+# Every change by a person or a coding agent reaches main through a pull request (docs/working-model.md).
+# This is the check on it. Two jobs:
+#
+#   check      lint, unit tests, type check and build. Meant to become the required check on main.
+#   reference  what the change does to the plans of the reference characters (tests/reference/README.md):
+#              the base branch and the pull request are run on the same data and compared. It is red when a
+#              plan or an estimate changes. That is not a mistake by itself, it means "results change: the
+#              owner decides". So this job is never a required check.
+#
+# The data workflows push to main directly and do not pass through here; each of them runs the tests itself.
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Lint (findings are warnings for now and do not fail the check)
+        run: |
+          npm run --silent lint | tee "$RUNNER_TEMP/lint.txt"
+          echo "### Lint" >> "$GITHUB_STEP_SUMMARY"
+          tail -n 2 "$RUNNER_TEMP/lint.txt" >> "$GITHUB_STEP_SUMMARY"
+      - run: npm test
+      - run: npm run build
+
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: The plans on the base branch
+        working-directory: base
+        run: |
+          npm ci
+          npm run --silent reference -- --out "$RUNNER_TEMP/base.json"
+      - name: The plans with this pull request, compared
+        run: |
+          npm ci
+          set +e
+          npm run --silent reference -- --against "$RUNNER_TEMP/base.json" | tee "$RUNNER_TEMP/reference.txt"
+          status=${PIPESTATUS[0]}
+          {
+            echo "### Reference characters: this pull request against its base"
+            echo '```'
+            cat "$RUNNER_TEMP/reference.txt"
+            echo '```'
+            if [ "$status" != "0" ]; then echo "Results change. The pull request has to say why, and the owner decides (tests/reference/README.md)."; fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
