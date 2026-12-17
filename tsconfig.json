@@ -14,5 +14,5 @@
 		"noEmit": true,
 		"types": ["vite/client", "node"]
 	},
-	"include": ["src", "tests", "scripts/reference.ts", "vite.config.ts"]
+	"include": ["src", "tests", "scripts/reference.ts", "scripts/check-held.ts", "vite.config.ts"]
 }
