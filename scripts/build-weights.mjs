@@ -15,7 +15,8 @@
 //
 // The guard: a measurement that moves a weight far from the one in use (see FAR) is not applied.
 // The file is then written with "held": true and the reasons, and .github/workflows/weights.yml
-// opens an issue. A person looks at it and runs the workflow again with "accept".
+// keeps one issue about it. The next measurement on other inputs that says the same applies it by itself
+// (scripts/weights-guard.mjs); a person can also run the workflow again with "accept".
 //
 // Healing builds are not measured here: their weights come from scripts/presets/healer-weights.ts.
 
@@ -25,6 +26,7 @@ import { createRequire } from 'node:module';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
+import { confirms } from './weights-guard.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SIM_DIR = join(ROOT, 'public', 'sim');
@@ -239,10 +241,12 @@ if (hitCurve) {
 	if (inUse.hitCapPercent !== undefined && Math.abs(hitCap.hitCapPercent - inUse.hitCapPercent) > 4) reasons.push(`hit cap: ${inUse.hitCapPercent}% in use, ${hitCap.hitCapPercent}% measured`);
 }
 
-const held = reasons.length > 0 && !args.includes('--accept');
+// A held measurement that the next one, on other inputs, repeats is applied: see scripts/weights-guard.mjs.
+const confirmed = reasons.length > 0 && confirms(previous, { inputs, stats, dpsPerPoint, hitCapPercent: hitCap?.hitCapPercent });
+const held = reasons.length > 0 && !args.includes('--accept') && !confirmed;
 
 const out = {
-	note: 'Stat weights of this build, measured with the WoWSims simulator on its preset by scripts/build-weights.mjs. The planner uses them instead of the weights in src/specs, unless "held" is true: then a weight moved so far that a person should look first.',
+	note: 'Stat weights of this build, measured with the WoWSims simulator on its preset by scripts/build-weights.mjs. The planner uses them instead of the weights in src/specs, unless "held" is true: then a weight moved far and waits for a second measurement to say the same.',
 	inputs,
 	measuredOn: new Date().toISOString().slice(0, 10),
 	iterations: ITERATIONS,
@@ -252,11 +256,13 @@ const out = {
 	stats,
 	...(hitCap ?? {}),
 	...(held ? { held: true, reasons } : {}),
-	...(reasons.length > 0 && !held ? { accepted: reasons } : {}),
+	...(reasons.length > 0 && !held && !confirmed ? { accepted: reasons } : {}),
+	...(reasons.length > 0 && !held && confirmed ? { confirmed: reasons, confirmedBy: { measuredOn: previous.measuredOn, inputs: previous.inputs } } : {}),
 };
 mkdirSync(dirname(outFile), { recursive: true });
 writeFileSync(outFile, JSON.stringify(out, null, '\t') + '\n');
 console.log = log;
 console.log(`${specId}: ${round(base, 1)} DPS, 1 ${unit} = ${dpsPerPoint} DPS, ${JSON.stringify(stats)}${hitCap ? `, hit cap ${hitCap.hitCapPercent}% (was ${spec.hitCapPercent}%), past it ${hitCap.hitRatingOverCap}` : ''} (${Math.round((Date.now() - started) / 1000)} s)`);
 if (held) console.log(`${specId}: HELD, not applied:\n  ${reasons.join('\n  ')}`);
+if (confirmed && !held) console.log(`${specId}: APPLIED, the measurement of ${previous.measuredOn} said the same:\n  ${reasons.join('\n  ')}`);
 process.exit(0);
