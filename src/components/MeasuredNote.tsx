@@ -1,3 +1,6 @@
+import { estimateStatus } from '../lib/estimateStatus';
+import { SPECS } from '../lib/specs';
+import './Estimate.css';
 import status from '../data/measurementStatus.json';
 
 interface Part {
@@ -39,7 +42,24 @@ const INFO = (
  * Says what the numbers in the lists are: estimates from the nightly measurement, with its date, and a warning
  * when that measurement was made on an older simulator, item data or preset than the site runs now.
  */
-export function MeasuredNote({ specId }: { specId: string }) {
+export function MeasuredNote({ specId, custom = false }: { specId: string; custom?: boolean }) {
+	const spec = SPECS.find(item => item.id === specId);
+	if (spec && !spec.role) {
+		const usesWeapons = spec.weights.mainHandDps > 0 || (spec.weights.rangedDps ?? 0) > 0;
+		const rows = estimateStatus(STATUS.builds[specId], usesWeapons);
+		const issues = rows.filter(row => row.issue);
+		return (
+			<div className="estimate-status">
+				{issues.length > 0 && <strong role="status">{issues.map(row => row.label + ': ' + row.issue).join(' · ')}</strong>}
+				<details key={specId}>
+					<summary>Estimated DPS · WoWSims{custom && ' · Custom weights'}</summary>
+					<p>List rankings are estimates. Use Simulate or Sim this to test your gear in the browser.</p>
+					<p>Engine {STATUS.simVersion ?? 'unknown'} · Build measurements{custom && ' (custom weights override the defaults)'}</p>
+					<ul>{rows.map(row => <li key={row.label}>{row.label}: {row.at ?? 'unavailable'}{row.issue && ' · ' + row.issue}</li>)}</ul>
+				</details>
+			</div>
+		);
+	}
 	const { parts, stale, simVersion, simDate } = measurementOf(specId);
 	if (!parts.length) return null;
 	const engine = simVersion ? `WoWSims ${simVersion}${simDate ? ` of ${shortDate(simDate)}` : ''}` : "today's WoWSims";

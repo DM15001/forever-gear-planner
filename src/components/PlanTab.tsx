@@ -526,7 +526,7 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 				{tools && (
 					<div className="plan-tools-fold plan-tools-open">{tools}</div>
 				)}
-				<MeasuredNote specId={spec.id} />
+				<MeasuredNote specId={spec.id} custom={Boolean(defaultWeights && spec.weights !== defaultWeights)} />
 				{NEW_LAYOUT && (
 					<header className="plan-gear-head">
 						<h3>Your planned gear</h3>
