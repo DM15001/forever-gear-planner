@@ -13,9 +13,9 @@ Where the project stands, what is next, what is open. Updated every session.
 
 | # | Pull request | State |
 |---|---|---|
-| 1 | Working model, agent rules, data sources (this) | Open |
-| 2 | Reference characters and regression tests; the tank ranking case | Open |
-| 3 | `docs/ARCHITECTURE.md`, `docs/ROADMAP.md`, `README.md` brought up to date, storage keys documented | Not started |
+| 1 | Working model, agent rules, data sources | Merged |
+| 2 | Reference characters and regression tests; the tank ranking case | Merged |
+| 3 | `docs/architecture.md`, `docs/roadmap.md`, `README.md` brought up to date, storage keys documented | Open |
 | 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Not started |
 | 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place | Not started |
 | 6 | `scoring.ts` split by concern behind the same API | Not started; needs 2 |
@@ -32,6 +32,9 @@ smoke tests.
   follows after pull request 7.
 - **`dev`:** stays as it is for now (D-010).
 - **A license for the project's own code:** there is none yet.
+- **The scheduled agent task "WoW gear planner daily update"** still rebuilds data and pushes to
+  `main` itself, and may change tests to fit new data. `engine.yml` has taken over the rebuild.
+  Proposal: narrow the task to its checks (`docs/data-sources.md`, "When what is fetched").
 
 ## Known problems
 
@@ -43,7 +46,6 @@ smoke tests.
 - **Which weights a healer's character uses is decided in `src/App.tsx`** (lines around
   "scenarioSpec"), not in `src/lib/`. `tests/reference/evaluate.ts` repeats that logic. It should
   move to one function in `src/lib/` in the clean-up pull request.
-- **`README.md` is out of date** (says tanks and raid items are not covered).
 - **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
   automation.
 - **`atlasloot.yml` does nothing** until the `CURSEFORGE_API_KEY` secret exists.

@@ -13,6 +13,36 @@ Three kinds of data:
 - **Hand-kept** (the rest of `src/config/`, `src/specs/`): maintained by people.
   Every entry says where it was checked.
 
+## When what is fetched
+
+Times are UTC; Germany is one hour ahead in winter and two in summer. GitHub starts
+scheduled workflows a few minutes late when it is busy.
+
+| When | Who | What it fetches or writes |
+|---|---|---|
+| Every 30 minutes, at :07 and :37 | `engine.yml` (GitHub Actions) | Asks which commit wowsims.com is built from. Only if it changed: simulator, item database and setup data from WoWSims, then tests, commit, deploy. |
+| Right after each such update | `presets.yml`, started by `engine.yml` | The WoWSims presets; builds brought in line. |
+| Right after that | `measure.yml`, `weights.yml`, `weapons.yml`, started by the queue | Measure the builds the update touched. One run of each kind at a time; a run starts its successor if more is queued. |
+| Daily at 04:41 | `engine.yml`, nightly step | Queues every build for all three measurements, whatever changed. |
+| Wednesdays at 04:17 | `atlasloot.yml` | AtlasLoot's loot tables from CurseForge. Does nothing without the `CURSEFORGE_API_KEY` secret. |
+| On every push to `main` | `pages.yml` | Nothing fetched: tests, build, publish. |
+| Daily at 03:47 German time | Scheduled agent task "WoW gear planner daily update" | Checks the Prayer of Mending bug in the simulator, the health of the measurement runs, odd measured numbers (opens an issue), and on Mondays Wowhead's guide pages, one request per guide. |
+| Daily at 19:17 German time | Scheduled agent task "WoW Forever daily news (gear planner)" | Blizzard's posts (through BlueTracker and the forums) and the WoWSims commit log; writes the day's news entry and opens a follow-up issue if the planner has to react. |
+| By hand | `wcl.yml` | Warcraft Logs queries. |
+| Once, not refreshed | Scripts run by hand | Wowhead loot numbers and icon names (22 November 2026), Classic drop rates, the AtlasLoot import of 11 December 2026. |
+
+**GitHub Actions or a scheduled agent task?** Everything that is a download, a
+calculation or a comparison runs in GitHub Actions and needs nothing else. The two
+agent tasks exist for work that needs judgement or writing: summarising news in own
+words, and saying what an odd number most likely means. They run outside GitHub, on
+the owner's AI subscription, and are not visible in this repository except through
+what they commit and the issues they open.
+
+The task "WoW gear planner daily update" was written before `engine.yml` existed. It
+still rebuilds the data itself and pushes to `main`, which `engine.yml` now does every
+30 minutes; that part is redundant and predates the rules in `AGENTS.md`. Narrowing it
+to its checks is an open point in `docs/status.md`.
+
 ## 1. WoWSims: items, the simulator, builds
 
 Source: [wowsims/forever](https://github.com/wowsims/forever) (MIT), the community
