@@ -133,7 +133,8 @@ export async function evaluate(reference: ReferenceCharacter): Promise<Evaluated
 	const before = scoreSet(equipped, character, data, spec);
 	const after = scoreSet(planned, character, data, spec);
 	const worth = (totals: typeof after) => round((totals.offense ?? totals.score) * perPoint);
-	const enchantName = (id: number | undefined) => (id ? ([...data.enchantsBySlot.values()].flat().find(enchant => enchant.effectId === id)?.name ?? `enchant ${id}`) : null);
+	// An effect id is only unique within a slot: bracers and shields share some.
+	const enchantName = (id: number | undefined, slot: number) => (id ? ((data.enchantsBySlot.get(GEAR_SLOTS[slot].kind) ?? []).find(enchant => enchant.effectId === id)?.name ?? `enchant ${id}`) : null);
 	const result: ReferenceResult = {
 		id: reference.id,
 		unit: spec.role === 'healer' ? 'HPS' : spec.role === 'tank' ? 'TPS' : 'DPS',
@@ -144,7 +145,7 @@ export async function evaluate(reference: ReferenceCharacter): Promise<Evaluated
 		sets: [...setStandings(planned, data).values()].filter(standing => standing.count > 1).map(standing => ({ name: standing.name, pieces: standing.count })).sort((a, b) => a.name.localeCompare(b.name)),
 		plan: GEAR_SLOTS.map((slot, index) => {
 			const piece = planned[index];
-			return { slot: slot.label, id: piece?.id ?? null, item: piece ? (data.itemById.get(piece.id)?.name ?? `item ${piece.id}`) : null, enchant: enchantName(piece?.enchant), changed: (piece?.id ?? null) !== (equipped[index]?.id ?? null) };
+			return { slot: slot.label, id: piece?.id ?? null, item: piece ? (data.itemById.get(piece.id)?.name ?? `item ${piece.id}`) : null, enchant: enchantName(piece?.enchant, index), changed: (piece?.id ?? null) !== (equipped[index]?.id ?? null) };
 		}),
 	};
 	if (reference.knownSets) {

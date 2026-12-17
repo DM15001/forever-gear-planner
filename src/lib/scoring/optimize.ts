@@ -10,6 +10,22 @@ import { fitsSlot, slotInUse } from './slots';
 
 /** How many of a slot's best candidates the pair search looks at. */
 const PAIR_DEPTH = 6;
+/** For a build with requirements: how many more candidates per slot the pair search takes for what they add before any requirement is counted. */
+const PAIR_DEPTH_UNHELD = 3;
+
+/**
+ * The candidates of one slot the pair search tries: the best by what the search compares, and for a build with
+ * requirements also the best by what they add with no requirement counted. Such an item breaks a requirement on
+ * its own, so it ranks low, but a second swap can make up for it: the best chest with a ring that brings the
+ * Defense back. Without them the search never sees that pair.
+ */
+export function pairCandidates(sorted: Candidate[]): Candidate[] {
+	const top = sorted.slice(0, PAIR_DEPTH);
+	if (sorted[0]?.offenseDelta === undefined) return top;
+	const rest = sorted.slice(PAIR_DEPTH).filter(candidate => (candidate.offenseDelta ?? 0) > 0);
+	rest.sort((a, b) => (b.offenseDelta ?? 0) - (a.offenseDelta ?? 0) || a.item.name.localeCompare(b.item.name));
+	return [...top, ...rest.slice(0, PAIR_DEPTH_UNHELD)];
+}
 /** A set-seeded start is only followed up when it scores within this many DPS of the best set so far. */
 const SEED_MARGIN = 20;
 /** How many set-seeded starts get a full improvement pass. */
@@ -58,7 +74,7 @@ export function planWithCost(options: CandidateOptions): PlanResult {
 		}
 		for (let round = 0; pairs && round < 20; round++) {
 			const base = scoreOf(gear);
-			const tops = new Map(slots.map(slot => [slot, slotCandidates(slot, gear, options).slice(0, PAIR_DEPTH)]));
+			const tops = new Map(slots.map(slot => [slot, pairCandidates(slotCandidates(slot, gear, options))]));
 			let best: { gear: Gear; score: number } | null = null;
 			for (const a of slots) {
 				for (const b of slots) {

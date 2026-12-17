@@ -109,5 +109,23 @@ of both known sets and the `searchGap`: the best such climb minus the plan, 21.4
 A change to the search that finds the better set brings it to zero or below, and that
 shows as a change to accept. A change that makes it larger shows too.
 
+**What the search was missing (found 17 December, later the same day).** The better set
+differs from the plan in eight slots, and the first step towards it takes two swaps at
+once: gloves and boots. On their own the better gloves break a hard requirement, so
+among the single swaps they ranked 12th, and the pair search only looked at the best six
+per slot. By threat alone they ranked first. The pair search now also takes, per slot,
+the three best candidates by what they add before any requirement is counted
+(`pairCandidates` in `src/lib/scoring/optimize.ts`). `tests/search/` holds the case with
+made-up items, checked against an exhaustive search: it fails without the change.
+
+**What that showed about the estimate.** With the change the plan's estimate goes from
+822.1 to 855.5 and the search gap from 21.4 to -12: the search now beats the climb. The
+simulator has the new plan at 2199.9 TPS, the old one at 2216.3: 16 lower, with 30 more
+Stamina, 14 more Defense and less damage taken. So the search is now right about the estimate
+and the estimate is wrong about this set. The likely cause, not yet proven: the new plan
+carries 10.4% expertise against 7.7%, and the score has no cap for expertise (it has one
+for hit), so every point counts at the build's highest weight. That is the next thing to
+check, in the score, not in the search.
+
 Not recorded as a failing test on purpose: the number depends on data that moves
 daily, and a failing test in `npm test` would stop the data workflows.

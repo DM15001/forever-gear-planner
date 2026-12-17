@@ -59,11 +59,12 @@ smoke tests.
   fix is vitest 5, a breaking upgrade: its own pull request.
 - **93 lint warnings** in the existing code, mostly unused variables and `any`; 22 are React
   Hooks findings worth reading one by one.
-- **Tank build (Beta), measured on 17 December** (`tests/reference/README.md`, "The tank case"):
-  the search misses a set that is 21 TPS better by its own estimate and 20 TPS better in the
-  simulator; the estimate ranks two hand-built sets the wrong way round by 29 TPS; and survival
-  above a floor counts as nothing. None of this is fixed yet: the reference character
-  `tank-raid-hard` records it so that a fix shows as a change.
+- **Tank build (Beta):** the estimate ranks two plans the wrong way round, probably
+  because expertise has no cap in the score (not yet proven). A plan
+  with 10.4% expertise is estimated 33 above one with 7.7% and simulates 16 TPS below it
+  (`tests/reference/README.md`, "The tank case"). Also open: stat weights measured on the
+  pre-raid preset mislead for raid gear (Fury too, see the held weights), and survival above
+  a floor counts as nothing.
 - **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
   automation.
 - **`atlasloot.yml` does nothing** until the `CURSEFORGE_API_KEY` secret exists.

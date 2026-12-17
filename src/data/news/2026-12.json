@@ -9,6 +9,14 @@
 					"title": "Gear Planner",
 					"items": [
 						{
+							"title": "Protection Warrior: the plan finds sets that need two swaps at once",
+							"text": "With hard requirements switched on, the automatic plan could miss a better set when the first step towards it was two pieces together: a stronger piece that breaks a requirement on its own, and a second one that restores it. The search now looks for such pairs. For the other builds nothing changes.",
+							"source": "Gear Planner",
+							"tags": [
+								"Fix"
+							]
+						},
+						{
 							"title": "28 Barrow Deeps items gained their source",
 							"text": "Items WoWSims has no boss for yet, among them Deepburn Mantle, Gloves of Distant Self, Signet of Darkhallow, Inverted Stopwatch and Buriza-Do Kyanon, now count as Barrow Deeps loot and show under its raid switch. Three have their boss: Signet of Darkhallow (Sonya Darkhallow), Songwood Grasps (Del'lynar Songwood) and Umbrinoth's Heart (Umbrinoth); the rest show as Barrow Deeps without a boss. Taken from public raid loot tables where at least two agree; as soon as WoWSims names a boss, theirs is used.",
 							"source": "Gear Planner",
