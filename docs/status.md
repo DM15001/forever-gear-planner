@@ -68,3 +68,8 @@ smoke tests.
 - **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
   automation.
 - **`atlasloot.yml` does nothing** until the `CURSEFORGE_API_KEY` secret exists.
+
+### Developer News
+Open News with the channel switch unlocked, or use the dev build. Check the
+snapshot timestamp before interpreting results. A failed daily deployment leaves
+the previous report online. Check Actions directly for failure logs.

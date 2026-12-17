@@ -1,3 +1,4 @@
+import { Operations } from './Operations';
 import simIssues from '../config/sim-issues.json';
 import { STORAGE } from '../lib/storageKeys';
 import unknownProcs from '../data/unknownProcs.json';
@@ -93,7 +94,7 @@ function Day({ entry, keep }: { entry: NewsEntry; keep: (item: NewsItem) => bool
  * What changed in the game and in the WoWSims simulator, day by day, and kept for good: the
  * newest days open, older ones by month, all of it filterable by class or topic and searchable.
  */
-export function NewsTab({ myClass, onSeen }: { myClass?: string; onSeen: () => void }) {
+export function NewsTab({ myClass, onSeen, showOperations }: { showOperations?: boolean; myClass?: string; onSeen: () => void }) {
 	const [loaded, setLoaded] = useState<Record<string, NewsEntry[]>>({});
 	const [feed, setFeed] = useState<'news' | 'planner'>('news');
 	const [tag, setTag] = useState<string | null>(null);
@@ -151,6 +152,7 @@ export function NewsTab({ myClass, onSeen }: { myClass?: string; onSeen: () => v
 	return (
 		<section className="panel news">
 			<h2>News and changelog</h2>
+			{showOperations && <Operations />}
 			<div className="news-feeds" role="group" aria-label="Which news">
 				<button className="view-choice" aria-pressed={feed === 'news'} onClick={() => { setFeed('news'); setTag(null); }}>
 					<strong>WoW Forever and WoWSims</strong>

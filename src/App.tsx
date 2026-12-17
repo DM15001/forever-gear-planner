@@ -165,8 +165,7 @@ function ThemeMenu() {
 }
 
 /** Hidden on the live site until the unlock word is typed anywhere outside a text field; typing it again hides it. The dev copy always shows it, as the way back. */
-function ChannelSwitch() {
-	const [unlocked, setUnlocked] = useState(switchUnlocked);
+function ChannelSwitch({ unlocked, setUnlocked }: { unlocked: boolean; setUnlocked: (value: boolean) => void }) {
 	const [cheer, setCheer] = useState(false);
 	const [report, setReport] = useState<string | null>(null);
 	const shown = useRef(unlocked);
@@ -199,7 +198,7 @@ function ChannelSwitch() {
 			window.removeEventListener('keydown', onKey);
 			clearTimeout(cheerTimer);
 		};
-	}, []);
+	}, [setUnlocked]);
 	if (!IS_DEV && !unlocked) return null;
 	const other = IS_DEV ? '../' : './dev/';
 	return (
@@ -285,6 +284,7 @@ type PlanSnapshot = Pick<Character, 'plan' | 'planEnchants' | 'planLocks' | 'pla
 const PLAN_HISTORY = 20;
 
 export function App() {
+	const [unlocked, setUnlocked] = useState(switchUnlocked);
 	const [options, setOptions] = useState<ViewOptions>(loadOptions);
 	const changeOptions = useCallback((next: ViewOptions) => {
 		setOptions(next);
@@ -506,7 +506,7 @@ export function App() {
 
 	return (
 		<div className="page">
-			<ChannelSwitch />
+			<ChannelSwitch unlocked={unlocked} setUnlocked={setUnlocked} />
 			<EngineNotice />
 			<header className="masthead">
 				<div className="masthead-title">
@@ -582,7 +582,7 @@ export function App() {
 				{/* The FAQ needs no character: it is there for the first visit too. */}
 				{tab === 'faq' && !character && <FaqTab />}
 				{/* Neither does the news. */}
-				{tab === 'news' && !character && <NewsTab onSeen={newsSeen} />}
+				{tab === 'news' && !character && <NewsTab showOperations={IS_DEV || unlocked} onSeen={newsSeen} />}
 				{(!character || importing) && tab !== 'faq' && !(tab === 'news' && !character) && <ImportPanel hasCharacter={Boolean(character)} onImported={onImported} onCancel={() => setImporting(false)} />}
 
 				{/* Reading pages are not about one character: no character bar, no gear panes. */}
@@ -639,7 +639,7 @@ export function App() {
 
 
 						{tab === 'faq' && <FaqTab />}
-						{tab === 'news' && <NewsTab myClass={baseSpec.className} onSeen={newsSeen} />}
+						{tab === 'news' && <NewsTab showOperations={IS_DEV || unlocked} myClass={baseSpec.className} onSeen={newsSeen} />}
 						{tab === 'sim' && <div inert={locked}><SimSetupTab spec={spec} character={character} data={data} onChange={update} /></div>}
 						{simSetupOpen && (
 							<Modal title="Sim setup" onClose={() => setSimSetupOpen(false)} wide>
