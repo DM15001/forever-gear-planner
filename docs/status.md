@@ -17,8 +17,8 @@ Where the project stands, what is next, what is open. Updated every session.
 | 2 | Reference characters and regression tests; the tank ranking case | Merged |
 | 3 | `docs/architecture.md`, `docs/roadmap.md`, `README.md` brought up to date, storage keys documented | Merged |
 | 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Merged; protection not switched on |
-| 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place, a healer's weights decided in `src/lib/` | Open |
-| 6 | `scoring.ts` split by concern behind the same API | Not started; needs 2 |
+| 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place, a healer's weights decided in `src/lib/` | Merged |
+| 6 | `scoring.ts` split by concern behind the same API | Open |
 | 7 | Simulator binary fetched by commit instead of committed; Dependabot, pinned Actions, third-party notices, issue duplicates | Not started |
 
 Later: measurement provenance per value shown in the lists; three or four browser

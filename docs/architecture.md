@@ -53,7 +53,7 @@ flowchart TB
 |---|---|
 | `src/lib/gameData.ts` | Loads items, enchants, zones and the build's measured values, joins them, applies hand-kept sources and what is not available. Everything else works on the `GameData` it returns. |
 | `src/lib/specs.ts`, `src/specs/` | The builds. A build's file says what it can wear, its hit cap, its weights and which WoWSims preset it is. Measured weights replace the file's defaults. |
-| `src/lib/scoring.ts` | The hub (33 files import it). What a set of gear is worth (`scoreSet`), what could go in a slot (`slotCandidates`), what a character can get (`usableSources`, `isObtainable`), and the search for the best set (`planWithCost`). |
+| `src/lib/scoring.ts`, `src/lib/scoring/` | The hub (33 files import it). `scoring.ts` is the public list; the parts are in the folder: `availability` (what cannot be had yet, open raids), `filter` (the content choice, `usableSources`, `isObtainable`), `gear` and `slots` (a set of gear, what fits where), `sets`, `enchants`, `score` (`scoreSet`: what a set is worth), `candidates` (`slotCandidates`: what could go in a slot), `optimize` (`planWithCost`: the search). Other code imports from `scoring.ts`, never from a part. |
 | `src/lib/plan.ts` | The automatic plan built on that search, the steps to farm it, what a tank requirement costs. |
 | `src/lib/tank.ts` | A tank's survival requirements: profiles, floors, hard limits, penalties. |
 | `src/lib/enchants.ts`, `weaponEnchant.ts` | Enchants per slot and what they are worth. |
@@ -87,7 +87,7 @@ measurements are older than the simulator (`src/data/measurementStatus.json`).
 
 ## The search for a plan
 
-`planWithCost` in `src/lib/scoring.ts`. A local search on the estimate:
+`planWithCost` in `src/lib/scoring/optimize.ts`. A local search on the estimate:
 
 1. Start from the worn gear, with locked slots left alone.
 2. Take the best single swap of one slot, until none improves (up to 60 rounds).
@@ -167,6 +167,5 @@ each string so that a rename cannot happen by accident.
 ## Known weak spots
 
 Listed with evidence in `docs/AUDIT.md`; the order they are worked on is in
-`docs/status.md`. In short: one 10,000-line stylesheet, a large `App.tsx` and a few
-large components, `scoring.ts` holding several concerns, six components reading data files directly,
+`docs/status.md`. In short: one 10,000-line stylesheet, a few large components, six components reading data files directly,
 and a repository history of 900 MB from the committed simulator binary.
