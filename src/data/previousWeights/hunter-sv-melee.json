@@ -1,0 +1,21 @@
+{
+	"note": "Stat weights of this build, measured with the WoWSims simulator on its preset by scripts/build-weights.mjs. The planner uses them instead of the weights in src/specs, unless \"held\" is true: then a weight moved so far that a person should look first.",
+	"inputs": "d2a3615c1b98a3a0",
+	"measuredOn": "2026-12-17",
+	"iterations": 8000,
+	"unit": "agility",
+	"referenceDps": 999.3,
+	"dpsPerPoint": 0.5652,
+	"stats": {
+		"agility": 1,
+		"strength": 0.39,
+		"intellect": 0.6,
+		"attackPower": 0.35,
+		"rangedAttackPower": 0.13,
+		"critRating": 1.17,
+		"hasteRating": 0.79,
+		"hitRating": 2.2
+	},
+	"hitCapPercent": 3.4,
+	"hitRatingOverCap": 0.85
+}
