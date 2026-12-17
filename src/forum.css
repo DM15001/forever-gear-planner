@@ -119,12 +119,13 @@
 
 /* Cast bronze corners on large frames, thinner matching rims inside. */
 :root[data-theme=forum] :is(.panel,.dungeon,.todo-step,.plan-summary,.import)::before {
-	inset: -5px;
+	inset: -13px -9px;
 	background: none;
 	mask: none;
 	-webkit-mask: none;
-	border: 28px solid transparent;
-	border-image: url('./bronze.svg') 40 / 28px;
+	border: 36px solid transparent;
+	border-image: url('./bronze.svg') 90 / 36px;
+	filter: drop-shadow(0 2px 2px #000b);
 	z-index: 1;
 }
 :root[data-theme=forum] :is(.panel,.dungeon,.todo-step,.plan-summary,.import,.tabs) {
@@ -154,7 +155,8 @@
 :root[data-theme=forum] .sheet .slot-blocked { border-style: dashed; opacity: .7; }
 @media (max-width: 44rem) {
 	:root[data-theme=forum] :is(.panel,.dungeon,.todo-step,.plan-summary,.import)::before {
-		border-image-width: 20px;
-		border-width: 20px;
+		inset: -8px -6px;
+		border-image-width: 24px;
+		border-width: 24px;
 	}
 }
