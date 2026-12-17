@@ -1,0 +1,123 @@
+{
+	"id": "healer-holy-priest",
+	"title": "Holy Priest, real gear, tank healing with balanced mana pressure",
+	"covers": [
+		"healing per second as the measure",
+		"a healing scenario with its own weights",
+		"the Prayer of Mending switch",
+		"two raids open, the rest closed"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "priest-holy",
+		"race": "RaceGnome",
+		"level": 60,
+		"talents": "00500500133001-30505103030121531",
+		"professions": [
+			"Tailoring",
+			"Enchanting"
+		],
+		"gear": [
+			{
+				"id": 260212
+			},
+			{
+				"id": 1443
+			},
+			{
+				"id": 22405
+			},
+			{
+				"id": 272413
+			},
+			{
+				"id": 14154,
+				"enchant": 913
+			},
+			{
+				"id": 13958,
+				"enchant": 1884
+			},
+			{
+				"id": 16692,
+				"enchant": 931
+			},
+			{
+				"id": 19047
+			},
+			{
+				"id": 16694
+			},
+			{
+				"id": 16691,
+				"enchant": 851
+			},
+			{
+				"id": 16058
+			},
+			{
+				"id": 272407
+			},
+			{
+				"id": 18371
+			},
+			{
+				"id": 18469
+			},
+			{
+				"id": 13360,
+				"enchant": 8216
+			},
+			{
+				"id": 15805,
+				"enchant": 7661
+			},
+			{
+				"id": 22254
+			}
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": false,
+			"pvpMaxRank": 14,
+			"unknown": false,
+			"tierSlots": [
+				"hands",
+				"legs",
+				"feet",
+				"head",
+				"wrist",
+				"waist",
+				"shoulder",
+				"chest"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [
+				2159,
+				9000001
+			],
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": [
+				"The Watchers"
+			]
+		},
+		"healing": {
+			"style": "tank",
+			"pressure": "balanced",
+			"mending": false
+		}
+	}
+}

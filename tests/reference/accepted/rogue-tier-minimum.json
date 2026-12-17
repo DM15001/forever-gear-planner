@@ -1,0 +1,148 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "27b305a331db"
+	},
+	"result": {
+		"id": "rogue-tier-minimum",
+		"unit": "DPS",
+		"estimate": {
+			"equipped": 0,
+			"planned": 267.7,
+			"gain": 267.7
+		},
+		"hitPercent": {
+			"equipped": 0,
+			"planned": 6.2
+		},
+		"sets": [
+			{
+				"name": "Darkmantle Armor",
+				"pieces": 4
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 226829,
+				"item": "Darkmantle Cap",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Neck",
+				"id": 15411,
+				"item": "Mark of Fordring",
+				"enchant": "Enchant Boots - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 271955,
+				"item": "Theramore Pauldrons",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 13340,
+				"item": "Cape of the Black Baron",
+				"enchant": "Enchant Cloak - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Chest",
+				"id": 252483,
+				"item": "Dawn Armor",
+				"enchant": "Enchant Chest - Greater Stats",
+				"changed": true
+			},
+			{
+				"slot": "Wrists",
+				"id": 19587,
+				"item": "Forest Stalker's Bracers",
+				"enchant": "Enchant Bracer - Superior Agility",
+				"changed": true
+			},
+			{
+				"slot": "Hands",
+				"id": 226828,
+				"item": "Darkmantle Grips",
+				"enchant": "Enchant Gloves - Greater Agility",
+				"changed": true
+			},
+			{
+				"slot": "Waist",
+				"id": 272395,
+				"item": "Assassin's Waistguard",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 226827,
+				"item": "Darkmantle Pants",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Feet",
+				"id": 226831,
+				"item": "Darkmantle Footpads",
+				"enchant": "Enchant Gloves - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 19325,
+				"item": "Don Julio's Band",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Ring 2",
+				"id": 272408,
+				"item": "Cutthroat's Signet",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 22321,
+				"item": "Heart of Wyrmthalak",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 19289,
+				"item": "Darkmoon Card: Maelstrom",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Main hand",
+				"id": 1728,
+				"item": "Teebu's Blazing Longsword",
+				"enchant": "Enchant Weapon - Crusader",
+				"changed": true
+			},
+			{
+				"slot": "Off hand",
+				"id": 12590,
+				"item": "Felstriker",
+				"enchant": "Enchant Weapon - Crusader",
+				"changed": true
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 2100,
+				"item": "Precisely Calibrated Boomstick",
+				"enchant": null,
+				"changed": true
+			}
+		]
+	}
+}

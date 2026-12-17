@@ -1,0 +1,40 @@
+{
+	"simulatedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "e74dc03ef43f"
+	},
+	"unit": "DPS",
+	"iterations": 5000,
+	"note": "One fixed random seed, the build's own fight and buffs. A healer's number leaves out the Prayer of Mending estimate the site adds. The plan simulated is the one in \"plan\"; it can differ from the accepted plan if the data moved in between.",
+	"plan": [
+		278488,
+		279498,
+		280903,
+		18204,
+		278452,
+		278322,
+		279503,
+		278308,
+		278486,
+		280900,
+		280212,
+		278311,
+		19289,
+		13965,
+		17068,
+		18202,
+		278666
+	],
+	"runs": {
+		"equipped": {
+			"value": 1024.5,
+			"standardError": 0.7
+		},
+		"planned": {
+			"value": 1146.5,
+			"standardError": 0.8
+		}
+	}
+}

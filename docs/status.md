@@ -35,8 +35,14 @@ smoke tests.
 
 ## Known problems
 
-- **Tank build (Beta):** the estimate and the simulator can rank two sets differently,
-  and survival above a floor counts as nothing. Details in pull request 2.
+- **Tank build (Beta), measured on 17 December** (`tests/reference/README.md`, "The tank case"):
+  the search misses a set that is 21 TPS better by its own estimate and 20 TPS better in the
+  simulator; the estimate ranks two hand-built sets the wrong way round by 29 TPS; and survival
+  above a floor counts as nothing. None of this is fixed yet: the reference character
+  `tank-raid-hard` records it so that a fix shows as a change.
+- **Which weights a healer's character uses is decided in `src/App.tsx`** (lines around
+  "scenarioSpec"), not in `src/lib/`. `tests/reference/evaluate.ts` repeats that logic. It should
+  move to one function in `src/lib/` in the clean-up pull request.
 - **`README.md` is out of date** (says tanks and raid items are not covered).
 - **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
   automation.

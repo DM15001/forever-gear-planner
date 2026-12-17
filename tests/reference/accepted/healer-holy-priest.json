@@ -1,0 +1,148 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "2d27c774ac9d"
+	},
+	"result": {
+		"id": "healer-holy-priest",
+		"unit": "HPS",
+		"estimate": {
+			"equipped": 243.4,
+			"planned": 346.4,
+			"gain": 103
+		},
+		"hitPercent": {
+			"equipped": 0,
+			"planned": 0
+		},
+		"sets": [
+			{
+				"name": "Vestments of Conviction",
+				"pieces": 2
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 278940,
+				"item": "Circlet of Preserved Moments",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Neck",
+				"id": 278913,
+				"item": "Umbrinoth's Heart",
+				"enchant": "Enchant Necklace - Healing Power",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 279487,
+				"item": "Shoulders of the First Priestess",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 278317,
+				"item": "Shroud of Vitality",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Chest",
+				"id": 280912,
+				"item": "Robes of Conviction",
+				"enchant": "Enchant Chest - Major Intellect",
+				"changed": true
+			},
+			{
+				"slot": "Wrists",
+				"id": 278505,
+				"item": "Shackles of Lost Sisters",
+				"enchant": "Enchant Bracer - Healing Power",
+				"changed": true
+			},
+			{
+				"slot": "Hands",
+				"id": 280913,
+				"item": "Handguards of Conviction",
+				"enchant": "Enchant Gloves - Minor Haste",
+				"changed": true
+			},
+			{
+				"slot": "Waist",
+				"id": 278272,
+				"item": "Belt of Restorative Gales",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 278448,
+				"item": "Lucid Slumber Leggings",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Feet",
+				"id": 278556,
+				"item": "Sayaadstep Sandals",
+				"enchant": "Enchant Boots - Spirit",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 278519,
+				"item": "Votive Ring",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Ring 2",
+				"id": 278498,
+				"item": "Astraea's Promise",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 249473,
+				"item": "Dormant Heart of the Mountain",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 272439,
+				"item": "Serenity Field",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Main hand",
+				"id": 278551,
+				"item": "Matron's Call",
+				"enchant": "Enchant Weapon - Insight",
+				"changed": true
+			},
+			{
+				"slot": "Off hand",
+				"id": 15805,
+				"item": "Penelope's Rose",
+				"enchant": "Enchant Off-Hand - Excellent Spirit",
+				"changed": false
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 279246,
+				"item": "Torch of Light",
+				"enchant": null,
+				"changed": true
+			}
+		]
+	}
+}

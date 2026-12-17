@@ -1,0 +1,121 @@
+{
+	"id": "tank-standard",
+	"title": "Protection Warrior, same gear, Standard profile with soft requirements only",
+	"covers": [
+		"tank requirements as penalties",
+		"the default tank profile"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "warrior-prot",
+		"race": "RaceNightElf",
+		"level": 60,
+		"talents": "",
+		"professions": [
+			"Blacksmithing",
+			"Engineering"
+		],
+		"gear": [
+			{
+				"id": 12640,
+				"enchant": 1506
+			},
+			{
+				"id": 19491,
+				"enchant": 856
+			},
+			{
+				"id": 16733
+			},
+			{
+				"id": 272415,
+				"enchant": 7667
+			},
+			{
+				"id": 12895,
+				"enchant": 928
+			},
+			{
+				"id": 280010,
+				"enchant": 927
+			},
+			{
+				"id": 16737,
+				"enchant": 927
+			},
+			{
+				"id": 272403
+			},
+			{
+				"id": 12935,
+				"enchant": 8719
+			},
+			{
+				"id": 16734
+			},
+			{
+				"id": 17713
+			},
+			{
+				"id": 19325
+			},
+			{
+				"id": 272437
+			},
+			{
+				"id": 22321
+			},
+			{
+				"id": 13952,
+				"enchant": 1900
+			},
+			{
+				"id": 278992,
+				"enchant": 1704
+			},
+			{
+				"id": 18323
+			}
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": true,
+			"pvpMaxRank": 0,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [
+				9900003,
+				9900002,
+				2159,
+				9000004
+			],
+			"rareRaidDrops": false,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		},
+		"tank": {}
+	}
+}

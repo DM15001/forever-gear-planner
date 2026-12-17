@@ -1,0 +1,70 @@
+{
+	"id": "mage-fire-strict",
+	"title": "Fire Mage from empty gear, no crafting, no reputations, no PvP, no raids",
+	"covers": [
+		"spell hit cap",
+		"a narrow content choice",
+		"caster off hands and wands"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "mage-fire",
+		"race": "RaceGnome",
+		"level": 60,
+		"talents": "0502052001001-55500001230133031-003",
+		"professions": [],
+		"gear": [
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": false,
+			"vendor": true,
+			"currency": true,
+			"rep": false,
+			"pvp": false,
+			"pvpMaxRank": 14,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [],
+			"rareRaidDrops": true,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		}
+	}
+}

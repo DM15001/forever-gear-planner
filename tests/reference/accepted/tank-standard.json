@@ -1,0 +1,172 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "a776ab1550fc"
+	},
+	"result": {
+		"id": "tank-standard",
+		"unit": "TPS",
+		"estimate": {
+			"equipped": 545.7,
+			"planned": 932.7,
+			"gain": 387
+		},
+		"fit": 932.7,
+		"hitPercent": {
+			"equipped": 6.8,
+			"planned": 7.6
+		},
+		"requirements": [
+			{
+				"name": "Stamina on gear",
+				"value": 239,
+				"min": 190,
+				"hard": false,
+				"met": true
+			},
+			{
+				"name": "Armor on gear",
+				"value": 6800,
+				"min": 5800,
+				"hard": false,
+				"met": true
+			},
+			{
+				"name": "Block value on gear",
+				"value": 66,
+				"min": 60,
+				"hard": false,
+				"met": true
+			}
+		],
+		"sets": [
+			{
+				"name": "Battlegear of Glory",
+				"pieces": 2
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 12640,
+				"item": "Lionheart Helm",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": false
+			},
+			{
+				"slot": "Neck",
+				"id": 278475,
+				"item": "Gorget of Remorse",
+				"enchant": "Enchant Bracer - Strength",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 278613,
+				"item": "Pit Lord Pauldrons",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 278446,
+				"item": "Cloak of the Verdant Conclave",
+				"enchant": "Enchant Cloak - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Chest",
+				"id": 280902,
+				"item": "Breastplate of Glory",
+				"enchant": "Enchant Chest - Major Stamina",
+				"changed": true
+			},
+			{
+				"slot": "Wrists",
+				"id": 278549,
+				"item": "Bracers of Royal Authority",
+				"enchant": "Enchant Shield - Greater Stamina",
+				"changed": true
+			},
+			{
+				"slot": "Hands",
+				"id": 280899,
+				"item": "Gauntlets of Glory",
+				"enchant": "Wild Leather Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Waist",
+				"id": 279517,
+				"item": "Frost Giant Belt",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 278486,
+				"item": "Mortal King Legguards",
+				"enchant": "Wild Leather Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Feet",
+				"id": 278961,
+				"item": "Earthshaker Sabatons",
+				"enchant": "Wild Leather Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 278945,
+				"item": "The Uncertain Circle",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Ring 2",
+				"id": 280212,
+				"item": "Band of Fallen Ambition",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 272437,
+				"item": "Adaptive Combat Assistant",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 22321,
+				"item": "Heart of Wyrmthalak",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Main hand",
+				"id": 12709,
+				"item": "Pip's Skinner",
+				"enchant": "Enchant Weapon - Crusader",
+				"changed": true
+			},
+			{
+				"slot": "Off hand",
+				"id": 19321,
+				"item": "The Immovable Object",
+				"enchant": "Enchant Shield - Excellent Stamina",
+				"changed": true
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 278666,
+				"item": "Crystalstring Hornbow",
+				"enchant": null,
+				"changed": true
+			}
+		]
+	}
+}

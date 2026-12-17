@@ -1,0 +1,152 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "e74dc03ef43f"
+	},
+	"result": {
+		"id": "fury-raid",
+		"unit": "DPS",
+		"estimate": {
+			"equipped": 236.8,
+			"planned": 288.5,
+			"gain": 51.7
+		},
+		"hitPercent": {
+			"equipped": 7,
+			"planned": 5.5
+		},
+		"sets": [
+			{
+				"name": "Battlegear of Glory",
+				"pieces": 2
+			},
+			{
+				"name": "Spirit of Eskhandar",
+				"pieces": 2
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 278488,
+				"item": "Thaloruun, Crown of the Wild King",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Neck",
+				"id": 279498,
+				"item": "Locket of Forbidden Love",
+				"enchant": "Enchant Bracer - Strength",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 280903,
+				"item": "Shoulders of Glory",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 18204,
+				"item": "Eskhandar's Pelt",
+				"enchant": "Enchant Cloak - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Chest",
+				"id": 278452,
+				"item": "Warplate of Burden",
+				"enchant": "Enchant Chest - Greater Stats",
+				"changed": true
+			},
+			{
+				"slot": "Wrists",
+				"id": 278322,
+				"item": "Bearclaw Bracers",
+				"enchant": "Enchant Bracer - Superior Strength",
+				"changed": true
+			},
+			{
+				"slot": "Hands",
+				"id": 279503,
+				"item": "Talons of the Iron Raven",
+				"enchant": "Enchant Gloves - Superior Strength",
+				"changed": true
+			},
+			{
+				"slot": "Waist",
+				"id": 278308,
+				"item": "Moonsplitter Cord",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 278486,
+				"item": "Mortal King Legguards",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Feet",
+				"id": 280900,
+				"item": "Greaves of Glory",
+				"enchant": "Enchant Gloves - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 280212,
+				"item": "Band of Fallen Ambition",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Ring 2",
+				"id": 278311,
+				"item": "Ring of Last Light",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 19289,
+				"item": "Darkmoon Card: Maelstrom",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 13965,
+				"item": "Blackhand's Breadth",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Main hand",
+				"id": 17068,
+				"item": "Deathbringer",
+				"enchant": "Enchant Weapon - Crusader",
+				"changed": true
+			},
+			{
+				"slot": "Off hand",
+				"id": 18202,
+				"item": "Eskhandar's Left Claw",
+				"enchant": "Enchant Weapon - Crusader",
+				"changed": true
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 278666,
+				"item": "Crystalstring Hornbow",
+				"enchant": null,
+				"changed": true
+			}
+		]
+	}
+}

@@ -32,8 +32,9 @@ Branches are named `feat/<slug>`, `fix/<slug>`, `docs/<slug>`, `test/<slug>` or
 | One test file | `npx vitest run src/lib/tank.test.ts` |
 | Type check and build | `npm run build` |
 | Run the site locally | `npm run dev` |
+| Reference characters: compare with what was accepted | `npm run reference` |
 
-Before every pull request: `npm test` and `npm run build`.
+Before every pull request: `npm test`, `npm run build` and `npm run reference`.
 
 ## Architecture rules
 
@@ -61,6 +62,8 @@ Before every pull request: `npm test` and `npm run build`.
   change repository settings. Propose, and wait.
 - Never weaken, skip or delete a test to make it pass. If a test looks wrong, stop
   and tell the owner.
+- Never accept new reference results (`npm run reference -- --accept`) on your own.
+  Show the diff, explain it, and wait for the owner's yes. See `tests/reference/README.md`.
 - Never edit generated files by hand. The list is in `docs/data-sources.md`. To change
   what they hold, change the script that writes them or the hand-kept file it reads.
 - Never run a formatter over the code base. Tabs for indentation; follow the file you are in.
@@ -75,7 +78,7 @@ Before every pull request: `npm test` and `npm run build`.
 - Workflow logs are public. Scripts that read Warcraft Logs print no player, guild or
   server names.
 - A change to scoring, the optimizer or the simulator request is its own pull request.
-  A refactoring pull request changes no result.
+  A refactoring pull request changes no result: the reference characters prove it.
 - Build only what was asked for. No speculative options or abstractions.
 - A bug fix starts with a test that fails because of the bug.
 - If the same fix has failed twice, stop and report. Do not try a third variation.
@@ -100,7 +103,8 @@ Before every pull request: `npm test` and `npm run build`.
 
 ## Definition of done
 
-- `npm test` and `npm run build` are green.
+- `npm test`, `npm run build` and `npm run reference` are green, or the reference diff
+  is explained in the pull request and waits for the owner.
 - New logic has tests, and each test fails when the logic is wrong.
 - `docs/status.md` is current. Decisions are appended to `docs/decisions.md`.
 - A new or changed data source is described in `docs/data-sources.md`.
@@ -123,6 +127,7 @@ Before every pull request: `npm test` and `npm run build`.
 | `src/config/` | Hand-kept and imported data. |
 | `src/data/`, `public/sim/` | Generated data and the simulator. Never edited by hand. |
 | `scripts/` | Data build, measurements, imports, reports. |
+| `tests/reference/` | Reference characters and their accepted results. |
 | `.github/workflows/` | Deploy, simulator updates, measurements. |
 
 ## Working with the owner

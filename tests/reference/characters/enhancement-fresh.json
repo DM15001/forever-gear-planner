@@ -1,0 +1,71 @@
+{
+	"id": "enhancement-fresh",
+	"title": "Enhancement Shaman from empty gear, default content",
+	"covers": [
+		"a plan from nothing",
+		"melee hit cap",
+		"weapons valued as a whole",
+		"the default content choice"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "enhancement-shaman",
+		"race": "RaceOrc",
+		"level": 60,
+		"talents": "053303102-055030110051212151-01",
+		"professions": [],
+		"gear": [
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": false,
+			"pvpMaxRank": 14,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [],
+			"rareRaidDrops": true,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		}
+	}
+}

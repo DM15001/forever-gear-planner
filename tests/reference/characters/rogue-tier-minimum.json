@@ -1,0 +1,70 @@
+{
+	"id": "rogue-tier-minimum",
+	"title": "Combat Rogue from empty gear, at least four dungeon set pieces asked for, PvP gear allowed",
+	"covers": [
+		"a forced number of dungeon set pieces",
+		"PvP gear up to a rank",
+		"unique one-hand weapons in both hands"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "rogue-combat-ss",
+		"race": "RaceHuman",
+		"level": 60,
+		"talents": "00530320201-3200132202012321551",
+		"professions": [],
+		"gear": [
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null,
+			null
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": true,
+			"pvpMaxRank": 10,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 4,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [],
+			"rareRaidDrops": true,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		}
+	}
+}
