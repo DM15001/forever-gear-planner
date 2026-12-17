@@ -26,6 +26,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isMainThread, parentPort, Worker, workerData } from 'node:worker_threads';
 import { gunzipSync } from 'node:zlib';
+import { closedItems } from './closed-items.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SIM_DIR = join(ROOT, 'public', 'sim');
@@ -223,7 +224,7 @@ if (isMainThread) {
 	const templateFile = healing ? join(ROOT, 'scripts', 'builds', `${specId}.healing.json`) : join(SIM_DIR, `template.${specId}.json`);
 	// Everything a measurement depends on. Unchanged inputs mean the stored values still hold.
 	const inputs = createHash('sha256');
-	for (const file of [join(SIM_DIR, 'lib.wasm.gz'), join(SIM_DIR, 'db.json'), templateFile, fileURLToPath(import.meta.url)]) inputs.update(readFileSync(file));
+	for (const file of [join(SIM_DIR, 'lib.wasm.gz'), join(SIM_DIR, 'db.json'), templateFile, fileURLToPath(import.meta.url), join(ROOT, 'scripts', 'closed-items.mjs'), join(ROOT, 'src', 'config', 'not-available.json')]) inputs.update(readFileSync(file));
 	const inputsHash = inputs.digest('hex').slice(0, 16);
 	// --status: is the stored measurement the one for today's simulator, item data and preset? (scripts/measurement-status.mjs)
 	if (args.includes('--status')) {
@@ -261,14 +262,8 @@ if (isMainThread) {
 	// (src/lib/scoring.ts, notYetAvailable). When it opens up, the next run picks it up.
 	const closedConfig = readJson(join(ROOT, 'src', 'config', 'not-available.json'));
 	const unknownProcs = existsSync(join(ROOT, 'src', 'data', 'unknownProcs.json')) ? readJson(join(ROOT, 'src', 'data', 'unknownProcs.json')) : {};
-	const closedIconWords = Object.keys(closedConfig.iconWords ?? {});
-	const closed = item => {
-		if (closedConfig.items?.[item.id] || unknownProcs[item.id] || item.unreleased) return true;
-		if (item.tag && closedConfig.tags?.[item.tag]) return true;
-		if (item.icon && closedIconWords.some(word => item.icon.includes(word))) return true;
-		const sources = item.sources ?? [];
-		return sources.length > 0 && sources.every(source => closedConfig.npcs?.[source.npcId] || (source.kind === 'drop' && closedConfig.zones?.[source.zoneId]));
-	};
+	const isClosed = closedItems(closedConfig, unknownProcs);
+	const closed = item => Boolean(item.unreleased) || isClosed(item);
 	const tooLow = item => (item.ilvl ?? 0) < LOWEST_ITEM_LEVEL && item.slot !== 'trinket';
 	const tasks = [{ kind: 'ap' }];
 	/**

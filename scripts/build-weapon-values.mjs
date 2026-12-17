@@ -30,6 +30,7 @@ import { isMainThread, parentPort, Worker, workerData } from 'node:worker_thread
 import { gunzipSync } from 'node:zlib';
 
 import { fitImbues } from './fit-imbues.mjs';
+import { closedItems } from './closed-items.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SIM_DIR = join(ROOT, 'public', 'sim');
@@ -142,14 +143,8 @@ if (isMainThread) {
 	const closedConfig = readJson(join(ROOT, 'src', 'config', 'not-available.json'));
 	const unknownProcsFile = join(ROOT, 'src', 'data', 'unknownProcs.json');
 	const unknownProcs = existsSync(unknownProcsFile) ? readJson(unknownProcsFile) : {};
-	const closedIconWords = Object.keys(closedConfig.iconWords ?? {});
-	const closed = item => {
-		if (closedConfig.items?.[item.id] || unknownProcs[item.id]) return true;
-		if (item.tag && closedConfig.tags?.[item.tag]) return true;
-		if (item.icon && closedIconWords.some(word => item.icon.includes(word))) return true;
-		const sources = item.sources ?? [];
-		return sources.length > 0 && sources.every(source => closedConfig.npcs?.[source.npcId] || (source.kind === 'drop' && closedConfig.zones?.[source.zoneId]));
-	};
+	const isClosed = closedItems(closedConfig, unknownProcs);
+	const closed = item => isClosed(item);
 	const usableWeapons = items.filter(item => {
 		if (item.classes && !item.classes.includes(spec.classId)) return false;
 		if (item.unreleased || closed(item)) return false;
@@ -164,7 +159,7 @@ if (isMainThread) {
 
 	// Everything a measurement depends on. Unchanged inputs mean the stored values still hold.
 	const hash = createHash('sha256');
-	for (const file of [join(SIM_DIR, 'lib.wasm.gz'), join(SIM_DIR, 'db.json'), templateFile, fileURLToPath(import.meta.url)]) hash.update(readFileSync(file));
+	for (const file of [join(SIM_DIR, 'lib.wasm.gz'), join(SIM_DIR, 'db.json'), templateFile, fileURLToPath(import.meta.url), join(ROOT, 'scripts', 'closed-items.mjs'), join(ROOT, 'src', 'config', 'not-available.json')]) hash.update(readFileSync(file));
 	hash.update(JSON.stringify([spec.weaponSetup, spec.canDualWield, spec.weaponNeeds ?? null, usableWeapons.map(item => item.id)]));
 	const inputs = hash.digest('hex').slice(0, 16);
 	if (args.includes('--status')) {
