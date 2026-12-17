@@ -5,10 +5,13 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 17 * * *'
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -23,6 +26,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
@@ -57,6 +61,13 @@ jobs:
             mkdir -p dist/dev
             echo '<!doctype html><meta charset="utf-8"><title>Dev version</title><body style="font-family:sans-serif;background:#0a0908;color:#ebe4d6;padding:2rem"><p>The dev version did not build this time (tests or build failed on the dev branch).</p><p><a style="color:#ffd100" href="../">Back to the live version</a></p>' > dist/dev/index.html
           fi
+      - name: Public operations snapshot for News
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ATLAS_READY: ${{ secrets.CURSEFORGE_API_KEY != '' }}
+        run: |
+          node scripts/operations.mjs
+          if test -d dist/dev; then cp dist/operations.json dist/dev/; fi
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
           path: dist

@@ -226,3 +226,12 @@ scripts print no player, guild or server names, because workflow logs are public
 
 `THIRD_PARTY_NOTICES.md` is the one list of third-party sources and their licenses. A
 new outside source is added there and here in the same pull request.
+
+## Developer News
+Pages generates operations.json on deployment and daily at 17:17 UTC. The report
+is public, even when the channel switch is hidden. It shows the latest completed
+main runs, WoWSims release comparison and five upstream commit subjects, the
+AtlasLoot import date and the anomaly count over 26 hours. Unknown means the
+source could not be verified. A configured API key does not prove a successful import.
+The report does not replace editorial Blizzard coverage, guide reviews or the
+Prayer of Mending investigation. External schedules are not managed in this repo.
