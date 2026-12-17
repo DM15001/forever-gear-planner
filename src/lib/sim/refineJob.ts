@@ -4,6 +4,7 @@ import { unit } from '../format';
 import type { CandidateOptions } from '../scoring';
 import { simClient } from './client';
 import { refinePlan } from './live';
+import { simInputs } from './request';
 
 /**
  * The simulator check of a plan as a job that outlives the page it was started on: it keeps running while the
@@ -36,24 +37,13 @@ const subscribe = (listener: () => void) => {
 };
 
 /**
- * What a check with the simulator was made for: the gear, the plan, and what the fights were simulated with
- * (enemy kind and terrain, the fight from Sim setup, talents, buffs, consumables, spell ranks, healing scenario).
- * A change to any of it asks for a new check.
+ * What a check with the simulator was made for: everything the simulation depends on for the worn gear
+ * (`simInputs`: the pieces with their enchants and random suffixes, race, professions, talents, buffs, consumables,
+ * spell ranks, the fight, the healing scenario), the plan, and what the check kept to (a tank's requirements, the
+ * content choice). A change to any of it asks for a new check.
  */
 export const planKeyOf = (character: CandidateOptions['character'], plan = character.plan ?? {}, planEnchants = character.planEnchants ?? {}) =>
-	JSON.stringify([
-		character.gear.map(piece => piece?.id ?? 0),
-		plan,
-		planEnchants,
-		character.fight ?? 0,
-		character.simFight ?? 0,
-		character.healing ?? 0,
-		character.simSettings?.id ?? 0,
-		character.talents ?? '',
-		character.buffs ?? 0,
-		character.consumables ?? 0,
-		character.bookRanks ?? 0,
-	]);
+	JSON.stringify([simInputs(character, character.gear), plan, planEnchants, character.tank ?? 0, character.content ?? 0]);
 
 export const refineJob = {
 	get: () => state,
