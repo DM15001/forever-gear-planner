@@ -8,4 +8,4 @@ Helm of Fire (8348), Arms. A stored 5.01 became zero. A 2400-fight recheck measu
 
 Native bulk evaluation remains separate. The WASM bulk APIs use protobuf and their own candidate selection. Validate locks, paired slots, enchants, content exclusions and minimum sets against these fixtures before replacing the current search. Do not equate the fastest ranking with legal plans.
 
-AtlasLoot imports use CurseForge project 1422985. The November GitHub copy lost mappings compared with December. Keep the Actions secret CURSEFORGE_API_KEY and use manual dispatch after provisioning. The importer refuses losses above five percent of prior mappings after carry-forward.
+AtlasLoot imports use CurseForge project 1422985. The November GitHub copy supplied no additional mappings. All 226 retired mappings in the December check have upstream sources. Keep the Actions secret CURSEFORGE_API_KEY and use manual dispatch after provisioning. The importer refuses losses above five percent of the prior IDs still lacking upstream sources after carry-forward.

@@ -123,13 +123,15 @@ let carried = 0;
 const outPath = join(root, 'src/config/atlasloot/sources.json');
 if (existsSync(outPath)) {
 	const before = JSON.parse(readFileSync(outPath, 'utf8')).sources ?? {};
-	const missing = Object.keys(before).filter(id => !sources[id] && !(withoutSource.has(Number(id)) && before[id].every(s => zoneById.has(s.zoneId))));
-	if (missing.length > Object.keys(before).length * 0.05) throw Error("AtlasLoot would lose " + missing.length + " unresolved mappings. Review the release before importing.");
 	for (const [id, list] of Object.entries(before)) {
 		if (sources[id] || !withoutSource.has(Number(id)) || !list.every(source => zoneById.has(source.zoneId))) continue;
 		sources[id] = list;
 		carried++;
 	}
+	// Recheck only IDs that still need an addon source, after carrying over real zones.
+	const unresolved = Object.keys(before).filter(id => withoutSource.has(Number(id)));
+	const missing = unresolved.filter(id => !sources[id]);
+	if (missing.length > unresolved.length * 0.05) throw Error("AtlasLoot would lose " + missing.length + " unresolved mappings. Review the release before importing.");
 }
 
 const usedZones = new Set(Object.values(sources).flatMap(list => list.map(s => s.zoneId)));
