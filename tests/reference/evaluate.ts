@@ -7,8 +7,7 @@ import { GEAR_SLOTS } from '../../src/lib/constants';
 import { dataFor, type GameData, loadGameData } from '../../src/lib/gameData';
 import { buildPlan } from '../../src/lib/plan';
 import { type CandidateOptions, clash, DEFAULT_FILTER, fitOf, type Gear, isObtainable, plannedGear, scoreSet, setStandings, slotCandidates, type SourceFilter, withItem } from '../../src/lib/scoring';
-import { healingChoice, scenarioKey } from '../../src/lib/sim/healing';
-import { castingShare, countsMending, mendingWeights } from '../../src/lib/sim/mending';
+import { scenarioSpec } from '../../src/lib/sim/scenario';
 import { specById } from '../../src/lib/specs';
 import { normalFilter } from '../../src/lib/storage';
 import type { Character, SpecConfig } from '../../src/lib/types';
@@ -68,16 +67,8 @@ export const referenceIds = (): string[] =>
 
 export const readCharacter = (id: string): ReferenceCharacter => JSON.parse(readFileSync(`${HERE}characters/${id}.json`, 'utf8'));
 
-/** The spec with the weights the app would use for this character (src/App.tsx does the same for a healer's scenario). */
-export function specFor(character: Character): SpecConfig {
-	const base = specById(character.specId);
-	if (!base.healing) return base;
-	const key = scenarioKey(healingChoice(character));
-	const measured = base.healing.scenarios[key];
-	if (!measured) return base;
-	const stats = countsMending(character, base.talents) ? mendingWeights(measured.weights, castingShare({ healing: { pressure: key.split('.')[1] } })) : measured.weights;
-	return { ...base, weights: { ...base.weights, stats } };
-}
+/** The spec with the weights the app uses for this character. */
+export const specFor = (character: Character): SpecConfig => scenarioSpec(specById(character.specId), character);
 
 export const filterOf = (character: Character): SourceFilter => (character.content ? (normalFilter(character.content) ?? DEFAULT_FILTER) : DEFAULT_FILTER);
 

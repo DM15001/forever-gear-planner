@@ -62,7 +62,7 @@ flowchart TB
 | `src/lib/sim/request.ts` | Turns a character and a set of gear into the request the simulator takes, and reads its answer. |
 | `src/lib/sim/client.ts` | Talks to the web worker; one simulation at a time, results cached by input. |
 | `src/lib/sim/live.ts`, `refineJob.ts` | "Check the plan with the simulator": simulates the top candidates per slot and swaps in what is really better. |
-| `src/lib/sim/healing.ts`, `mending.ts` | The healer's fights and rotations, which WoWSims does not ship. |
+| `src/lib/sim/healing.ts`, `mending.ts`, `scenario.ts` | The healer's fights and rotations, which WoWSims does not ship, and which weights a healer's character is scored with. |
 | `src/lib/sim/setup.ts` | Talents, buffs, consumables and the rotation in words, for the Sim setup page. |
 | `src/App.tsx` | The shell: which character and tab are active, loading data, saving, and the pages' wiring. |
 | `src/components/` | One file per page or panel. |
@@ -120,6 +120,9 @@ It is not exhaustive and can stop in a local best. A measured case is in
 Everything is in the browser's `localStorage`. There is no server copy: clearing the
 browser's data deletes the characters.
 
+Every key is defined in `src/lib/storageKeys.ts`, and `src/lib/storageKeys.test.ts` pins
+each string so that a rename cannot happen by accident.
+
 | Key | Holds | Written in |
 |---|---|---|
 | `forever-gear-planner.characters.v1` | All saved characters and which one is active. Each character carries its gear, plan, content choice, tank and healing settings. | `src/lib/storage.ts` |
@@ -147,8 +150,8 @@ browser's data deletes the characters.
 - **Share links** carry one character in the address after `#share=`, as base64 of
   `{ v: 1, c: character }`. A group link (`#group=`) is the same, compressed. The
   version number has to rise if the shape changes in a way old links cannot be read.
-- **Three naming schemes** exist for historical reasons (`forever-gear-planner.*`,
-  `fgp.*`, and `fgp-*` for in-page events, which are not storage). New keys use `fgp.`.
+- **Two naming schemes** exist for historical reasons (`forever-gear-planner.*` and
+  `fgp.*`; `fgp-*` names are in-page events, not storage). New keys use `fgp.`.
   Renaming an existing key would lose visitors' data and is not done without a migration.
 
 ## Build and deployment
@@ -165,6 +168,5 @@ browser's data deletes the characters.
 
 Listed with evidence in `docs/AUDIT.md`; the order they are worked on is in
 `docs/status.md`. In short: one 10,000-line stylesheet, a large `App.tsx` and a few
-large components, `scoring.ts` holding several concerns, some domain logic still in
-`App.tsx` (which weights a healer uses), six components reading data files directly,
+large components, `scoring.ts` holding several concerns, six components reading data files directly,
 and a repository history of 900 MB from the committed simulator binary.

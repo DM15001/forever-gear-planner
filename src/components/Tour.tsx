@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { STORAGE } from '../lib/storageKeys';
 
 // "2": the first version also stayed away after "Done"; this one only after the tick, so everybody sees it once more.
-const keyOf = (id: TourId) => (id === 'main' ? 'fgp.tour2' : `fgp.tour2.${id}`);
+const keyOf = (id: TourId) => STORAGE.tour(id);
 export type TourId = 'main' | 'group';
 
 interface TourStep {
