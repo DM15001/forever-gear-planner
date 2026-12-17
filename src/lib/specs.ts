@@ -70,9 +70,19 @@ interface MeasuredWeights {
 }
 const MEASURED = Object.fromEntries(Object.entries(import.meta.glob<MeasuredWeights>('../data/weights/*.json', { eager: true, import: 'default' })).map(([path, file]) => [path.slice(path.lastIndexOf('/') + 1, -'.json'.length), file]));
 
+export const weightsHeld = (id: string) => Boolean(MEASURED[id]?.held);
+
 /** A build with its latest measured weights, if there are any that were not held back. */
 function withMeasured(spec: SpecConfig): SpecConfig {
-	const measured = MEASURED[spec.id];
+	return applyMeasurement(spec, MEASURED[spec.id]);
+}
+
+/** Compare a pending measurement offline without changing the registered build. */
+export function previewMeasurement(spec: SpecConfig, measurement: MeasuredWeights): SpecConfig {
+	return inDps(applyMeasurement(spec, { ...measurement, held: false }));
+}
+
+function applyMeasurement(spec: SpecConfig, measured?: MeasuredWeights): SpecConfig {
 	if (!measured || measured.held) return spec;
 	return {
 		...spec,
@@ -87,7 +97,8 @@ function withMeasured(spec: SpecConfig): SpecConfig {
 	};
 }
 
-export const SPECS = ([enhancementShaman, elementalShaman, warlockSmRuin, warlockDestruction, warlockAffliction, warlockDemoFire, warlockDemoShadow, priestShadow, priestSmite, priestHoly, priestDisc, mageFire, mageFrost, mageFrostIncin, mageArcane, mageArcaneFire, mageFfb, warriorFury, warriorArms, warriorProtection, rogueCombatSs, rogueCombatBs, rogueCombatVenom, rogueAsnMuti, rogueSubHemo, rogueHemoSf, druidBalance, druidCat, hunterMm, hunterBm, hunterSv, hunterSvWeave, hunterSvMelee, paladinRet, paladinRetHolyShock] as unknown as SpecConfig[]).map(withMeasured).map(inDps);
+const RAW = ([enhancementShaman, elementalShaman, warlockSmRuin, warlockDestruction, warlockAffliction, warlockDemoFire, warlockDemoShadow, priestShadow, priestSmite, priestHoly, priestDisc, mageFire, mageFrost, mageFrostIncin, mageArcane, mageArcaneFire, mageFfb, warriorFury, warriorArms, warriorProtection, rogueCombatSs, rogueCombatBs, rogueCombatVenom, rogueAsnMuti, rogueSubHemo, rogueHemoSf, druidBalance, druidCat, hunterMm, hunterBm, hunterSv, hunterSvWeave, hunterSvMelee, paladinRet, paladinRetHolyShock] as unknown as SpecConfig[]);
+export const SPECS = RAW.map(withMeasured).map(inDps);
 
 export const DEFAULT_SPEC = SPECS[0];
 
@@ -117,3 +128,9 @@ export function usableBy(item: Item, spec: SpecConfig): boolean {
 }
 
 export const enchantUsableBy = (enchant: Enchant, spec: SpecConfig): boolean => !enchant.classes || enchant.classes.includes(spec.classId);
+
+const PREVIOUS = Object.fromEntries(Object.entries(import.meta.glob<MeasuredWeights>('../data/previousWeights/*.json', { eager: true, import: 'default' })).map(([path, file]) => [path.slice(path.lastIndexOf('/') + 1, -'.json'.length), file]));
+export function previousBuild(id: string) {
+	const raw = RAW.find(s => s.id === id);
+	return raw && inDps(applyMeasurement(raw, PREVIOUS[id]));
+}

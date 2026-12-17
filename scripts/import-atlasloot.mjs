@@ -123,6 +123,8 @@ let carried = 0;
 const outPath = join(root, 'src/config/atlasloot/sources.json');
 if (existsSync(outPath)) {
 	const before = JSON.parse(readFileSync(outPath, 'utf8')).sources ?? {};
+	const missing = Object.keys(before).filter(id => !sources[id] && !(withoutSource.has(Number(id)) && before[id].every(s => zoneById.has(s.zoneId))));
+	if (missing.length > Object.keys(before).length * 0.05) throw Error("AtlasLoot would lose " + missing.length + " unresolved mappings. Review the release before importing.");
 	for (const [id, list] of Object.entries(before)) {
 		if (sources[id] || !withoutSource.has(Number(id)) || !list.every(source => zoneById.has(source.zoneId))) continue;
 		sources[id] = list;
