@@ -1,5 +1,9 @@
 # Forever Gear Planner — SPEC
 
+> **History.** This is the original plan and its milestones. It is kept because it records why things
+> were built the way they are, but it is not current. Rules for agents: `AGENTS.md`. Where the project
+> stands: `docs/status.md`. Decisions: `docs/decisions.md`. Data and its sources: `docs/data-sources.md`.
+
 Private gear-planning site for World of Warcraft: Forever. Static web app, English UI, no backend.
 First target: **Enhancement Shaman, pre-raid (phase 1), level 60**.
 

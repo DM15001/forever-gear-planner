@@ -1,0 +1,43 @@
+# Status
+
+Where the project stands, what is next, what is open. Updated every session.
+
+## Now (17 December 2026)
+
+- **Live:** 35 builds (32 damage, 2 healer, 1 tank as Beta), all three raids open in
+  the data, the simulator in step with wowsims.com.
+- **Foundation work has started.** The audit is in `docs/AUDIT.md`. Its decisions are
+  D-001 to D-010 in `docs/decisions.md`.
+
+## Foundation work, in order
+
+| # | Pull request | State |
+|---|---|---|
+| 1 | Working model, agent rules, data sources (this) | Open |
+| 2 | Reference characters and regression tests; the tank ranking case | Open |
+| 3 | `docs/ARCHITECTURE.md`, `docs/ROADMAP.md`, `README.md` brought up to date, storage keys documented | Not started |
+| 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Not started |
+| 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place | Not started |
+| 6 | `scoring.ts` split by concern behind the same API | Not started; needs 2 |
+| 7 | Simulator binary fetched by commit instead of committed; Dependabot, pinned Actions, third-party notices, issue duplicates | Not started |
+
+Later: measurement provenance per value shown in the lists; three or four browser
+smoke tests.
+
+## Open decisions
+
+- **Protecting `main`:** how the data workflows keep pushing. Findings and options in
+  `docs/working-model.md`. Needs a test before anything is switched on.
+- **History rewrite** for the repository size: not approved (D-006); a proposal
+  follows after pull request 7.
+- **`dev`:** stays as it is for now (D-010).
+- **A license for the project's own code:** there is none yet.
+
+## Known problems
+
+- **Tank build (Beta):** the estimate and the simulator can rank two sets differently,
+  and survival above a floor counts as nothing. Details in pull request 2.
+- **`README.md` is out of date** (says tanks and raid items are not covered).
+- **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
+  automation.
+- **`atlasloot.yml` does nothing** until the `CURSEFORGE_API_KEY` secret exists.
