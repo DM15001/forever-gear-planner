@@ -79,11 +79,10 @@ jobs:
         with:
           name: weights-${{ matrix.spec }}
           path: src/data/weights/${{ matrix.spec }}.json
-          if-no-files-found: ignore
+          if-no-files-found: error
 
   commit:
     needs: [list, measure]
-    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       # The newest main, not the commit that started the run: a measurement takes hours and main moves on.
@@ -99,10 +98,47 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      # The new numbers are kept as long as the site still builds with them. The tests run afterwards and only
-      # report: a failing test must not throw away hours of measuring.
       - run: npm ci
+      - name: Check candidate inputs and stage measurement status
+        env:
+          SPECS: ${{ needs.list.outputs.specs }}
+        run: |
+          for id in $(jq -r '.[]' <<< "$SPECS"); do
+            node scripts/build-weights.mjs --spec "$id" --status | jq -e '.current == true'
+          done
+          if [ -n "$(git status --porcelain -- src/data/weights)" ]; then
+            node scripts/measurement-status.mjs
+          fi
+      - name: Retain the last active DPS measurement for candidate generation
+        shell: bash
+        run: |
+          mkdir -p src/data/previousWeights
+          git add src/data/weights
+          for file in $(git diff --cached --name-only --diff-filter=AM -- src/data/weights); do
+            id=$(basename "$file" .json)
+            if jq -e '.held != true' "$file" && jq -e '.role == null' "src/specs/$id.json"; then
+              if git show "HEAD:$file" > "$RUNNER_TEMP/old.json" && jq -e '.held != true' "$RUNNER_TEMP/old.json"; then
+                cp "$RUNNER_TEMP/old.json" "src/data/previousWeights/$id.json"
+              else
+                rm -f "src/data/previousWeights/$id.json"
+              fi
+            fi
+          done
+          git add -A -- ":(glob)src/data/previousWeights/*.json" 2>/dev/null || test -z "$(git status --porcelain -- src/data/previousWeights)"
+      - run: npm test
       - run: npm run build
+      - name: Compare changed held DPS plans with WoWSims
+        run: |
+          git add src/data/weights
+          for file in $(git diff --cached --name-only -- src/data/weights); do
+            id=$(basename "$file" .json)
+            if jq -e '.held == true' "$file" && jq -e '.role == null' "src/specs/$id.json"; then
+              echo "### $id" >> "$GITHUB_STEP_SUMMARY"
+              node_modules/.bin/vite-node scripts/check-held.ts -- "$id" | tee /tmp/check-held.log
+              tail -1 /tmp/check-held.log | jq -ce 'del(.active,.candidate)' >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+        shell: bash
       - name: Commit the new weights
         id: commit
         run: |
@@ -114,15 +150,13 @@ jobs:
             exit 0
           fi
           # The app shows how fresh each build's numbers are.
-          node scripts/measurement-status.mjs && git add src/data/measurementStatus.json
+          git add src/data/measurementStatus.json
           git diff --cached --name-only > /tmp/changed.txt
           count=$(wc -l < /tmp/changed.txt | tr -d ' ')
           git commit -m "Measured stat weights ($count builds updated)" -m "Written by .github/workflows/weights.yml with scripts/build-weights.mjs."
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && echo "pushed=true" >> "$GITHUB_OUTPUT" && exit 0
-            sleep 10
-          done
-          exit 1
+          # A concurrent push invalidates this tested tree. Leave the queue intact for a fresh run.
+          git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
       # One issue for everything that was held back in this run, so a person can look and accept.
       - name: Take the measured builds off the queue and start what came in meanwhile
         id: queue
@@ -150,7 +184,7 @@ jobs:
         run: |
           body=""
           held=""
-          for f in $(cat /tmp/changed.txt); do
+          for f in src/data/weights/*.json; do
             [ -f "$f" ] || continue
             if [ "$(jq -r '.held // false' "$f")" = "true" ]; then
               id=$(basename "$f" .json)
@@ -159,29 +193,15 @@ jobs:
             fi
           done
           [ -n "$held" ] || exit 0
-          text="The stat weight measurement moved these weights far from the ones the planner uses, so they were **not applied**. The planner keeps its current weights for these builds."$'\n'"$body"$'\n'"If the new numbers make sense (for example after a class change), run the workflow \"Measure stat weights\" by hand with \`specs\` =\`$held\` and \`accept\` ticked. If not, close this issue; the builds are measured again when the simulator changes."
+          text="The stat weight measurement moved these weights far from the ones the planner uses, so they were **not applied**. The planner uses the build defaults for held measurements. See the run summary for changed DPS comparisons."$'\n'"$body"$'\n'"If the new numbers make sense (for example after a class change), run the workflow \"Measure stat weights\" by hand with \`specs\` =\`$held\` and \`accept\` ticked. If not, close this issue; the builds are measured again when the simulator changes."
           # One open issue for held weights, kept current: every run used to open a new one.
           title="Stat weights held back"
-          text="Builds:$held"$'\n\n'"$text"$'\n\n'"Last measured by run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. This issue is updated by every run that holds weights back, and is the only one of its kind."
+          text="Builds:$held"$'\n\n'"$text"$'\n\n'"Last measured by run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. This issue is updated by every run that holds weights back, and is the current list of pending measurements."
           number=$(gh api -X GET search/issues -f q="repo:${{ github.repository }} is:issue is:open in:title \"$title\"" -f sort=updated -f order=desc -f per_page=100 --jq "[.items[] | select(.title == \"$title\")][0].number // empty")
           if [ -n "$number" ]; then
             gh api -X PATCH "repos/${{ github.repository }}/issues/$number" -f body="$text" > /dev/null
           else
             gh api "repos/${{ github.repository }}/issues" -f title="$title" -f body="$text" -f "labels[]=planner-followup" > /dev/null
-          fi
-      - name: Tests on the new numbers
-        id: tests
-        if: steps.commit.outputs.pushed == 'true'
-        continue-on-error: true
-        run: npm test
-      - name: Report failing tests
-        if: steps.tests.outcome == 'failure'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          title="Tests fail with the newly measured numbers"
-          if [ "$(gh issue list --state open --search "$title in:title" --json number --jq length)" = "0" ]; then
-            gh issue create --title "$title" --label planner-followup --body "The measurement was saved, but the planner's tests fail with it. The site keeps working with the new numbers; a test needs a look. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi
       # A push made by a workflow does not start other workflows, so the site is deployed by hand here.
       - name: Deploy the site

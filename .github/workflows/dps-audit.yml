@@ -1,0 +1,31 @@
+name: WoWSims DPS parity and small pools
+on:
+  schedule:
+    - cron: '37 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - shell: bash
+        run: |
+          pages="$RUNNER_TEMP/pages"
+          git clone --depth 1 --sparse --filter=blob:none https://github.com/wowsims/pages-deploy.git "$pages"
+          git -C "$pages" sparse-checkout set forever/assets/database
+          git -C "$pages" rev-parse HEAD >> "$GITHUB_STEP_SUMMARY"
+          cmp "$pages/forever/lib.wasm.gz" public/sim/lib.wasm.gz
+          test "$(jq -er .commit "$pages/forever/version.json")" = "$(jq -er .simVersion.commit public/sim/setup.json)"
+          node_modules/.bin/vite-node scripts/items-to-check.ts
+          head -10 docs/items-to-check.md >> "$GITHUB_STEP_SUMMARY"
+          export WOW_DB="$pages/forever/assets/database/db.json"
+          export POOLS=mage-fire,warrior-fury,enhancement-shaman,warlock-destruction,rogue-combat-bs,hunter-mm
+          FIGHTS=100 node_modules/.bin/vite-node scripts/dps-audit.ts | tee -a "$GITHUB_STEP_SUMMARY"

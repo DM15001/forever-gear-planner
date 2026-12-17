@@ -22,6 +22,7 @@ const commits = Array.isArray(changes) ? changes.map(c => ({ sha: c.sha, title: 
 let surprises = null;
 try {
 	const data = JSON.parse(execFileSync(process.execPath, ['scripts/measurement-surprises.mjs','--json'], { maxBuffer: 8e6 }));
+	for (const rows of [data.jumps, data.oddOnes, data.presetNothing]) for (const row of rows) console.log("Measurement review", JSON.stringify(row));
 	if (data.comparedWith) surprises = data.jumps.length + data.oddOnes.length + data.presetNothing.length;
 } catch { console.warn('::warning::Measurement comparison unavailable'); }
 const report = { checked: new Date().toISOString(), engine: read('public/sim/setup.json').simVersion.commit,
