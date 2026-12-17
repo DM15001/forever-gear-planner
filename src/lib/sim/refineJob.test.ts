@@ -1,6 +1,6 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import type { Character } from '../types';
-import { planKeyOf } from './refineJob';
+import { planKeyOf, refineJob } from './refineJob';
 
 // "Checked with the simulator" is shown while the key of the character equals the key the check was made for.
 // So everything the simulation or the plan depends on has to be in the key.
@@ -60,4 +60,36 @@ describe('what a simulator check was made for', () => {
 	it('does not mind the order in which a piece lists its fields', () => {
 		expect(stillChecked({ gear: [{ enchant: 7, id: 100 }, { id: 200 }, null] })).toBe(true);
 	});
+});
+
+it('invalidates a checked plan when locks or the hit target change', () => {
+	expect(stillChecked({ planLocks: [1] })).toBe(false);
+	expect(stillChecked({ hitTarget: 6 })).toBe(false);
+});
+
+it('rejects a missing depth and never publishes a stopped calculation', async () => {
+	const { loadGameData } = await import('../gameData');
+	const { specById } = await import('../specs');
+	const { DEFAULT_FILTER } = await import('../scoring');
+	const { simClient } = await import('./client');
+	const spec = specById('warrior-fury');
+	const options = { character: character(), spec, data: await loadGameData(spec), filter: DEFAULT_FILTER };
+	const terminate = vi.fn();
+	const post = vi.fn();
+	vi.stubGlobal('Worker', class { terminate = terminate; postMessage = post; });
+	const run = vi.spyOn(simClient, 'compareDps').mockResolvedValue({ dps: 100, error: 1, iterations: 1000 });
+	try {
+		await refineJob.start(options, NaN);
+		expect(post).not.toHaveBeenCalled();
+		expect(run).not.toHaveBeenCalled();
+		const pending = refineJob.start(options, 2);
+		expect(post).toHaveBeenCalledOnce();
+		refineJob.stop();
+		await pending;
+		expect(terminate).toHaveBeenCalled();
+		expect(refineJob.get()).toMatchObject({ running: false, result: null, checkedKey: null });
+	} finally {
+		vi.unstubAllGlobals();
+		run.mockRestore();
+	}
 });

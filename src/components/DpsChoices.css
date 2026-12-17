@@ -1,0 +1,6 @@
+.dps-choices { margin-block: 1rem; overflow-wrap: anywhere; }
+.dps-choices fieldset, .dps-choices label { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; min-width: 0; }
+.dps-choices fieldset { display: grid; padding: 1rem; border: 1px solid #85704b; }
+.dps-choices article { border-top: 1px solid #85704b; padding-block: .8rem; }
+.dps-choices input { max-width: 100%; }
+.dps-choices summary { cursor: pointer; }

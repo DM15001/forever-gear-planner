@@ -1,3 +1,5 @@
+import { useRefineJob } from '../lib/sim/refineJob';
+import { FINAL_ITERATIONS } from '../lib/sim/live';
 import { createPortal } from 'react-dom';
 import { createContext, type ReactNode, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 
@@ -66,17 +68,18 @@ export function SimProvider({ character, children }: { character: Character; chi
 		[character],
 	);
 
+	const { finals } = useRefineJob();
 	const api = useMemo<SimApi>(
 		() => ({
 			character,
-			result: (gear, iterations) => results[simKey(character, gear, iterations)],
+			result: (gear, iterations) => (iterations === SET_ITERATIONS ? finals?.find(row => row.key === simKey(character, gear, FINAL_ITERATIONS))?.outcome : undefined) ?? results[simKey(character, gear, iterations)],
 			isRunning: (gear, iterations) => running.has(simKey(character, gear, iterations)),
 			run,
 			busy: running.size > 0,
 			progress,
 			error,
 		}),
-		[character, results, running, run, progress, error],
+		[character, results, running, run, progress, error, finals],
 	);
 	return <SimContext.Provider value={api}>{children}</SimContext.Provider>;
 }
@@ -605,7 +608,7 @@ export function BreakdownDialog({ equipped, planned, hasPlan, initial = 'equippe
 }
 
 /** Simulated DPS of the equipped and the planned gear, side by side. */
-export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated, caveats, onStandardTalents, tradeOff }: { /** Why a plan with less damage can still be the right one (a tank's plan that holds requirements the worn gear misses); replaces the "worse than what you wear" warning. */ tradeOff?: string; /** Sets the talents back to the build's standard ones; given only when they differ. */ onStandardTalents?: () => void; /** What makes the estimate less exact for this character, in words. */ caveats?: string[]; equipped: Gear; planned: Gear; hasPlan: boolean; auto?: boolean; /** The plan's gain as the lists estimate it, to warn when the simulator disagrees. */ estimated?: number }) {
+export function SimSummary({ equipped, planned, hasPlan, ready = false, estimated, caveats, onStandardTalents, tradeOff }: { /** Why a plan with less damage can still be the right one (a tank's plan that holds requirements the worn gear misses); replaces the "worse than what you wear" warning. */ tradeOff?: string; /** Sets the talents back to the build's standard ones; given only when they differ. */ onStandardTalents?: () => void; /** What makes the estimate less exact for this character, in words. */ caveats?: string[]; equipped: Gear; planned: Gear; hasPlan: boolean; ready?: boolean; /** The plan's gain as the lists estimate it, to warn when the simulator disagrees. */ estimated?: number }) {
 	const sim = useSim();
 	const a = sim.result(equipped, SET_ITERATIONS);
 	const b = hasPlan ? sim.result(planned, SET_ITERATIONS) : undefined;
@@ -615,19 +618,6 @@ export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated
 	// Book ranks the simulation does not cast: WoWSims ships the trained rank, and the numbers here are compared with it.
 	const missing = sim.character.simSettings ? [] : bookChoices(sim.character).filter(choice => !choice.learned);
 	const show = (outcome: typeof a) => (outcome ? `${outcome.dps.toFixed(0)} ${unit()}` : '—');
-
-	// With `auto`, a short pause after the last change starts the missing runs by itself.
-	const { run } = sim;
-	const needsEquipped = !a && !sim.isRunning(equipped, SET_ITERATIONS);
-	const needsPlanned = hasPlan && !b && !sim.isRunning(planned, SET_ITERATIONS);
-	useEffect(() => {
-		if (!auto || !SIM_AVAILABLE || (!needsEquipped && !needsPlanned)) return;
-		const timer = setTimeout(() => {
-			if (needsEquipped) run(equipped, SET_ITERATIONS);
-			if (needsPlanned) run(planned, SET_ITERATIONS);
-		}, 1500);
-		return () => clearTimeout(timer);
-	}, [auto, needsEquipped, needsPlanned, equipped, planned, run]);
 
 	if (!SIM_AVAILABLE) {
 		return (
@@ -692,7 +682,7 @@ export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated
 						)}
 					</span>
 				)}
-				{!complete && (
+				{ready && !complete && (
 					<button
 						className="button"
 						disabled={runningNow}
@@ -712,12 +702,12 @@ export function SimSummary({ equipped, planned, hasPlan, auto = false, estimated
 			)}
 			{hasPlan && a && b && b.dps < a.dps - 1 && !tradeOff && (
 				<p className="notice notice-error sim-verdict" role="alert">
-					<strong>The simulator says this plan is worse than what you wear</strong> ({signed(b.dps - a.dps, 0)} {unit()}). Do not farm for it as it stands. Press "Check the plan with the simulator" below: it tries the closest alternatives with real simulations and keeps what is better.
+					<strong>The simulator says this plan is worse than what you wear</strong> ({signed(b.dps - a.dps, 0)} {unit()}). Do not farm for it as it stands. Press "Calculate" below: it tries the closest alternatives with real simulations and keeps what is better.
 				</p>
 			)}
 			{hasPlan && a && b && b.dps >= a.dps - 1 && estimated !== undefined && Math.abs(estimated - (b.dps - a.dps)) > Math.max(10, 0.35 * Math.abs(estimated)) && (
 				<p className="notice sim-verdict" role="status">
-					<strong>Estimate and simulator are far apart:</strong> the lists estimate {signed(estimated, 0)} {unit()}, the simulator measures {signed(b.dps - a.dps, 0)}. The simulator is the one to trust. "Check the plan with the simulator" below goes through the plan with real simulations.
+					<strong>Estimate and simulator are far apart:</strong> the lists estimate {signed(estimated, 0)} {unit()}, the simulator measures {signed(b.dps - a.dps, 0)}. The simulator is the one to trust. "Calculate" below goes through the plan with real simulations.
 					{caveats && caveats.length > 0 && (
 						<>
 							{' '}

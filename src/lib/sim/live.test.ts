@@ -6,7 +6,7 @@ import { DEFAULT_FILTER, type Gear, plannedGear, scoreSet, slotCandidates, sugge
 import { SPECS } from '../specs';
 import type { Character } from '../types';
 import { buildPlan } from '../plan';
-import { measureWeights, refinePlan, type SimRunner, weightRuns } from './live';
+import { FINAL_ITERATIONS, measureWeights, refinePlan, type SimRunner, weightRuns } from './live';
 
 const spec = SPECS.find(s => s.id === 'warrior-fury')!;
 const data = await loadGameData(spec);
@@ -112,3 +112,14 @@ describe('checking the plan with the simulator', () => {
 		expect(plannedGear({ ...start, plan: result.plan, planEnchants: result.planEnchants }, data)[slot]?.enchant).toBe(wornEnchant);
 	});
 });
+
+it('keeps previous gear in the final even when short runs rank it last', async () => {
+	const options = { character, data, spec, filter: DEFAULT_FILTER };
+	const previous = plannedGear({ ...character, ...buildPlan(options) }, data);
+	const isPrevious = (gear: Gear) => gear.every((p,i) => p?.id === previous[i]?.id);
+	const runner: SimRunner = { run: async (_,gear,n) => outcome(isPrevious(gear) ? (n === FINAL_ITERATIONS ? 120 : 50) : 100) };
+	const result = await refinePlan(options, runner, () => {}, () => false, 2, [{ label: 'Previous', gear: previous }]);
+	expect(result.after).toBe(120);
+	expect(result.finals?.[0].label).toBe('Previous');
+	expect(result.before).toBe(100);
+}, 30000);

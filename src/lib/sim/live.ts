@@ -1,7 +1,7 @@
 import { GEAR_SLOTS } from '../constants';
 import { bestEnchants, enchantOverview } from '../enchants';
 import { guidePlan } from '../guides';
-import { plannableEnchants, type CandidateOptions, EMPTY_SLOT, fitOf, type Gear, isObtainable, lockedSlots, plannedGear, scoreSet, slotCandidates, slotInUse, withItem } from '../scoring';
+import { pairedSlot, clash, tierSets, plannableEnchants, type CandidateOptions, EMPTY_SLOT, fitOf, type Gear, isObtainable, lockedSlots, plannedGear, scoreSet, slotCandidates, slotInUse, withItem } from '../scoring';
 import type { Character, SpecConfig } from '../types';
 import type { BonusStats, SimOutcome } from './request';
 
@@ -133,6 +133,7 @@ const REFINE_HIT_PAIRS = 3;
 
 /** What the check found: the plan, and how sure it is. */
 export interface RefineResult {
+	finals?: { label: string; gear: Gear; outcome: SimOutcome }[];
 	plan: Record<number, number>;
 	planEnchants: Record<number, number>;
 	/** The plan as it was, and the set that won, both in the deciding run length (the winner's is its last, long run when there was one). */
@@ -167,6 +168,7 @@ export async function refinePlan(
 	cancelled: () => boolean = () => false,
 	/** How many of a slot's best-scored items get a real run: the visitor's choice between quick and thorough. */
 	depth: number = REFINE_DEPTH,
+	extras: { label: string; gear: Gear }[] | Promise<{ label: string; gear: Gear }[]> = [],
 ): Promise<RefineResult> {
 	const { character, data, spec, filter } = options;
 	const allSlots = GEAR_SLOTS.map((_, slot) => slot).filter(slot => slotInUse(slot, spec));
@@ -193,7 +195,23 @@ export async function refinePlan(
 	}
 	starts.push({ label: 'what you wear', gear: character.gear });
 	if (locked.length > 0) for (const start of starts) start.gear = start.gear.map((piece, slot) => (locked.includes(slot) ? planned[slot] : piece));
-	const distinct = starts.filter((start, index) => starts.findIndex(other => keyOf(other.gear) === keyOf(start.gear)) === index);
+	const tiers = tierSets(spec);
+	const main = GEAR_SLOTS.findIndex(s => s.key === 'mainHand');
+	const off = GEAR_SLOTS.findIndex(s => s.key === 'offHand');
+	const valid = (set: Gear) => {
+		if (spec.role) return true;
+		if (locked.some(i => set[i]?.id !== planned[i]?.id)) return false;
+		if (itemOf(set, main)?.weapon?.hand === 'twoHand' && set[off]) return false;
+		for (const i of allSlots) {
+			const j = pairedSlot(i);
+			const a = itemOf(set, i), b = j === undefined ? undefined : itemOf(set, j);
+			if (a && b && clash(a,b)) return false;
+		}
+		return !tiers || !filter.tierMinimum || [tiers.tier0, tiers.tier05].some(id =>
+			allSlots.filter(i => itemOf(set, i)?.setId === id).length >= filter.tierMinimum);
+	};
+	if (!valid(planned)) throw Error('Rebuild the plan or adjust the minimum set requirement.');
+	const distinct = starts.filter(validStart => valid(validStart.gear)).filter((start, index) => starts.findIndex(other => keyOf(other.gear) === keyOf(start.gear)) === index);
 
 	// A tank's requirements come before damage: a set that holds them less well than the one it would replace is
 	// never taken, however much more damage the simulator measures for it.
@@ -203,7 +221,7 @@ export async function refinePlan(
 	};
 	const holdsLess = (variant: Gear, than: Gear) => shortfall(variant) > shortfall(than) + 1e-6;
 
-	const before = await run(planned, REFINE_ITERATIONS);
+	let before = await run(planned, REFINE_ITERATIONS);
 	const total = 1 + slots.length * 2 + allSlots.length + 3 + REFINE_HIT_PAIRS + 1;
 	let done = 0;
 	let best = before;
@@ -242,7 +260,7 @@ export async function refinePlan(
 	let sure: number | undefined;
 	/** A short run first; the deciding run only when the short one does not rule the change out. */
 	const attempt = async (variant: Gear) => {
-		if (keyOf(variant) === keyOf(gear) || holdsLess(variant, gear)) return false;
+		if (!valid(variant) || keyOf(variant) === keyOf(gear) || holdsLess(variant, gear)) return false;
 		const rough = await run(variant, ROUGH_ITERATIONS);
 		if (rough < roughBest + ROUGH_MARGIN) return false;
 		const dps = await run(variant, REFINE_ITERATIONS);
@@ -337,7 +355,31 @@ export async function refinePlan(
 
 	// 4. The last word: the winner and the best other whole set in a long run. Never below what is worn.
 	let runnerUp: RefineResult['runnerUp'];
-	if (!cancelled()) {
+	const finals: NonNullable<RefineResult['finals']> = [];
+	if (!cancelled() && !spec.role) {
+		done = total - 1;
+		step('Comparing complete sets');
+		const second = [...measured.values()].filter(x => keyOf(x.gear) !== keyOf(gear)).sort((a,b) => b.dps - a.dps)[0];
+		const candidates = [{ label: 'Original plan', gear: planned }, { label: 'Equipped', gear: character.gear },
+			...await extras, { label: 'Search result', gear }, ...(second ? [second] : [])];
+		for (const candidate of candidates) {
+			if (cancelled()) break;
+			if (!valid(candidate.gear) || finals.some(x => keyOf(x.gear) === keyOf(candidate.gear))) continue;
+			const outcome = await runner.run(character, candidate.gear, FINAL_ITERATIONS);
+			if (!Number.isFinite(outcome.dps)) throw Error('Invalid final result');
+			finals.push({ label: candidate.label, gear: candidate.gear, outcome });
+		}
+		if (!cancelled()) {
+			before = finals[0].outcome.dps;
+			finals.sort((a,b) => b.outcome.dps - a.outcome.dps);
+			const [first, next] = finals;
+			if (keyOf(first.gear) !== keyOf(gear)) startedFrom = first.label;
+			gear = first.gear;
+			best = first.outcome.dps;
+			changes = allSlots.filter(i => keyOf([gear[i]]) !== keyOf([planned[i]])).length;
+			if (next) runnerUp = { label: next.label, dps: next.outcome.dps, equal: best - next.outcome.dps <= EQUAL_MARGIN };
+		}
+	} else if (!cancelled()) {
 		done = total - 1;
 		step('Winner and runner-up, long run');
 		// With locked slots the worn gear as it is is no answer: the locked pieces would be gone from it.
@@ -368,5 +410,5 @@ export async function refinePlan(
 		const enchant = gear[slot]?.enchant;
 		if (enchant && (id !== character.gear[slot]?.id || enchant !== character.gear[slot]?.enchant)) planEnchants[slot] = enchant;
 	}
-	return { plan, planEnchants, before, after: best, changes, startedFrom, runnerUp };
+	return { plan, planEnchants, before, after: best, changes, startedFrom, runnerUp, finals };
 }

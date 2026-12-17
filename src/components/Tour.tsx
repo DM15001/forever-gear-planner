@@ -42,7 +42,7 @@ const DEV_MAIN_STEPS: TourStep[] = [
 	{ target: '.tab[data-tab="character"]', title: 'Check gear', text: 'What you wear now, slot by slot. Click an icon to change an item, hover it for its stats. Set race, professions and talents here.', needsCharacter: true },
 	{ target: '.tab[data-tab="content"]', title: 'Content Selection', text: 'One list to go through: dungeons, raids, reputations, sets, PvP, quests, crafting, and the enchants you are willing to buy. Raids are off until you switch them on. Switch on what you play. The plan is built from that and rebuilt on every change.', needsCharacter: true },
 	{ target: '.tab[data-tab="upgrades"]', title: 'Customize', text: 'Optional. Every slot with its better items, to pick single ones yourself. What you pick is locked, so the simulator check works around it.', needsCharacter: true },
-	{ target: '.tab[data-tab="simulate"]', title: 'Build plan', text: 'Your planned gear with enchants in one place. "Check the plan with the simulator" tests it with real simulations and swaps in whatever is really better.', needsCharacter: true },
+	{ target: '.tab[data-tab="simulate"]', title: 'Build plan', text: 'Your planned gear with enchants in one place. Choose a depth and press "Calculate" to compare sets in WoWSims.', needsCharacter: true },
 	{ target: '.tab[data-tab="farm"]', title: 'Farm it', text: 'How to get your plan: sorted by dungeon, with drop chances and how many runs to expect. Press "Got it" when an item drops. "Group up" does the same for several characters.', needsCharacter: true },
 	MAIN_STEPS[8],
 ];

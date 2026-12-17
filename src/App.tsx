@@ -26,7 +26,7 @@ import { BarCap, Emblem } from './components/Ornaments';
 import { PlanTab } from './components/PlanTab';
 import { ContentStep } from './components/ContentStep';
 import { ReportSource } from './components/ReportSource';
-import { refineJob, useRefineJob } from './lib/sim/refineJob';
+import { planKeyOf, refineJob, useRefineJob } from './lib/sim/refineJob';
 import { SimSetupTab } from './components/SimSetupTab';
 import { Modal, SimProvider } from './components/Sim';
 import { simClient } from './lib/sim/client';
@@ -492,7 +492,7 @@ export function App() {
 	// The check runs on whatever tab is open; its plan is written here, into the character as it is now.
 	useEffect(() => {
 		if (!job.result) return;
-		if (character) {
+		if (character && job.inputKey === planKeyOf(character)) {
 			const next = { ...character, plan: job.result.plan, planEnchants: job.result.planEnchants };
 			rememberPlan(character, next);
 			changeRoster(replaceActive(roster, next));
