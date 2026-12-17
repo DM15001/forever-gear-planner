@@ -2,7 +2,9 @@
 
 Where the project stands, what is next, what is open. Updated every session.
 
-## Now (17 December 2026)
+## Now (18 December 2026)
+
+The channel unlock shows only the painted group in `public/party.webp`. Its four seconds start on load. If loading fails, the switch still works without a greeting.
 
 - **Live:** 35 builds (32 damage, 2 healer, 1 tank as Beta), all three raids open in
   the data, the simulator in step with wowsims.com.
