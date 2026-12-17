@@ -10261,3 +10261,26 @@ button .slot-icon {
 	font-size: 0.82rem;
 	color: var(--parchment);
 }
+
+/* The whole party stays visible even when the navigation scrolls horizontally. */
+.cheer-party {
+	position: fixed;
+	z-index: 1000;
+	top: min(22vh, 10rem);
+	left: 50%;
+	transform: translateX(-50%);
+	width: min(96vw, 65rem);
+	height: auto;
+	max-height: 65vh;
+	object-fit: contain;
+	pointer-events: none;
+	filter: drop-shadow(0 6px 12px #000b);
+	animation: party-hello 4s ease both;
+}
+@keyframes party-hello {
+	0%, 100% { opacity: 0; }
+	8%, 90% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.cheer-party { animation: none; }
+}
