@@ -55,6 +55,8 @@ export interface Candidate {
 	fitDelta?: number;
 	/** Tank builds: the requirements this item would break, by label. */
 	breaks?: string[];
+	/** Tank builds: the change in threat alone, with no requirement counted. What the item would be worth if another slot made up for what it breaks. */
+	offenseDelta?: number;
 }
 
 /** The required levels a slot's random-suffix section lists: endgame items only. */
@@ -123,6 +125,7 @@ export function slotCandidates(slotIndex: number, gear: Gear, { character, data,
 			delta: totals.score - base,
 			incomplete: isUnmeasured(item, data),
 			...(totals.fit !== undefined ? { fitDelta: totals.fit - fitOf(worn) } : {}),
+			...(totals.offense !== undefined && worn.offense !== undefined ? { offenseDelta: totals.offense - worn.offense } : {}),
 			...(breaks?.length ? { breaks } : {}),
 		});
 	}

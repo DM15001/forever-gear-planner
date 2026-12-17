@@ -3,7 +3,7 @@
 	"versions": {
 		"simulator": "90ac634298",
 		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
-		"inputs": "a776ab1550fc"
+		"inputs": "cd97276f813b"
 	},
 	"unit": "TPS",
 	"iterations": 5000,
@@ -12,15 +12,15 @@
 		280910,
 		278475,
 		278613,
-		278412,
-		278979,
+		278446,
+		280902,
 		278549,
-		280905,
+		280899,
 		278303,
-		278486,
-		278961,
+		278920,
+		280906,
 		280212,
-		278426,
+		278311,
 		272437,
 		22321,
 		278461,
@@ -35,10 +35,10 @@
 			"damageTaken": 440
 		},
 		"planned": {
-			"value": 2216.3,
-			"standardError": 1.3,
-			"damage": 669.3,
-			"damageTaken": 403.8
+			"value": 2199.9,
+			"standardError": 1.2,
+			"damage": 664.3,
+			"damageTaken": 398.4
 		},
 		"known set: planner-15-dec": {
 			"value": 2162.2,
@@ -51,12 +51,6 @@
 			"standardError": 1.3,
 			"damage": 671.7,
 			"damageTaken": 379.1
-		},
-		"climb from: hand-built": {
-			"value": 2236.3,
-			"standardError": 1.2,
-			"damage": 672.6,
-			"damageTaken": 422
 		}
 	}
 }
