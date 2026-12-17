@@ -1,0 +1,120 @@
+{
+	"id": "fury-raid",
+	"title": "Fury Warrior in the WoWSims preset gear, every raid open",
+	"covers": [
+		"dual wield: main hand and off hand valued separately",
+		"raid set bonuses",
+		"a character that is already well geared",
+		"unique rings and trinkets"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "warrior-fury",
+		"race": "RaceOrc",
+		"level": 60,
+		"talents": "30303213102-050530035122100231",
+		"professions": [],
+		"gear": [
+			{
+				"id": 12640,
+				"enchant": 2543
+			},
+			{
+				"id": 15411,
+				"enchant": 856
+			},
+			{
+				"id": 22241
+			},
+			{
+				"id": 272414,
+				"enchant": 7667
+			},
+			{
+				"id": 252484,
+				"enchant": 1891
+			},
+			{
+				"id": 12936,
+				"enchant": 1885
+			},
+			{
+				"id": 15063,
+				"enchant": 8207
+			},
+			{
+				"id": 272403
+			},
+			{
+				"id": 15062,
+				"enchant": 2543
+			},
+			{
+				"id": 287033,
+				"enchant": 1887
+			},
+			{
+				"id": 272408
+			},
+			{
+				"id": 19325
+			},
+			{
+				"id": 22321
+			},
+			{
+				"id": 13965
+			},
+			{
+				"id": 22384,
+				"enchant": 1900
+			},
+			{
+				"id": 871,
+				"enchant": 1900
+			},
+			{
+				"id": 19107
+			}
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": false,
+			"pvpMaxRank": 14,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [
+				2159,
+				9900003,
+				9900002,
+				9000004
+			],
+			"rareRaidDrops": true,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		}
+	}
+}

@@ -1,0 +1,148 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "46cc4877e567"
+	},
+	"result": {
+		"id": "mage-fire-strict",
+		"unit": "DPS",
+		"estimate": {
+			"equipped": 0,
+			"planned": 351.8,
+			"gain": 351.8
+		},
+		"hitPercent": {
+			"equipped": 6,
+			"planned": 15.8
+		},
+		"sets": [
+			{
+				"name": "Sorcerer's Regalia",
+				"pieces": 6
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 226935,
+				"item": "Sorcerer's Crown",
+				"enchant": "Arcanum of Focus",
+				"changed": true
+			},
+			{
+				"slot": "Neck",
+				"id": 22403,
+				"item": "Nacreous Shell Necklace",
+				"enchant": "Enchant Necklace - Spell Power",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 226936,
+				"item": "Sorcerer's Mantle",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 272411,
+				"item": "Arcanoweave Cloak",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Chest",
+				"id": 280057,
+				"item": "Robes of Dark Summons",
+				"enchant": "Mystic Rugged Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Wrists",
+				"id": 226929,
+				"item": "Sorcerer's Bindings",
+				"enchant": "Enchant Bracer - Greater Spellpower",
+				"changed": true
+			},
+			{
+				"slot": "Hands",
+				"id": 226930,
+				"item": "Sorcerer's Gauntlets",
+				"enchant": "Mystic Rugged Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Waist",
+				"id": 11662,
+				"item": "Ban'thok Sash",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 226933,
+				"item": "Sorcerer's Leggings",
+				"enchant": "Arcanum of Focus",
+				"changed": true
+			},
+			{
+				"slot": "Feet",
+				"id": 226931,
+				"item": "Sorcerer's Sandals",
+				"enchant": "Mystic Rugged Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 272406,
+				"item": "Channeler's Ring",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Ring 2",
+				"id": 22339,
+				"item": "Rune Band of Wizardry",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 272438,
+				"item": "Weakness Analyzer",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 13213,
+				"item": "Smolderweb's Eye",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Main hand",
+				"id": 944,
+				"item": "Elemental Mage Staff",
+				"enchant": "Enchant 2H Weapon - Spellblasting",
+				"changed": true
+			},
+			{
+				"slot": "Off hand",
+				"id": null,
+				"item": null,
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 13938,
+				"item": "Bonecreeper Stylus",
+				"enchant": null,
+				"changed": true
+			}
+		]
+	}
+}

@@ -1,0 +1,273 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "a776ab1550fc"
+	},
+	"result": {
+		"id": "tank-raid-hard",
+		"unit": "TPS",
+		"estimate": {
+			"equipped": 545.7,
+			"planned": 822.1,
+			"gain": 276.4
+		},
+		"fit": 822.1,
+		"hitPercent": {
+			"equipped": 6.8,
+			"planned": 8
+		},
+		"requirements": [
+			{
+				"name": "Stamina on gear",
+				"value": 265,
+				"min": 250,
+				"hard": false,
+				"met": true
+			},
+			{
+				"name": "Armor on gear",
+				"value": 6918,
+				"min": 6350,
+				"hard": false,
+				"met": true
+			},
+			{
+				"name": "Block value on gear",
+				"value": 96,
+				"min": 95,
+				"hard": false,
+				"met": true
+			},
+			{
+				"name": "Defense",
+				"value": 350,
+				"min": 350,
+				"hard": true,
+				"met": true
+			},
+			{
+				"name": "Hit",
+				"value": 8,
+				"min": 8,
+				"hard": true,
+				"met": true
+			},
+			{
+				"name": "Expertise",
+				"value": 7.7,
+				"min": 6,
+				"hard": true,
+				"met": true
+			}
+		],
+		"sets": [
+			{
+				"name": "Battleplate of Glory",
+				"pieces": 2
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 280910,
+				"item": "Greathelm of Glory",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": true
+			},
+			{
+				"slot": "Neck",
+				"id": 278475,
+				"item": "Gorget of Remorse",
+				"enchant": "Enchant Bracer - Strength",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 278613,
+				"item": "Pit Lord Pauldrons",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 278412,
+				"item": "Cloak of the Unerring",
+				"enchant": "Enchant Cloak - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Chest",
+				"id": 278979,
+				"item": "Warden's Resolve",
+				"enchant": "Enchant Chest - Greater Stats",
+				"changed": true
+			},
+			{
+				"slot": "Wrists",
+				"id": 278549,
+				"item": "Bracers of Royal Authority",
+				"enchant": "Enchant Bracer - Superior Strength",
+				"changed": true
+			},
+			{
+				"slot": "Hands",
+				"id": 280905,
+				"item": "Handguards of Glory",
+				"enchant": "Enchant Gloves - Superior Strength",
+				"changed": true
+			},
+			{
+				"slot": "Waist",
+				"id": 278303,
+				"item": "Shattering Star Girdle",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 278486,
+				"item": "Mortal King Legguards",
+				"enchant": "Wild Leather Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Feet",
+				"id": 278961,
+				"item": "Earthshaker Sabatons",
+				"enchant": "Forceful Rugged Armor Kit",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 280212,
+				"item": "Band of Fallen Ambition",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Ring 2",
+				"id": 278426,
+				"item": "Gloomrunner's Ring",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 272437,
+				"item": "Adaptive Combat Assistant",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 22321,
+				"item": "Heart of Wyrmthalak",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Main hand",
+				"id": 278461,
+				"item": "Secare'alas, Edge of Shattering Skies",
+				"enchant": "Enchant Weapon - Crusader",
+				"changed": true
+			},
+			{
+				"slot": "Off hand",
+				"id": 19321,
+				"item": "The Immovable Object",
+				"enchant": "Enchant Shield - Excellent Stamina",
+				"changed": true
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 278666,
+				"item": "Crystalstring Hornbow",
+				"enchant": null,
+				"changed": true
+			}
+		],
+		"knownSets": {
+			"planner-15-dec": {
+				"estimate": 777.3,
+				"fit": 777.3,
+				"holdsRequirements": true
+			},
+			"hand-built": {
+				"estimate": 772.9,
+				"fit": 717.8,
+				"holdsRequirements": true
+			}
+		},
+		"searchGap": {
+			"from": "hand-built",
+			"gap": 21.4,
+			"fit": 843.5,
+			"gear": [
+				{
+					"id": 280910,
+					"enchant": 1506
+				},
+				{
+					"id": 278475,
+					"enchant": 856
+				},
+				{
+					"id": 278613
+				},
+				{
+					"id": 278412,
+					"enchant": 7667
+				},
+				{
+					"id": 280902,
+					"enchant": 1891
+				},
+				{
+					"id": 278549,
+					"enchant": 1885
+				},
+				{
+					"id": 280899,
+					"enchant": 8207
+				},
+				{
+					"id": 278303
+				},
+				{
+					"id": 278920,
+					"enchant": 1506
+				},
+				{
+					"id": 280906,
+					"enchant": 1887
+				},
+				{
+					"id": 275981
+				},
+				{
+					"id": 278311
+				},
+				{
+					"id": 272437
+				},
+				{
+					"id": 18466
+				},
+				{
+					"id": 278461,
+					"enchant": 1900
+				},
+				{
+					"id": 10835,
+					"enchant": 7663
+				},
+				{
+					"id": 278666
+				}
+			]
+		}
+	}
+}

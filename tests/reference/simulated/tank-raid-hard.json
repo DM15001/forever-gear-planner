@@ -1,0 +1,62 @@
+{
+	"simulatedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "a776ab1550fc"
+	},
+	"unit": "TPS",
+	"iterations": 5000,
+	"note": "One fixed random seed, the build's own fight and buffs. A healer's number leaves out the Prayer of Mending estimate the site adds. The plan simulated is the one in \"plan\"; it can differ from the accepted plan if the data moved in between.",
+	"plan": [
+		280910,
+		278475,
+		278613,
+		278412,
+		278979,
+		278549,
+		280905,
+		278303,
+		278486,
+		278961,
+		280212,
+		278426,
+		272437,
+		22321,
+		278461,
+		19321,
+		278666
+	],
+	"runs": {
+		"equipped": {
+			"value": 1846.2,
+			"standardError": 1.3,
+			"damage": 557.2,
+			"damageTaken": 440
+		},
+		"planned": {
+			"value": 2216.3,
+			"standardError": 1.3,
+			"damage": 669.3,
+			"damageTaken": 403.8
+		},
+		"known set: planner-15-dec": {
+			"value": 2162.2,
+			"standardError": 1.2,
+			"damage": 656.3,
+			"damageTaken": 412.5
+		},
+		"known set: hand-built": {
+			"value": 2186.9,
+			"standardError": 1.3,
+			"damage": 671.7,
+			"damageTaken": 379.1
+		},
+		"climb from: hand-built": {
+			"value": 2236.3,
+			"standardError": 1.2,
+			"damage": 672.6,
+			"damageTaken": 422
+		}
+	}
+}

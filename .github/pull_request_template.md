@@ -10,10 +10,12 @@
 
 - [ ] `npm test`
 - [ ] `npm run build`
+- [ ] `npm run reference`
 
 ## Results
 
-<!-- Does any plan, estimate or simulated number change? If yes: from what to what, and why. -->
+<!-- Does any plan, estimate or simulated number change? If yes: which reference character,
+     from what to what, and why. New reference results are accepted by the owner, not by the author. -->
 
 ## Docs
 

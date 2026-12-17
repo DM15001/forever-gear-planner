@@ -1,0 +1,114 @@
+{
+	"id": "hunter-mm-onyxia",
+	"title": "Marksmanship Hunter in the WoWSims preset gear, only Onyxia's Lair open",
+	"covers": [
+		"ranged weapon as the main weapon",
+		"one raid open",
+		"agility as the unit stat"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "hunter-mm",
+		"race": "RaceNightElf",
+		"level": 60,
+		"talents": "502-0053552501520051-5",
+		"professions": [],
+		"gear": [
+			{
+				"id": 252605,
+				"enchant": 1508
+			},
+			{
+				"id": 22340,
+				"enchant": 904
+			},
+			{
+				"id": 18686
+			},
+			{
+				"id": 13340,
+				"enchant": 7667
+			},
+			{
+				"id": 252483,
+				"enchant": 1891
+			},
+			{
+				"id": 226885,
+				"enchant": 7656
+			},
+			{
+				"id": 15063,
+				"enchant": 8206
+			},
+			{
+				"id": 272397
+			},
+			{
+				"id": 15062,
+				"enchant": 1508
+			},
+			{
+				"id": 13967,
+				"enchant": 911
+			},
+			{
+				"id": 272408
+			},
+			{
+				"id": 19325
+			},
+			{
+				"id": 13965
+			},
+			{
+				"id": 22321
+			},
+			{
+				"id": 250619,
+				"enchant": 2646
+			},
+			null,
+			{
+				"id": 19107,
+				"enchant": 664
+			}
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": false,
+			"pvpMaxRank": 14,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [
+				2159
+			],
+			"rareRaidDrops": true,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		}
+	}
+}

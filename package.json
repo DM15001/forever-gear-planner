@@ -9,6 +9,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "reference": "vite-node scripts/reference.ts --",
     "build-data": "node scripts/build-data.mjs",
     "build-sim-values": "node scripts/build-sim-values.mjs",
     "item-report": "node scripts/item-report.mjs",

@@ -4,7 +4,7 @@ Append-only. One entry per decision: what, why, what was rejected. If a
 decision is reversed, add a new entry that refers to the old one; do not edit
 history. Agents read this so they do not re-open settled questions.
 
-D-001 to D-010 were taken by the owner on 17 December 2026, after the
+D-001 to D-011 were taken by the owner on 17 December 2026, after the
 foundation audit (`docs/AUDIT.md`) and an independent review of it.
 
 ## D-001 Changes by people and agents go through pull requests (2026-12-17)
@@ -65,3 +65,9 @@ foundation audit (`docs/AUDIT.md`) and an independent review of it.
 
 - **Why:** It works and people use the `/dev/` copy.
 - **Open:** whether it becomes the preview of open pull requests. To be looked at later.
+
+## D-011 Reference results are accepted by a person, never by a workflow (2026-12-17)
+
+- **Why:** The reference characters are there to make a change in results visible. If a
+  workflow rewrote them, a wrong plan would become the expected plan unnoticed.
+- **How:** `tests/reference/README.md`.

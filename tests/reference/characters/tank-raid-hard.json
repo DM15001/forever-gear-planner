@@ -1,0 +1,269 @@
+{
+	"id": "tank-raid-hard",
+	"title": "Protection Warrior, real gear, Raid gear profile with hard hit, expertise and 350 Defense",
+	"covers": [
+		"tank requirements as hard limits",
+		"threat as the measure",
+		"set bonuses that count for requirements",
+		"raid gear",
+		"rare raid drops switched off",
+		"the ranking case of 15 December 2026 (known sets)"
+	],
+	"character": {
+		"name": "Reference",
+		"specId": "warrior-prot",
+		"race": "RaceNightElf",
+		"level": 60,
+		"talents": "",
+		"professions": [
+			"Blacksmithing",
+			"Engineering"
+		],
+		"gear": [
+			{
+				"id": 12640,
+				"enchant": 1506
+			},
+			{
+				"id": 19491,
+				"enchant": 856
+			},
+			{
+				"id": 16733
+			},
+			{
+				"id": 272415,
+				"enchant": 7667
+			},
+			{
+				"id": 12895,
+				"enchant": 928
+			},
+			{
+				"id": 280010,
+				"enchant": 927
+			},
+			{
+				"id": 16737,
+				"enchant": 927
+			},
+			{
+				"id": 272403
+			},
+			{
+				"id": 12935,
+				"enchant": 8719
+			},
+			{
+				"id": 16734
+			},
+			{
+				"id": 17713
+			},
+			{
+				"id": 19325
+			},
+			{
+				"id": 272437
+			},
+			{
+				"id": 22321
+			},
+			{
+				"id": 13952,
+				"enchant": 1900
+			},
+			{
+				"id": 278992,
+				"enchant": 1704
+			},
+			{
+				"id": 18323
+			}
+		],
+		"content": {
+			"drop": true,
+			"quest": true,
+			"crafted": true,
+			"vendor": true,
+			"currency": true,
+			"rep": true,
+			"pvp": true,
+			"pvpMaxRank": 0,
+			"unknown": false,
+			"tierSlots": [
+				"head",
+				"shoulder",
+				"chest",
+				"wrist",
+				"hands",
+				"waist",
+				"legs",
+				"feet"
+			],
+			"tier05": true,
+			"ignoredSets": [],
+			"tierMinimum": 0,
+			"randomSuffix": true,
+			"notYetAvailable": false,
+			"unknownProcs": false,
+			"raids": [
+				9900003,
+				9900002,
+				2159,
+				9000004
+			],
+			"rareRaidDrops": false,
+			"hiddenItems": [],
+			"hiddenEnchants": [],
+			"ownCraftsOnly": false,
+			"excludedDungeons": [],
+			"excludedReputations": []
+		},
+		"tank": {
+			"profile": "raid",
+			"rules": {
+				"hit": {
+					"on": true,
+					"hard": true
+				},
+				"expertise": {
+					"on": true,
+					"hard": true
+				},
+				"defense": {
+					"min": 350,
+					"hard": true
+				}
+			}
+		}
+	},
+	"knownSets": {
+		"planner-15-dec": [
+			{
+				"id": 280910,
+				"enchant": 1506
+			},
+			{
+				"id": 278475,
+				"enchant": 856
+			},
+			{
+				"id": 278297
+			},
+			{
+				"id": 278412,
+				"enchant": 7667
+			},
+			{
+				"id": 280902,
+				"enchant": 1891
+			},
+			{
+				"id": 278549,
+				"enchant": 1885
+			},
+			{
+				"id": 279264,
+				"enchant": 2563
+			},
+			{
+				"id": 279517
+			},
+			{
+				"id": 22651,
+				"enchant": 8719
+			},
+			{
+				"id": 280906,
+				"enchant": 8491
+			},
+			{
+				"id": 275981
+			},
+			{
+				"id": 19325
+			},
+			{
+				"id": 272437
+			},
+			{
+				"id": 18466
+			},
+			{
+				"id": 278220,
+				"enchant": 2563
+			},
+			{
+				"id": 19321,
+				"enchant": 7663
+			},
+			{
+				"id": 278666
+			}
+		],
+		"hand-built": [
+			{
+				"id": 280910,
+				"enchant": 1506
+			},
+			{
+				"id": 18404,
+				"enchant": 856
+			},
+			{
+				"id": 280909
+			},
+			{
+				"id": 278412,
+				"enchant": 7667
+			},
+			{
+				"id": 280902,
+				"enchant": 1891
+			},
+			{
+				"id": 278322,
+				"enchant": 1885
+			},
+			{
+				"id": 280899,
+				"enchant": 8207
+			},
+			{
+				"id": 278303
+			},
+			{
+				"id": 280907,
+				"enchant": 1506
+			},
+			{
+				"id": 280906,
+				"enchant": 1887
+			},
+			{
+				"id": 278426
+			},
+			{
+				"id": 19325
+			},
+			{
+				"id": 272437
+			},
+			{
+				"id": 18466
+			},
+			{
+				"id": 280207,
+				"enchant": 1900
+			},
+			{
+				"id": 278216,
+				"enchant": 1704
+			},
+			{
+				"id": 278666
+			}
+		]
+	}
+}

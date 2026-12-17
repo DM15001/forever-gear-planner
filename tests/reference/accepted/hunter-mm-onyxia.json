@@ -1,0 +1,152 @@
+{
+	"acceptedOn": "2026-12-17",
+	"versions": {
+		"simulator": "90ac634298",
+		"dataBuiltAt": "2026-12-17T09:36:04.360Z",
+		"inputs": "44eb89f51e2c"
+	},
+	"result": {
+		"id": "hunter-mm-onyxia",
+		"unit": "DPS",
+		"estimate": {
+			"equipped": 359.7,
+			"planned": 402.4,
+			"gain": 42.7
+		},
+		"hitPercent": {
+			"equipped": 8,
+			"planned": 8
+		},
+		"sets": [
+			{
+				"name": "Beastmaster Armor",
+				"pieces": 2
+			},
+			{
+				"name": "Devilsaur Armor",
+				"pieces": 2
+			}
+		],
+		"plan": [
+			{
+				"slot": "Head",
+				"id": 252605,
+				"item": "Black Dragonscale Helm",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": false
+			},
+			{
+				"slot": "Neck",
+				"id": 18404,
+				"item": "Onyxia Tooth Pendant",
+				"enchant": "Enchant Boots - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Shoulders",
+				"id": 271956,
+				"item": "Theramore Epaulets",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Back",
+				"id": 13340,
+				"item": "Cape of the Black Baron",
+				"enchant": "Enchant Cloak - Agility",
+				"changed": false
+			},
+			{
+				"slot": "Chest",
+				"id": 252483,
+				"item": "Dawn Armor",
+				"enchant": "Enchant Chest - Greater Stats",
+				"changed": false
+			},
+			{
+				"slot": "Wrists",
+				"id": 226885,
+				"item": "Beastmaster's Bindings",
+				"enchant": "Enchant Bracer - Superior Agility",
+				"changed": false
+			},
+			{
+				"slot": "Hands",
+				"id": 15063,
+				"item": "Devilsaur Gauntlets",
+				"enchant": "Enchant Gloves - Greater Agility",
+				"changed": false
+			},
+			{
+				"slot": "Waist",
+				"id": 22232,
+				"item": "Marksman's Girdle",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Legs",
+				"id": 15062,
+				"item": "Devilsaur Leggings",
+				"enchant": "Lesser Arcane Amalgamation",
+				"changed": false
+			},
+			{
+				"slot": "Feet",
+				"id": 226881,
+				"item": "Beastmaster's Treads",
+				"enchant": "Enchant Gloves - Agility",
+				"changed": true
+			},
+			{
+				"slot": "Ring 1",
+				"id": 272408,
+				"item": "Cutthroat's Signet",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Ring 2",
+				"id": 19325,
+				"item": "Don Julio's Band",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Trinket 1",
+				"id": 16022,
+				"item": "Arcanite Dragonling",
+				"enchant": null,
+				"changed": true
+			},
+			{
+				"slot": "Trinket 2",
+				"id": 22321,
+				"item": "Heart of Wyrmthalak",
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Main hand",
+				"id": 250619,
+				"item": "Legionite Glaive",
+				"enchant": "Enchant 2H Weapon - Agility",
+				"changed": false
+			},
+			{
+				"slot": "Off hand",
+				"id": null,
+				"item": null,
+				"enchant": null,
+				"changed": false
+			},
+			{
+				"slot": "Ranged or relic",
+				"id": 13023,
+				"item": "Eaglehorn Long Bow",
+				"enchant": "SAF-T Ultra Precision Scope",
+				"changed": true
+			}
+		]
+	}
+}
