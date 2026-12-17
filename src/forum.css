@@ -31,16 +31,16 @@
 
 /* An opt-in blue slate and bronze skin. Keep quality colours and layout. */
 :root[data-theme=forum] {
-	--storm: #080e17;
-	--storm-glow: #31455b;
-	--well: #090f17;
-	--slate: #142130;
-	--slate-raised: #2a3a4b;
+	--storm: #080705;
+	--storm-glow: #453721;
+	--well: #0d0c0b;
+	--slate: #191715;
+	--slate-raised: #332e27;
 	--ridge: #756146;
-	--hairline: #364452;
-	--mist: #efe5ce;
-	--haze: #b7c5d0;
-	--brass: #ffda7c;
+	--hairline: #514631;
+	--mist: #fff0cc;
+	--haze: #d7cdb5;
+	--brass: #ffc35e;
 	--brass-deep: #b48a49;
 	--metal-light: #fff3cc;
 	--sans: Verdana, Geneva, sans-serif;
@@ -48,23 +48,23 @@
 }
 [data-theme=forum] body {
 	background:
-		repeating-linear-gradient(119deg, #fff1 0, transparent 1px 5px),
-		radial-gradient(ellipse at top, #34475d 0, #101924 35rem, #070a10 75rem) fixed;
+		repeating-linear-gradient(119deg, #ffe6b507 0, transparent 1px 5px),
+		radial-gradient(ellipse at top, #433627 0, #161411 35rem, #050504 75rem) fixed;
 }
 [data-theme=forum] body::before { background: var(--rim-metal); }
 [data-theme=forum] :is(h1,h2,.tool-link,.tab,.button-primary) { text-shadow: 1px 2px 2px #000; }
 [data-theme=forum] .panel {
-	background: linear-gradient(110deg, #ffffff06, transparent 40%), var(--slate);
+	background: linear-gradient(110deg, #ffedbc06, transparent 40%), var(--slate);
 	border: 1px solid #b68b53;
-	box-shadow: inset 0 0 0 3px #090e15, inset 0 0 0 4px #475360, inset 0 0 24px #04080eaa, 0 3px 10px #000a;
+	box-shadow: inset 0 0 0 3px #090e15, inset 0 0 0 4px #574934, inset 0 0 24px #090601aa, 0 3px 10px #000a;
 }
 [data-theme=forum] .panel > h2:first-child {
-	background: linear-gradient(90deg, #101722, #27384a 60%, transparent);
+	background: linear-gradient(90deg, #100f0e, #3e3426 60%, transparent);
 	padding: .5rem .7rem;
 	border-bottom: 1px solid var(--brass-deep);
 }
 [data-theme=forum] :is(.tabs,.tool-link) {
-	background: linear-gradient(#414955, #242b35 42%, #151a22 54%, #10131b);
+	background: linear-gradient(#504c44, #2d2925 42%, #151412 54%, #0c0b0a);
 	border-color: #b99a61;
 	box-shadow: inset 0 0 0 2px #0b0b10, 0 2px 5px #000c;
 }
@@ -100,7 +100,7 @@
 	height: clamp(.85rem, 2.4vw, 1.65rem);
 	border: 3px solid transparent;
 	background:
-		linear-gradient(#18202c, #485670 42%, #222b3d 56%, #10131b) padding-box,
+		linear-gradient(#18202c, #485670 42%, #222b3d 56%, #0c0b0a) padding-box,
 		var(--rim-metal) border-box;
 	box-shadow: inset 0 0 0 2px #070912;
 }
@@ -130,22 +130,22 @@
 }
 :root[data-theme=forum] :is(.panel,.dungeon,.todo-step,.plan-summary,.import,.tabs) {
 	border-color: #9c743f;
-	box-shadow: 0 0 0 1px #0a0806, 0 0 0 2px #5a412d, inset 0 0 0 2px #0a111a,
-		inset 0 0 0 3px #536175, inset 0 0 22px #05080d99, 0 5px 13px #0008;
+	box-shadow: 0 0 0 1px #0a0806, 0 0 0 2px #5a412d, inset 0 0 0 2px #110e0a,
+		inset 0 0 0 3px #5d503b, inset 0 0 22px #08070499, 0 5px 13px #0008;
 }
 :root[data-theme=forum] :is(.card,.sheet .slot,.plan-slot,.fold,.content-tile,.character-tile,
 	.character-add,.view-choice,.fight-pick,.depth-option,.result-tab,.slot-chip,.group-tab,.group-detail,
 	.group-dungeons-list,.preset-menu-button,.view-switch,.set-pop,.farm .dungeon,.enchant-options,
 	.panel.upgrade-slot .candidate,.log-scroll) {
-	background: linear-gradient(165deg, #1d2c3c, #101924 65%);
+	background: linear-gradient(165deg, #292620, #161411 65%);
 	border-color: #776044;
 	border-radius: 3px;
-	box-shadow: inset 0 0 0 1px #080c12, inset 0 2px 0 #465263, 0 1px 3px #0009;
+	box-shadow: inset 0 0 0 1px #100c08, inset 0 2px 0 #524637, 0 1px 3px #0009;
 }
 :root[data-theme=forum] :is(.button:not(.button-primary,.button-danger),.tool-link:not([aria-current=page]),select,input:not([type=checkbox],[type=radio],[type=range],[type=color]),textarea) {
 	border-color: #987444;
 	border-radius: 3px;
-	box-shadow: inset 0 0 0 1px #0c0b09, inset 0 2px 0 #495466, 0 1px 3px #000b;
+	box-shadow: inset 0 0 0 1px #0c0b09, inset 0 2px 0 #635338, 0 1px 3px #000b;
 }
 :root[data-theme=forum] :is(.card,.slot,.plan-slot,.fold,.content-tile,.slot-chip,.character-tile):is(:hover,:focus-within),
 :root[data-theme=forum] :is(.depth-option-on,.character-tile-active,.slot-chip-on,[aria-pressed=true],[aria-checked=true]) {
@@ -159,4 +159,26 @@
 		border-image-width: 24px;
 		border-width: 24px;
 	}
+}
+
+
+/* Preserve the hit areas and mobile collapse of the existing navigation. */
+[data-theme=forum] .bar-cap { background: url('./forum-cap.svg') center / contain no-repeat; }
+[data-theme=forum] .emblem { background: url('./forum-crest.svg') center / contain no-repeat; }
+[data-theme=forum] :is(.bar-cap,.emblem) > * { display: none; }
+[data-theme=forum] .masthead h1,
+[data-theme=forum] .masthead h1 .masthead-home {
+	background: none;
+	color: #ffe599;
+	font-weight: 700;
+	filter: none;
+	text-shadow: 0 1px #945522, 0 2px #351905, 0 3px 4px #000;
+}
+[data-theme=forum] .masthead h1 .masthead-home:hover { color: #fff4ce; }
+[data-theme=forum] .masthead-title { text-shadow: 0 1px 3px #000; }
+[data-theme=forum] .tab:not([aria-current=page]) { color: #ffe5ad; }
+[data-theme=forum] .tab:not([aria-current=page]):hover { color: #fff6d8; }
+[data-theme=forum] .panel > h2:first-child { color: #ffcd73; }
+@media (forced-colors: active) {
+	[data-theme=forum] :is(.bar-cap,.emblem) > * { display: revert; }
 }

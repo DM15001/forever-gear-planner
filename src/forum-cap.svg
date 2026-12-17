@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="80" viewBox="0 0 72 80">
+ <defs>
+  <linearGradient id="brass" x2=".28" y2="1">
+   <stop stop-color="#fff5bb"/><stop offset=".18" stop-color="#a86a1d"/><stop offset=".29" stop-color="#432209"/><stop offset=".45" stop-color="#ffdc76"/><stop offset=".6" stop-color="#98632c"/><stop offset=".76" stop-color="#eeb953"/><stop offset="1" stop-color="#371803"/>
+  </linearGradient>
+  <linearGradient id="iron" x2="0" y2="1">
+   <stop stop-color="#050506"/><stop offset=".48" stop-color="#454038"/><stop offset=".59" stop-color="#181816"/><stop offset="1" stop-color="#030303"/>
+  </linearGradient>
+  <radialGradient id="garnet" cx=".35" cy=".28" r=".7">
+   <stop stop-color="#fff6ae"/><stop offset=".25" stop-color="#fb6828"/><stop offset=".58" stop-color="#af2310"/><stop offset="1" stop-color="#410902"/>
+  </radialGradient>
+  <g id="leaf" stroke="#1b0e03" stroke-width="1.25" fill="url(#brass)">
+   <path d="M71 5C52 0 34 8 24 24Q17 35 4 38L17 43L46 34Q45 21 67 19L55 15Q59 9 71 5Z"/>
+   <path d="M68 6Q42 7 32 28C54 21 55 42 43 40C35 39 36 31 43 32Q39 35 43 36C49 35 46 27 38 31Q25 37 16 35Q27 30 33 20Q43 4 68 6Z"/>
+   <path d="M66 8Q41 10 34 26M21 34Q32 29 37 20" fill="none" stroke="#ffe699" stroke-width="1"/>
+   <path d="M71 21Q54 21 49 26L56 30L48 35L71 32Z"/>
+  </g>
+ </defs>
+ <path d="M72 12H54Q30 15 13 40Q30 65 54 68H72" fill="url(#iron)" stroke="#100b04" stroke-width="3"/>
+ <use href="#leaf"/><use href="#leaf" transform="translate(0 80) scale(1 -1)"/>
+ <path d="M2 40Q18 36 24 27L37 40L24 53Q18 44 2 40Z" fill="url(#brass)" stroke="#140b04" stroke-width="2"/>
+ <path d="M16 40L24 32L32 40L24 48Z" fill="url(#garnet)" stroke="#46210a"/>
+ <path d="M60 14V66M65 13V67" stroke="url(#brass)" stroke-width="3"/>
+</svg>
