@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T23:40:57.845Z",
-	"inputs": "f8aa573fcff85510",
+	"generatedAt": "2026-12-17T06:51:56.219Z",
+	"inputs": "881cca3fe87a6cf5",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.7,
-			"offHand": -11.58
+			"offHand": -11.58,
+			"mainHand": -82.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -207,15 +207,15 @@
 			"offHand": -39.09,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -36.56,
-					"offHand": -39.09
+					"offHand": -39.09,
+					"mainHand": -36.56
 				}
 			}
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -77.24,
-			"offHand": -13.34
+			"offHand": -13.34,
+			"mainHand": -77.24
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -447,13 +447,13 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"mainHand": -48.98,
-			"offHand": -44.87
+			"offHand": -44.87,
+			"mainHand": -48.98
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"offHand": -25.7,
-			"mainHand": -60.6
+			"mainHand": -60.6,
+			"offHand": -25.7
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -481,8 +481,8 @@
 		},
 		"15239": {
 			"name": "Felstone Reaver",
-			"mainHand": -52.04,
-			"offHand": -34.39
+			"offHand": -34.39,
+			"mainHand": -52.04
 		},
 		"15240": {
 			"name": "Demon's Claw",
@@ -567,15 +567,15 @@
 			"offHand": -22.14,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -67.67,
-					"offHand": -18.72
+					"offHand": -18.72,
+					"mainHand": -67.67
 				}
 			}
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -51.4,
-			"offHand": -38.67
+			"offHand": -38.67,
+			"mainHand": -51.4
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -637,8 +637,8 @@
 		},
 		"17705": {
 			"name": "Thrash Blade",
-			"offHand": -44.49,
-			"mainHand": -15.73
+			"mainHand": -15.73,
+			"offHand": -44.49
 		},
 		"17710": {
 			"name": "Charstone Dirk",
@@ -679,8 +679,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -29.77,
 			"offHand": -36.48,
+			"mainHand": -29.77,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -25.66,
@@ -734,8 +734,8 @@
 			"offHand": -38.07,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -22.09,
-					"offHand": -31.35
+					"offHand": -31.35,
+					"mainHand": -22.09
 				}
 			}
 		},
@@ -768,8 +768,8 @@
 			"mainHand": -41.88,
 			"inFight": {
 				"mobType:Undead": {
-					"mainHand": -39.86,
-					"offHand": -14.55
+					"offHand": -14.55,
+					"mainHand": -39.86
 				}
 			}
 		},
@@ -822,8 +822,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -16.09,
-			"mainHand": -57.49
+			"mainHand": -57.49,
+			"offHand": -16.09
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -902,8 +902,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"mainHand": -47.15,
-			"offHand": -8.87
+			"offHand": -8.87,
+			"mainHand": -47.15
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1079,8 +1079,8 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -53.04,
 			"mainHand": -27.72,
+			"offHand": -53.04,
 			"inFight": {
 				"family:Plant": {
 					"offHand": -49.04,
@@ -1090,8 +1090,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -71.85,
 			"offHand": -26.78,
+			"mainHand": -71.85,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -62.86,
@@ -1101,8 +1101,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -19.91,
-			"mainHand": -69.91
+			"mainHand": -69.91,
+			"offHand": -19.91
 		},
 		"274517": {
 			"name": "Unerring Purpose",
@@ -1140,8 +1140,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.47,
 			"offHand": -46.24,
+			"mainHand": -40.47,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.93,
@@ -1155,8 +1155,8 @@
 			"mainHand": -71.99,
 			"inFight": {
 				"mobType:Humanoid": {
-					"mainHand": -67.53,
-					"offHand": -18.14
+					"offHand": -18.14,
+					"mainHand": -67.53
 				}
 			}
 		},
@@ -1202,8 +1202,8 @@
 			"mainHand": -21.19,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": -21.19,
-					"offHand": -0.04
+					"offHand": -0.04,
+					"mainHand": -21.19
 				}
 			}
 		},
@@ -1358,8 +1358,8 @@
 			"offHand": -12.74,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -55.93,
-					"offHand": -9.3
+					"offHand": -9.3,
+					"mainHand": -55.93
 				}
 			}
 		},
