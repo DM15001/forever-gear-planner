@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-16T21:33:45.627Z",
-	"inputs": "ebe2ff3634d14359",
+	"generatedAt": "2026-12-16T23:31:01.739Z",
+	"inputs": "d6b9d1048994a25e",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"mainHand": -24.38,
-			"offHand": -3.8
+			"offHand": -3.8,
+			"mainHand": -24.38
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -322,8 +322,8 @@
 		},
 		"15246": {
 			"name": "Demon Blade",
-			"offHand": -24.24,
-			"mainHand": -36.94
+			"mainHand": -36.94,
+			"offHand": -24.24
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
@@ -598,8 +598,8 @@
 		},
 		"250616": {
 			"name": "Bold Dirk",
-			"offHand": -19.89,
-			"mainHand": -36.34
+			"mainHand": -36.34,
+			"offHand": -19.89
 		},
 		"250618": {
 			"name": "Bagh Nakh",
@@ -712,8 +712,8 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -17.07,
-					"mainHand": -27.04
+					"mainHand": -27.04,
+					"offHand": -17.07
 				}
 			}
 		},
@@ -925,8 +925,8 @@
 			"offHand": -8.31,
 			"inFight": {
 				"mobType:Beast": {
-					"offHand": -3.52,
-					"mainHand": -15.57
+					"mainHand": -15.57,
+					"offHand": -3.52
 				}
 			}
 		},
