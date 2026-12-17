@@ -78,3 +78,5 @@ the previous report online. Check Actions directly for failure logs.
 
 ### Appearance
 Themes selects Forever (default) or Classic Forum, persisted locally via STORAGE.theme. The original generated gryphon ornament is decorative. Keep item quality colours and navigation order the same across themes. The party portrait uses public/party.webp with the prior SVGs as a fallback.
+
+DPS list estimates show a compact disclosure with separate effect, weapon and weight dates. Missing, stale and held measurements remain visible when collapsed. Simulator results are separate from this status.

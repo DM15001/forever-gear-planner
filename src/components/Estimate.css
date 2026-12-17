@@ -1,0 +1,5 @@
+.estimate-status { margin-block: .7rem; font-size: .9rem; color: var(--haze); }
+.estimate-status summary { cursor: pointer; color: var(--brass); width: fit-content; padding: .45rem 0; }
+.estimate-status summary:hover { text-decoration: underline; }
+.estimate-status strong { display: block; padding: .5rem .75rem; border-left: 3px solid currentColor; color: var(--ember); }
+.estimate-status p, .estimate-status ul { margin-block: .35rem; }

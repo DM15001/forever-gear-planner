@@ -377,7 +377,7 @@ export function UpgradesTab({ spec, character, data, onChange, filter, onFilterC
 
 			{part === 'list' && (
 				<>
-			<MeasuredNote specId={spec.id} />
+			<MeasuredNote specId={spec.id} custom={Boolean(defaultWeights && spec.weights !== defaultWeights)} />
 			{fightPicks && (
 				<section className="panel fight-picks" aria-label="Items for this fight">
 					<h3>Items with a bonus for this fight</h3>
