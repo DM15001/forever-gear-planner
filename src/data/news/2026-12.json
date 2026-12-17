@@ -9,6 +9,14 @@
 					"title": "Gear Planner",
 					"items": [
 						{
+							"title": "Raid weapons and raid items with effects get measured",
+							"text": "Weapons and effect items from Hyjal Summit and Barrow Deeps were left out of the simulator measurements, so the planner valued them by their stats alone. Soulrip Staff, for example, counted without its proc and ranked below Key to the Kingdom for mages. They are measured from the next measurement run on; until that run has finished, the numbers stay as they were.",
+							"source": "Gear Planner",
+							"tags": [
+								"Fix"
+							]
+						},
+						{
 							"title": "Protection Warrior: the plan finds sets that need two swaps at once",
 							"text": "With hard requirements switched on, the automatic plan could miss a better set when the first step towards it was two pieces together: a stronger piece that breaks a requirement on its own, and a second one that restores it. The search now looks for such pairs. For the other builds nothing changes.",
 							"source": "Gear Planner",
