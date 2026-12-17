@@ -61,9 +61,9 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      # GitHub runs 20 jobs at once for this repository. The three measurements together take 17,
+      # GitHub runs 40 jobs at once for this repository (GitHub Pro). The three measurements together take 34,
       # so the simulator check and the site's deploy never wait behind them.
-      max-parallel: 4
+      max-parallel: 8
       matrix:
         spec: ${{ fromJson(needs.list.outputs.specs) }}
     steps:
