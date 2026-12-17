@@ -2,6 +2,7 @@ import { relayIconHover } from './lib/iconHover';
 import '@fontsource/cinzel/latin-600.css';
 import '@fontsource/cinzel/latin-700.css';
 import './styles.css';
+import './forum.css';
 
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';

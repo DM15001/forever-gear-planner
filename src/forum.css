@@ -1,0 +1,118 @@
+.theme-menu { position: relative; }
+.theme-menu summary { list-style: none; cursor: pointer; }
+.theme-menu summary::-webkit-details-marker { display: none; }
+.theme-menu > div {
+	position: absolute;
+	z-index: 80;
+	top: calc(100% + .4rem);
+	right: 0;
+	min-width: 11rem;
+	padding: .3rem;
+	background: var(--well);
+	border: 1px solid var(--brass-deep);
+	box-shadow: 0 6px 20px #000b;
+}
+.theme-menu button {
+	display: block;
+	width: 100%;
+	min-height: 44px;
+	text-align: left;
+	border: none;
+	color: var(--mist);
+	background: none;
+	padding: .45rem .7rem;
+}
+.theme-menu button:hover, .theme-menu button[aria-pressed=true] {
+	background: var(--slate-raised);
+	color: var(--brass);
+}
+.theme-menu button[aria-pressed=true]::after { content: ' ✓'; }
+.forum-rail { display: none; }
+
+/* An opt-in blue slate and bronze skin. Keep quality colours and layout. */
+:root[data-theme=forum] {
+	--storm: #080e17;
+	--storm-glow: #31455b;
+	--well: #090f17;
+	--slate: #142130;
+	--slate-raised: #2a3a4b;
+	--ridge: #756146;
+	--hairline: #364452;
+	--mist: #efe5ce;
+	--haze: #b7c5d0;
+	--brass: #ffda7c;
+	--brass-deep: #b48a49;
+	--metal-light: #fff3cc;
+	--sans: Verdana, Geneva, sans-serif;
+	--rim-metal: linear-gradient(#ffe5a0, #9e7139 35%, #372316 55%, #c39450 85%, #44280e);
+}
+[data-theme=forum] body {
+	background:
+		repeating-linear-gradient(119deg, #fff1 0, transparent 1px 5px),
+		radial-gradient(ellipse at top, #34475d 0, #101924 35rem, #070a10 75rem) fixed;
+}
+[data-theme=forum] body::before { background: var(--rim-metal); }
+[data-theme=forum] :is(h1,h2,.tool-link,.tab,.button-primary) { text-shadow: 1px 2px 2px #000; }
+[data-theme=forum] .panel {
+	background: linear-gradient(110deg, #ffffff06, transparent 40%), var(--slate);
+	border: 1px solid #b68b53;
+	box-shadow: inset 0 0 0 3px #090e15, inset 0 0 0 4px #475360, inset 0 0 24px #04080eaa, 0 3px 10px #000a;
+}
+[data-theme=forum] .panel > h2:first-child {
+	background: linear-gradient(90deg, #101722, #27384a 60%, transparent);
+	padding: .5rem .7rem;
+	border-bottom: 1px solid var(--brass-deep);
+}
+[data-theme=forum] :is(.tabs,.tool-link) {
+	background: linear-gradient(#414955, #242b35 42%, #151a22 54%, #10131b);
+	border-color: #b99a61;
+	box-shadow: inset 0 0 0 2px #0b0b10, 0 2px 5px #000c;
+}
+[data-theme=forum] :is(.tab,.tool-link)[aria-current=page],
+[data-theme=forum] .button-primary:not(:disabled) {
+	color: #ffea98;
+	background: linear-gradient(#b13c29, #801d14 48%, #58120c 54%, #812116);
+	box-shadow: inset 0 0 0 1px #e3b26d, inset 0 0 0 3px #401610, 0 2px 4px #0009;
+}
+[data-theme=forum] :is(.button-primary:not(:disabled),.tool-link,.tab):hover { filter: brightness(1.25); }
+[data-theme=forum] .colophon::before { display: none; }
+[data-theme=forum] .forum-rail {
+	--wing: clamp(4rem, 12vw, 8.5rem);
+	display: flex;
+	align-items: end;
+	margin: 0 auto 1rem;
+	max-width: 58rem;
+	filter: drop-shadow(0 3px 4px #000);
+}
+[data-theme=forum] .forum-rail::before,
+[data-theme=forum] .forum-rail::after {
+	content: '';
+	width: var(--wing);
+	aspect-ratio: 1;
+	background: url('./gryphon.webp') center / contain no-repeat;
+	z-index: 1;
+}
+[data-theme=forum] .forum-rail::after { transform: scaleX(-1); }
+[data-theme=forum] .forum-rail span {
+	flex: 1;
+	position: relative;
+	margin: 0 calc(var(--wing) * -.15) calc(var(--wing) * .075);
+	height: clamp(.85rem, 2.4vw, 1.65rem);
+	border: 3px solid transparent;
+	background:
+		linear-gradient(#18202c, #485670 42%, #222b3d 56%, #10131b) padding-box,
+		var(--rim-metal) border-box;
+	box-shadow: inset 0 0 0 2px #070912;
+}
+[data-theme=forum] .forum-rail span::after {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: clamp(.85rem, 2vw, 1.45rem);
+	aspect-ratio: 1;
+	transform: translate(-50%, -50%) rotate(45deg);
+	border: 3px solid #d6aa59;
+	background: radial-gradient(circle at 30% 30%, #fff8cc, #de3221 24%, #490808 70%);
+	box-shadow: 0 0 0 2px #422b16, 0 0 0 3px #be965e;
+}

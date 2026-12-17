@@ -145,22 +145,47 @@ function switchUnlocked(): boolean {
 
 const THEME_KEY = STORAGE.theme;
 
-/** Themes are paused: there is one look for now. The button stays, greyed out, as the place they will come back to. A look chosen earlier is put back to the standard one. */
 function ThemeMenu() {
-	useEffect(() => {
-		delete document.documentElement.dataset.theme;
+	const [forum, setForum] = useState(() => {
 		try {
-			localStorage.removeItem(THEME_KEY);
+			return localStorage.getItem(THEME_KEY) === 'forum';
 		} catch {
-			// Without storage there was nothing saved.
+			return false;
 		}
+	});
+	const menu = useRef<HTMLDetailsElement>(null);
+	useEffect(() => {
+		if (forum) document.documentElement.dataset.theme = 'forum';
+		else delete document.documentElement.dataset.theme;
+		try {
+			localStorage.setItem(THEME_KEY, forum ? 'forum' : 'forever');
+		} catch {
+			// A temporary selection still works with browser storage disabled.
+		}
+	}, [forum]);
+	useEffect(() => {
+		const dismiss = (event: PointerEvent) => {
+			if (menu.current && !menu.current.contains(event.target as Node)) menu.current.open = false;
+		};
+		document.addEventListener('pointerdown', dismiss);
+		return () => document.removeEventListener('pointerdown', dismiss);
 	}, []);
+	function close() {
+		if (!menu.current) return;
+		menu.current.open = false;
+		menu.current.querySelector('summary')?.focus();
+	}
 	return (
-		<div className="theme-menu">
-			<button className="tool-link tool-link-off" disabled title="Themes are paused for now. They will be back.">
-				Themes
-			</button>
-		</div>
+		<details ref={menu} className="theme-menu" onKeyDown={e => { if (e.key === 'Escape') close(); }}>
+			<summary className="tool-link">Themes</summary>
+			<div role="group" aria-label="Choose a theme">
+				{['Forever', 'Classic Forum'].map((name, i) => (
+					<button key={name} type="button" aria-pressed={forum === Boolean(i)} onClick={() => { setForum(Boolean(i)); close(); }}>
+						{name}
+					</button>
+				))}
+			</div>
+		</details>
 	);
 }
 
@@ -690,6 +715,7 @@ export function App() {
 			<BackToTop />
 
 			<footer className="colophon">
+				<div className="forum-rail" aria-hidden="true"><span /></div>
 				Item data and stat weights from <a href="https://github.com/wowsims/forever">WoWSims Forever</a>
 				{data && <>, data built {new Date(data.builtAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</>}. Drop chances, extra sources and the top picks of the linked guides from <a href="https://www.wowhead.com/forever">Wowhead</a>; the full guides are there. Further loot data from <a href="https://github.com/Hoizame/AtlasLootClassic">AtlasLootClassic</a> and <a href="https://www.curseforge.com/wow/addons/atlasloot-forever">AtlasLoot Classic Forever</a> and AtlasLoot Continued. Item icons and game content are © Blizzard Entertainment. This is a fan project, not affiliated with or endorsed by Blizzard.
 				{' '}

@@ -4,8 +4,6 @@ Where the project stands, what is next, what is open. Updated every session.
 
 ## Now (17 December 2026)
 
-Owner-approved DPS batch of 17 December: ten held files on engine 90ac634298 were activated by exact digest. Future large changes still require review. The previous Fire Mage preset plan won both simulation comparisons. Keep a baseline candidate in future searches.
-
 - **Live:** 35 builds (32 damage, 2 healer, 1 tank as Beta), all three raids open in
   the data, the simulator in step with wowsims.com.
 - **Foundation work has started.** The audit is in `docs/AUDIT.md`. Its decisions are
@@ -75,3 +73,6 @@ smoke tests.
 Open News with the channel switch unlocked, or use the dev build. Check the
 snapshot timestamp before interpreting results. A failed daily deployment leaves
 the previous report online. Check Actions directly for failure logs.
+
+### Appearance
+Themes selects Forever (default) or Classic Forum, persisted locally via STORAGE.theme. The original generated gryphon ornament is decorative. Keep item quality colours and navigation order the same across themes. The party portrait uses public/party.webp with the prior SVGs as a fallback.
