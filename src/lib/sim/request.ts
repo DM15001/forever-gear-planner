@@ -566,5 +566,23 @@ export function applySimFight(request: { encounter?: unknown }, character: Chara
 	if (level !== undefined) for (const target of encounter.targets ?? []) target.level = level;
 }
 
-export const simKey = (character: Character, gear: Gear, iterations: number, bonus?: BonusStats) =>
-	JSON.stringify([bonus ?? 0, character.specId ?? '', character.simSettings?.id ?? 0, character.race, character.talents, character.consumables ?? 0, character.buffs ?? 0, character.bookRanks ?? 0, character.fight ?? 0, character.simFight ?? 0, character.healing ?? 0, character.professions, gear.map(p => (p ? [p.id, p.enchant ?? 0, p.randomSuffix ?? 0] : 0)), iterations]);
+/**
+ * Everything about a character and a set of gear that changes what the simulator returns, in one fixed form.
+ * Every key that stands for "simulated with these inputs" is built from this, so a new input is added once, here.
+ */
+export const simInputs = (character: Character, gear: Gear): unknown[] => [
+	character.specId ?? '',
+	character.simSettings?.id ?? 0,
+	character.race,
+	character.talents,
+	character.consumables ?? 0,
+	character.buffs ?? 0,
+	character.bookRanks ?? 0,
+	character.fight ?? 0,
+	character.simFight ?? 0,
+	character.healing ?? 0,
+	character.professions,
+	gear.map(piece => (piece ? [piece.id, piece.enchant ?? 0, piece.randomSuffix ?? 0] : 0)),
+];
+
+export const simKey = (character: Character, gear: Gear, iterations: number, bonus?: BonusStats) => JSON.stringify([bonus ?? 0, simInputs(character, gear), iterations]);

@@ -9,6 +9,14 @@
 					"title": "Gear Planner",
 					"items": [
 						{
+							"title": "\"Checked with the simulator\" no longer survives an enchant change",
+							"text": "After \"Check the plan with the simulator\", the plan stayed marked as checked when you changed only the enchant or the random suffix of a piece you wear, your race, your professions or a tank requirement. Each of those now asks for a new check, as a changed item always did.",
+							"source": "Gear Planner",
+							"tags": [
+								"Fix"
+							]
+						},
+						{
 							"title": "28 Barrow Deeps items gained their source",
 							"text": "Items WoWSims has no boss for yet, among them Deepburn Mantle, Gloves of Distant Self, Signet of Darkhallow, Inverted Stopwatch and Buriza-Do Kyanon, now count as Barrow Deeps loot and show under its raid switch. Three have their boss: Signet of Darkhallow (Sonya Darkhallow), Songwood Grasps (Del'lynar Songwood) and Umbrinoth's Heart (Umbrinoth); the rest show as Barrow Deeps without a boss. Taken from public raid loot tables where at least two agree; as soon as WoWSims names a boss, theirs is used.",
 							"source": "Gear Planner",
