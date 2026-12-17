@@ -30,11 +30,13 @@ Branches are named `feat/<slug>`, `fix/<slug>`, `docs/<slug>`, `test/<slug>` or
 | Install | `npm ci` |
 | All unit tests (3 to 4 minutes) | `npm test` |
 | One test file | `npx vitest run src/lib/tank.test.ts` |
+| Lint (findings are warnings for now) | `npm run lint` |
 | Type check and build | `npm run build` |
 | Run the site locally | `npm run dev` |
 | Reference characters: compare with what was accepted | `npm run reference` |
 
-Before every pull request: `npm test`, `npm run build` and `npm run reference`.
+Before every pull request: `npm test`, `npm run build` and `npm run reference`. The same
+runs on every pull request (`.github/workflows/pr.yml`). Do not add lint warnings: new code is clean.
 
 ## Architecture rules
 

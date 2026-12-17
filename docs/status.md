@@ -15,8 +15,8 @@ Where the project stands, what is next, what is open. Updated every session.
 |---|---|---|
 | 1 | Working model, agent rules, data sources | Merged |
 | 2 | Reference characters and regression tests; the tank ranking case | Merged |
-| 3 | `docs/architecture.md`, `docs/roadmap.md`, `README.md` brought up to date, storage keys documented | Open |
-| 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Not started |
+| 3 | `docs/architecture.md`, `docs/roadmap.md`, `README.md` brought up to date, storage keys documented | Merged |
+| 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Open |
 | 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place | Not started |
 | 6 | `scoring.ts` split by concern behind the same API | Not started; needs 2 |
 | 7 | Simulator binary fetched by commit instead of committed; Dependabot, pinned Actions, third-party notices, issue duplicates | Not started |
@@ -38,6 +38,11 @@ smoke tests.
 
 ## Known problems
 
+- **The test runner has known vulnerabilities** (`npm audit`: vitest 3 through `tinypool` and
+  `@vitest/mocker`, two rated critical). Development only, nothing of it ships to the site. The
+  fix is vitest 5, a breaking upgrade: its own pull request.
+- **93 lint warnings** in the existing code, mostly unused variables and `any`; 22 are React
+  Hooks findings worth reading one by one.
 - **Tank build (Beta), measured on 17 December** (`tests/reference/README.md`, "The tank case"):
   the search misses a set that is 21 TPS better by its own estimate and 20 TPS better in the
   simulator; the estimate ranks two hand-built sets the wrong way round by 29 TPS; and survival
