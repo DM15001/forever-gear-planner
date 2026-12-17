@@ -46,6 +46,15 @@ binary out of the repository.
 - **AtlasLoot import running weekly** (needs the CurseForge key as a repository secret).
 - **Sources for the raid items still without one.**
 
+## DPS priorities after D-012
+
+1. Check held measurements on multiple seeds and gear profiles. Compare
+   ranking errors against WoWSims, including Fury and Rogue hit thresholds.
+2. Keep compatible validated values separate from pending measurements.
+3. Benchmark diverse competing sets against bounded exact searches.
+4. Add inventory counts and suffix ownership before claiming an owned-only
+   optimum. Model time and loot competition before estimating gains per hour.
+
 ## Later
 
 - Other healers and tanks, as WoWSims supports them.

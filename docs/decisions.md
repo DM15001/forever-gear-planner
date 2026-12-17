@@ -71,3 +71,11 @@ foundation audit (`docs/AUDIT.md`) and an independent review of it.
 - **Why:** The reference characters are there to make a change in results visible. If a
   workflow rewrote them, a wrong plan would become the expected plan unnoticed.
 - **How:** `tests/reference/README.md`.
+
+## D-012 WoWSims measures combat, the planner compares choices (2026-12-17, owner)
+
+Use the Forever engine where it supports the mechanic. The planner searches
+within personal constraints and explains the cost of alternatives. Estimates
+screen candidates. Compare complete sets with the same fight and report
+uncertainty. A comparison cannot certify a global optimum. Changing gear is
+the player's choice. Start with damage builds.

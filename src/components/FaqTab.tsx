@@ -15,6 +15,10 @@ const GROUPS: { title: string; questions: Question[] }[] = [
 		title: 'What it is',
 		questions: [
 			{
+				q: 'Can I skip a boss or compare a cheaper DPS plan?',
+				a: <p>In Build plan, open Compare DPS alternatives. Combine limits, then compare the resulting set with your current plan. Each result is one search, not a guaranteed best set. Use this gear replaces your plan only. The extra filters are temporary, so a later rebuild or simulator check can choose different items. Changing the character or leaving the page clears comparisons.</p>,
+			},
+			{
 				q: 'What does this site do?',
 				a: (
 					<>

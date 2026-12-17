@@ -70,6 +70,8 @@ interface MeasuredWeights {
 }
 const MEASURED = Object.fromEntries(Object.entries(import.meta.glob<MeasuredWeights>('../data/weights/*.json', { eager: true, import: 'default' })).map(([path, file]) => [path.slice(path.lastIndexOf('/') + 1, -'.json'.length), file]));
 
+export const weightsHeld = (id: string) => Boolean(MEASURED[id]?.held);
+
 /** A build with its latest measured weights, if there are any that were not held back. */
 function withMeasured(spec: SpecConfig): SpecConfig {
 	const measured = MEASURED[spec.id];
