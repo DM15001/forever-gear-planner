@@ -69,7 +69,7 @@ smoke tests.
   a floor counts as nothing.
 - **158 open issues,** 136 of them repeats of "Stat weights held back" opened by the
   automation.
-- **`atlasloot.yml` does nothing** until the `CURSEFORGE_API_KEY` secret exists.
+- **`atlasloot.yml` fails visibly** until the `CURSEFORGE_API_KEY` secret exists.
 
 ### Developer News
 Open News with the channel switch unlocked, or use the dev build. Check the
