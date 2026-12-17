@@ -9,6 +9,10 @@ Where the project stands, what is next, what is open. Updated every session.
 - **Foundation work has started.** The audit is in `docs/AUDIT.md`. Its decisions are
   D-001 to D-010 in `docs/decisions.md`.
 
+DPS comparison (D-012): Build plan can preview five alternatives in the
+browser. Filters for a comparison last for one search. Next, validate held
+DPS weights against competing sets before changing the active values.
+
 ## Foundation work, in order
 
 | # | Pull request | State |
@@ -19,7 +23,7 @@ Where the project stands, what is next, what is open. Updated every session.
 | 4 | Pull-request check, ESLint; then the proposal for protecting `main` | Merged; protection not switched on |
 | 5 | Small clean-ups: `tsconfig.tsbuildinfo` out, animation components out of `App.tsx`, storage keys in one place, a healer's weights decided in `src/lib/` | Merged |
 | 6 | `scoring.ts` split by concern behind the same API | Merged |
-| 7a | Dependabot, Actions pinned to commits, `THIRD_PARTY_NOTICES.md`, one issue for held weights instead of a new one per run | Open |
+| 7a | Dependabot, Actions pinned to commits, `THIRD_PARTY_NOTICES.md`, one issue for held weights instead of a new one per run | Merged |
 | 7b | The simulator binary no longer committed | Not started: needs a decision, see below |
 
 Later: measurement provenance per value shown in the lists; three or four browser

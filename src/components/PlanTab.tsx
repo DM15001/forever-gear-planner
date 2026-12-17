@@ -1,3 +1,4 @@
+import { DpsChoices } from './DpsChoices';
 import { TankMinimums } from './TankMinimums';
 import { STORAGE } from '../lib/storageKeys';
 import type { ReactNode } from 'react';
@@ -450,6 +451,11 @@ export function PlanTab({ spec, character, data, filter, onFilterChange, onChang
 							{scores}
 							{simSummary}
 						</>
+					)}
+					{!spec.role && !import.meta.env.VITE_NO_SIM && (
+						<DpsChoices key={JSON.stringify([planKey, character.planLocks, character.simSettings, filter, spec.weights, character.hitTarget, data.builtAt])}
+							options={options} gear={gear} busy={job.running || measuring !== null}
+							apply={plan => onChange({ ...character, ...plan })} />
 					)}
 					{staleCount > 0 && (
 						<p className="notice" role="status">
