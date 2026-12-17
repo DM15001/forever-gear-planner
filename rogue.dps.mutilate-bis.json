@@ -23,40 +23,41 @@
     "class": "ClassRogue",
     "equipment": {
       "items": [
-        {"id":226829,"enchant":1508},
-        {"id":15411,"enchant":904},
-        {"id":15058},
-        {"id":272414,"enchant":7667},
-        {"id":15056,"enchant":1891},
-        {"id":226830,"enchant":7656},
-        {"id":21278,"enchant":8206},
-        {"id":272395},
-        {"id":226827,"enchant":1508},
-        {"id":226831,"enchant":8737},
-        {"id":19325},
-        {"id":272408},
-        {"id":11815},
+        {"id":278488,"enchant":1508},
+        {"id":279498,"enchant":904},
+        {"id":280876},
+        {"id":18204,"enchant":7667},
+        {"id":280879,"enchant":1891},
+        {"id":278977,"enchant":7656},
+        {"id":280875,"enchant":8206},
+        {"id":278308},
+        {"id":280872,"enchant":1508},
+        {"id":280878,"enchant":8737},
+        {"id":280212},
+        {"id":278945},
         {"id":22321},
-        {"id":12590,"enchant":1900},
-        {"id":18392,"enchant":1900},
-        {"id":18323}
+        {"id":19120},
+        {"id":278461,"enchant":1900},
+        {"id":12590,"enchant":2564},
+        {"id":278260}
       ]
     },
     "consumables": {
-      "flaskId": 274274,
+      "flaskId": 274275,
       "foodId": 250072,
       "conjuredId": 7676,
-      "mhImbueId": 12404,
-      "ohImbueId": 12404,
+      "mhImbueId": 18262,
+      "ohImbueId": 18262,
       "extraIds": [
         12460,
+        12451,
         8412,
         12217
       ],
       "elixirIds": [
         13452,
         250335,
-        9206
+        247755
       ],
       "mhWeaponImbueId": 8928,
       "ohWeaponImbueId": 8985,
@@ -85,7 +86,7 @@
     "rotation": {
       "type": "TypeSimple",
       "simple": {
-        "specRotationJson": "{}",
+        "specRotationJson": "{\"useSliceAndDice\":true}",
         "cooldowns": {
         }
       }
