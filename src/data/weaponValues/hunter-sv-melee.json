@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T20:13:15.043Z",
-	"inputs": "cf3c7d2c5cadc829",
+	"generatedAt": "2026-12-18T00:01:31.804Z",
+	"inputs": "f57459ad4cc5ab0b",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -46,8 +46,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -82.7,
-			"offHand": -11.58
+			"offHand": -11.58,
+			"mainHand": -82.7
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -98,8 +98,8 @@
 		},
 		"10750": {
 			"name": "Lifeforce Dirk",
-			"offHand": -23.48,
-			"mainHand": -76.2
+			"mainHand": -76.2,
+			"offHand": -23.48
 		},
 		"10797": {
 			"name": "Firebreather",
@@ -214,8 +214,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -77.24,
-			"offHand": -13.34
+			"offHand": -13.34,
+			"mainHand": -77.24
 		},
 		"12527": {
 			"name": "Ribsplitter",
@@ -228,8 +228,8 @@
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
-			"mainHand": -49.3,
-			"offHand": -27.77
+			"offHand": -27.77,
+			"mainHand": -49.3
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
@@ -238,8 +238,8 @@
 		},
 		"12590": {
 			"name": "Felstriker",
-			"offHand": -10.6,
-			"mainHand": -34.1
+			"mainHand": -34.1,
+			"offHand": -10.6
 		},
 		"12621": {
 			"name": "Demonfork",
@@ -452,8 +452,8 @@
 		},
 		"15219": {
 			"name": "Dimensional Blade",
-			"mainHand": -60.6,
-			"offHand": -25.7
+			"offHand": -25.7,
+			"mainHand": -60.6
 		},
 		"15220": {
 			"name": "Battlefell Sabre",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"offHand": -38.67,
-			"mainHand": -51.4
+			"mainHand": -51.4,
+			"offHand": -38.67
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -679,8 +679,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -29.77,
 			"offHand": -36.48,
+			"mainHand": -29.77,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -25.66,
@@ -745,8 +745,8 @@
 		},
 		"18498": {
 			"name": "Hedgecutter",
-			"offHand": -28.6,
 			"mainHand": -42.43,
+			"offHand": -28.6,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -35.75,
@@ -822,13 +822,13 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -16.09,
-			"mainHand": -57.49
+			"mainHand": -57.49,
+			"offHand": -16.09
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"offHand": -20.85,
-			"mainHand": -70.84
+			"mainHand": -70.84,
+			"offHand": -20.85
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -842,8 +842,8 @@
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
-			"offHand": -45.13,
-			"mainHand": -15.77
+			"mainHand": -15.77,
+			"offHand": -45.13
 		},
 		"19551": {
 			"name": "Legionnaire's Sword",
@@ -857,8 +857,8 @@
 		},
 		"19555": {
 			"name": "Protector's Sword",
-			"offHand": -49.2,
-			"mainHand": -30.69
+			"mainHand": -30.69,
+			"offHand": -49.2
 		},
 		"19558": {
 			"name": "Outrider's Bow",
@@ -902,8 +902,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.87,
-			"mainHand": -47.15
+			"mainHand": -47.15,
+			"offHand": -8.87
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1053,8 +1053,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -16.9,
-			"mainHand": -33.17
+			"mainHand": -33.17,
+			"offHand": -16.9
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1101,13 +1101,13 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -19.91,
-			"mainHand": -69.91
+			"mainHand": -69.91,
+			"offHand": -19.91
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -31.33,
-			"offHand": -50.89
+			"offHand": -50.89,
+			"mainHand": -31.33
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1140,8 +1140,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.47,
 			"offHand": -46.24,
+			"mainHand": -40.47,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.93,
@@ -1296,8 +1296,8 @@
 		},
 		"279474": {
 			"name": "Dustwallow Dirk",
-			"offHand": -22.92,
-			"mainHand": -70.76
+			"mainHand": -70.76,
+			"offHand": -22.92
 		},
 		"279513": {
 			"name": "Dream's Divide",
@@ -1329,8 +1329,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"offHand": -34.58,
-			"mainHand": -23.52
+			"mainHand": -23.52,
+			"offHand": -34.58
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",

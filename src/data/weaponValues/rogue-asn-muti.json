@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T19:33:15.454Z",
-	"inputs": "bd785ccbc612fa41",
+	"generatedAt": "2026-12-17T22:56:59.346Z",
+	"inputs": "b573b587ce8a7b20",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -307,8 +307,8 @@
 			"mainHand": -46.09,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -8.65,
-					"mainHand": -36.62
+					"mainHand": -36.62,
+					"offHand": -8.65
 				}
 			}
 		},
@@ -396,8 +396,8 @@
 		},
 		"280085": {
 			"name": "Tunnelweb Pincer",
-			"offHand": -9.62,
-			"mainHand": -35.78
+			"mainHand": -35.78,
+			"offHand": -9.62
 		},
 		"282010": {
 			"name": "Tusk of Grunter",
@@ -422,8 +422,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"mainHand": -57.2,
-			"offHand": -16.23
+			"offHand": -16.23,
+			"mainHand": -57.2
 		}
 	},
 	"failed": [],
