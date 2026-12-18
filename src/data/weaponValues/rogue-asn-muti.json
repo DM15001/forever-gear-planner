@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-18T08:23:14.797Z",
-	"inputs": "b97fb2c2e17c47d0",
+	"generatedAt": "2026-12-18T15:20:43.726Z",
+	"inputs": "5f57aded4c8e4364",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"mainHand": -36.83,
-			"offHand": -11.26
+			"offHand": -11.26,
+			"mainHand": -36.83
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"offHand": -14.84,
-			"mainHand": -36.99
+			"mainHand": -36.99,
+			"offHand": -14.84
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -141,8 +141,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -41.51,
-			"offHand": -17.88
+			"offHand": -17.88,
+			"mainHand": -41.51
 		},
 		"15706": {
 			"name": "Hunt Tracker Blade",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"offHand": -6.36,
-			"mainHand": -26.48
+			"mainHand": -26.48,
+			"offHand": -6.36
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -264,8 +264,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -53.63,
-			"offHand": -17.57
+			"offHand": -17.57,
+			"mainHand": -53.63
 		},
 		"271928": {
 			"name": "Clever Expeditionary's Spellblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -15.91,
 			"mainHand": -46.09,
+			"offHand": -15.91,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -314,8 +314,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -40.63,
-			"offHand": -12.5
+			"offHand": -12.5,
+			"mainHand": -40.63
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -364,15 +364,15 @@
 			"offHand": 10.25,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 12.28,
-					"offHand": 20.8
+					"offHand": 20.8,
+					"mainHand": 12.28
 				}
 			}
 		},
 		"278670": {
 			"name": "Edge of Obsession",
-			"offHand": 5.24,
 			"mainHand": -3.34,
+			"offHand": 5.24,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": 6.68,
@@ -415,8 +415,8 @@
 			"offHand": -4,
 			"inFight": {
 				"mobType:Beast": {
-					"mainHand": -21.35,
-					"offHand": 0.57
+					"offHand": 0.57,
+					"mainHand": -21.35
 				}
 			}
 		},

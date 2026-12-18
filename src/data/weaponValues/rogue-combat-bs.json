@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-18T08:41:56.837Z",
-	"inputs": "d02b87d568ff9a7f",
+	"generatedAt": "2026-12-18T15:35:42.356Z",
+	"inputs": "369babc0c288bab7",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -9.49,
-			"mainHand": -17.83
+			"mainHand": -17.83,
+			"offHand": -9.49
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -31,8 +31,8 @@
 		},
 		"7947": {
 			"name": "Ebon Shiv",
-			"mainHand": -51.46,
-			"offHand": -27.72
+			"offHand": -27.72,
+			"mainHand": -51.46
 		},
 		"8190": {
 			"name": "Hanzo Sword",
@@ -44,12 +44,12 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"mainHand": -39.48,
 			"offHand": -16.45,
+			"mainHand": -39.48,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": -34.73,
-					"offHand": -11.66
+					"offHand": -11.66,
+					"mainHand": -34.73
 				}
 			}
 		},
@@ -76,8 +76,8 @@
 		},
 		"11635": {
 			"name": "Hookfang Shanker",
-			"mainHand": -38.97,
-			"offHand": -14.46
+			"offHand": -14.46,
+			"mainHand": -38.97
 		},
 		"11744": {
 			"name": "Bloodfist",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"offHand": -25.25,
-			"mainHand": -39.64
+			"mainHand": -39.64,
+			"offHand": -25.25
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"mainHand": -35.98,
-			"offHand": -22.83
+			"offHand": -22.83,
+			"mainHand": -35.98
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -498,8 +498,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"offHand": -10.34,
-			"mainHand": -15.01
+			"mainHand": -15.01,
+			"offHand": -10.34
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -531,8 +531,8 @@
 		},
 		"19547": {
 			"name": "Sentinel's Blade",
-			"mainHand": -38.07,
-			"offHand": -20.66
+			"offHand": -20.66,
+			"mainHand": -38.07
 		},
 		"19550": {
 			"name": "Legionnaire's Sword",
@@ -612,8 +612,8 @@
 		},
 		"260180": {
 			"name": "Scout's Dagger",
-			"mainHand": -47.01,
-			"offHand": -26.65
+			"offHand": -26.65,
+			"mainHand": -47.01
 		},
 		"260213": {
 			"name": "Great Bear Claw",
@@ -712,8 +712,8 @@
 			"offHand": -23.12,
 			"inFight": {
 				"family:Plant": {
-					"mainHand": -27.04,
-					"offHand": -17.07
+					"offHand": -17.07,
+					"mainHand": -27.04
 				}
 			}
 		},
@@ -772,8 +772,8 @@
 		},
 		"276738": {
 			"name": "Katerina's Shanker",
-			"mainHand": -38.63,
 			"offHand": -22.56,
+			"mainHand": -38.63,
 			"inFight": {
 				"mobType:Humanoid": {
 					"mainHand": -31.93,
@@ -861,8 +861,8 @@
 			"offHand": 8.12,
 			"inFight": {
 				"mobType:Dragonkin": {
-					"mainHand": 22.62,
-					"offHand": 17.39
+					"offHand": 17.39,
+					"mainHand": 22.62
 				}
 			}
 		},

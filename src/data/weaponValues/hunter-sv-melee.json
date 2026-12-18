@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-18T08:35:29.829Z",
-	"inputs": "037a8f7ef0052bce",
+	"generatedAt": "2026-12-18T15:57:14.328Z",
+	"inputs": "13749843f6d1d679",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -56,13 +56,13 @@
 		},
 		"8190": {
 			"name": "Hanzo Sword",
-			"offHand": -19.33,
-			"mainHand": -59.34
+			"mainHand": -59.34,
+			"offHand": -19.33
 		},
 		"9379": {
 			"name": "Sang'thraze the Deflector",
-			"mainHand": -62.72,
-			"offHand": -29.06
+			"offHand": -29.06,
+			"mainHand": -62.72
 		},
 		"9478": {
 			"name": "Ripsaw",
@@ -103,8 +103,8 @@
 		},
 		"10797": {
 			"name": "Firebreather",
-			"mainHand": -41.11,
-			"offHand": -38.09
+			"offHand": -38.09,
+			"mainHand": -41.11
 		},
 		"10803": {
 			"name": "Blade of the Wretched",
@@ -233,8 +233,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"mainHand": -62.58,
-			"offHand": -27.71
+			"offHand": -27.71,
+			"mainHand": -62.58
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -380,8 +380,8 @@
 		},
 		"13361": {
 			"name": "Skullforge Reaver",
-			"offHand": -38.59,
-			"mainHand": -15.4
+			"mainHand": -15.4,
+			"offHand": -38.59
 		},
 		"13368": {
 			"name": "Bonescraper",
@@ -447,8 +447,8 @@
 		},
 		"15218": {
 			"name": "Crystal Sword",
-			"offHand": -44.87,
-			"mainHand": -48.98
+			"mainHand": -48.98,
+			"offHand": -44.87
 		},
 		"15219": {
 			"name": "Dimensional Blade",
@@ -574,8 +574,8 @@
 		},
 		"15800": {
 			"name": "Intrepid Shortsword",
-			"mainHand": -51.4,
-			"offHand": -38.67
+			"offHand": -38.67,
+			"mainHand": -51.4
 		},
 		"15801": {
 			"name": "Valiant Shortsword",
@@ -679,8 +679,8 @@
 		},
 		"18310": {
 			"name": "Fiendish Machete",
-			"mainHand": -29.77,
 			"offHand": -36.48,
+			"mainHand": -29.77,
 			"inFight": {
 				"mobType:Elemental": {
 					"mainHand": -25.66,
@@ -764,8 +764,8 @@
 		},
 		"18737": {
 			"name": "Bone Slicing Hatchet",
-			"offHand": -16.61,
 			"mainHand": -41.88,
+			"offHand": -16.61,
 			"inFight": {
 				"mobType:Undead": {
 					"mainHand": -39.86,
@@ -827,8 +827,8 @@
 		},
 		"19543": {
 			"name": "Scout's Blade",
-			"mainHand": -70.84,
-			"offHand": -20.85
+			"offHand": -20.85,
+			"mainHand": -70.84
 		},
 		"19546": {
 			"name": "Sentinel's Blade",
@@ -902,8 +902,8 @@
 		},
 		"22317": {
 			"name": "Lefty's Brass Knuckle",
-			"offHand": -8.87,
-			"mainHand": -47.15
+			"mainHand": -47.15,
+			"offHand": -8.87
 		},
 		"22318": {
 			"name": "Malgen's Long Bow",
@@ -1040,8 +1040,8 @@
 		},
 		"272839": {
 			"name": "Premier Grand Marshal's Handaxe",
-			"offHand": -37.41,
-			"mainHand": 15.75
+			"mainHand": 15.75,
+			"offHand": -37.41
 		},
 		"272841": {
 			"name": "Premier Grand Marshal's Bullseye",
@@ -1053,8 +1053,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -16.9,
-			"mainHand": -33.17
+			"mainHand": -33.17,
+			"offHand": -16.9
 		},
 		"272844": {
 			"name": "Premier Grand Marshal's Right Hand Blade",
@@ -1079,12 +1079,12 @@
 		},
 		"274265": {
 			"name": "Brush Cutter",
-			"offHand": -53.04,
 			"mainHand": -27.72,
+			"offHand": -53.04,
 			"inFight": {
 				"family:Plant": {
-					"offHand": -49.04,
-					"mainHand": -15.9
+					"mainHand": -15.9,
+					"offHand": -49.04
 				}
 			}
 		},
@@ -1106,8 +1106,8 @@
 		},
 		"274517": {
 			"name": "Unerring Purpose",
-			"mainHand": -31.33,
-			"offHand": -50.89
+			"offHand": -50.89,
+			"mainHand": -31.33
 		},
 		"275296": {
 			"name": "Deadwood Boomstick",
@@ -1140,8 +1140,8 @@
 		},
 		"276338": {
 			"name": "Claw of Shalla'kal",
-			"mainHand": -40.47,
 			"offHand": -46.24,
+			"mainHand": -40.47,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -34.93,
@@ -1294,7 +1294,7 @@
 		},
 		"278957": {
 			"name": "Buriza-Do Kyanon",
-			"ranged": -2.22
+			"ranged": 0.63
 		},
 		"278985": {
 			"name": "Felbrand",
@@ -1340,8 +1340,8 @@
 		},
 		"280029": {
 			"name": "Cinderedge Crescent",
-			"mainHand": -23.52,
-			"offHand": -34.58
+			"offHand": -34.58,
+			"mainHand": -23.52
 		},
 		"280068": {
 			"name": "Bloody Claws of Attack",
