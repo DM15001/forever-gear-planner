@@ -114802,16 +114802,6 @@
 		"classes": [
 			5
 		],
-		"effects": [
-			{
-				"name": "Royal Seal of Eldre'Thalas (1318480)",
-				"kind": "passive",
-				"durationMs": -1,
-				"stats": {
-					"spirit": 16
-				}
-			}
-		],
 		"sources": [
 			{
 				"kind": "quest",
@@ -114848,16 +114838,6 @@
 		"unique": true,
 		"classes": [
 			11
-		],
-		"effects": [
-			{
-				"name": "Royal Seal of Eldre'Thalas (1318478)",
-				"kind": "passive",
-				"durationMs": -1,
-				"stats": {
-					"spirit": 16
-				}
-			}
 		],
 		"sources": [
 			{
@@ -174388,22 +174368,22 @@
 		"name": "Twisted Bough of the World Tree",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 62,
+		"ilvl": 65,
 		"reqLvl": 60,
 		"stats": {
 			"stamina": 10,
-			"intellect": 36,
-			"healingPower": 169,
-			"spellDamage": 56,
+			"intellect": 38,
+			"healingPower": 176,
+			"spellDamage": 58,
 			"spirit": 15
 		},
 		"weapon": {
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 3,
-			"dps": 43.51,
-			"damageMin": 104,
-			"damageMax": 157
+			"dps": 45.76,
+			"damageMin": 109,
+			"damageMax": 165
 		},
 		"classes": [
 			5,
@@ -174422,22 +174402,22 @@
 		"name": "Bough of the World Tree",
 		"slot": "weapon",
 		"quality": "epic",
-		"ilvl": 65,
+		"ilvl": 70,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
-			"intellect": 38,
-			"healingPower": 176,
-			"spellDamage": 58,
-			"spirit": 15
+			"stamina": 11,
+			"intellect": 39,
+			"healingPower": 184,
+			"spellDamage": 61,
+			"spirit": 16
 		},
 		"weapon": {
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 3,
-			"dps": 45.76,
-			"damageMin": 109,
-			"damageMax": 165
+			"dps": 49.92,
+			"damageMin": 119,
+			"damageMax": 180
 		},
 		"classes": [
 			5,
@@ -174450,22 +174430,22 @@
 		"name": "Taldramir, the Whispering Wood",
 		"slot": "weapon",
 		"quality": "legendary",
-		"ilvl": 65,
+		"ilvl": 72,
 		"reqLvl": 60,
 		"stats": {
-			"stamina": 10,
-			"intellect": 38,
-			"healingPower": 176,
-			"spellDamage": 58,
-			"spirit": 15
+			"stamina": 11,
+			"intellect": 40,
+			"healingPower": 188,
+			"spellDamage": 62,
+			"spirit": 16
 		},
 		"weapon": {
 			"type": "staff",
 			"hand": "twoHand",
 			"speed": 3,
-			"dps": 45.76,
-			"damageMin": 109,
-			"damageMax": 165
+			"dps": 51.73,
+			"damageMin": 124,
+			"damageMax": 186
 		},
 		"classes": [
 			5,
@@ -208248,6 +208228,44 @@
 		]
 	},
 	{
+		"id": 276786,
+		"name": "Quel'Shalla, the Perfect Darkness",
+		"icon": "inv_sword_1h_raidbarrowc60_d_01",
+		"slot": "weapon",
+		"quality": "epic",
+		"ilvl": 70,
+		"reqLvl": 60,
+		"stats": {
+			"attackPower": 20,
+			"rangedAttackPower": 20,
+			"critRating": 14
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"weapon": {
+			"type": "sword",
+			"hand": "oneHand",
+			"speed": 2.5,
+			"dps": 51.64,
+			"damageMin": 90,
+			"damageMax": 168
+		},
+		"effects": [
+			{
+				"name": "Avatar of Vengeance (1309318)",
+				"kind": "proc",
+				"durationMs": 10000,
+				"stats": {
+					"attackPower": 60,
+					"rangedAttackPower": 60
+				}
+			}
+		]
+	},
+	{
 		"id": 276877,
 		"name": "Brewmancer Nightcap",
 		"icon": "inv_helmet_50",
@@ -215750,25 +215768,6 @@
 		]
 	},
 	{
-		"id": 278608,
-		"name": "Demonhide Harness",
-		"icon": "inv_chest_leather_05",
-		"slot": "chest",
-		"armorType": "leather",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"stamina": 23,
-			"intellect": 13,
-			"healingPower": 44,
-			"spellDamage": 15,
-			"spirit": 20,
-			"critRating": 14,
-			"armor": 215
-		}
-	},
-	{
 		"id": 278611,
 		"name": "Legguards of Bitter Cold",
 		"icon": "inv_pants_mail_15",
@@ -216535,45 +216534,6 @@
 		]
 	},
 	{
-		"id": 278915,
-		"name": "Pauldrons of Shattered Summits",
-		"icon": "inv_shoulder_27",
-		"slot": "shoulder",
-		"armorType": "plate",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"strength": 23,
-			"hitRating": 11,
-			"critRating": 21,
-			"armor": 610
-		},
-		"inArea": [
-			{
-				"area": "Mountainous",
-				"stats": {
-					"strength": 6
-				}
-			}
-		],
-		"fightTags": {
-			"areas": [
-				"Mountainous"
-			]
-		},
-		"effects": [
-			{
-				"name": "Pauldrons of Shattered Summits (1308764)",
-				"kind": "passive",
-				"durationMs": -1,
-				"stats": {
-					"strength": 6
-				}
-			}
-		]
-	},
-	{
 		"id": 278916,
 		"name": "Waistguard of Hidden Splendor",
 		"icon": "inv_belt_28",
@@ -216743,24 +216703,6 @@
 				"zoneKind": "raid"
 			}
 		]
-	},
-	{
-		"id": 278923,
-		"name": "Grips of Tortured Worlds",
-		"icon": "inv_gauntlets_24",
-		"slot": "hands",
-		"armorType": "cloth",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"stamina": 15,
-			"intellect": 23,
-			"healingPower": 33,
-			"spellDamage": 11,
-			"critRating": 21,
-			"armor": 69
-		}
 	},
 	{
 		"id": 278924,
@@ -217747,41 +217689,6 @@
 		}
 	},
 	{
-		"id": 278972,
-		"name": "Hood of Fractured Halls",
-		"icon": "inv_helmet_24",
-		"slot": "head",
-		"armorType": "leather",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"strength": 22,
-			"agility": 20,
-			"stamina": 17,
-			"intellect": 11,
-			"hitRating": 17,
-			"armor": 175
-		}
-	},
-	{
-		"id": 278974,
-		"name": "Dreadbound Sabatons",
-		"icon": "inv_boots_plate_01",
-		"slot": "feet",
-		"armorType": "plate",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"stamina": 15,
-			"healingPower": 34,
-			"spellDamage": 34,
-			"defenseRating": 7,
-			"armor": 559
-		}
-	},
-	{
 		"id": 278975,
 		"name": "Inverted Stopwatch",
 		"icon": "inv_misc_pocketwatch_02",
@@ -217951,25 +217858,6 @@
 			"dps": 34.43,
 			"damageMin": 57,
 			"damageMax": 107
-		}
-	},
-	{
-		"id": 278986,
-		"name": "Defiance Waistcord",
-		"icon": "inv_belt_29",
-		"slot": "waist",
-		"armorType": "cloth",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"stamina": 11,
-			"intellect": 12,
-			"healingPower": 33,
-			"spellDamage": 11,
-			"spirit": 19,
-			"critRating": 14,
-			"armor": 62
 		}
 	},
 	{
@@ -223063,31 +222951,6 @@
 		],
 		"setId": 2098,
 		"setName": "Manaflare Regalia"
-	},
-	{
-		"id": 280573,
-		"name": "Right Tusk of Umbrinoth",
-		"icon": "inv_misc_horn_03",
-		"slot": "trinket",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"expertiseRating": 11
-		},
-		"fightTags": {
-			"mobTypes": [
-				"Demon"
-			]
-		},
-		"limitCategory": 713,
-		"effects": [
-			{
-				"name": "Right Tusk of Umbrinoth (1309322)",
-				"kind": "proc",
-				"icdMs": 100
-			}
-		]
 	},
 	{
 		"id": 280604,

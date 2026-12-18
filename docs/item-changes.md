@@ -2,6 +2,34 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-18: WoWSims 308804a7cc
+
+1 new items, 7 removed items, 3 stats changed, 5 other changes
+
+**New items (1)**
+- Quel'Shalla, the Perfect Darkness (276786, epic 70, weapon): no source
+
+**Removed items (7)**
+- Demonhide Harness (278608, epic 72, chest)
+- Pauldrons of Shattered Summits (278915, epic 72, shoulder)
+- Grips of Tortured Worlds (278923, epic 72, hands)
+- Hood of Fractured Halls (278972, epic 72, head)
+- Dreadbound Sabatons (278974, epic 72, feet)
+- Defiance Waistcord (278986, epic 72, waist)
+- Right Tusk of Umbrinoth (280573, epic 72, trinket)
+
+**Stats changed (3)**
+- Twisted Bough of the World Tree (266151, epic 65, weapon): intellect 36 → 38, healingPower 169 → 176, spellDamage 56 → 58, dps 43.51 → 45.76, damageMin 104 → 109, damageMax 157 → 165
+- Bough of the World Tree (266152, epic 70, weapon): stamina 10 → 11, intellect 38 → 39, healingPower 176 → 184, spellDamage 58 → 61, spirit 15 → 16, dps 45.76 → 49.92, damageMin 109 → 119, damageMax 165 → 180
+- Taldramir, the Whispering Wood (266153, legendary 72, weapon): stamina 10 → 11, intellect 38 → 40, healingPower 176 → 188, spellDamage 58 → 62, spirit 15 → 16, dps 45.76 → 51.73, damageMin 109 → 124, damageMax 165 → 186
+
+**Other changes (5)**
+- Royal Seal of Eldre'Thalas (18469, rare 62, trinket): effects
+- Royal Seal of Eldre'Thalas (18470, rare 62, trinket): effects
+- Twisted Bough of the World Tree (266151, epic 65, weapon): ilvl 62 → 65
+- Bough of the World Tree (266152, epic 70, weapon): ilvl 65 → 70
+- Taldramir, the Whispering Wood (266153, legendary 72, weapon): ilvl 65 → 72
+
 ## 2026-12-17: WoWSims 54f80cbaf4
 
 5 new items
@@ -1244,11 +1272,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 - Wraith Scythe (11920, rare 56, weapon): effects
 - Soul Breaker (13408, rare 57, weapon): effects
 - Ebon Hilt of Marduk (14576, rare 59, weapon): effects
-
-## 2026-11-28: WoWSims cc90c0baf4
-
-2 other changes
-
-**Other changes (2)**
-- Seal of the Dawn (13209, rare 61, trinket): effects
-- Rune of the Dawn (19812, rare 61, trinket): effects
