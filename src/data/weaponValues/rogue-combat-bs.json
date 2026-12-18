@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-18T02:14:05.266Z",
-	"inputs": "ade58c000a1a85b9",
+	"generatedAt": "2026-12-18T08:41:56.837Z",
+	"inputs": "d02b87d568ff9a7f",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -17.83,
-			"offHand": -9.49
+			"offHand": -9.49,
+			"mainHand": -17.83
 		},
 		"2243": {
 			"name": "Hand of Edward the Odd",
@@ -107,8 +107,8 @@
 		},
 		"12531": {
 			"name": "Searing Needle",
-			"mainHand": -39.64,
-			"offHand": -25.25
+			"offHand": -25.25,
+			"mainHand": -39.64
 		},
 		"12535": {
 			"name": "Doomforged Straightedge",
@@ -116,8 +116,8 @@
 		},
 		"12582": {
 			"name": "Keris of Zul'Serak",
-			"offHand": -17.67,
-			"mainHand": -25.48
+			"mainHand": -25.48,
+			"offHand": -17.67
 		},
 		"12590": {
 			"name": "Felstriker",
@@ -150,8 +150,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -12,
-			"mainHand": -14.2
+			"mainHand": -14.2,
+			"offHand": -12
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -233,8 +233,8 @@
 		},
 		"13368": {
 			"name": "Bonescraper",
-			"offHand": -3.8,
-			"mainHand": -24.38
+			"mainHand": -24.38,
+			"offHand": -3.8
 		},
 		"13399": {
 			"name": "Gargoyle Shredder Talons",
@@ -327,8 +327,8 @@
 		},
 		"15247": {
 			"name": "Bloodstrike Dagger",
-			"offHand": -22.83,
-			"mainHand": -35.98
+			"mainHand": -35.98,
+			"offHand": -22.83
 		},
 		"15705": {
 			"name": "Tidecrest Blade",
@@ -486,8 +486,8 @@
 			"offHand": -11.61,
 			"inFight": {
 				"mobType:Undead": {
-					"offHand": -4.91,
-					"mainHand": -12.12
+					"mainHand": -12.12,
+					"offHand": -4.91
 				}
 			}
 		},
@@ -498,8 +498,8 @@
 		},
 		"19100": {
 			"name": "Electrified Dagger",
-			"mainHand": -15.01,
-			"offHand": -10.34
+			"offHand": -10.34,
+			"mainHand": -15.01
 		},
 		"19103": {
 			"name": "Frostbite",
@@ -678,8 +678,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": -1.72,
-			"mainHand": 13.94
+			"mainHand": 13.94,
+			"offHand": -1.72
 		},
 		"272845": {
 			"name": "Premier Grand Marshal's Left Hand Blade",
@@ -969,8 +969,8 @@
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
-			"mainHand": -20.36,
 			"offHand": -8.31,
+			"mainHand": -20.36,
 			"inFight": {
 				"mobType:Beast": {
 					"mainHand": -15.57,

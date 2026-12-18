@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-18T02:06:23.724Z",
-	"inputs": "9f9d333190ca88df",
+	"generatedAt": "2026-12-18T08:23:14.797Z",
+	"inputs": "b97fb2c2e17c47d0",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"offHand": -3.31,
-			"mainHand": -29.09
+			"mainHand": -29.09,
+			"offHand": -3.31
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"mainHand": -36.98,
-			"offHand": -14.6
+			"offHand": -14.6,
+			"mainHand": -36.98
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -98,8 +98,8 @@
 		},
 		"13218": {
 			"name": "Fang of the Crystal Spider",
-			"mainHand": -36.99,
-			"offHand": -14.84
+			"offHand": -14.84,
+			"mainHand": -36.99
 		},
 		"13360": {
 			"name": "Gift of the Elven Magi",
@@ -209,8 +209,8 @@
 		},
 		"19542": {
 			"name": "Scout's Blade",
-			"mainHand": -26.48,
-			"offHand": -6.36
+			"offHand": -6.36,
+			"mainHand": -26.48
 		},
 		"19543": {
 			"name": "Scout's Blade",
@@ -294,8 +294,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"offHand": 2.82,
-			"mainHand": -4.97
+			"mainHand": -4.97,
+			"offHand": 2.82
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"mainHand": -46.09,
 			"offHand": -15.91,
+			"mainHand": -46.09,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -314,8 +314,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"offHand": -12.5,
-			"mainHand": -40.63
+			"mainHand": -40.63,
+			"offHand": -12.5
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -375,8 +375,8 @@
 			"mainHand": -3.34,
 			"inFight": {
 				"mobType:Demon": {
-					"offHand": 15.32,
-					"mainHand": 6.68
+					"mainHand": 6.68,
+					"offHand": 15.32
 				}
 			}
 		},
