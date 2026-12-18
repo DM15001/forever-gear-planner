@@ -2,6 +2,28 @@
 
 What each data update from WoWSims changed in the item list, newest first. Written by `scripts/item-report.mjs` from `.github/workflows/engine.yml`.
 
+## 2026-12-18: WoWSims 50a41dde69
+
+12 new items, 2 removed items
+
+**New items (12)**
+- Demonhide Harness (278608, epic 72, chest): no source
+- Pauldrons of Shattered Summits (278915, epic 72, shoulder): no source
+- Drape of the Black March (278917, epic 72, back): no source
+- Legion Commander Mantle (278922, epic 72, shoulder): no source
+- Grips of Tortured Worlds (278923, epic 72, hands): no source
+- Fallen World Girdle (278926, epic 72, waist): no source
+- Hood of Fractured Halls (278972, epic 72, head): no source
+- Warhide Vest (278973, epic 72, chest): no source
+- Dreadbound Sabatons (278974, epic 72, feet): no source
+- Defiance Waistcord (278986, epic 72, waist): no source
+- Left Tusk of Umbrinoth (278990, epic 72, trinket): no source
+- Right Tusk of Umbrinoth (280573, epic 72, trinket): no source
+
+**Removed items (2)**
+- Pit Lord Pauldrons (278613, epic 72, shoulder)
+- Deepburn Mantle (278946, epic 72, shoulder)
+
 ## 2026-12-18: WoWSims 308804a7cc
 
 1 new items, 7 removed items, 3 stats changed, 5 other changes
@@ -1255,20 +1277,3 @@ What each data update from WoWSims changed in the item list, newest first. Writt
 - Elementalist's Guard (280696, rare 40, weapon): classes
 - Sword of Mourning (286408, rare 58, weapon): classes
 - Noggle's Razorblade (287076, uncommon 58, ranged): unreleased - → true
-
-## 2026-11-29: WoWSims 160e0d4c35
-
-11 other changes
-
-**Other changes (11)**
-- Hand of Edward the Odd (2243, epic 62, weapon): effects
-- Kang the Decapitator (2291, epic 49, weapon): effects
-- Sword of Zeal (6622, rare 63, weapon): effects
-- Blight (7959, rare 50, weapon): effects
-- Pendulum of Doom (9425, rare 44, weapon): effects
-- Supercharger Battle Axe (9486, rare 28, weapon): effects
-- Bludgeon of the Grinning Dog (10627, rare 47, weapon): effects
-- Linken's Sword of Mastery (11902, rare 56, weapon): effects
-- Wraith Scythe (11920, rare 56, weapon): effects
-- Soul Breaker (13408, rare 57, weapon): effects
-- Ebon Hilt of Marduk (14576, rare 59, weapon): effects

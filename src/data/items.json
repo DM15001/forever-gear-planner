@@ -215768,6 +215768,25 @@
 		]
 	},
 	{
+		"id": 278608,
+		"name": "Demonhide Harness",
+		"icon": "inv_chest_leather_05",
+		"slot": "chest",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 23,
+			"intellect": 13,
+			"healingPower": 44,
+			"spellDamage": 15,
+			"spirit": 20,
+			"critRating": 14,
+			"armor": 215
+		}
+	},
+	{
 		"id": 278611,
 		"name": "Legguards of Bitter Cold",
 		"icon": "inv_pants_mail_15",
@@ -215801,23 +215820,6 @@
 				"zoneKind": "raid"
 			}
 		]
-	},
-	{
-		"id": 278613,
-		"name": "Pit Lord Pauldrons",
-		"icon": "inv_shoulder_20",
-		"slot": "shoulder",
-		"armorType": "plate",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"strength": 22,
-			"stamina": 16,
-			"expertiseRating": 16,
-			"defenseRating": 8,
-			"armor": 610
-		}
 	},
 	{
 		"id": 278614,
@@ -216534,6 +216536,35 @@
 		]
 	},
 	{
+		"id": 278915,
+		"name": "Pauldrons of Shattered Summits",
+		"icon": "inv_shoulder_27",
+		"slot": "shoulder",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 23,
+			"hitRating": 11,
+			"critRating": 21,
+			"armor": 610
+		},
+		"inArea": [
+			{
+				"area": "Mountainous",
+				"stats": {
+					"strength": 6
+				}
+			}
+		],
+		"fightTags": {
+			"areas": [
+				"Mountainous"
+			]
+		}
+	},
+	{
 		"id": 278916,
 		"name": "Waistguard of Hidden Splendor",
 		"icon": "inv_belt_28",
@@ -216558,6 +216589,24 @@
 				"zoneKind": "raid"
 			}
 		]
+	},
+	{
+		"id": 278917,
+		"name": "Drape of the Black March",
+		"icon": "inv_cape_cloth_raidpriesthyjalc60_d_01",
+		"slot": "back",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 8,
+			"intellect": 6,
+			"healingPower": 26,
+			"spellDamage": 9,
+			"critRating": 21,
+			"armor": 55
+		}
 	},
 	{
 		"id": 278918,
@@ -216705,6 +216754,41 @@
 		]
 	},
 	{
+		"id": 278922,
+		"name": "Legion Commander Mantle",
+		"icon": "inv_shoulder_09",
+		"slot": "shoulder",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 19,
+			"healingPower": 48,
+			"spellDamage": 16,
+			"armor": 83
+		}
+	},
+	{
+		"id": 278923,
+		"name": "Grips of Tortured Worlds",
+		"icon": "inv_gauntlets_24",
+		"slot": "hands",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"intellect": 23,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"critRating": 21,
+			"armor": 69
+		}
+	},
+	{
 		"id": 278924,
 		"name": "Mooncrusher Handguards",
 		"icon": "inv_gauntlets_08",
@@ -216752,6 +216836,24 @@
 			"mobTypes": [
 				"Demon"
 			]
+		}
+	},
+	{
+		"id": 278926,
+		"name": "Fallen World Girdle",
+		"icon": "inv_belt_01",
+		"slot": "waist",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 22,
+			"healingPower": 9,
+			"spellDamage": 9,
+			"defenseRating": 9,
+			"blockValue": 23,
+			"armor": 458
 		}
 	},
 	{
@@ -217242,24 +217344,6 @@
 		"unique": true
 	},
 	{
-		"id": 278946,
-		"name": "Deepburn Mantle",
-		"icon": "inv_shoulder_03",
-		"slot": "shoulder",
-		"armorType": "cloth",
-		"quality": "epic",
-		"ilvl": 72,
-		"reqLvl": 60,
-		"stats": {
-			"stamina": 11,
-			"healingPower": 26,
-			"spellDamage": 26,
-			"hitRating": 15,
-			"critRating": 14,
-			"armor": 83
-		}
-	},
-	{
 		"id": 278947,
 		"name": "Hands of the Ancestors",
 		"icon": "inv_gauntlets_07",
@@ -217689,6 +217773,73 @@
 		}
 	},
 	{
+		"id": 278972,
+		"name": "Hood of Fractured Halls",
+		"icon": "inv_helmet_24",
+		"slot": "head",
+		"armorType": "leather",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"strength": 22,
+			"agility": 20,
+			"stamina": 17,
+			"intellect": 11,
+			"hitRating": 17,
+			"armor": 175
+		}
+	},
+	{
+		"id": 278973,
+		"name": "Warhide Vest",
+		"icon": "inv_chest_chain_17",
+		"slot": "chest",
+		"armorType": "mail",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"agility": 29,
+			"stamina": 20,
+			"intellect": 22,
+			"armor": 458
+		},
+		"versus": [
+			{
+				"mobTypes": [
+					"Demon"
+				],
+				"stats": {
+					"attackPower": 33,
+					"rangedAttackPower": 33
+				}
+			}
+		],
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		}
+	},
+	{
+		"id": 278974,
+		"name": "Dreadbound Sabatons",
+		"icon": "inv_boots_plate_01",
+		"slot": "feet",
+		"armorType": "plate",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 15,
+			"healingPower": 34,
+			"spellDamage": 34,
+			"defenseRating": 7,
+			"armor": 559
+		}
+	},
+	{
 		"id": 278975,
 		"name": "Inverted Stopwatch",
 		"icon": "inv_misc_pocketwatch_02",
@@ -217861,6 +218012,25 @@
 		}
 	},
 	{
+		"id": 278986,
+		"name": "Defiance Waistcord",
+		"icon": "inv_belt_29",
+		"slot": "waist",
+		"armorType": "cloth",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"stamina": 11,
+			"intellect": 12,
+			"healingPower": 33,
+			"spellDamage": 11,
+			"spirit": 19,
+			"critRating": 14,
+			"armor": 62
+		}
+	},
+	{
 		"id": 278988,
 		"name": "Legionmaster's Handgrips",
 		"slot": "hands",
@@ -217877,6 +218047,31 @@
 			"critRating": 14,
 			"armor": 286
 		}
+	},
+	{
+		"id": 278990,
+		"name": "Left Tusk of Umbrinoth",
+		"icon": "inv_misc_horn_05",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"hitRating": 11
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"limitCategory": 713,
+		"effects": [
+			{
+				"name": "Left Tusk of Umbrinoth (1309320)",
+				"kind": "proc",
+				"icdMs": 100
+			}
+		]
 	},
 	{
 		"id": 278991,
@@ -222951,6 +223146,31 @@
 		],
 		"setId": 2098,
 		"setName": "Manaflare Regalia"
+	},
+	{
+		"id": 280573,
+		"name": "Right Tusk of Umbrinoth",
+		"icon": "inv_misc_horn_03",
+		"slot": "trinket",
+		"quality": "epic",
+		"ilvl": 72,
+		"reqLvl": 60,
+		"stats": {
+			"expertiseRating": 11
+		},
+		"fightTags": {
+			"mobTypes": [
+				"Demon"
+			]
+		},
+		"limitCategory": 713,
+		"effects": [
+			{
+				"name": "Right Tusk of Umbrinoth (1309322)",
+				"kind": "proc",
+				"icdMs": 100
+			}
+		]
 	},
 	{
 		"id": 280604,
