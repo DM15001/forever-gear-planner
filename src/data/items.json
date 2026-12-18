@@ -214455,7 +214455,15 @@
 			"critRating": 14,
 			"expertiseRating": 13,
 			"armor": 712
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278487,
@@ -215717,7 +215725,15 @@
 			"spellDamage": 13,
 			"spirit": 11,
 			"armor": 74
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278570,
@@ -216431,7 +216447,15 @@
 			"dps": 51.64,
 			"damageMin": 65,
 			"damageMax": 121
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278671,
@@ -217424,7 +217448,8 @@
 			{
 				"name": "Buriza-Do Spike (1309005)",
 				"kind": "proc",
-				"durationMs": 5000
+				"durationMs": 5000,
+				"ppm": 3
 			}
 		]
 	},
@@ -217658,6 +217683,14 @@
 				"name": "Resist Charm 05 (1294786)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -217677,7 +217710,15 @@
 			"spirit": 20,
 			"critRating": 14,
 			"armor": 144
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278967,
@@ -217696,7 +217737,15 @@
 			"spirit": 12,
 			"critRating": 14,
 			"armor": 390
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278968,
@@ -217714,7 +217763,15 @@
 			"spellDamage": 14,
 			"hasteRating": 10,
 			"armor": 594
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 278969,
@@ -217734,6 +217791,14 @@
 			{
 				"name": "Idol of Primal Attraction (1309062)",
 				"kind": "passive"
+			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
 			}
 		]
 	},
@@ -219332,7 +219397,15 @@
 			"stamina": 10,
 			"critRating": 21,
 			"expertiseRating": 10
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16871,
+				"npcId": 259906,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 279499,
@@ -222700,6 +222773,14 @@
 				"name": "Improved Pick Pocket and Distract 03 (1307943)",
 				"kind": "passive"
 			}
+		],
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
 		]
 	},
 	{
@@ -222744,7 +222825,15 @@
 			"intellect": 9,
 			"holyDamage": 13,
 			"armor": 356
-		}
+		},
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 280212,
@@ -222759,7 +222848,15 @@
 			"agility": 14,
 			"hitRating": 16
 		},
-		"unique": true
+		"unique": true,
+		"sources": [
+			{
+				"kind": "drop",
+				"zoneId": 16597,
+				"npcId": 250079,
+				"zoneKind": "raid"
+			}
+		]
 	},
 	{
 		"id": 280213,

@@ -1,7 +1,7 @@
 # Items to check
 
 Items whose source the planner does not know: it either guesses "World drop (assumed)" or shows "Source unknown".
-911 such items are in the data; this page lists the ones worth checking first. Written by
+905 such items are in the data; this page lists the ones worth checking first. Written by
 `scripts/items-to-check.ts`; do not edit by hand. To fix one, add its source to `src/config/sources.manual.json`
 (or to `src/config/not-available.json` when it cannot be had), or open an issue saying where it comes from.
 
@@ -62,16 +62,14 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Mass of McGowan](https://www.wowhead.com/forever/item=13006) (13006, rare 62, weapon): no source; 1 build, best #10 (Warrior: Fury (Pre-BiS))
 - [Imbued Plate Vambraces](https://www.wowhead.com/forever/item=10375) (10375, uncommon 57, wrist): guessed world drop; 1 build, best #10 (Warrior: Protection (Pre-BiS, Beta))
 
-## Other rare and epic items (404)
+## Other rare and epic items (398)
 
 - [Dream Prison Shackles](https://www.wowhead.com/forever/item=278507) (278507, epic 75, wrist): guessed world drop
 - [Ring of Root and Star](https://www.wowhead.com/forever/item=278506) (278506, epic 75, finger): guessed world drop
 - [Thaloruun, Crown of the Wild King](https://www.wowhead.com/forever/item=278488) (278488, epic 75, head): guessed world drop
-- [Band of Fallen Ambition](https://www.wowhead.com/forever/item=280212) (280212, epic 72, finger): guessed world drop
 - [Band of the Bound Wyrm](https://www.wowhead.com/forever/item=278395) (278395, epic 72, finger): guessed world drop
 - [Bark of the Scale](https://www.wowhead.com/forever/item=278476) (278476, epic 72, trinket): guessed world drop
 - [Boots of Emerald Lightning](https://www.wowhead.com/forever/item=278444) (278444, epic 72, feet): guessed world drop
-- [Bracers of Borrowed Power](https://www.wowhead.com/forever/item=280211) (280211, epic 72, wrist): guessed world drop
 - [Breastplate of Glory](https://www.wowhead.com/forever/item=280902) (280902, epic 72, chest): guessed world drop
 - [Chaps of Faded Reverie](https://www.wowhead.com/forever/item=278408) (278408, epic 72, legs): guessed world drop
 - [Chestguard of Glory](https://www.wowhead.com/forever/item=280908) (280908, epic 72, chest): guessed world drop
@@ -87,7 +85,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Fallen World Girdle](https://www.wowhead.com/forever/item=278926) (278926, epic 72, waist): guessed world drop
 - [Felclaw Gauntlets](https://www.wowhead.com/forever/item=278655) (278655, epic 72, hands): guessed world drop
 - [Garb of Conviction](https://www.wowhead.com/forever/item=280919) (280919, epic 72, chest): guessed world drop
-- [Gloves of Stolen Divinity](https://www.wowhead.com/forever/item=280209) (280209, epic 72, hands): guessed world drop
 - [Grimstitch Chestpiece](https://www.wowhead.com/forever/item=280879) (280879, epic 72, chest): guessed world drop
 - [Grimstitch Pants](https://www.wowhead.com/forever/item=280872) (280872, epic 72, legs): guessed world drop
 - [Grips of Tortured Worlds](https://www.wowhead.com/forever/item=278923) (278923, epic 72, hands): guessed world drop
@@ -115,7 +112,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Manaflare Pants](https://www.wowhead.com/forever/item=280453) (280453, epic 72, legs): guessed world drop
 - [Manaflare Robes](https://www.wowhead.com/forever/item=280450) (280450, epic 72, chest): guessed world drop
 - [Mooncrusher Handguards](https://www.wowhead.com/forever/item=278924) (278924, epic 72, hands): guessed world drop
-- [Mortal King Legguards](https://www.wowhead.com/forever/item=278486) (278486, epic 72, legs): guessed world drop
 - [Pants of Conviction](https://www.wowhead.com/forever/item=280922) (280922, epic 72, legs): guessed world drop
 - [Pauldrons of Shattered Summits](https://www.wowhead.com/forever/item=278915) (278915, epic 72, shoulder): guessed world drop
 - [Right Tusk of Umbrinoth](https://www.wowhead.com/forever/item=280573) (280573, epic 72, trinket): guessed world drop
@@ -138,7 +134,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Demonheart Spaulders](https://www.wowhead.com/forever/item=280882) (280882, epic 70, shoulder): guessed world drop
 - [Direclaw Greaves](https://www.wowhead.com/forever/item=278459) (278459, epic 70, feet): guessed world drop
 - [Drazhuul, Harvester of Empires](https://www.wowhead.com/forever/item=278678) (278678, epic 70, weapon): guessed world drop
-- [Edge of Obsession](https://www.wowhead.com/forever/item=278670) (278670, epic 70, weapon): guessed world drop
 - [Felbrand](https://www.wowhead.com/forever/item=278985) (278985, epic 70, weapon): guessed world drop
 - [Gauntlets of Glory](https://www.wowhead.com/forever/item=280899) (280899, epic 70, hands): guessed world drop
 - [Gloves of Conviction](https://www.wowhead.com/forever/item=280920) (280920, epic 70, hands): guessed world drop
@@ -193,7 +188,6 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Quel'Shalla, the Perfect Darkness](https://www.wowhead.com/forever/item=276786) (276786, epic 70, weapon): guessed world drop
 - [Riftbite](https://www.wowhead.com/forever/item=278665) (278665, epic 70, weapon): guessed world drop
 - [Sabatons of Glory](https://www.wowhead.com/forever/item=280906) (280906, epic 70, feet): guessed world drop
-- [Sayaadstep Sandals](https://www.wowhead.com/forever/item=278556) (278556, epic 70, feet): guessed world drop
 - [Secare'alas, Edge of Shattering Skies](https://www.wowhead.com/forever/item=278461) (278461, epic 70, weapon): guessed world drop
 - [Shoulders of Glory](https://www.wowhead.com/forever/item=280903) (280903, epic 70, shoulder): guessed world drop
 - [Spiritcaller Boots](https://www.wowhead.com/forever/item=280959) (280959, epic 70, feet): guessed world drop
@@ -364,3 +358,9 @@ Most builds first. "best #2" = second-best item of its slot for at least one bui
 - [Enchanted Kodo Bracers](https://www.wowhead.com/forever/item=13119) (13119, rare 39, wrist): no source
 - [Firemane Leggings](https://www.wowhead.com/forever/item=13129) (13129, rare 39, legs): no source
 - [Scorpion Sting](https://www.wowhead.com/forever/item=1265) (1265, rare 39, weapon): no source
+- [The Ziggler](https://www.wowhead.com/forever/item=8006) (8006, rare 39, weapon): no source
+- [A Lesson in Destruction](https://www.wowhead.com/forever/item=276897) (276897, rare 38, weapon): no source
+- [Black Duskwood Staff](https://www.wowhead.com/forever/item=937) (937, rare 38, weapon): no source
+- [Howling Blade](https://www.wowhead.com/forever/item=6331) (6331, rare 38, weapon): no source
+- [Midnight Mace](https://www.wowhead.com/forever/item=936) (936, rare 38, weapon): no source
+- [Pads of the Venom Spider](https://www.wowhead.com/forever/item=13103) (13103, rare 38, shoulder): no source
