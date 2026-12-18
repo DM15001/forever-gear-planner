@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T22:56:59.346Z",
-	"inputs": "b573b587ce8a7b20",
+	"generatedAt": "2026-12-18T02:06:23.724Z",
+	"inputs": "9f9d333190ca88df",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -12,8 +12,8 @@
 	"weapons": {
 		"2163": {
 			"name": "Shadowblade",
-			"mainHand": -29.09,
-			"offHand": -3.31
+			"offHand": -3.31,
+			"mainHand": -29.09
 		},
 		"5267": {
 			"name": "Scarlet Kris",
@@ -22,8 +22,8 @@
 		},
 		"6660": {
 			"name": "Julie's Dagger",
-			"offHand": -14.6,
-			"mainHand": -36.98
+			"mainHand": -36.98,
+			"offHand": -14.6
 		},
 		"7947": {
 			"name": "Ebon Shiv",
@@ -32,8 +32,8 @@
 		},
 		"10697": {
 			"name": "Enchanted Azsharite Felbane Dagger",
-			"offHand": -11.17,
 			"mainHand": -40.25,
+			"offHand": -11.17,
 			"inFight": {
 				"mobType:Demon": {
 					"mainHand": -35.74,
@@ -61,8 +61,8 @@
 		},
 		"12062": {
 			"name": "Skilled Fighting Blade",
-			"offHand": -11.26,
-			"mainHand": -36.83
+			"mainHand": -36.83,
+			"offHand": -11.26
 		},
 		"12531": {
 			"name": "Searing Needle",
@@ -89,8 +89,8 @@
 		},
 		"12783": {
 			"name": "Heartseeker",
-			"offHand": -4.78,
-			"mainHand": -25.76
+			"mainHand": -25.76,
+			"offHand": -4.78
 		},
 		"12791": {
 			"name": "Barman Shanker",
@@ -121,8 +121,8 @@
 		},
 		"14024": {
 			"name": "Frightalon",
-			"offHand": -6.62,
-			"mainHand": -28.22
+			"mainHand": -28.22,
+			"offHand": -6.62
 		},
 		"14555": {
 			"name": "Alcor's Sunrazor",
@@ -294,8 +294,8 @@
 		},
 		"272843": {
 			"name": "Premier Grand Marshal's Dirk",
-			"mainHand": -4.97,
-			"offHand": 2.82
+			"offHand": 2.82,
+			"mainHand": -4.97
 		},
 		"272856": {
 			"name": "Premier Grand Marshal's Mageblade",
@@ -303,8 +303,8 @@
 		},
 		"274271": {
 			"name": "Deadhead Blade",
-			"offHand": -15.91,
 			"mainHand": -46.09,
+			"offHand": -15.91,
 			"inFight": {
 				"family:Plant": {
 					"mainHand": -36.62,
@@ -314,8 +314,8 @@
 		},
 		"274383": {
 			"name": "Kanai's Knife",
-			"mainHand": -40.63,
-			"offHand": -12.5
+			"offHand": -12.5,
+			"mainHand": -40.63
 		},
 		"275647": {
 			"name": "Cleansed Ritual Kris",
@@ -371,12 +371,12 @@
 		},
 		"278670": {
 			"name": "Edge of Obsession",
-			"mainHand": -3.34,
 			"offHand": 5.24,
+			"mainHand": -3.34,
 			"inFight": {
 				"mobType:Demon": {
-					"mainHand": 6.68,
-					"offHand": 15.32
+					"offHand": 15.32,
+					"mainHand": 6.68
 				}
 			}
 		},
@@ -406,8 +406,8 @@
 		},
 		"284283": {
 			"name": "Horn of Antilos",
-			"offHand": -35.21,
-			"mainHand": -80.01
+			"mainHand": -80.01,
+			"offHand": -35.21
 		},
 		"286613": {
 			"name": "King Mosh's Tooth",
@@ -422,8 +422,8 @@
 		},
 		"287034": {
 			"name": "Grove Subjugator's Blade",
-			"offHand": -16.23,
-			"mainHand": -57.2
+			"mainHand": -57.2,
+			"offHand": -16.23
 		}
 	},
 	"failed": [],

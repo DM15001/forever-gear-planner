@@ -1,6 +1,6 @@
 {
-	"generatedAt": "2026-12-17T23:40:52.096Z",
-	"inputs": "755d19d1e6360929",
+	"generatedAt": "2026-12-18T03:09:07.595Z",
+	"inputs": "dac8d0c9e71b4592",
 	"note": "What each weapon is worth as a whole for this build, in DPS against the weapon the build's preset holds in that hand (which is 0), measured with the WoWSims simulator in the preset gear. It covers the weapon's damage, speed, stats and proc. A two-hander is measured without an off hand.",
 	"iterations": 2500,
 	"reference": {
@@ -1370,6 +1370,15 @@
 		"276754": {
 			"name": "Sunderbark Vigil",
 			"offHand": -22.2
+		},
+		"276786": {
+			"name": "Quel'Shalla, the Perfect Darkness",
+			"mainHand": -2.85,
+			"inFight": {
+				"mobType:Demon": {
+					"mainHand": -2.85
+				}
+			}
 		},
 		"276879": {
 			"name": "Backroom Bulwark",
