@@ -2,7 +2,9 @@
 
 Where the project stands, what is next, what is open. Updated every session.
 
-## Now (17 December 2026)
+## Now (18 December 2026)
+
+The channel unlock shows only the painted group in `public/party.webp`. Its four seconds start on load. If loading fails, the switch still works without a greeting.
 
 Owner-approved DPS batch of 17 December: ten held files on engine 90ac634298 were activated by exact digest. Future large changes still require review. The previous Fire Mage preset plan won both simulation comparisons. Keep a baseline candidate in future searches.
 
